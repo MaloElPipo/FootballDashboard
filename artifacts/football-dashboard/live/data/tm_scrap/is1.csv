@@ -1669,9 +1669,10 @@ player_id,player_name,team_id,team_name,season,competition,shirt_number,position
 1172622,Jón Sölvi Símonarson,1231,ÍA Akranes,2026,IS1,0,Goalkeeper,19,Iceland,0,0,0,0
 342573,Muhamed Al-Ghoul,8037,Keflavík ÍF,2026,IS1,11,Attacking Midfield,30,Palestine,0,0,0,0
 825208,Breki Baxter,8037,Keflavík ÍF,2026,IS1,8,Central Midfield,21,Iceland,0,0,0,0
-110581,Ingvar Jónsson,5849,Víkingur Reykjavík,2025,IS1,1,Goalkeeper,37,Iceland,5,5,0,405
+110581,Ingvar Jónsson,5849,Víkingur Reykjavík,2026,IS1,1,Goalkeeper,37,Iceland,0,0,0,0
 305706,Aron Snaer Fridriksson,5849,Víkingur Reykjavík,2025,IS1,29,Goalkeeper,29,Iceland,22,16,0,1365
 103444,Ögmundur Kristinsson,5849,Víkingur Reykjavík,2025,IS1,47,Goalkeeper,37,Iceland,9,3,0,210
+110581,Ingvar Jónsson,5849,Víkingur Reykjavík,2025,IS1,0,Goalkeeper,37,Iceland,5,5,0,405
 889862,Uggi Jóhann Audunsson,5849,Víkingur Reykjavík,2025,IS1,0,Goalkeeper,21,Iceland,5,0,0,0
 396938,Helgi Gudjónsson,5849,Víkingur Reykjavík,2025,IS1,9,Left-Back,27,Iceland,22,21,8,1588
 464455,Karl Friðleifur Gunnarsson,5849,Víkingur Reykjavík,2025,IS1,22,Right-Back,25,Iceland,19,19,3,1509
@@ -1703,7 +1704,6 @@ player_id,player_name,team_id,team_name,season,competition,shirt_number,position
 914943,Stígur Thórdarson,5849,Víkingur Reykjavík,2025,IS1,77,Left Winger,20,Iceland,9,8,1,525
 1192117,Thorri Ingólfsson,5849,Víkingur Reykjavík,2025,IS1,0,Left Winger,17,Iceland,12,1,0,71
 1531221,Hilmir Thor Christiansen,5849,Víkingur Reykjavík,2025,IS1,0,Attack,16,Iceland,2,0,0,0
-110581,Ingvar Jónsson,5849,Víkingur Reykjavík,2026,IS1,1,Goalkeeper,37,Iceland,0,0,0,0
 305706,Aron Snaer Fridriksson,5849,Víkingur Reykjavík,2026,IS1,29,Goalkeeper,29,Iceland,0,0,0,0
 103444,Ögmundur Kristinsson,5849,Víkingur Reykjavík,2026,IS1,47,Goalkeeper,37,Iceland,0,0,0,0
 889862,Uggi Jóhann Audunsson,5849,Víkingur Reykjavík,2026,IS1,0,Goalkeeper,21,Iceland,0,0,0,0
@@ -1803,7 +1803,7 @@ player_id,player_name,team_id,team_name,season,competition,shirt_number,position
 110170,Andri Rafn Yeoman,3737,Breidablik Kópavogur,2025,IS1,30,Central Midfield,34,Iceland,15,11,0,639
 1412052,Kristinn Narfi Björgvinsson,3737,Breidablik Kópavogur,2025,IS1,0,Midfield,18,Iceland,19,3,0,10
 1373511,Breki Freyr Ágústsson,3737,Breidablik Kópavogur,2025,IS1,0,Attacking Midfield,19,Iceland,0,0,0,0
-1529735,Bjartur Orri Jónsson,3737,Breidablik Kópavogur,2025,IS1,0,Midfield,16,Iceland,9,1,0,1
+1529735,Bjartur Orri Jónsson,3737,Breidablik Kópavogur,2025,IS1,0,Midfield,17,Iceland,9,1,0,1
 1417326,Elmar Robertoson,3737,Breidablik Kópavogur,2025,IS1,0,Midfield,17,Iceland,2,0,0,0
 908857,Ágúst Orri Thorsteinsson,3737,Breidablik Kópavogur,2025,IS1,0,Left Winger,21,Iceland,18,18,6,1582
 743668,Thor Úlfarsson,3737,Breidablik Kópavogur,2025,IS1,0,Centre-Forward,25,Iceland,5,5,1,381
@@ -1841,7 +1841,7 @@ player_id,player_name,team_id,team_name,season,competition,shirt_number,position
 1192087,Duro Stefan Beic,21875,Stjarnan Gardabaer,2025,IS1,0,Goalkeeper,17,Iceland,1,0,0,0
 1017191,Darri Bergmann Gylfason,21875,Stjarnan Gardabaer,2025,IS1,1,Goalkeeper,25,Iceland,22,2,0,180
 369633,Ari Leifsson,21875,Stjarnan Gardabaer,2025,IS1,0,Centre-Back,28,Iceland,8,6,0,271
-464439,Sindri Thór Ingimarsson,21875,Stjarnan Gardabaer,2025,IS1,6,Centre-Back,27,Iceland,19,15,1,1111
+464439,Sindri Thór Ingimarsson,21875,Stjarnan Gardabaer,2025,IS1,6,Centre-Back,28,Iceland,19,15,1,1111
 987218,Örvar Logi Örvarsson,21875,Stjarnan Gardabaer,2025,IS1,32,Left-Back,23,Iceland,19,18,0,1361
 295624,Damil Dankerlui,21875,Stjarnan Gardabaer,2025,IS1,31,Right-Back,30,Suriname,13,11,1,621
 468812,Thorri Mar Thórisson,21875,Stjarnan Gardabaer,2025,IS1,4,Right-Back,27,Iceland,14,8,1,192
@@ -1857,7 +1857,7 @@ player_id,player_name,team_id,team_name,season,competition,shirt_number,position
 464442,Benedikt Warén,21875,Stjarnan Gardabaer,2025,IS1,23,Central Midfield,25,Iceland,18,18,4,1309
 541185,Jóhann Árni Gunnarsson,21875,Stjarnan Gardabaer,2025,IS1,8,Central Midfield,25,Iceland,20,20,0,1551
 426882,Daníel Finns Matthíasson,21875,Stjarnan Gardabaer,2025,IS1,19,Central Midfield,26,Iceland,17,17,2,1104
-392377,Alex Thór Hauksson,21875,Stjarnan Gardabaer,2025,IS1,29,Defensive Midfield,26,Iceland,12,11,0,457
+392377,Alex Thór Hauksson,21875,Stjarnan Gardabaer,2025,IS1,29,Defensive Midfield,27,Iceland,12,11,0,457
 824080,Ibrahim Turay,21875,Stjarnan Gardabaer,2025,IS1,21,Central Midfield,26,Sierra Leone,11,10,0,536
 1554466,Arnar Breki Björnsson,21875,Stjarnan Gardabaer,2025,IS1,0,Midfield,15,Iceland,13,2,0,5
 1554465,Bjarki Fridjon Saemundsson,21875,Stjarnan Gardabaer,2025,IS1,0,Midfield,16,Iceland,11,1,0,1
@@ -1875,7 +1875,7 @@ player_id,player_name,team_id,team_name,season,competition,shirt_number,position
 280559,Sveinn Sigurdur Jóhannesson,21875,Stjarnan Gardabaer,2026,IS1,95,Goalkeeper,31,Iceland,0,0,0,0
 1017191,Darri Bergmann Gylfason,21875,Stjarnan Gardabaer,2026,IS1,1,Goalkeeper,25,Iceland,0,0,0,0
 369633,Ari Leifsson,21875,Stjarnan Gardabaer,2026,IS1,0,Centre-Back,28,Iceland,0,0,0,0
-464439,Sindri Thór Ingimarsson,21875,Stjarnan Gardabaer,2026,IS1,6,Centre-Back,27,Iceland,0,0,0,0
+464439,Sindri Thór Ingimarsson,21875,Stjarnan Gardabaer,2026,IS1,6,Centre-Back,28,Iceland,0,0,0,0
 987218,Örvar Logi Örvarsson,21875,Stjarnan Gardabaer,2026,IS1,32,Left-Back,23,Iceland,0,0,0,0
 295624,Damil Dankerlui,21875,Stjarnan Gardabaer,2026,IS1,31,Right-Back,30,Suriname,0,0,0,0
 468812,Thorri Mar Thórisson,21875,Stjarnan Gardabaer,2026,IS1,4,Right-Back,27,Iceland,0,0,0,0
@@ -1889,7 +1889,7 @@ player_id,player_name,team_id,team_name,season,competition,shirt_number,position
 464442,Benedikt Warén,21875,Stjarnan Gardabaer,2026,IS1,23,Central Midfield,25,Iceland,0,0,0,0
 541185,Jóhann Árni Gunnarsson,21875,Stjarnan Gardabaer,2026,IS1,8,Central Midfield,25,Iceland,0,0,0,0
 426882,Daníel Finns Matthíasson,21875,Stjarnan Gardabaer,2026,IS1,19,Central Midfield,26,Iceland,0,0,0,0
-392377,Alex Thór Hauksson,21875,Stjarnan Gardabaer,2026,IS1,29,Defensive Midfield,26,Iceland,0,0,0,0
+392377,Alex Thór Hauksson,21875,Stjarnan Gardabaer,2026,IS1,29,Defensive Midfield,27,Iceland,0,0,0,0
 824080,Ibrahim Turay,21875,Stjarnan Gardabaer,2026,IS1,21,Central Midfield,26,Sierra Leone,0,0,0,0
 488999,Örvar Eggertsson,21875,Stjarnan Gardabaer,2026,IS1,7,Right Winger,27,Iceland,0,0,0,0
 336176,Birnir Snaer Ingason,21875,Stjarnan Gardabaer,2026,IS1,14,Left Winger,29,Iceland,0,0,0,0
@@ -1926,7 +1926,7 @@ player_id,player_name,team_id,team_name,season,competition,shirt_number,position
 307093,Tryggvi Hrafn Haraldsson,1033,Valur Reykjavík,2025,IS1,12,Left Winger,30,Iceland,21,21,9,1890
 375053,Jónatan Ingi Jónsson,1033,Valur Reykjavík,2025,IS1,8,Right Winger,27,Iceland,12,11,4,886
 271904,Albin Skoglund,1033,Valur Reykjavík,2025,IS1,14,Second Striker,29,Sweden,17,17,2,1258
-179530,Patrick Pedersen,1033,Valur Reykjavík,2025,IS1,9,Centre-Forward,34,Denmark,7,7,2,326
+179530,Patrick Pedersen,1033,Valur Reykjavík,2025,IS1,9,Centre-Forward,35,Denmark,7,7,2,326
 370379,Adam Pálsson,1033,Valur Reykjavík,2025,IS1,0,Right Winger,28,Iceland,13,10,3,620
 1108195,Dagur Orri Gardarsson,1033,Valur Reykjavík,2025,IS1,19,Centre-Forward,21,Iceland,14,13,4,833
 864699,Birkir Jakob Jónsson,1033,Valur Reykjavík,2025,IS1,97,Centre-Forward,21,Iceland,0,0,0,0
@@ -1953,7 +1953,7 @@ player_id,player_name,team_id,team_name,season,competition,shirt_number,position
 307093,Tryggvi Hrafn Haraldsson,1033,Valur Reykjavík,2026,IS1,12,Left Winger,30,Iceland,0,0,0,0
 375053,Jónatan Ingi Jónsson,1033,Valur Reykjavík,2026,IS1,8,Right Winger,27,Iceland,0,0,0,0
 271904,Albin Skoglund,1033,Valur Reykjavík,2026,IS1,14,Second Striker,29,Sweden,0,0,0,0
-179530,Patrick Pedersen,1033,Valur Reykjavík,2026,IS1,9,Centre-Forward,34,Denmark,0,0,0,0
+179530,Patrick Pedersen,1033,Valur Reykjavík,2026,IS1,9,Centre-Forward,35,Denmark,0,0,0,0
 1108195,Dagur Orri Gardarsson,1033,Valur Reykjavík,2026,IS1,19,Centre-Forward,21,Iceland,0,0,0,0
 864699,Birkir Jakob Jónsson,1033,Valur Reykjavík,2026,IS1,97,Centre-Forward,21,Iceland,0,0,0,0
 430387,Viktor Freyr Sigurðsson,3832,Fram Reykjavík,2025,IS1,22,Goalkeeper,26,Iceland,22,22,0,1980
@@ -2005,7 +2005,7 @@ player_id,player_name,team_id,team_name,season,competition,shirt_number,position
 305886,Steinthór Már Audunsson,1839,KA Akureyri,2025,IS1,13,Goalkeeper,36,Iceland,15,14,0,1260
 866454,Ívar Arnbro Thórhallsson,1839,KA Akureyri,2025,IS1,1,Goalkeeper,20,Iceland,21,8,0,720
 1109086,Jóhann Mikael Ingólfsson,1839,KA Akureyri,2025,IS1,99,Goalkeeper,19,Iceland,8,0,0,0
-322304,Samuel Kroon,1839,KA Akureyri,2025,IS1,17,Left-Back,29,Sweden,12,12,0,805
+322304,Samuel Kroon,1839,KA Akureyri,2025,IS1,17,Left-Back,30,Sweden,12,12,0,805
 357901,Hans Viktor Gudmundsson,1839,KA Akureyri,2025,IS1,28,Centre-Back,30,Iceland,21,21,1,1890
 643681,Gudjón Ernir Hrafnkelsson,1839,KA Akureyri,2025,IS1,30,Right-Back,25,Iceland,21,21,1,1661
 541189,Birgir Baldvinsson,1839,KA Akureyri,2025,IS1,2,Left-Back,25,Iceland,17,17,4,1265
@@ -2042,7 +2042,7 @@ player_id,player_name,team_id,team_name,season,competition,shirt_number,position
 305886,Steinthór Már Audunsson,1839,KA Akureyri,2026,IS1,13,Goalkeeper,36,Iceland,0,0,0,0
 866454,Ívar Arnbro Thórhallsson,1839,KA Akureyri,2026,IS1,1,Goalkeeper,20,Iceland,0,0,0,0
 1109086,Jóhann Mikael Ingólfsson,1839,KA Akureyri,2026,IS1,99,Goalkeeper,19,Iceland,0,0,0,0
-322304,Samuel Kroon,1839,KA Akureyri,2026,IS1,17,Left-Back,29,Sweden,0,0,0,0
+322304,Samuel Kroon,1839,KA Akureyri,2026,IS1,17,Left-Back,30,Sweden,0,0,0,0
 357901,Hans Viktor Gudmundsson,1839,KA Akureyri,2026,IS1,28,Centre-Back,30,Iceland,0,0,0,0
 643681,Gudjón Ernir Hrafnkelsson,1839,KA Akureyri,2026,IS1,30,Right-Back,25,Iceland,0,0,0,0
 541189,Birgir Baldvinsson,1839,KA Akureyri,2026,IS1,2,Left-Back,25,Iceland,0,0,0,0
@@ -2259,7 +2259,7 @@ player_id,player_name,team_id,team_name,season,competition,shirt_number,position
 372243,Víctor Bertomeu,21864,Thór Akureyri,2025,IS1,0,Centre-Forward,34,Spain,6,5,0,326
 984681,Sigfús Fannar Gunnarsson,21864,Thór Akureyri,2025,IS1,37,Left Winger,24,Iceland,19,18,2,902
 117463,Atli Sigurjónsson,21864,Thór Akureyri,2025,IS1,7,Right Winger,35,Iceland,16,15,0,733
-374491,Fannar Dadi Gislason,21864,Thór Akureyri,2025,IS1,17,Left Winger,29,Iceland,22,20,0,802
+374491,Fannar Dadi Gislason,21864,Thór Akureyri,2025,IS1,17,Left Winger,30,Iceland,22,20,0,802
 1245811,Kjartan Ingi Fridriksson,21864,Thór Akureyri,2025,IS1,0,Attack,18,Iceland,1,0,0,0
 1192117,Thorri Ingólfsson,21864,Thór Akureyri,2025,IS1,0,Left Winger,17,Iceland,7,6,1,283
 1376232,Peter Ingi Helgason,21864,Thór Akureyri,2025,IS1,30,Centre-Forward,18,Iceland,12,5,0,111
@@ -2284,18 +2284,18 @@ player_id,player_name,team_id,team_name,season,competition,shirt_number,position
 372243,Víctor Bertomeu,21864,Thór Akureyri,2026,IS1,0,Centre-Forward,34,Spain,0,0,0,0
 984681,Sigfús Fannar Gunnarsson,21864,Thór Akureyri,2026,IS1,37,Left Winger,24,Iceland,0,0,0,0
 117463,Atli Sigurjónsson,21864,Thór Akureyri,2026,IS1,7,Right Winger,35,Iceland,0,0,0,0
-374491,Fannar Dadi Gislason,21864,Thór Akureyri,2026,IS1,17,Left Winger,29,Iceland,0,0,0,0
+374491,Fannar Dadi Gislason,21864,Thór Akureyri,2026,IS1,17,Left Winger,30,Iceland,0,0,0,0
 1192117,Thorri Ingólfsson,21864,Thór Akureyri,2026,IS1,0,Left Winger,17,Iceland,0,0,0,0
 1376232,Peter Ingi Helgason,21864,Thór Akureyri,2026,IS1,30,Centre-Forward,18,Iceland,0,0,0,0
 1021115,Ásgeir Orri Magnússon,8037,Keflavík ÍF,2025,IS1,1,Goalkeeper,22,Iceland,22,22,0,1980
 579584,Helgi Bergmann Hermannsson,8037,Keflavík ÍF,2025,IS1,0,Goalkeeper,24,Iceland,10,0,0,0
-566617,Rafal Stefán Daníelsson,8037,Keflavík ÍF,2025,IS1,0,Goalkeeper,24,Iceland,2,0,0,0
+566617,Rafal Stefán Daníelsson,8037,Keflavík ÍF,2025,IS1,0,Goalkeeper,25,Iceland,2,0,0,0
 437915,Rúnar Gissurarson,8037,Keflavík ÍF,2025,IS1,12,Goalkeeper,40,Iceland,1,0,0,0
 1093230,Mirsad Basic,8037,Keflavík ÍF,2025,IS1,30,Goalkeeper,21,Sweden,9,0,0,0
 1130618,Davíd Helgi Aronsson,8037,Keflavík ÍF,2025,IS1,0,Centre-Back,19,Iceland,13,13,1,1115
 322071,Anton Kralj,8037,Keflavík ÍF,2025,IS1,13,Left-Back,28,Sweden,10,9,0,576
 656174,Marin Brigic,8037,Keflavík ÍF,2025,IS1,20,Centre-Back,26,Croatia,21,18,2,1620
-531840,Elvis Bwomono,8037,Keflavík ÍF,2025,IS1,0,Centre-Back,27,Uganda,4,2,0,49
+531840,Elvis Bwomono,8037,Keflavík ÍF,2025,IS1,0,Centre-Back,28,Uganda,4,2,0,49
 907138,Axel Ingi Jóhannesson,8037,Keflavík ÍF,2025,IS1,3,Right-Back,22,Iceland,22,20,1,1312
 425436,Ásgeir Páll Magnússon,8037,Keflavík ÍF,2025,IS1,22,Left-Back,26,Iceland,22,22,1,1953
 126873,Nacho Heras,8037,Keflavík ÍF,2025,IS1,4,Centre-Back,35,Spain,21,17,0,1509

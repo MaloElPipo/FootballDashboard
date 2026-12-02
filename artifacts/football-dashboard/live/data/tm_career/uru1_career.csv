@@ -39,36 +39,6 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 410456,Juan Pintado,2015,URU1,17428,False,15,1,0,14,0,0,0,0,0
 410456,Juan Pintado,2015,FS,22989,True,2,0,0,0,0,0,0,0,0
 410456,Juan Pintado,2014,CS,17428,False,4,0,0,0,0,0,0,0,0
-697408,Mauricio Vera,2026,IN1L,53944,False,10,9,0,762,0,1,0,0,1
-697408,Mauricio Vera,2026,ILC3,53944,False,2,0,0,0,0,0,0,0,0
-697408,Mauricio Vera,2025,URUI,866,False,5,0,0,0,0,0,0,0,0
-697408,Mauricio Vera,2025,URU1,866,False,13,5,0,288,0,0,0,0,1
-697408,Mauricio Vera,2025,CLPD,14604,False,5,2,0,162,0,0,2,0,1
-697408,Mauricio Vera,2025,CLI,866,False,6,1,0,29,0,0,0,0,0
-697408,Mauricio Vera,2024,URUI,18074,False,7,6,1,495,0,0,0,0,4
-697408,Mauricio Vera,2024,URUC,18074,False,15,13,1,992,0,1,0,0,6
-697408,Mauricio Vera,2024,URU1,18074,False,15,11,0,986,0,1,0,0,3
-697408,Mauricio Vera,2024,URP1,18074,False,2,0,0,0,0,0,0,0,0
-697408,Mauricio Vera,2024,CS,18074,False,6,5,0,390,0,1,2,0,0
-697408,Mauricio Vera,2024,CLI,18074,False,4,4,0,343,0,0,0,0,1
-697408,Mauricio Vera,2023,URUI,18074,False,7,4,0,206,0,0,0,0,1
-697408,Mauricio Vera,2023,URUC,18074,False,15,15,0,1275,0,2,0,0,2
-697408,Mauricio Vera,2023,URU1,18074,False,15,9,0,316,0,1,0,0,1
-697408,Mauricio Vera,2023,URP1,18074,False,4,1,0,88,0,0,0,0,0
-697408,Mauricio Vera,2022,URP1,18074,False,1,1,0,62,0,0,0,0,1
-697408,Mauricio Vera,2022,CL2P,19280,False,2,2,0,180,0,0,0,0,0
-697408,Mauricio Vera,2022,CL2B,19280,False,30,25,0,1738,0,2,0,0,9
-697408,Mauricio Vera,2022,CH1C,19280,False,1,0,0,0,0,0,0,0,0
-697408,Mauricio Vera,2021,CL2B,19280,False,32,24,0,1727,0,0,0,0,7
-697408,Mauricio Vera,2021,CH1C,19280,False,1,0,0,0,0,0,0,0,0
-697408,Mauricio Vera,2020,ARG2,14683,False,14,12,0,799,1,0,0,0,2
-697408,Mauricio Vera,2020,ARG2,10511,False,19,17,0,590,1,0,0,0,1
-697408,Mauricio Vera,2020,AR2T,14683,False,7,5,0,330,0,0,0,0,0
-697408,Mauricio Vera,2019,ARG2,14683,False,21,12,0,711,1,0,0,0,3
-697408,Mauricio Vera,2017,ARY3,15887,False,14,10,0,260,1,0,0,0,0
-697408,Mauricio Vera,2017,ARY3,14837,False,2,0,0,0,0,0,0,0,0
-697408,Mauricio Vera,2016,ARY3,14837,False,28,11,0,414,0,0,0,0,0
-697408,Mauricio Vera,2015,CLIY,15108,False,3,0,0,0,0,0,0,0,0
 815381,Nicolás Siri,2025,URUI,37535,False,1,0,0,0,0,0,0,0,0
 815381,Nicolás Siri,2025,URUI,18074,False,1,1,0,32,0,0,0,0,0
 815381,Nicolás Siri,2025,URUC,18074,False,15,15,0,561,3,0,0,0,1
@@ -100,10 +70,56 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 815381,Nicolás Siri,2019,URUI,1306,False,7,0,0,0,0,0,0,0,0
 815381,Nicolás Siri,2019,URUC,1306,False,15,7,0,385,4,0,0,0,1
 815381,Nicolás Siri,2019,URU1,1306,False,12,3,0,32,0,0,0,0,0
+697408,Mauricio Vera,2026,IN1L,53944,False,11,9,0,762,0,1,0,0,1
+697408,Mauricio Vera,2026,ILC3,53944,False,2,0,0,0,0,0,0,0,0
+697408,Mauricio Vera,2025,URUI,866,False,5,0,0,0,0,0,0,0,0
+697408,Mauricio Vera,2025,URU1,866,False,13,5,0,288,0,0,0,0,1
+697408,Mauricio Vera,2025,CLPD,14604,False,5,2,0,162,0,0,2,0,1
+697408,Mauricio Vera,2025,CLI,866,False,6,1,0,29,0,0,0,0,0
+697408,Mauricio Vera,2024,URUI,18074,False,7,6,1,495,0,0,0,0,4
+697408,Mauricio Vera,2024,URUC,18074,False,15,13,1,992,0,1,0,0,6
+697408,Mauricio Vera,2024,URU1,18074,False,15,11,0,986,0,1,0,0,3
+697408,Mauricio Vera,2024,URP1,18074,False,2,0,0,0,0,0,0,0,0
+697408,Mauricio Vera,2024,CS,18074,False,6,5,0,390,0,1,2,0,0
+697408,Mauricio Vera,2024,CLI,18074,False,4,4,0,343,0,0,0,0,1
+697408,Mauricio Vera,2023,URUI,18074,False,7,4,0,206,0,0,0,0,1
+697408,Mauricio Vera,2023,URUC,18074,False,15,15,0,1275,0,2,0,0,2
+697408,Mauricio Vera,2023,URU1,18074,False,15,9,0,316,0,1,0,0,1
+697408,Mauricio Vera,2023,URP1,18074,False,4,1,0,88,0,0,0,0,0
+697408,Mauricio Vera,2022,URP1,18074,False,1,1,0,62,0,0,0,0,1
+697408,Mauricio Vera,2022,CL2P,19280,False,2,2,0,180,0,0,0,0,0
+697408,Mauricio Vera,2022,CL2B,19280,False,30,25,0,1738,0,2,0,0,9
+697408,Mauricio Vera,2022,CH1C,19280,False,1,0,0,0,0,0,0,0,0
+697408,Mauricio Vera,2021,CL2B,19280,False,32,24,0,1727,0,0,0,0,7
+697408,Mauricio Vera,2021,CH1C,19280,False,1,0,0,0,0,0,0,0,0
+697408,Mauricio Vera,2020,ARG2,14683,False,14,12,0,799,1,0,0,0,2
+697408,Mauricio Vera,2020,ARG2,10511,False,19,17,0,590,1,0,0,0,1
+697408,Mauricio Vera,2020,AR2T,14683,False,7,5,0,330,0,0,0,0,0
+697408,Mauricio Vera,2019,ARG2,14683,False,21,12,0,711,1,0,0,0,3
+697408,Mauricio Vera,2017,ARY3,15887,False,15,10,0,260,1,0,0,0,0
+697408,Mauricio Vera,2017,ARY3,14837,False,2,0,0,0,0,0,0,0,0
+697408,Mauricio Vera,2016,ARY3,14837,False,28,11,0,414,0,0,0,0,0
+697408,Mauricio Vera,2015,CLIY,15108,False,3,0,0,0,0,0,0,0,0
+878536,Bautista Tomatis,2025,URUI,14758,False,5,1,0,33,0,0,0,0,0
+878536,Bautista Tomatis,2025,URUI,1306,False,2,1,0,83,0,1,0,0,0
+878536,Bautista Tomatis,2025,URUC,1306,False,15,10,1,688,0,3,0,0,1
+878536,Bautista Tomatis,2025,URU1,14758,False,15,10,0,258,1,0,0,0,2
+878536,Bautista Tomatis,2025,URP1,1306,False,7,5,0,344,0,0,0,0,0
+878536,Bautista Tomatis,2025,CS,14758,False,1,0,0,0,0,0,0,0,0
+878536,Bautista Tomatis,2024,URUI,14758,False,7,7,0,399,1,2,0,0,2
+878536,Bautista Tomatis,2024,URUC,14758,False,15,11,2,633,1,0,0,0,1
+878536,Bautista Tomatis,2024,URU1,14758,False,15,11,3,746,2,0,0,0,0
+878536,Bautista Tomatis,2024,URP1,14758,False,4,2,1,112,0,0,0,0,1
+878536,Bautista Tomatis,2024,CS,14758,False,7,5,2,269,1,0,6,2,0
+878536,Bautista Tomatis,2023,ARG2,10233,False,38,25,0,1095,4,0,0,0,1
+878536,Bautista Tomatis,2023,ARCA,10233,False,2,1,0,23,0,0,1,0,0
+878536,Bautista Tomatis,2023,A2TP,10233,False,2,2,0,183,1,0,0,0,0
+878536,Bautista Tomatis,2022,ARG2,10233,False,5,2,0,47,0,0,0,0,0
+878536,Bautista Tomatis,2020,ARG2,10233,False,32,5,0,180,0,1,0,0,0
 811982,Marcelo Pérez,2025,URUI,17428,False,5,4,0,92,0,0,0,0,0
 811982,Marcelo Pérez,2025,URU1,17428,False,14,5,0,217,0,0,0,0,1
 811982,Marcelo Pérez,2025,PYC1,7656,False,2,2,0,32,0,0,0,0,0
-811982,Marcelo Pérez,2025,PR1C,7656,False,20,13,0,471,2,0,17,7,0
+811982,Marcelo Pérez,2025,PR1C,7656,False,21,14,0,516,2,0,19,9,0
 811982,Marcelo Pérez,2025,CS,17428,False,6,4,0,48,1,0,4,1,0
 811982,Marcelo Pérez,2025,CLI,17428,False,5,0,0,0,0,0,0,0,0
 811982,Marcelo Pérez,2025,ARG1,2063,False,4,0,0,0,0,0,0,0,0
@@ -129,22 +145,6 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 811982,Marcelo Pérez,2018,PR1C,7656,False,5,1,0,45,0,0,0,0,0
 811982,Marcelo Pérez,2018,PR1A,7656,False,10,4,0,163,1,0,0,0,1
 811982,Marcelo Pérez,2016,PR1A,7656,False,1,0,0,0,0,0,0,0,0
-878536,Bautista Tomatis,2025,URUI,14758,False,5,1,0,33,0,0,0,0,0
-878536,Bautista Tomatis,2025,URUI,1306,False,2,1,0,83,0,1,0,0,0
-878536,Bautista Tomatis,2025,URUC,1306,False,15,10,1,688,0,3,0,0,1
-878536,Bautista Tomatis,2025,URU1,14758,False,15,10,0,258,1,0,0,0,2
-878536,Bautista Tomatis,2025,URP1,1306,False,6,4,0,254,0,0,0,0,0
-878536,Bautista Tomatis,2025,CS,14758,False,1,0,0,0,0,0,0,0,0
-878536,Bautista Tomatis,2024,URUI,14758,False,7,7,0,399,1,2,0,0,2
-878536,Bautista Tomatis,2024,URUC,14758,False,15,11,2,633,1,0,0,0,1
-878536,Bautista Tomatis,2024,URU1,14758,False,15,11,3,746,2,0,0,0,0
-878536,Bautista Tomatis,2024,URP1,14758,False,4,2,1,112,0,0,0,0,1
-878536,Bautista Tomatis,2024,CS,14758,False,7,5,2,269,1,0,6,2,0
-878536,Bautista Tomatis,2023,ARG2,10233,False,38,25,0,1095,4,0,0,0,1
-878536,Bautista Tomatis,2023,ARCA,10233,False,2,1,0,23,0,0,1,0,0
-878536,Bautista Tomatis,2023,A2TP,10233,False,2,2,0,183,1,0,0,0,0
-878536,Bautista Tomatis,2022,ARG2,10233,False,5,2,0,47,0,0,0,0,0
-878536,Bautista Tomatis,2020,ARG2,10233,False,32,5,0,180,0,1,0,0,0
 1153961,Sander Navarro,2025,URUI,10960,False,4,2,0,80,0,0,0,0,0
 1153961,Sander Navarro,2025,URU1,10960,False,13,7,0,309,0,0,0,0,1
 1153961,Sander Navarro,2025,COLP,2350,False,7,0,0,0,0,0,0,0,0
@@ -210,7 +210,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 216131,Bruno Mendes,2026,THFA,35387,False,1,1,0,45,0,0,0,0,0
 216131,Bruno Mendes,2026,THA1,35387,False,9,6,0,262,1,0,3,2,1
 216131,Bruno Mendes,2026,ASCC,35387,False,2,1,0,90,0,0,0,0,0
-216131,Bruno Mendes,2026,ACLE,35387,False,5,3,0,185,0,0,4,3,0
+216131,Bruno Mendes,2026,ACLE,35387,False,6,3,0,185,0,0,4,3,0
 216131,Bruno Mendes,2025,URUI,18075,False,6,0,0,0,0,0,0,0,0
 216131,Bruno Mendes,2025,URU1,18075,False,15,0,0,0,0,0,0,0,0
 216131,Bruno Mendes,2024,URU3,18075,False,3,0,0,0,0,0,0,0,0
@@ -306,7 +306,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 358736,Joaquín Pereyra,2014,CS,1306,False,2,2,0,180,0,0,0,0,1
 358736,Joaquín Pereyra,2014,CLI,1306,False,6,3,0,270,0,0,0,0,1
 531995,Matías Fracchia,2026,VPO1,14157,False,1,1,0,90,0,0,0,0,0
-531995,Matías Fracchia,2026,VIE1,14157,False,8,7,0,555,1,0,0,0,2
+531995,Matías Fracchia,2026,VIE1,14157,False,9,7,0,555,1,0,0,0,2
 531995,Matías Fracchia,2025,URUI,20189,False,6,4,0,360,0,1,0,0,1
 531995,Matías Fracchia,2025,URU1,20189,False,11,11,0,958,0,0,0,0,2
 531995,Matías Fracchia,2025,CSUC,11004,False,2,1,0,77,0,0,0,0,1
@@ -352,7 +352,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1082318,Federico Sellecchia,2018,ARCA,17486,False,1,0,0,0,0,0,0,0,0
 803675,Emanuel Carlos,2025,URUI,14806,False,7,0,0,0,0,0,0,0,0
 803675,Emanuel Carlos,2025,URUC,14806,False,1,0,0,0,0,0,0,0,0
-803675,Emanuel Carlos,2025,URU3,18122,False,2,2,0,102,0,0,0,0,0
+803675,Emanuel Carlos,2025,URU3,18122,False,3,3,0,170,0,0,0,0,0
 803675,Emanuel Carlos,2025,URU2,18122,False,13,9,0,500,0,0,0,0,2
 803675,Emanuel Carlos,2025,URU1,14806,False,15,3,0,96,0,0,0,0,1
 803675,Emanuel Carlos,2025,URP1,18122,False,3,1,0,26,0,0,0,0,0
@@ -375,7 +375,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 803675,Emanuel Carlos,2019,CS,3829,False,2,0,0,0,0,0,0,0,0
 803675,Emanuel Carlos,2007,URUC,3829,False,1,0,0,0,0,0,0,0,0
 1018697,Kevin Altez,2025,CSUC,6368,False,1,1,0,30,0,0,0,0,1
-1018697,Kevin Altez,2025,CLPD,6368,False,28,18,4,748,1,0,15,6,2
+1018697,Kevin Altez,2025,CLPD,6368,False,29,19,4,766,1,1,15,6,3
 1018697,Kevin Altez,2025,CLLC,6368,False,6,2,0,81,0,0,0,0,0
 1018697,Kevin Altez,2025,CLI,6368,False,2,2,0,60,0,0,1,1,0
 1018697,Kevin Altez,2025,CH1C,6368,False,6,6,0,419,1,1,0,0,0
@@ -458,6 +458,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1171688,Alfonso de Luca,2023,CS,20189,False,1,0,0,0,0,0,0,0,0
 1171688,Alfonso de Luca,2022,URUC,20189,False,15,2,0,24,0,0,0,0,0
 1171688,Alfonso de Luca,2022,URP1,20189,False,1,1,0,27,0,0,0,0,0
+898036,Rafael Haller,2025,URUP,10663,False,1,1,0,72,0,0,0,0,0
 898036,Rafael Haller,2025,URUI,866,False,1,0,0,0,0,0,0,0,0
 898036,Rafael Haller,2025,URUI,18074,False,6,3,0,270,0,0,0,0,1
 898036,Rafael Haller,2025,URUC,866,False,2,0,0,0,0,0,0,0,0
@@ -542,6 +543,12 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 189443,Leonardo Pais,2008,FS,25512,True,1,1,0,80,0,0,0,0,0
 189443,Leonardo Pais,2008,17WC,25512,True,5,0,0,0,0,0,0,0,0
 189443,Leonardo Pais,2007,URUC,2403,False,1,0,0,0,0,0,0,0,0
+1393582,Juber Pereira,2025,URUI,10960,False,5,0,0,0,0,0,0,0,0
+1393582,Juber Pereira,2025,URU1,10960,False,15,0,0,0,0,0,0,0,0
+1393582,Juber Pereira,2024,URU2,10960,False,26,14,1,656,0,0,0,0,4
+1393582,Juber Pereira,2024,URP1,10960,False,3,1,0,90,0,0,0,0,0
+1393582,Juber Pereira,2024,UR2T,10960,False,6,4,0,48,0,1,0,0,0
+1393582,Juber Pereira,2022,URP1,10960,False,2,0,0,0,0,0,0,0,0
 1220327,Agustín Kahl,2025,URUI,14758,False,5,0,0,0,0,0,0,0,0
 1220327,Agustín Kahl,2025,URU1,14758,False,15,0,0,0,0,0,0,0,0
 1220327,Agustín Kahl,2025,CS,14758,False,1,0,0,0,0,0,0,0,0
@@ -554,12 +561,6 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1220327,Agustín Kahl,2023,SPjr,16665,False,4,4,0,151,0,0,0,0,2
 1220327,Agustín Kahl,2022,CLPI,14830,False,1,0,0,0,0,0,0,0,0
 1220327,Agustín Kahl,2022,ARY3,14830,False,1,0,0,0,0,0,0,0,0
-1393582,Juber Pereira,2025,URUI,10960,False,5,0,0,0,0,0,0,0,0
-1393582,Juber Pereira,2025,URU1,10960,False,15,0,0,0,0,0,0,0,0
-1393582,Juber Pereira,2024,URU2,10960,False,26,14,1,656,0,0,0,0,4
-1393582,Juber Pereira,2024,URP1,10960,False,3,1,0,90,0,0,0,0,0
-1393582,Juber Pereira,2024,UR2T,10960,False,6,4,0,48,0,1,0,0,0
-1393582,Juber Pereira,2022,URP1,10960,False,2,0,0,0,0,0,0,0,0
 864983,Gabriel Chocobar,2025,URUI,20189,False,6,0,0,0,0,0,0,0,0
 864983,Gabriel Chocobar,2025,URU3,45741,False,2,2,0,180,0,0,0,0,0
 864983,Gabriel Chocobar,2025,URU2,45741,False,15,11,0,821,2,0,0,0,3
@@ -637,7 +638,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 553784,Santiago Paiva,2017,CS,1306,False,2,0,0,0,0,0,0,0,0
 553784,Santiago Paiva,2016,URUC,1306,False,2,1,0,28,0,0,0,0,0
 1379675,Federico Bais,2026,QU2L,145125,False,1,1,0,90,0,0,0,0,1
-1379675,Federico Bais,2026,QSL,10775,False,10,3,0,39,0,0,1,0,0
+1379675,Federico Bais,2026,QSL,10775,False,11,3,0,39,0,0,1,0,0
 1379675,Federico Bais,2026,QSCP,10775,False,2,0,0,0,0,0,0,0,0
 1379675,Federico Bais,2026,ACLE,10775,False,5,5,0,443,0,0,5,1,0
 1379675,Federico Bais,2025,URUI,866,False,7,0,0,0,0,0,0,0,0
@@ -847,7 +848,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 503342,Gastón Togni,2017,FS,11940,True,1,0,0,0,0,0,0,0,0
 503342,Gastón Togni,2017,CS,2402,False,6,5,0,450,0,0,1,0,0
 503342,Gastón Togni,2017,CLI,1234,False,6,0,0,0,0,0,0,0,0
-503342,Gastón Togni,2017,ARY3,15372,False,16,7,0,588,1,0,0,0,0
+503342,Gastón Togni,2017,ARY3,15372,False,17,7,0,588,1,0,0,0,0
 503342,Gastón Togni,2017,ARCA,2402,False,1,1,0,90,0,0,0,0,0
 503342,Gastón Togni,2017,AR1N,1234,False,27,2,0,144,0,0,2,1,0
 503342,Gastón Togni,2016,FS,11940,True,4,1,0,45,0,0,0,0,0
@@ -1008,7 +1009,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 458766,Facundo Kidd,2016,URUC,6044,False,15,3,0,237,0,1,0,0,1
 458766,Facundo Kidd,2016,URU1,6044,False,15,0,0,0,0,0,0,0,0
 458766,Facundo Kidd,2015,CS,6044,False,2,0,0,0,0,0,0,0,0
-657748,Matías Ocampo,2026,IN1L,53944,False,10,9,1,781,3,0,0,0,4
+657748,Matías Ocampo,2026,IN1L,53944,False,11,10,1,861,3,0,0,0,4
 657748,Matías Ocampo,2026,ILC3,53944,False,2,0,0,0,0,0,0,0,0
 657748,Matías Ocampo,2025,URUI,14806,False,7,5,0,401,1,0,0,0,1
 657748,Matías Ocampo,2025,URUC,14806,False,1,0,0,0,0,0,0,0,0
@@ -1244,7 +1245,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 577258,Agustín Álvarez,2017,SAM2,22989,True,5,4,0,262,0,0,0,0,0
 465815,Facundo Milán,2025,URUI,10960,False,7,1,0,22,0,0,0,0,0
 465815,Facundo Milán,2025,URUC,10960,False,1,0,0,0,0,0,0,0,0
-465815,Facundo Milán,2025,URU3,18122,False,2,1,0,5,0,0,0,0,0
+465815,Facundo Milán,2025,URU3,18122,False,3,1,0,5,0,0,0,0,0
 465815,Facundo Milán,2025,URU2,18122,False,13,13,0,732,2,0,0,0,0
 465815,Facundo Milán,2025,URU1,10960,False,15,3,9,31,0,0,0,0,0
 465815,Facundo Milán,2025,URP1,18122,False,3,1,0,45,1,1,0,0,0
@@ -1289,7 +1290,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 465815,Facundo Milán,2016,SAM7,25512,True,4,1,0,82,0,0,0,0,0
 465815,Facundo Milán,2016,FS,25512,True,4,3,0,67,0,0,0,0,0
 465815,Facundo Milán,2007,URUC,2403,False,1,0,1,0,0,0,0,0,0
-997817,Esteban Crucci,2026,QU2L,26629,False,6,6,0,148,0,0,3,0,0
+997817,Esteban Crucci,2026,QU2L,26629,False,8,7,0,177,0,0,3,0,0
 997817,Esteban Crucci,2026,QSCP,26629,False,2,1,0,73,0,0,0,0,0
 997817,Esteban Crucci,2025,URUP,2403,False,1,0,0,0,0,0,0,0,0
 997817,Esteban Crucci,2025,URUI,2403,False,7,3,0,52,1,0,0,0,0
@@ -1356,7 +1357,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 167936,Ignacio Lemmo,2010,URUC,7477,False,15,13,0,403,0,0,0,0,3
 167936,Ignacio Lemmo,2010,URU1,7477,False,15,4,0,244,0,0,0,0,0
 1038224,Kevin Amaro,2026,CCB,1184,False,1,1,0,90,0,0,0,0,0
-1038224,Kevin Amaro,2026,BE1,1184,False,10,9,0,680,0,0,3,1,1
+1038224,Kevin Amaro,2026,BE1,1184,False,11,10,0,770,0,0,3,1,1
 1038224,Kevin Amaro,2025,URUI,10663,False,7,6,0,450,0,1,0,0,0
 1038224,Kevin Amaro,2025,URUC,10663,False,2,0,1,0,0,0,0,0,0
 1038224,Kevin Amaro,2025,URU1,10663,False,15,11,4,863,0,0,0,0,0
@@ -1385,7 +1386,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1038224,Kevin Amaro,2021,URP1,10663,False,3,3,0,225,0,0,0,0,0
 801653,Fernando Souza,2025,URUI,20189,False,7,1,0,1,0,0,0,0,0
 801653,Fernando Souza,2025,URUC,20189,False,1,0,0,0,0,0,0,0,0
-801653,Fernando Souza,2025,URU3,18122,False,2,1,0,60,0,0,0,0,0
+801653,Fernando Souza,2025,URU3,18122,False,3,2,0,82,0,0,0,0,0
 801653,Fernando Souza,2025,URU2,18122,False,13,8,1,439,0,0,0,0,1
 801653,Fernando Souza,2025,URU1,20189,False,15,4,0,229,0,0,0,0,0
 801653,Fernando Souza,2025,URP1,18122,False,3,2,0,135,0,0,0,0,0
@@ -1410,7 +1411,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 801653,Fernando Souza,2019,URUC,3829,False,15,9,0,755,0,2,0,0,1
 801653,Fernando Souza,2019,URU1,3829,False,15,3,0,270,0,0,0,0,1
 801653,Fernando Souza,2019,CS,3829,False,6,3,0,180,0,0,0,0,0
-1216068,Federico Dafonte,2026,QU2L,69892,False,6,6,0,523,0,0,5,0,2
+1216068,Federico Dafonte,2026,QU2L,69892,False,8,8,0,698,0,0,7,1,2
 1216068,Federico Dafonte,2026,QSCP,69892,False,2,0,0,0,0,0,0,0,0
 1216068,Federico Dafonte,2025,URUI,18074,False,7,4,0,158,0,0,0,0,0
 1216068,Federico Dafonte,2025,URUC,18074,False,3,0,0,0,0,0,0,0,0
@@ -1599,7 +1600,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 799949,Alexander González,2019,URUC,18075,False,15,1,0,7,0,0,0,0,0
 799949,Alexander González,2019,URU1,18075,False,12,4,0,119,0,0,0,0,0
 1034525,Nicolás Campos,2025,URUI,10960,False,5,1,0,3,0,0,0,0,0
-1034525,Nicolás Campos,2025,URU3,18122,False,2,0,0,0,0,0,0,0,0
+1034525,Nicolás Campos,2025,URU3,18122,False,3,0,0,0,0,0,0,0,0
 1034525,Nicolás Campos,2025,URU2,18122,False,11,1,0,68,1,0,0,0,0
 1034525,Nicolás Campos,2025,URU1,10960,False,15,4,0,94,0,0,0,0,0
 1034525,Nicolás Campos,2025,URP1,18122,False,3,2,0,113,0,0,0,0,0
@@ -1677,7 +1678,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 928644,Andrés Madruga,2025,URU1,861,False,15,1,0,45,0,0,0,0,0
 928644,Andrés Madruga,2025,URSC,861,False,1,1,0,61,0,0,0,0,1
 928644,Andrés Madruga,2025,URP1,861,False,1,0,0,0,0,0,0,0,0
-928644,Andrés Madruga,2025,URP1,10960,False,4,1,0,29,0,0,0,0,0
+928644,Andrés Madruga,2025,URP1,10960,False,4,1,1,29,0,0,0,0,0
 928644,Andrés Madruga,2025,CLI,861,False,6,0,0,0,0,0,0,0,0
 928644,Andrés Madruga,2024,URU1,861,False,6,0,0,0,0,0,0,0,0
 928644,Andrés Madruga,2024,URSC,861,False,1,0,0,0,0,0,0,0,0
@@ -1705,11 +1706,12 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1445320,Kevin Rodríguez,2024,URUC,861,False,13,1,0,14,0,0,0,0,0
 1445320,Kevin Rodríguez,2024,URP1,861,False,5,2,0,27,0,0,0,0,0
 1445320,Kevin Rodríguez,2024,CLI,861,False,1,0,0,0,0,0,0,0,0
+1232131,Facundo González,2025,URUP,14758,False,1,1,0,65,0,0,0,0,0
 1232131,Facundo González,2025,URUI,14758,False,7,0,0,0,0,0,0,0,0
 1232131,Facundo González,2025,URUC,14758,False,15,12,1,718,0,1,0,0,3
 1232131,Facundo González,2025,URU1,14758,False,15,12,0,473,0,0,0,0,2
 1232131,Facundo González,2025,URP1,14758,False,3,2,0,90,0,0,0,0,0
-1232131,Facundo González,2025,CS,14758,False,1,1,0,45,0,0,0,0,0
+1232131,Facundo González,2025,CS,14758,False,1,1,0,45,0,0,1,0,0
 1232131,Facundo González,2024,URUP,866,False,1,0,0,0,0,0,0,0,0
 1232131,Facundo González,2024,URUI,1306,False,7,2,0,110,0,0,0,0,0
 1232131,Facundo González,2024,URUC,14758,False,15,9,0,532,1,1,0,0,2
@@ -1717,13 +1719,13 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1232131,Facundo González,2024,URP1,14758,False,4,3,0,266,0,1,0,0,1
 1232131,Facundo González,2024,FS,22989,True,6,5,0,345,0,0,0,0,0
 1232131,Facundo González,2024,CS,1306,False,1,0,0,0,0,0,0,0,0
-1232131,Facundo González,2024,2SAM,22989,True,9,5,0,332,0,0,0,0,0
+1232131,Facundo González,2024,2SAM,22989,True,9,5,0,332,0,0,8,1,0
 1232131,Facundo González,2023,URUI,2419,False,7,2,0,129,0,0,0,0,0
 1232131,Facundo González,2023,URUC,2419,False,15,1,0,45,0,0,0,0,0
 1232131,Facundo González,2023,URU1,2419,False,15,7,2,401,1,0,0,0,2
 1232131,Facundo González,2023,FS,22989,True,4,3,0,150,0,0,0,0,0
 1232131,Facundo González,2022,URP1,2419,False,3,3,0,168,1,0,0,0,2
-997825,Paolo Calione,2026,QSL,13509,False,8,8,0,635,0,0,5,0,1
+997825,Paolo Calione,2026,QSL,13509,False,9,9,0,636,0,0,5,0,1
 997825,Paolo Calione,2026,QSCP,13509,False,2,0,0,0,0,0,0,0,0
 997825,Paolo Calione,2025,URUI,866,False,7,2,0,28,0,0,0,0,1
 997825,Paolo Calione,2025,URUC,866,False,4,1,0,90,0,0,0,0,0
@@ -1886,7 +1888,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1036450,Lautaro López,2025,EJPD,5026,False,2,2,0,110,0,0,3,1,1
 1036450,Lautaro López,2025,CS,37535,False,2,0,0,0,0,0,0,0,0
 1036450,Lautaro López,2025,CCB,5026,False,1,1,0,60,0,0,0,0,0
-1036450,Lautaro López,2025,BRA1,10010,False,10,0,0,0,0,0,0,0,0
+1036450,Lautaro López,2025,BRA1,10010,False,11,0,0,0,0,0,0,0,0
 1036450,Lautaro López,2025,BE2E,5026,False,4,4,0,272,0,1,1,0,0
 1036450,Lautaro López,2025,BE2,5026,False,30,27,0,1411,0,2,11,2,3
 1036450,Lautaro López,2024,URUI,37535,False,7,4,0,121,0,0,0,0,1
@@ -1957,9 +1959,9 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1513781,Juan Pérez,2025,URU2,20762,False,10,9,0,572,1,1,0,0,5
 1513781,Juan Pérez,2025,URU1,14758,False,15,5,0,221,0,1,0,0,1
 1513781,Juan Pérez,2025,CS,14758,False,1,0,0,0,0,0,0,0,0
-1062317,Rodrigo Dudok,2026,PT23,101419,False,3,3,0,221,1,0,0,0,1
+1062317,Rodrigo Dudok,2026,PT23,101419,False,5,4,0,266,1,0,0,0,1
 1062317,Rodrigo Dudok,2026,POPO,2431,False,2,0,0,0,0,0,0,0,0
-1062317,Rodrigo Dudok,2026,PO1,2431,False,8,0,0,0,0,0,0,0,0
+1062317,Rodrigo Dudok,2026,PO1,2431,False,9,0,0,0,0,0,0,0,0
 1062317,Rodrigo Dudok,2025,URUI,14758,False,7,5,0,253,0,1,0,0,1
 1062317,Rodrigo Dudok,2025,URUC,14758,False,4,1,2,45,0,0,0,0,0
 1062317,Rodrigo Dudok,2025,URU1,14758,False,15,5,0,277,1,0,0,0,0
@@ -2070,6 +2072,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1196476,Thomas González,2023,URP1,20189,False,1,0,0,0,0,0,0,0,0
 1196476,Thomas González,2022,URUC,20189,False,3,0,0,0,0,0,0,0,0
 1196476,Thomas González,2022,URP1,20189,False,1,1,0,22,0,0,0,0,0
+1339514,Santiago Sosa,2025,URUC,1306,False,1,1,0,7,0,0,0,0,0
 1339514,Santiago Sosa,2025,URP1,1306,False,1,1,0,84,0,1,0,0,0
 1339514,Santiago Sosa,2024,URUI,1306,False,4,1,0,53,0,0,0,0,0
 1339514,Santiago Sosa,2024,SAM7,25512,True,4,3,0,207,0,0,0,0,1
@@ -2083,7 +2086,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 898825,Máximo Cabral,2020,URU2,18129,False,22,0,0,0,0,0,0,0,0
 988662,Juan Cruz de los Santos,2026,UAEP,2524,False,1,0,0,0,0,0,0,0,0
 988662,Juan Cruz de los Santos,2026,UAE1,2524,False,3,0,0,0,0,0,0,0,0
-988662,Juan Cruz de los Santos,2026,ACL2,2524,False,3,1,0,4,0,0,1,0,0
+988662,Juan Cruz de los Santos,2026,ACL2,2524,False,4,1,0,4,0,0,1,0,0
 988662,Juan Cruz de los Santos,2025,URUI,866,False,7,4,0,144,0,0,0,0,0
 988662,Juan Cruz de los Santos,2025,URUC,866,False,8,3,0,121,0,0,0,0,0
 988662,Juan Cruz de los Santos,2025,URU1,866,False,15,10,1,406,2,0,0,0,0
@@ -2163,7 +2166,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1202092,Andrés Caro,2025,URUC,10960,False,9,0,0,0,0,0,0,0,0
 1202092,Andrés Caro,2025,URP1,10960,False,2,0,0,0,0,0,0,0,0
 1202092,Andrés Caro,2022,URP1,10663,False,1,0,0,0,0,0,0,0,0
-1219753,Davi Melo,2025,URUC,10960,False,8,0,0,0,0,0,0,0,0
+1219753,Davi Melo,2025,URUC,10960,False,10,0,0,0,0,0,0,0,0
 1219753,Davi Melo,2025,URP1,10960,False,3,1,0,25,0,0,0,0,0
 1219753,Davi Melo,2025,BRCG,2462,False,2,1,0,8,0,0,0,0,1
 1219753,Davi Melo,2024,CB20,14702,False,19,7,0,196,0,0,0,0,1
@@ -2174,6 +2177,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1533241,Samuel Rodríguez,2025,URU1,10960,False,6,1,0,90,0,0,0,0,0
 1513306,Jeison Cubas,2025,URUC,14806,False,9,0,0,0,0,0,0,0,0
 1513306,Jeison Cubas,2025,URP1,14806,False,3,0,0,0,0,0,0,0,0
+831407,Federico Varese,2025,URUP,14758,False,1,1,0,120,0,0,0,0,0
 831407,Federico Varese,2025,URUI,14758,False,7,7,0,630,0,0,0,0,0
 831407,Federico Varese,2025,URUC,14758,False,15,15,0,1350,0,0,0,0,0
 831407,Federico Varese,2025,URU1,14758,False,15,11,0,990,0,0,0,0,3
@@ -2195,6 +2199,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 831407,Federico Varese,2020,URU2,17428,False,22,0,0,0,0,0,0,0,0
 831407,Federico Varese,2019,URU3,17428,False,2,0,0,0,0,0,0,0,0
 831407,Federico Varese,2019,URU2,17428,False,22,0,0,0,0,0,0,0,0
+837685,Facundo Machado,2025,URUP,14758,False,1,0,0,0,0,0,0,0,0
 837685,Facundo Machado,2025,URUI,14758,False,7,0,0,0,0,0,0,0,0
 837685,Facundo Machado,2025,URUC,14758,False,15,0,0,0,0,0,0,0,0
 837685,Facundo Machado,2025,URU1,14758,False,15,4,0,360,0,0,0,0,0
@@ -2250,6 +2255,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1049404,Thiago Espinosa,2023,CS,14758,False,9,3,0,92,0,0,0,0,0
 1049404,Thiago Espinosa,2022,CLIY,20054,False,5,5,0,233,0,1,0,0,1
 1049404,Thiago Espinosa,2021,FIYO,20054,False,1,0,0,0,0,0,0,0,0
+1290507,Felipe Álvarez,2025,URUP,14758,False,1,1,0,120,0,0,0,0,0
 1290507,Felipe Álvarez,2025,URUI,14758,False,7,7,0,630,1,0,0,0,0
 1290507,Felipe Álvarez,2025,URUC,14758,False,15,14,1,1215,1,0,0,0,5
 1290507,Felipe Álvarez,2025,URU1,14758,False,15,14,0,1260,2,0,0,0,0
@@ -2268,11 +2274,12 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1290507,Felipe Álvarez,2022,CLPI,14837,False,1,0,0,0,0,0,0,0,0
 1290507,Felipe Álvarez,2022,CLPF,14837,False,14,9,0,810,0,0,0,0,0
 1290507,Felipe Álvarez,2022,ARY3,14837,False,12,0,0,0,0,0,0,0,0
+1102014,Ramiro Brazionis,2025,URUP,14758,False,1,1,0,55,0,0,0,0,0
 1102014,Ramiro Brazionis,2025,URUI,14758,False,7,5,0,348,0,0,0,0,1
 1102014,Ramiro Brazionis,2025,URUC,14758,False,15,10,0,632,0,0,0,0,1
 1102014,Ramiro Brazionis,2025,URU1,14758,False,15,12,2,1080,1,0,0,0,3
 1102014,Ramiro Brazionis,2025,URP1,14758,False,3,0,0,0,0,0,0,0,0
-1102014,Ramiro Brazionis,2025,CS,14758,False,1,1,0,59,0,0,0,0,0
+1102014,Ramiro Brazionis,2025,CS,14758,False,1,1,0,59,0,0,2,0,0
 1102014,Ramiro Brazionis,2024,URUI,14758,False,7,4,0,289,0,0,0,0,1
 1102014,Ramiro Brazionis,2024,URUC,14758,False,15,11,0,948,0,0,0,0,2
 1102014,Ramiro Brazionis,2024,URU1,14758,False,15,6,9,530,0,0,0,0,1
@@ -2287,21 +2294,22 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1102014,Ramiro Brazionis,2022,URP1,1306,False,2,1,0,90,0,0,0,0,0
 1102014,Ramiro Brazionis,2022,URP1,10632,False,1,1,0,52,0,0,0,0,0
 1102014,Ramiro Brazionis,2022,UR2T,10632,False,6,5,0,378,0,0,0,0,2
+311739,Guillermo Cotugno,2025,URUP,14758,False,1,1,0,84,0,0,0,0,0
 311739,Guillermo Cotugno,2025,URUI,14758,False,7,7,0,630,0,0,0,0,1
 311739,Guillermo Cotugno,2025,URUC,14758,False,15,10,5,771,1,0,0,0,0
 311739,Guillermo Cotugno,2025,URU1,14758,False,15,13,0,1076,2,0,0,0,4
 311739,Guillermo Cotugno,2025,URP1,14758,False,3,0,3,0,0,0,0,0,0
-311739,Guillermo Cotugno,2025,CS,14758,False,1,1,0,90,0,0,0,0,0
+311739,Guillermo Cotugno,2025,CS,14758,False,1,1,0,90,0,0,2,0,0
 311739,Guillermo Cotugno,2024,URUI,14758,False,7,6,1,540,2,2,0,0,3
 311739,Guillermo Cotugno,2024,URUC,14758,False,15,14,1,1247,1,0,0,0,4
 311739,Guillermo Cotugno,2024,URU1,14758,False,15,13,1,1125,0,0,0,0,3
 311739,Guillermo Cotugno,2024,URP1,14758,False,4,3,0,270,0,0,0,0,1
-311739,Guillermo Cotugno,2024,CS,14758,False,7,7,0,552,0,0,0,0,2
+311739,Guillermo Cotugno,2024,CS,14758,False,7,7,0,552,0,0,2,0,2
 311739,Guillermo Cotugno,2023,URUI,14758,False,7,6,0,533,0,0,0,0,1
 311739,Guillermo Cotugno,2023,URUC,14758,False,15,14,0,1258,1,2,0,0,3
 311739,Guillermo Cotugno,2023,URU1,14758,False,15,12,0,978,1,0,0,0,2
 311739,Guillermo Cotugno,2023,URP1,14758,False,2,2,0,110,0,0,0,0,0
-311739,Guillermo Cotugno,2023,CS,14758,False,9,7,0,630,2,1,0,0,0
+311739,Guillermo Cotugno,2023,CS,14758,False,9,7,0,630,2,1,3,2,0
 311739,Guillermo Cotugno,2022,URUI,18075,False,7,7,0,630,0,1,0,0,2
 311739,Guillermo Cotugno,2022,URUC,18075,False,15,14,0,1257,0,0,0,0,4
 311739,Guillermo Cotugno,2022,URU1,18075,False,15,15,0,1350,0,1,0,0,1
@@ -2322,7 +2330,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 311739,Guillermo Cotugno,2018,URUC,866,False,15,11,0,975,0,0,0,0,3
 311739,Guillermo Cotugno,2018,URU1,866,False,15,13,0,991,0,0,0,0,3
 311739,Guillermo Cotugno,2018,URSC,866,False,1,1,0,120,0,0,0,0,1
-311739,Guillermo Cotugno,2018,CLI,866,False,8,3,0,261,0,0,0,0,1
+311739,Guillermo Cotugno,2018,CLI,866,False,8,3,0,261,0,0,3,0,1
 311739,Guillermo Cotugno,2017,URUP,866,False,1,0,0,0,0,0,0,0,0
 311739,Guillermo Cotugno,2017,URUC,866,False,14,6,0,540,0,1,0,0,3
 311739,Guillermo Cotugno,2017,RU1,2698,False,3,0,0,0,0,0,0,0,0
@@ -2331,7 +2339,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 311739,Guillermo Cotugno,2017,CDR,2497,False,1,1,0,90,0,0,0,0,0
 311739,Guillermo Cotugno,2016,ARY3,55574,False,14,3,0,270,0,0,0,0,0
 311739,Guillermo Cotugno,2016,ARCA,3938,False,1,1,0,90,0,0,0,0,0
-311739,Guillermo Cotugno,2016,AR1N,3938,False,30,8,0,591,0,0,0,0,1
+311739,Guillermo Cotugno,2016,AR1N,3938,False,30,8,0,591,0,0,1,1,1
 311739,Guillermo Cotugno,2015,RUP,2698,False,1,0,0,0,0,0,0,0,0
 311739,Guillermo Cotugno,2015,RU1,2698,False,30,23,0,1721,0,1,0,0,2
 311739,Guillermo Cotugno,2015,ELQ,2698,False,4,4,0,272,0,0,0,0,1
@@ -2359,6 +2367,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 928645,Germán Peralta,2023,CS,14758,False,3,0,0,0,0,0,0,0,0
 928645,Germán Peralta,2022,FS,116699,True,2,2,0,160,0,0,0,0,0
 928645,Germán Peralta,2021,FS,22989,True,5,2,0,180,0,0,0,0,0
+492317,Facundo Parada,2025,URUP,14758,False,1,0,1,0,0,0,0,0,0
 492317,Facundo Parada,2025,URUI,14758,False,7,0,7,0,0,0,0,0,0
 492317,Facundo Parada,2025,URUC,14758,False,15,0,15,0,0,0,0,0,0
 492317,Facundo Parada,2025,URU1,14758,False,15,2,9,111,0,0,0,0,1
@@ -2392,6 +2401,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 492317,Facundo Parada,2018,URU2,10632,False,22,6,0,315,0,0,0,0,4
 492317,Facundo Parada,2017,CLIY,16560,False,5,1,0,2,0,0,0,0,0
 492317,Facundo Parada,2016,SAM7,25512,True,4,2,0,180,0,0,0,0,0
+1344926,Diego Cheuquepal,2025,URUP,14758,False,1,0,0,0,0,0,0,0,0
 1344926,Diego Cheuquepal,2025,URUI,14758,False,7,2,0,46,0,0,0,0,1
 1344926,Diego Cheuquepal,2025,URUC,14758,False,15,0,0,0,0,0,0,0,0
 1344926,Diego Cheuquepal,2025,URU1,14758,False,15,3,0,21,0,0,0,0,1
@@ -2401,6 +2411,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1344926,Diego Cheuquepal,2024,URP1,14758,False,4,4,0,159,0,0,0,0,0
 1344926,Diego Cheuquepal,2024,CLPI,16179,False,15,1,0,25,0,0,0,0,0
 1344926,Diego Cheuquepal,2023,CPP2,16179,False,1,0,0,0,0,0,0,0,0
+197139,Martín Ferreira,2025,URUP,14758,False,1,1,0,120,0,1,0,0,0
 197139,Martín Ferreira,2025,URUI,14758,False,7,7,0,602,0,0,0,0,2
 197139,Martín Ferreira,2025,URUC,14758,False,15,14,1,1185,0,1,0,0,4
 197139,Martín Ferreira,2025,URU1,14758,False,15,10,0,710,1,2,0,0,1
@@ -2450,9 +2461,11 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 197139,Martín Ferreira,2011,URUC,20189,False,14,1,0,90,0,0,0,0,0
 197139,Martín Ferreira,2011,URU1,20189,False,14,1,0,24,0,0,0,0,0
 197139,Martín Ferreira,2010,URU2,20189,False,1,1,0,90,1,0,0,0,0
+1550865,Elías Bentancor,2025,URUP,14758,False,1,1,0,36,0,0,0,0,0
 1550865,Elías Bentancor,2025,URUI,14758,False,6,3,0,60,0,0,0,0,1
 1550865,Elías Bentancor,2025,URUC,14758,False,15,10,0,416,0,0,0,0,0
 1550865,Elías Bentancor,2025,URP1,14758,False,3,3,0,146,0,0,0,0,0
+1378285,Matías Unyicio,2025,URUP,14758,False,1,0,0,0,0,0,0,0,0
 1378285,Matías Unyicio,2025,URUI,14758,False,1,0,0,0,0,0,0,0,0
 1378285,Matías Unyicio,2025,URUC,14758,False,15,3,0,42,0,0,0,0,0
 1378285,Matías Unyicio,2025,URP1,14758,False,3,3,0,270,0,1,0,0,0
@@ -2463,17 +2476,18 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1378285,Matías Unyicio,2024,CPP1,14837,False,2,1,0,73,0,0,0,0,0
 1378285,Matías Unyicio,2024,CLPI,14837,False,15,8,0,424,0,0,0,0,2
 1378285,Matías Unyicio,2024,CLPF,14837,False,16,10,0,515,0,0,0,0,1
-1343080,Yuri Oyarzo,2025,URUI,14758,False,7,4,0,298,0,0,0,0,1
-1343080,Yuri Oyarzo,2025,URUC,14758,False,15,13,2,1064,0,2,0,0,5
-1343080,Yuri Oyarzo,2025,URU1,14758,False,15,14,0,695,2,0,0,0,2
-1343080,Yuri Oyarzo,2025,URP1,14758,False,3,0,0,0,0,0,0,0,0
-1343080,Yuri Oyarzo,2025,CS,14758,False,1,1,0,90,0,0,0,0,0
-1343080,Yuri Oyarzo,2024,URUI,14758,False,7,4,0,98,0,0,0,0,0
-1343080,Yuri Oyarzo,2024,URUC,14758,False,15,9,5,456,0,0,0,0,3
-1343080,Yuri Oyarzo,2024,URU1,14758,False,4,0,0,0,0,0,0,0,0
-1343080,Yuri Oyarzo,2024,URP1,14758,False,4,1,1,75,0,0,0,0,0
-1343080,Yuri Oyarzo,2024,CS,14758,False,4,0,0,0,0,0,0,0,0
-1343080,Yuri Oyarzo,2023,URUC,14758,False,1,0,0,0,0,0,0,0,0
+1343080,Yury Oyarzo,2025,URUP,14758,False,1,1,0,65,0,0,0,0,0
+1343080,Yury Oyarzo,2025,URUI,14758,False,7,4,0,298,0,0,0,0,1
+1343080,Yury Oyarzo,2025,URUC,14758,False,15,13,2,1064,0,2,0,0,5
+1343080,Yury Oyarzo,2025,URU1,14758,False,15,14,0,695,2,0,0,0,2
+1343080,Yury Oyarzo,2025,URP1,14758,False,3,0,0,0,0,0,0,0,0
+1343080,Yury Oyarzo,2025,CS,14758,False,1,1,0,90,0,0,2,0,0
+1343080,Yury Oyarzo,2024,URUI,14758,False,7,4,0,98,0,0,0,0,0
+1343080,Yury Oyarzo,2024,URUC,14758,False,15,9,5,456,0,0,0,0,3
+1343080,Yury Oyarzo,2024,URU1,14758,False,4,0,0,0,0,0,0,0,0
+1343080,Yury Oyarzo,2024,URP1,14758,False,4,1,1,75,0,0,0,0,0
+1343080,Yury Oyarzo,2024,CS,14758,False,4,0,0,0,0,0,0,0,0
+1343080,Yury Oyarzo,2023,URUC,14758,False,1,0,0,0,0,0,0,0,0
 657421,Felipe Cairus,2025,URUI,14758,False,4,4,0,356,0,0,0,0,0
 657421,Felipe Cairus,2025,URU1,14758,False,15,15,0,1241,1,2,0,0,4
 657421,Felipe Cairus,2025,CS,14758,False,1,1,0,90,0,0,2,0,0
@@ -2500,16 +2514,17 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 657421,Felipe Cairus,2021,URP1,866,False,2,1,0,90,0,0,0,0,0
 657421,Felipe Cairus,2019,CLIY,16560,False,3,2,0,126,0,0,0,0,0
 657421,Felipe Cairus,2018,URU2,42149,False,18,3,0,161,0,0,0,0,0
+741548,Álex Vázquez,2025,URUP,14758,False,1,1,0,84,0,0,0,0,1
 741548,Álex Vázquez,2025,URUI,14758,False,7,7,0,623,1,1,0,0,1
 741548,Álex Vázquez,2025,URUC,14758,False,15,13,1,1008,1,3,0,0,5
 741548,Álex Vázquez,2025,URU1,14758,False,15,14,1,994,2,4,0,0,3
 741548,Álex Vázquez,2025,URP1,14758,False,3,2,0,67,0,0,0,0,0
-741548,Álex Vázquez,2025,CS,14758,False,1,1,0,90,0,0,0,0,0
+741548,Álex Vázquez,2025,CS,14758,False,1,1,0,90,0,0,1,0,0
 741548,Álex Vázquez,2024,URUI,14758,False,7,4,1,243,0,0,0,0,1
 741548,Álex Vázquez,2024,URUC,14758,False,15,4,0,339,0,0,0,0,2
 741548,Álex Vázquez,2024,URU1,14758,False,15,4,10,200,0,0,0,0,1
 741548,Álex Vázquez,2024,URP1,14758,False,4,0,0,0,0,0,0,0,0
-741548,Álex Vázquez,2024,CS,14758,False,7,1,3,31,0,0,0,0,0
+741548,Álex Vázquez,2024,CS,14758,False,7,1,3,31,0,0,1,0,0
 741548,Álex Vázquez,2023,URUI,7477,False,7,6,0,450,0,0,0,0,1
 741548,Álex Vázquez,2023,URUC,7477,False,15,13,0,1134,2,0,0,0,4
 741548,Álex Vázquez,2023,URU1,7477,False,15,14,0,1045,3,0,0,0,3
@@ -2533,17 +2548,19 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 741548,Álex Vázquez,2019,URUC,10663,False,15,6,0,57,0,0,0,0,1
 741548,Álex Vázquez,2019,URU1,10663,False,15,8,0,135,0,0,0,0,1
 741548,Álex Vázquez,2019,URSC,10663,False,1,0,0,0,0,0,0,0,0
-741548,Álex Vázquez,2019,CS,10663,False,4,1,0,56,0,1,0,0,0
+741548,Álex Vázquez,2019,CS,10663,False,4,1,0,56,0,1,3,0,0
+1371375,Juan Pablo Bosca,2025,URUP,14758,False,1,1,0,120,0,0,0,0,1
 1371375,Juan Pablo Bosca,2025,URUI,14758,False,7,4,0,249,0,0,0,0,1
 1371375,Juan Pablo Bosca,2025,URUC,14758,False,15,14,1,1028,2,1,0,0,4
 1371375,Juan Pablo Bosca,2025,URU1,14758,False,15,9,3,559,0,0,0,0,3
 1371375,Juan Pablo Bosca,2025,URP1,14758,False,3,2,0,96,0,1,0,0,1
-1371375,Juan Pablo Bosca,2025,CS,14758,False,1,1,0,45,0,0,0,0,0
+1371375,Juan Pablo Bosca,2025,CS,14758,False,1,1,0,45,0,0,3,0,0
 1371375,Juan Pablo Bosca,2024,URUI,14758,False,7,2,0,141,0,0,0,0,1
 1371375,Juan Pablo Bosca,2024,URUC,14758,False,15,13,1,661,0,0,0,0,1
 1371375,Juan Pablo Bosca,2024,URU1,14758,False,15,10,0,413,0,0,0,0,2
 1371375,Juan Pablo Bosca,2024,URP1,14758,False,4,4,0,229,0,0,0,0,0
-1371375,Juan Pablo Bosca,2024,CS,14758,False,7,6,0,315,0,0,0,0,1
+1371375,Juan Pablo Bosca,2024,CS,14758,False,7,6,0,315,0,0,4,1,1
+1291056,Agustín De la Cuesta,2025,URUP,14758,False,1,0,0,0,0,0,0,0,0
 1291056,Agustín De la Cuesta,2025,URUC,14758,False,15,14,1,1152,1,1,0,0,5
 1291056,Agustín De la Cuesta,2025,URP1,14758,False,3,1,0,32,1,0,0,0,0
 1291056,Agustín De la Cuesta,2025,CPP1,14837,False,3,3,0,300,0,0,0,0,2
@@ -2559,10 +2576,16 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1291056,Agustín De la Cuesta,2023,CPP2,14837,False,4,0,0,0,0,0,0,0,0
 1291056,Agustín De la Cuesta,2023,CLPF,14837,False,14,8,0,273,1,0,0,0,5
 1291056,Agustín De la Cuesta,2023,AJSC,14837,False,1,0,0,0,0,0,0,0,0
+1451278,Samuel Gallo,2025,URUP,14758,False,1,1,0,18,0,0,0,0,0
+1451278,Samuel Gallo,2025,URUI,14758,False,1,0,0,0,0,0,0,0,0
+1451278,Samuel Gallo,2025,URUC,14758,False,15,6,0,95,0,0,0,0,0
+1451278,Samuel Gallo,2025,URP1,14758,False,3,2,0,135,0,0,0,0,0
+1451278,Samuel Gallo,2024,URP1,14758,False,1,1,0,2,0,0,0,0,0
 1131881,Axel Atum,2025,URUI,14758,False,4,0,0,0,0,0,0,0,0
 1131881,Axel Atum,2025,URU1,14758,False,15,2,0,69,0,0,0,0,0
 1131881,Axel Atum,2025,CS,14758,False,1,0,0,0,0,0,0,0,0
-1131881,Axel Atum,2025,CLPF,15887,False,18,14,0,1059,2,2,0,0,1
+1131881,Axel Atum,2025,CPP2,15887,False,1,1,0,68,0,0,0,0,0
+1131881,Axel Atum,2025,CLPF,15887,False,18,16,0,1239,3,2,0,0,1
 1131881,Axel Atum,2024,URUI,14758,False,7,0,7,0,0,0,0,0,0
 1131881,Axel Atum,2024,URUC,14758,False,15,0,15,0,0,0,0,0,0
 1131881,Axel Atum,2024,URU1,14758,False,15,4,8,68,0,0,0,0,0
@@ -2586,6 +2609,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1131881,Axel Atum,2022,ARY3,15887,False,12,1,0,29,0,0,0,0,0
 1131881,Axel Atum,2022,ARCA,288,False,5,1,0,9,0,0,0,0,0
 1131881,Axel Atum,2022,AR1N,288,False,15,2,3,31,0,1,0,0,0
+147139,José Varela,2025,URUP,14758,False,1,1,0,36,0,0,0,0,0
 147139,José Varela,2025,URUI,14758,False,7,3,0,70,0,0,0,0,0
 147139,José Varela,2025,URUC,14758,False,15,5,0,138,0,0,0,0,1
 147139,José Varela,2025,URU1,14758,False,15,3,0,24,0,0,0,0,0
@@ -2644,6 +2668,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 147139,José Varela,2010,CS,10679,False,2,2,0,170,0,1,0,0,0
 147139,José Varela,2009,URUC,18122,False,15,4,0,282,2,0,0,0,0
 147139,José Varela,2009,RO2,15947,False,3,0,0,0,0,0,0,0,0
+1387965,Lucca Loprete,2025,URUP,14758,False,1,0,0,0,0,0,0,0,0
 1387965,Lucca Loprete,2025,URUI,14758,False,7,4,0,41,0,0,0,0,0
 1387965,Lucca Loprete,2025,URUC,14758,False,15,3,0,57,0,0,0,0,0
 1387965,Lucca Loprete,2025,URU1,14758,False,5,0,0,0,0,0,0,0,0
@@ -2651,16 +2676,17 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1387965,Lucca Loprete,2024,URUI,14758,False,7,0,7,0,0,0,0,0,0
 1387965,Lucca Loprete,2024,URU1,14758,False,9,1,6,1,0,0,0,0,0
 1387965,Lucca Loprete,2024,CS,14758,False,6,0,6,0,0,0,0,0,0
+802260,Esteban Da Silva,2025,URUP,14758,False,1,1,0,120,1,0,0,0,0
 802260,Esteban Da Silva,2025,URUI,14758,False,7,7,0,485,0,0,0,0,1
 802260,Esteban Da Silva,2025,URUC,14758,False,15,14,1,1140,3,2,0,0,1
 802260,Esteban Da Silva,2025,URU1,14758,False,15,14,0,791,1,0,0,0,3
 802260,Esteban Da Silva,2025,URP1,14758,False,3,2,0,40,1,0,0,0,0
-802260,Esteban Da Silva,2025,CS,14758,False,1,1,0,90,0,0,0,0,0
+802260,Esteban Da Silva,2025,CS,14758,False,1,1,0,90,0,0,2,0,0
 802260,Esteban Da Silva,2024,URUI,14758,False,7,7,0,523,2,0,0,0,0
 802260,Esteban Da Silva,2024,URUC,14758,False,15,15,0,1320,4,2,0,0,3
 802260,Esteban Da Silva,2024,URU1,14758,False,15,11,4,779,0,2,0,0,1
 802260,Esteban Da Silva,2024,URP1,14758,False,4,3,0,225,1,0,0,0,0
-802260,Esteban Da Silva,2024,CS,14758,False,7,4,2,294,1,0,0,0,0
+802260,Esteban Da Silva,2024,CS,14758,False,7,4,2,294,1,0,8,3,0
 802260,Esteban Da Silva,2023,URUC,14758,False,14,10,0,370,2,1,0,0,1
 802260,Esteban Da Silva,2023,URU2,18077,False,15,13,0,707,0,0,0,0,2
 802260,Esteban Da Silva,2023,URP1,14758,False,2,1,0,90,1,0,0,0,0
@@ -2675,6 +2701,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 802260,Esteban Da Silva,2020,URUC,18077,False,15,11,0,536,1,0,0,0,0
 802260,Esteban Da Silva,2020,URU1,18077,False,15,2,0,24,0,0,0,0,0
 802260,Esteban Da Silva,2019,URU2,18077,False,22,20,0,1354,6,3,0,0,2
+1035544,Sebastián da Silva,2025,URUP,14758,False,1,1,0,102,0,1,0,0,0
 1035544,Sebastián da Silva,2025,URUI,14758,False,7,6,1,406,2,0,0,0,2
 1035544,Sebastián da Silva,2025,URUC,14758,False,15,14,1,1124,7,1,0,0,4
 1035544,Sebastián da Silva,2025,URU1,14758,False,15,11,0,814,1,0,0,0,3
@@ -2694,6 +2721,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1035544,Sebastián da Silva,2021,URUC,3829,False,15,3,0,73,0,0,0,0,0
 1035544,Sebastián da Silva,2021,URP1,3829,False,1,1,0,27,0,0,0,0,0
 1035544,Sebastián da Silva,2007,URUC,3829,False,1,0,0,0,0,0,0,0,0
+1374858,Tomás Habib,2025,URUP,14758,False,1,1,0,84,0,0,0,0,0
 1374858,Tomás Habib,2025,URUI,14758,False,7,6,0,348,0,0,0,0,0
 1374858,Tomás Habib,2025,URUC,14758,False,15,11,0,591,4,0,0,0,1
 1374858,Tomás Habib,2025,URU1,14758,False,15,14,1,916,4,1,0,0,5
@@ -2702,6 +2730,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1374858,Tomás Habib,2024,AR3D,12677,False,20,19,0,1355,3,1,0,0,0
 1374858,Tomás Habib,2024,AR3C,12677,False,20,18,0,743,4,0,0,0,4
 1374858,Tomás Habib,2024,AR3B,12677,False,6,6,0,298,0,1,0,0,0
+1390952,Iván Manzur,2025,URUP,14758,False,1,0,1,0,0,0,0,0,0
 1390952,Iván Manzur,2025,URUI,14758,False,7,3,0,67,0,0,0,0,0
 1390952,Iván Manzur,2025,URUC,14758,False,15,6,5,193,0,0,0,0,3
 1390952,Iván Manzur,2025,URU1,14758,False,15,4,0,127,1,2,0,0,2
@@ -2711,6 +2740,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1390952,Iván Manzur,2024,URP1,14758,False,4,4,0,268,2,0,0,0,1
 1390952,Iván Manzur,2024,CPP1,14842,False,4,3,0,177,2,0,0,0,0
 1390952,Iván Manzur,2024,CLPI,14842,False,15,5,0,86,0,0,0,0,0
+981057,Franco Suárez,2025,URUP,14758,False,1,1,0,55,0,0,0,0,0
 981057,Franco Suárez,2025,URUI,14758,False,7,5,0,212,0,0,0,0,0
 981057,Franco Suárez,2025,URUC,14758,False,15,10,0,328,0,0,0,0,1
 981057,Franco Suárez,2025,URU1,14758,False,15,3,0,91,1,0,0,0,0
@@ -2725,6 +2755,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 981057,Franco Suárez,2024,CLI,18074,False,4,0,0,0,0,0,0,0,0
 981057,Franco Suárez,2021,FIYO,20054,False,1,0,0,0,0,0,0,0,0
 981057,Franco Suárez,2021,CLIY,20054,False,5,3,0,46,0,0,0,0,0
+340103,Nicolás Sosa,2025,URUP,14758,False,1,0,0,0,0,0,0,0,0
 340103,Nicolás Sosa,2025,URUI,14758,False,7,4,0,72,0,0,0,0,0
 340103,Nicolás Sosa,2025,URUC,14758,False,15,6,0,78,0,0,0,0,0
 340103,Nicolás Sosa,2025,URU1,14758,False,15,9,3,168,1,1,0,0,1
@@ -2774,6 +2805,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 340103,Nicolás Sosa,2016,URU1,14758,False,15,10,0,658,3,1,0,0,2
 340103,Nicolás Sosa,2015,URUC,14758,False,15,0,0,0,0,0,0,0,0
 340103,Nicolás Sosa,2014,URU2,20189,False,28,1,0,14,0,0,0,0,0
+1567019,Rodrigo Gadea,2025,URUP,14758,False,1,0,0,0,0,0,0,0,0
 1567019,Rodrigo Gadea,2025,URUI,14758,False,3,2,0,21,0,0,0,0,0
 1567019,Rodrigo Gadea,2025,URUC,14758,False,15,8,0,308,0,0,0,0,0
 1567019,Rodrigo Gadea,2025,URP1,14758,False,3,2,0,31,0,0,0,0,0
@@ -2781,7 +2813,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 263052,Hugo Silveira,2025,URUI,1306,False,3,2,0,95,0,1,0,0,0
 263052,Hugo Silveira,2025,URUC,1306,False,15,4,0,220,0,0,0,0,0
 263052,Hugo Silveira,2025,URU1,14758,False,15,0,15,0,0,0,0,0,0
-263052,Hugo Silveira,2025,URP1,1306,False,6,1,0,45,0,0,0,0,1
+263052,Hugo Silveira,2025,URP1,1306,False,7,1,0,45,0,0,0,0,1
 263052,Hugo Silveira,2025,CS,14758,False,1,0,1,0,0,0,0,0,0
 263052,Hugo Silveira,2024,URUI,14758,False,7,7,0,218,0,1,0,0,0
 263052,Hugo Silveira,2024,URUC,14758,False,15,6,9,489,1,0,0,0,3
@@ -2838,6 +2870,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 263052,Hugo Silveira,2012,URUC,14806,False,15,5,0,323,0,2,0,0,1
 263052,Hugo Silveira,2012,URU1,14806,False,1,0,0,0,0,0,0,0,0
 1472991,Thiago Fernández,2026,FS,116699,True,5,0,0,0,0,0,0,0,0
+1472991,Thiago Fernández,2025,URUP,14758,False,1,1,0,21,1,0,0,0,1
 1472991,Thiago Fernández,2025,URUI,14758,False,7,0,0,0,0,0,0,0,0
 1472991,Thiago Fernández,2025,URUC,14758,False,15,2,0,48,1,0,0,0,2
 1472991,Thiago Fernández,2025,URU1,14758,False,15,0,0,0,0,0,0,0,0
@@ -2849,7 +2882,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 657760,Ignacio Suárez,2025,URUC,866,False,15,0,0,0,0,0,0,0,0
 657760,Ignacio Suárez,2025,URU1,866,False,15,5,0,450,0,0,0,0,1
 657760,Ignacio Suárez,2025,URSC,866,False,1,0,0,0,0,0,0,0,0
-657760,Ignacio Suárez,2025,URP1,866,False,6,0,0,0,0,0,0,0,0
+657760,Ignacio Suárez,2025,URP1,866,False,7,0,0,0,0,0,0,0,0
 657760,Ignacio Suárez,2025,CS,866,False,2,0,0,0,0,0,0,0,0
 657760,Ignacio Suárez,2025,CLI,866,False,6,2,0,135,0,0,0,0,0
 657760,Ignacio Suárez,2024,URUP,866,False,3,0,0,0,0,0,0,0,0
@@ -2900,7 +2933,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 76715,Luis Mejía,2025,URUC,866,False,15,8,6,671,0,0,0,0,1
 76715,Luis Mejía,2025,URU1,866,False,15,10,4,900,0,1,0,0,0
 76715,Luis Mejía,2025,URSC,866,False,1,1,0,120,0,0,0,0,0
-76715,Luis Mejía,2025,URP1,866,False,6,0,3,0,0,0,0,0,0
+76715,Luis Mejía,2025,URP1,866,False,7,0,4,0,0,0,0,0,0
 76715,Luis Mejía,2025,FS,3577,True,7,1,4,42,0,0,0,0,0
 76715,Luis Mejía,2025,FIWC,3577,True,3,0,0,0,0,0,0,0,0
 76715,Luis Mejía,2025,CS,866,False,2,0,0,0,0,0,0,0,0
@@ -3030,7 +3063,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 76715,Luis Mejía,2006,20WC,29432,True,3,3,0,270,0,0,0,0,0
 360521,Alexis Martín Arias,2025,URUI,866,False,3,2,1,143,0,0,0,0,0
 360521,Alexis Martín Arias,2025,URUC,866,False,15,8,0,679,0,0,0,0,0
-360521,Alexis Martín Arias,2025,URP1,866,False,6,6,0,540,0,0,0,0,0
+360521,Alexis Martín Arias,2025,URP1,866,False,7,7,0,630,0,0,0,0,0
 360521,Alexis Martín Arias,2025,PR1A,1214,False,22,19,0,1650,0,0,0,0,1
 360521,Alexis Martín Arias,2025,CS,866,False,2,2,0,180,0,0,0,0,0
 360521,Alexis Martín Arias,2025,CLI,1214,False,6,6,0,540,0,0,0,0,1
@@ -3087,7 +3120,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 495689,Julián Millán,2025,CLI,2462,False,12,5,1,309,0,0,0,0,1
 495689,Julián Millán,2025,BRCG,2462,False,1,0,0,0,0,0,0,0,0
 495689,Julián Millán,2025,BRC,2462,False,4,1,2,90,0,0,1,0,0
-495689,Julián Millán,2025,BRA1,2462,False,32,10,7,789,0,0,6,1,1
+495689,Julián Millán,2025,BRA1,2462,False,33,10,7,789,0,0,6,1,1
 495689,Julián Millán,2024,URUP,866,False,3,3,0,327,0,1,0,0,2
 495689,Julián Millán,2024,URUI,866,False,7,7,0,630,0,0,0,0,1
 495689,Julián Millán,2024,URUC,866,False,15,14,1,1246,1,1,0,0,3
@@ -3128,12 +3161,12 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1523886,Juan Bianchi,2025,URUI,866,False,7,0,0,0,0,0,0,0,0
 1523886,Juan Bianchi,2025,URUC,866,False,15,0,0,0,0,0,0,0,0
 1523886,Juan Bianchi,2025,URU1,866,False,8,0,0,0,0,0,0,0,0
-1523886,Juan Bianchi,2025,URP1,866,False,6,0,0,0,0,0,0,0,0
+1523886,Juan Bianchi,2025,URP1,866,False,7,0,0,0,0,0,0,0,0
 1523886,Juan Bianchi,2025,CS,866,False,2,0,0,0,0,0,0,0,0
 1523886,Juan Bianchi,2025,CLIY,16560,False,3,3,0,270,0,0,0,0,1
 1523886,Juan Bianchi,2025,CLI,866,False,6,0,0,0,0,0,0,0,0
 744324,Gastón Martirena,2025,URUC,866,False,12,12,0,1061,0,5,0,0,2
-744324,Gastón Martirena,2025,URP1,866,False,6,1,0,90,0,0,0,0,0
+744324,Gastón Martirena,2025,URP1,866,False,7,2,0,158,0,0,0,0,0
 744324,Gastón Martirena,2025,CS,1444,False,6,5,0,422,2,0,6,3,1
 744324,Gastón Martirena,2025,ARGC,1444,False,6,1,0,45,0,0,0,0,0
 744324,Gastón Martirena,2025,ARG1,1444,False,16,5,3,291,0,0,3,1,0
@@ -3178,7 +3211,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 577406,Emiliano Ancheta,2025,URUC,866,False,15,10,0,708,0,1,0,0,3
 577406,Emiliano Ancheta,2025,URU1,866,False,15,9,3,744,0,0,0,0,1
 577406,Emiliano Ancheta,2025,URSC,866,False,1,1,0,90,0,0,0,0,0
-577406,Emiliano Ancheta,2025,URP1,866,False,6,3,0,198,0,0,0,0,0
+577406,Emiliano Ancheta,2025,URP1,866,False,7,4,0,288,0,0,0,0,0
 577406,Emiliano Ancheta,2025,CS,866,False,2,2,0,180,0,0,0,0,1
 577406,Emiliano Ancheta,2025,CLI,866,False,6,4,2,187,0,0,1,0,0
 577406,Emiliano Ancheta,2024,URUP,866,False,3,3,0,222,0,0,0,0,0
@@ -3221,7 +3254,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 188470,Francisco Calvo,2026,CNLA,8497,True,4,4,0,360,0,0,0,0,0
 188470,Francisco Calvo,2025,URUI,866,False,3,3,0,260,0,0,0,0,0
 188470,Francisco Calvo,2025,URUC,866,False,15,12,3,1020,5,0,0,0,5
-188470,Francisco Calvo,2025,URP1,866,False,6,1,0,32,0,0,0,0,0
+188470,Francisco Calvo,2025,URP1,866,False,7,2,0,122,0,0,0,0,0
 188470,Francisco Calvo,2025,SAKC,7732,False,1,1,0,120,0,2,4,1,1
 188470,Francisco Calvo,2025,SA1,7732,False,34,30,0,2673,4,1,41,20,8
 188470,Francisco Calvo,2025,FS,8497,True,4,0,0,0,0,0,0,0,0
@@ -3327,7 +3360,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1149317,Benjamín Núñez,2025,URUC,866,False,15,2,0,63,0,0,0,0,0
 1149317,Benjamín Núñez,2025,URU3,45741,False,1,1,0,90,0,0,0,0,1
 1149317,Benjamín Núñez,2025,URU2,45741,False,9,9,0,790,4,2,0,0,2
-1149317,Benjamín Núñez,2025,URP1,866,False,6,2,0,104,0,0,0,0,0
+1149317,Benjamín Núñez,2025,URP1,866,False,7,2,0,104,0,0,0,0,0
 1149317,Benjamín Núñez,2025,UR2T,45741,False,6,5,0,390,2,1,0,0,0
 1149317,Benjamín Núñez,2025,CS,866,False,2,0,0,0,0,0,0,0,0
 1149317,Benjamín Núñez,2024,URU2,45741,False,26,23,0,2022,1,3,0,0,4
@@ -3341,7 +3374,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 456535,Agustín Rogel,2025,URUI,866,False,7,5,1,402,0,0,0,0,3
 456535,Agustín Rogel,2025,URUC,866,False,15,7,2,483,0,0,0,0,1
 456535,Agustín Rogel,2025,URU1,866,False,15,10,0,746,2,0,0,0,2
-456535,Agustín Rogel,2025,URP1,866,False,6,4,1,315,0,0,0,0,1
+456535,Agustín Rogel,2025,URP1,866,False,7,4,1,315,0,0,0,0,1
 456535,Agustín Rogel,2025,L2,44,False,20,1,0,1,0,0,0,0,0
 456535,Agustín Rogel,2025,DFB,44,False,3,0,0,0,0,0,0,0,0
 456535,Agustín Rogel,2025,CS,866,False,2,2,0,135,0,0,1,0,0
@@ -3399,7 +3432,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1310240,Tomás Viera,2025,URUC,866,False,15,10,0,693,1,0,0,0,2
 1310240,Tomás Viera,2025,URU1,866,False,15,7,1,630,0,0,0,0,2
 1310240,Tomás Viera,2025,URSC,866,False,1,0,0,0,0,0,0,0,0
-1310240,Tomás Viera,2025,URP1,866,False,6,5,0,373,1,0,0,0,0
+1310240,Tomás Viera,2025,URP1,866,False,7,6,0,375,1,0,0,0,0
 1310240,Tomás Viera,2025,SAM2,22989,True,3,0,0,0,0,0,0,0,0
 1310240,Tomás Viera,2025,CS,866,False,2,0,0,0,0,0,0,0,0
 1310240,Tomás Viera,2025,CLI,866,False,6,3,0,225,0,0,1,0,1
@@ -3413,7 +3446,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 382473,Camilo Cándido,2025,URUI,866,False,7,7,0,426,1,0,0,0,2
 382473,Camilo Cándido,2025,URUC,866,False,15,12,1,834,0,2,0,0,1
 382473,Camilo Cándido,2025,URU1,866,False,15,7,4,533,0,0,0,0,2
-382473,Camilo Cándido,2025,URP1,866,False,6,3,0,188,0,0,0,0,1
+382473,Camilo Cándido,2025,URP1,866,False,7,3,0,188,0,0,0,0,1
 382473,Camilo Cándido,2025,MEX1,3711,False,4,0,0,0,0,0,0,0,0
 382473,Camilo Cándido,2025,CS,866,False,2,2,0,180,0,0,1,0,0
 382473,Camilo Cándido,2025,CLI,866,False,6,3,2,270,0,0,3,1,0
@@ -3476,7 +3509,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 102427,Sebastián Coates,2025,URUC,866,False,15,9,6,765,0,0,0,0,4
 102427,Sebastián Coates,2025,URU1,866,False,15,9,4,745,0,0,0,0,4
 102427,Sebastián Coates,2025,URSC,866,False,1,1,0,120,0,0,0,0,1
-102427,Sebastián Coates,2025,URP1,866,False,6,1,1,90,0,0,0,0,0
+102427,Sebastián Coates,2025,URP1,866,False,7,2,1,180,0,0,0,0,1
 102427,Sebastián Coates,2025,CS,866,False,2,1,1,45,0,0,0,0,0
 102427,Sebastián Coates,2025,CLI,866,False,6,6,0,540,2,0,5,3,1
 102427,Sebastián Coates,2024,URUP,866,False,3,3,0,330,0,0,0,0,2
@@ -3600,7 +3633,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 196187,Nicolás Rodríguez,2025,URUC,866,False,15,6,1,297,0,0,0,0,1
 196187,Nicolás Rodríguez,2025,URU1,866,False,15,5,0,247,0,1,0,0,1
 196187,Nicolás Rodríguez,2025,URSC,866,False,1,0,0,0,0,0,0,0,0
-196187,Nicolás Rodríguez,2025,URP1,866,False,6,5,0,336,0,2,0,0,0
+196187,Nicolás Rodríguez,2025,URP1,866,False,7,6,0,424,0,2,0,0,0
 196187,Nicolás Rodríguez,2025,SAM2,22989,True,3,0,0,0,0,0,0,0,0
 196187,Nicolás Rodríguez,2025,CS,866,False,2,0,0,0,0,0,0,0,0
 196187,Nicolás Rodríguez,2025,CLI,866,False,6,4,0,353,0,0,1,0,0
@@ -3702,11 +3735,15 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1414578,Roman Clematte,2025,CLIY,16560,False,3,3,0,264,0,0,0,0,0
 1414578,Roman Clematte,2025,CLI,866,False,3,0,0,0,0,0,0,0,0
 1414578,Roman Clematte,2024,FS,116699,True,5,3,0,180,0,0,0,0,0
+1372200,Luciano Rodríguez,2025,URUC,866,False,12,6,3,484,0,0,0,0,1
+1372200,Luciano Rodríguez,2025,URP1,866,False,7,3,3,225,0,0,0,0,1
+1372200,Luciano Rodríguez,2025,CLIY,16560,False,1,1,0,45,0,0,0,0,0
+1372200,Luciano Rodríguez,2024,URU1,866,False,1,0,0,0,0,0,0,0,0
 563812,Christian Oliva,2025,URU1,866,False,3,2,0,178,0,2,0,0,2
 563812,Christian Oliva,2025,URSC,866,False,1,1,0,63,0,0,0,0,1
 563812,Christian Oliva,2025,CS,221,False,12,10,0,773,1,1,9,3,0
 563812,Christian Oliva,2025,BRC,221,False,6,6,0,437,0,0,9,2,2
-563812,Christian Oliva,2025,BRA1,221,False,32,27,0,1688,2,2,15,3,2
+563812,Christian Oliva,2025,BRA1,221,False,33,28,0,1698,2,2,15,3,2
 563812,Christian Oliva,2024,URUP,866,False,3,3,0,300,0,0,0,0,1
 563812,Christian Oliva,2024,URUI,866,False,7,6,1,533,0,1,0,0,1
 563812,Christian Oliva,2024,URUC,866,False,15,11,3,859,1,1,0,0,4
@@ -3743,15 +3780,11 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 563812,Christian Oliva,2017,URSC,866,False,1,1,0,23,0,0,0,0,0
 563812,Christian Oliva,2017,CS,866,False,6,5,1,445,0,1,9,0,2
 563812,Christian Oliva,2017,CLI,866,False,10,10,0,900,1,0,15,1,2
-1372200,Luciano Rodríguez,2025,URUC,866,False,12,6,0,484,0,0,0,0,1
-1372200,Luciano Rodríguez,2025,URP1,866,False,6,3,0,225,0,0,0,0,1
-1372200,Luciano Rodríguez,2025,CLIY,16560,False,1,1,0,45,0,0,0,0,0
-1372200,Luciano Rodríguez,2024,URU1,866,False,1,0,0,0,0,0,0,0,0
 577259,Luciano Boggio,2025,URUI,866,False,7,7,0,442,2,0,0,0,1
 577259,Luciano Boggio,2025,URUC,866,False,15,14,1,1108,1,1,0,0,2
 577259,Luciano Boggio,2025,URU1,866,False,15,13,0,1022,1,2,0,0,2
 577259,Luciano Boggio,2025,URSC,866,False,1,1,0,111,0,0,0,0,0
-577259,Luciano Boggio,2025,URP1,866,False,6,2,0,99,0,0,0,0,0
+577259,Luciano Boggio,2025,URP1,866,False,7,3,0,189,0,1,0,0,0
 577259,Luciano Boggio,2025,CS,866,False,2,2,0,170,0,0,1,0,0
 577259,Luciano Boggio,2025,CLI,866,False,6,6,0,465,0,0,5,3,1
 577259,Luciano Boggio,2024,URUP,866,False,3,3,0,279,0,0,0,0,2
@@ -3785,7 +3818,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 577259,Luciano Boggio,2017,SAM2,22989,True,5,3,0,135,1,0,0,0,0
 898318,Santiago Silva,2025,URUI,866,False,1,1,0,26,0,0,0,0,0
 898318,Santiago Silva,2025,URUC,866,False,15,12,0,514,0,1,0,0,1
-898318,Santiago Silva,2025,URP1,866,False,6,4,0,104,0,0,0,0,0
+898318,Santiago Silva,2025,URP1,866,False,7,5,0,126,0,0,0,0,0
 898318,Santiago Silva,2025,CSUC,6368,False,1,1,0,73,0,0,0,0,0
 898318,Santiago Silva,2025,CS,866,False,2,1,0,7,0,0,1,0,0
 898318,Santiago Silva,2025,CLPD,6368,False,15,14,0,1163,1,0,12,1,1
@@ -3817,7 +3850,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1339507,Agustín Dos Santos,2025,URUC,866,False,15,6,0,117,0,0,0,0,1
 1339507,Agustín Dos Santos,2025,URU1,866,False,15,8,0,386,0,0,0,0,0
 1339507,Agustín Dos Santos,2025,URSC,866,False,1,1,0,9,0,0,0,0,0
-1339507,Agustín Dos Santos,2025,URP1,866,False,6,5,0,325,1,0,0,0,1
+1339507,Agustín Dos Santos,2025,URP1,866,False,7,5,0,325,1,0,0,0,1
 1339507,Agustín Dos Santos,2025,CS,866,False,2,2,0,149,0,0,2,0,1
 1339507,Agustín Dos Santos,2025,CLI,866,False,6,5,0,302,0,1,2,1,1
 1339507,Agustín Dos Santos,2024,URUP,866,False,3,0,0,0,0,0,0,0,0
@@ -3833,7 +3866,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 338641,Lucas Rodríguez,2025,URUC,866,False,15,14,1,1043,1,0,0,0,3
 338641,Lucas Rodríguez,2025,URU1,866,False,15,13,0,837,0,0,0,0,2
 338641,Lucas Rodríguez,2025,URSC,866,False,1,1,0,120,0,0,0,0,0
-338641,Lucas Rodríguez,2025,URP1,866,False,6,2,0,109,0,0,0,0,0
+338641,Lucas Rodríguez,2025,URP1,866,False,7,3,0,192,0,0,0,0,1
 338641,Lucas Rodríguez,2025,CS,866,False,2,2,0,93,0,0,0,0,1
 338641,Lucas Rodríguez,2025,CLI,866,False,6,4,1,226,0,0,0,0,2
 338641,Lucas Rodríguez,2024,URUP,866,False,2,2,0,189,0,0,0,0,2
@@ -3873,7 +3906,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 338641,Lucas Rodríguez,2013,CS,10632,False,2,0,0,0,0,0,0,0,0
 115507,Bruno Zuculini,2025,URUI,866,False,3,3,0,186,0,0,0,0,1
 115507,Bruno Zuculini,2025,URUC,866,False,15,9,1,308,0,0,0,0,0
-115507,Bruno Zuculini,2025,URP1,866,False,6,5,0,282,0,1,0,0,0
+115507,Bruno Zuculini,2025,URP1,866,False,7,5,0,282,0,1,0,0,0
 115507,Bruno Zuculini,2025,CS,866,False,2,1,0,49,0,0,1,0,1
 115507,Bruno Zuculini,2025,CS,1444,False,6,6,0,312,0,0,3,0,0
 115507,Bruno Zuculini,2025,ARG1,1444,False,16,14,0,570,0,1,3,0,1
@@ -3963,14 +3996,14 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1021366,Juan Ignacio García,2025,URUI,866,False,7,3,0,225,0,0,0,0,1
 1021366,Juan Ignacio García,2025,URUC,866,False,15,0,0,0,0,0,0,0,0
 1021366,Juan Ignacio García,2025,URU1,866,False,4,1,0,3,0,0,0,0,0
-1021366,Juan Ignacio García,2025,URP1,866,False,6,2,0,135,0,0,0,0,0
+1021366,Juan Ignacio García,2025,URP1,866,False,7,2,0,135,0,0,0,0,0
 1021366,Juan Ignacio García,2025,CS,866,False,2,0,0,0,0,0,0,0,0
 1021366,Juan Ignacio García,2025,CLIY,16560,False,3,3,0,180,1,0,0,0,1
 1021366,Juan Ignacio García,2025,CLI,866,False,4,1,0,90,0,0,2,1,0
 1021366,Juan Ignacio García,2023,FS,22989,True,2,1,0,70,0,0,0,0,0
 1021366,Juan Ignacio García,2021,FS,25512,True,2,2,0,168,0,0,0,0,1
 88542,Rubén Botta,2025,URUC,866,False,15,8,0,343,1,1,0,0,3
-88542,Rubén Botta,2025,URP1,866,False,6,4,0,176,1,0,0,0,0
+88542,Rubén Botta,2025,URP1,866,False,7,4,0,176,1,0,0,0,0
 88542,Rubén Botta,2025,ARGC,2402,False,3,0,0,0,0,0,0,0,0
 88542,Rubén Botta,2025,ARG1,2402,False,16,13,3,859,1,1,14,6,3
 88542,Rubén Botta,2025,ARCA,2402,False,2,1,0,27,0,0,0,0,0
@@ -4045,7 +4078,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1339505,Luciano Gonzalez,2025,URUC,866,False,15,9,0,469,0,1,0,0,1
 1339505,Luciano Gonzalez,2025,URU1,866,False,15,2,0,46,0,0,0,0,0
 1339505,Luciano Gonzalez,2025,URSC,866,False,1,0,0,0,0,0,0,0,0
-1339505,Luciano Gonzalez,2025,URP1,866,False,6,5,0,348,1,1,0,0,0
+1339505,Luciano Gonzalez,2025,URP1,866,False,7,6,0,416,1,1,0,0,0
 1339505,Luciano Gonzalez,2025,CS,866,False,2,0,0,0,0,0,0,0,0
 1339505,Luciano Gonzalez,2025,CLIY,16560,False,3,3,0,248,0,0,0,0,1
 1339505,Luciano Gonzalez,2025,CLI,866,False,6,2,0,3,0,0,0,0,0
@@ -4057,7 +4090,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 396894,Maxi Gómez,2025,URUC,866,False,15,12,3,738,6,0,0,0,3
 396894,Maxi Gómez,2025,URU1,866,False,15,13,2,989,10,2,0,0,5
 396894,Maxi Gómez,2025,URSC,866,False,1,1,0,90,0,0,0,0,0
-396894,Maxi Gómez,2025,URP1,866,False,6,2,2,111,1,1,0,0,0
+396894,Maxi Gómez,2025,URP1,866,False,7,3,2,201,1,1,0,0,1
 396894,Maxi Gómez,2025,CS,866,False,2,2,0,180,1,0,3,1,1
 396894,Maxi Gómez,2025,CLI,866,False,6,6,0,540,3,0,14,9,1
 396894,Maxi Gómez,2024,URUP,866,False,3,2,0,139,0,0,0,0,0
@@ -4110,7 +4143,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 624096,Tomás Verón Lupi,2025,URUC,866,False,15,4,0,138,0,0,0,0,0
 624096,Tomás Verón Lupi,2025,URU1,866,False,15,15,0,785,4,1,0,0,1
 624096,Tomás Verón Lupi,2025,URSC,866,False,1,1,0,30,0,0,0,0,0
-624096,Tomás Verón Lupi,2025,URP1,866,False,6,5,0,405,0,2,0,0,1
+624096,Tomás Verón Lupi,2025,URP1,866,False,7,5,0,405,0,2,0,0,1
 624096,Tomás Verón Lupi,2025,SCC,504,False,3,1,1,63,0,0,0,0,0
 624096,Tomás Verón Lupi,2025,CS,866,False,2,2,0,118,0,1,0,0,0
 624096,Tomás Verón Lupi,2025,CLI,866,False,6,5,0,163,0,0,3,0,0
@@ -4148,7 +4181,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 365827,Maximiliano Silvera,2025,URUC,866,False,15,14,0,667,2,0,0,0,3
 365827,Maximiliano Silvera,2025,URU1,866,False,15,9,5,600,1,2,0,0,1
 365827,Maximiliano Silvera,2025,URSC,866,False,1,1,0,57,0,0,0,0,0
-365827,Maximiliano Silvera,2025,URP1,866,False,6,5,0,286,3,0,0,0,0
+365827,Maximiliano Silvera,2025,URP1,866,False,7,6,0,293,3,0,0,0,0
 365827,Maximiliano Silvera,2025,CS,866,False,2,2,0,128,1,0,3,3,0
 365827,Maximiliano Silvera,2025,CLI,866,False,6,4,1,187,1,0,4,2,0
 365827,Maximiliano Silvera,2024,URUP,861,False,4,4,0,368,0,0,0,0,0
@@ -4272,7 +4305,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 185593,Nicolás López,2010,CS,866,False,2,0,0,0,0,0,0,0,0
 185593,Nicolás López,2010,CLI,866,False,2,0,0,0,0,0,0,0,0
 729356,Alejandro Martínez,2025,URUC,866,False,11,4,4,102,0,1,0,0,0
-729356,Alejandro Martínez,2025,URP1,866,False,5,3,2,225,0,2,0,0,0
+729356,Alejandro Martínez,2025,URP1,866,False,6,3,3,225,0,2,0,0,0
 729356,Alejandro Martínez,2025,ARGC,2063,False,7,2,0,9,0,0,0,0,0
 729356,Alejandro Martínez,2025,ARG1,2063,False,15,9,0,386,0,0,4,0,0
 729356,Alejandro Martínez,2025,ARCA,2063,False,2,1,0,29,0,0,0,0,0
@@ -4304,7 +4337,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1037724,Tiziano Correa,2025,URUI,20189,False,4,4,0,360,1,0,0,0,1
 1037724,Tiziano Correa,2025,URUC,866,False,15,14,0,1021,2,1,0,0,2
 1037724,Tiziano Correa,2025,URU1,20189,False,15,15,0,1347,4,2,0,0,1
-1037724,Tiziano Correa,2025,URP1,866,False,6,4,0,254,3,1,0,0,0
+1037724,Tiziano Correa,2025,URP1,866,False,7,5,0,344,4,1,0,0,1
 1037724,Tiziano Correa,2025,CS,866,False,2,0,0,0,0,0,0,0,0
 1037724,Tiziano Correa,2024,URUI,2419,False,7,4,0,86,1,1,0,0,0
 1037724,Tiziano Correa,2024,URUC,2419,False,15,12,0,709,0,0,0,0,0
@@ -4324,7 +4357,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1372201,Pavel Núñez,2025,URUI,866,False,7,5,0,134,0,2,0,0,0
 1372201,Pavel Núñez,2025,URUC,866,False,15,1,0,26,0,0,0,0,0
 1372201,Pavel Núñez,2025,URU1,866,False,9,8,0,323,1,1,0,0,0
-1372201,Pavel Núñez,2025,URP1,866,False,6,1,0,32,0,0,0,0,0
+1372201,Pavel Núñez,2025,URP1,866,False,7,1,0,32,0,0,0,0,0
 1372201,Pavel Núñez,2025,CS,866,False,2,2,0,52,0,0,0,0,0
 1372201,Pavel Núñez,2025,CLIY,16560,False,3,3,0,264,3,0,0,0,0
 1372201,Pavel Núñez,2025,CLI,866,False,6,3,0,25,0,0,1,0,0
@@ -4333,7 +4366,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1379671,Rodrigo Martínez,2025,URUC,866,False,15,8,0,255,0,1,0,0,0
 1379671,Rodrigo Martínez,2025,URU1,866,False,15,9,0,299,0,0,0,0,0
 1379671,Rodrigo Martínez,2025,URSC,866,False,1,0,0,0,0,0,0,0,0
-1379671,Rodrigo Martínez,2025,URP1,866,False,6,3,0,194,0,0,0,0,0
+1379671,Rodrigo Martínez,2025,URP1,866,False,7,3,0,194,0,0,0,0,0
 1379671,Rodrigo Martínez,2025,CS,866,False,2,1,0,17,0,0,0,0,0
 1379671,Rodrigo Martínez,2025,CLI,866,False,6,2,0,89,0,0,0,0,0
 1379671,Rodrigo Martínez,2024,SAM7,25512,True,4,4,0,146,0,0,0,0,0
@@ -4345,7 +4378,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1228248,Bruno Arady,2025,URUC,17428,False,15,5,0,104,0,0,0,0,0
 1228248,Bruno Arady,2025,URU1,866,False,15,1,13,11,0,0,0,0,0
 1228248,Bruno Arady,2025,URSC,866,False,1,0,1,0,0,0,0,0,0
-1228248,Bruno Arady,2025,URP1,17428,False,6,2,0,64,0,0,0,0,0
+1228248,Bruno Arady,2025,URP1,17428,False,7,2,0,64,0,0,0,0,0
 1228248,Bruno Arady,2025,CLI,866,False,6,0,3,0,0,0,0,0,0
 1228248,Bruno Arady,2024,URUP,866,False,3,0,2,0,0,0,0,0,0
 1228248,Bruno Arady,2024,URUI,866,False,7,1,2,27,0,0,0,0,0
@@ -4380,7 +4413,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 898379,Exequiel Mereles,2020,URU2,18122,False,22,7,0,118,0,0,0,0,0
 1452523,Nahuel Gelos,2025,URUC,866,False,11,3,0,33,0,1,0,0,0
 1452523,Nahuel Gelos,2025,URU2,7477,False,16,15,1,1188,2,1,0,0,3
-1452523,Nahuel Gelos,2025,URP1,866,False,5,1,0,26,0,0,0,0,0
+1452523,Nahuel Gelos,2025,URP1,866,False,6,2,0,48,0,0,0,0,0
 1452523,Nahuel Gelos,2025,UR2T,7477,False,6,6,0,522,0,1,0,0,2
 1452523,Nahuel Gelos,2024,URUC,7477,False,15,6,0,199,0,1,0,0,0
 273203,Washington Aguerre,2025,URUP,861,False,1,1,0,90,0,0,0,0,0
@@ -4503,7 +4536,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1509868,Leandro Díaz,2025,URSC,861,False,1,0,0,0,0,0,0,0,0
 1509868,Leandro Díaz,2025,URP1,861,False,4,0,0,0,0,0,0,0,0
 1509868,Leandro Díaz,2025,CLI,861,False,6,0,0,0,0,0,0,0,0
-365947,Emanuel Gularte,2026,ES2,2448,False,15,5,0,377,0,0,3,0,1
+365947,Emanuel Gularte,2026,ES2,2448,False,16,6,0,467,0,0,3,0,1
 365947,Emanuel Gularte,2026,CDR,2448,False,1,1,0,20,0,0,0,0,0
 365947,Emanuel Gularte,2025,URUI,861,False,4,3,0,218,0,0,0,0,0
 365947,Emanuel Gularte,2025,URU1,861,False,15,7,8,572,0,0,0,0,2
@@ -4811,7 +4844,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 976020,Matías González,2021,URUC,861,False,6,0,0,0,0,0,0,0,0
 976020,Matías González,2021,URU1,861,False,9,0,0,0,0,0,0,0,0
 976020,Matías González,2021,URP1,861,False,1,0,0,0,0,0,0,0,0
-976020,Matías González,2021,FIYO,20054,False,1,1,0,90,0,0,0,0,0
+976020,Matías González,2021,FIYO,20054,False,1,1,0,90,0,0,4,2,0
 976020,Matías González,2021,CLIY,20054,False,5,4,0,356,0,0,0,0,1
 976020,Matías González,2021,CLI,861,False,6,0,0,0,0,0,0,0,0
 325454,Franco Romero,2025,URUP,861,False,1,1,0,39,0,0,0,0,0
@@ -5944,7 +5977,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 189422,Gastón Rodríguez,2025,URUI,37535,False,7,3,0,270,0,0,0,0,1
 189422,Gastón Rodríguez,2025,URUC,37535,False,15,5,0,412,0,0,0,0,0
 189422,Gastón Rodríguez,2025,URU1,37535,False,15,4,0,360,0,0,0,0,1
-189422,Gastón Rodríguez,2025,URP1,37535,False,6,5,0,450,0,0,0,0,1
+189422,Gastón Rodríguez,2025,URP1,37535,False,7,5,0,450,0,0,0,0,1
 189422,Gastón Rodríguez,2025,CS,37535,False,13,0,0,0,0,0,0,0,0
 189422,Gastón Rodríguez,2024,CL2P,18720,False,2,0,0,0,0,0,0,0,0
 189422,Gastón Rodríguez,2024,CL2B,18720,False,30,9,0,810,0,0,0,0,1
@@ -5992,7 +6025,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 240891,Franco Torgnascioli,2025,URUI,37535,False,7,4,3,360,0,0,0,0,0
 240891,Franco Torgnascioli,2025,URUC,37535,False,15,11,2,938,0,0,0,0,1
 240891,Franco Torgnascioli,2025,URU1,37535,False,15,11,0,990,0,0,0,0,0
-240891,Franco Torgnascioli,2025,URP1,37535,False,6,0,2,0,0,0,0,0,0
+240891,Franco Torgnascioli,2025,URP1,37535,False,7,1,2,90,0,0,0,0,0
 240891,Franco Torgnascioli,2025,CS,37535,False,13,13,0,1170,0,0,0,0,1
 240891,Franco Torgnascioli,2024,URUC,37535,False,15,15,0,1350,0,0,0,0,3
 240891,Franco Torgnascioli,2024,CS,4321,False,7,7,0,630,0,0,0,0,0
@@ -6050,7 +6083,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1072710,Eduardo Agüero,2025,URUI,37535,False,7,7,0,522,0,0,0,0,0
 1072710,Eduardo Agüero,2025,URUC,37535,False,15,15,0,1196,2,0,0,0,1
 1072710,Eduardo Agüero,2025,URU1,37535,False,15,11,0,809,1,2,0,0,0
-1072710,Eduardo Agüero,2025,URP1,37535,False,6,0,0,0,0,0,0,0,0
+1072710,Eduardo Agüero,2025,URP1,37535,False,7,1,0,90,0,0,0,0,0
 1072710,Eduardo Agüero,2025,CS,37535,False,13,13,0,1163,2,0,16,4,1
 1072710,Eduardo Agüero,2024,URUI,37535,False,7,5,1,450,0,0,0,0,2
 1072710,Eduardo Agüero,2024,URUC,37535,False,15,12,0,707,0,0,0,0,1
@@ -6067,7 +6100,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 511336,Facundo Silvera,2025,URUI,37535,False,7,6,1,499,1,1,0,0,2
 511336,Facundo Silvera,2025,URUC,37535,False,15,12,1,844,1,0,0,0,4
 511336,Facundo Silvera,2025,URU1,37535,False,15,14,0,993,1,1,0,0,5
-511336,Facundo Silvera,2025,URP1,37535,False,6,1,0,90,0,0,0,0,0
+511336,Facundo Silvera,2025,URP1,37535,False,7,2,0,180,0,0,0,0,1
 511336,Facundo Silvera,2025,CS,37535,False,13,13,0,1150,1,2,16,4,2
 511336,Facundo Silvera,2024,URUI,17595,False,7,7,0,511,1,0,0,0,0
 511336,Facundo Silvera,2024,URUC,37535,False,15,14,0,1146,1,0,0,0,4
@@ -6102,7 +6135,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1022384,Kevin Silva,2025,URUI,37535,False,7,7,0,504,0,0,0,0,1
 1022384,Kevin Silva,2025,URUC,37535,False,15,14,1,1105,0,0,0,0,2
 1022384,Kevin Silva,2025,URU1,37535,False,14,6,0,452,0,0,0,0,1
-1022384,Kevin Silva,2025,URP1,37535,False,6,1,0,45,0,0,0,0,1
+1022384,Kevin Silva,2025,URP1,37535,False,7,2,0,135,0,0,0,0,2
 1022384,Kevin Silva,2025,CS,37535,False,13,12,0,797,1,1,4,2,0
 1022384,Kevin Silva,2025,ARG1,1418,False,4,0,0,0,0,0,0,0,0
 1022384,Kevin Silva,2024,ARG2,12563,False,34,17,0,1277,0,0,0,0,2
@@ -6127,7 +6160,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 589687,Ezequiel Busquets,2025,URUI,37535,False,7,4,0,117,1,0,0,0,0
 589687,Ezequiel Busquets,2025,URUC,37535,False,15,6,0,133,0,0,0,0,0
 589687,Ezequiel Busquets,2025,URU1,37535,False,15,10,0,443,0,1,0,0,3
-589687,Ezequiel Busquets,2025,URP1,37535,False,6,6,0,501,1,0,0,0,0
+589687,Ezequiel Busquets,2025,URP1,37535,False,7,7,0,521,1,0,0,0,0
 589687,Ezequiel Busquets,2025,CS,37535,False,13,5,0,184,0,1,1,0,0
 589687,Ezequiel Busquets,2024,URUI,37535,False,7,7,0,630,1,1,0,0,1
 589687,Ezequiel Busquets,2024,URUC,37535,False,15,11,1,702,2,1,0,0,4
@@ -6172,7 +6205,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 999077,Nahuel Leivas,2025,URUI,37535,False,7,0,7,0,0,0,0,0,0
 999077,Nahuel Leivas,2025,URUC,37535,False,15,0,8,0,0,0,0,0,0
 999077,Nahuel Leivas,2025,URU1,37535,False,15,0,15,0,0,0,0,0,0
-999077,Nahuel Leivas,2025,URP1,37535,False,6,0,3,0,0,0,0,0,0
+999077,Nahuel Leivas,2025,URP1,37535,False,7,0,3,0,0,0,0,0,0
 999077,Nahuel Leivas,2025,SAM2,22989,True,3,0,3,0,0,0,0,0,0
 999077,Nahuel Leivas,2025,CS,37535,False,13,0,11,0,0,0,0,0,0
 999077,Nahuel Leivas,2024,URUI,37535,False,7,2,4,50,0,0,0,0,0
@@ -6192,7 +6225,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1240000,José Tarán,2025,URUI,37535,False,7,4,0,93,0,0,0,0,0
 1240000,José Tarán,2025,URUC,37535,False,15,5,1,153,0,0,0,0,0
 1240000,José Tarán,2025,URU1,37535,False,15,9,0,498,0,0,0,0,2
-1240000,José Tarán,2025,URP1,37535,False,6,6,0,540,0,0,0,0,1
+1240000,José Tarán,2025,URP1,37535,False,7,6,0,540,0,0,0,0,1
 1240000,José Tarán,2025,CS,37535,False,13,5,0,13,0,0,0,0,0
 1240000,José Tarán,2024,URUI,37535,False,7,1,0,8,0,0,0,0,0
 1240000,José Tarán,2024,URUC,37535,False,15,4,0,26,0,0,0,0,0
@@ -6200,7 +6233,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1240000,José Tarán,2023,URP1,37535,False,1,1,0,72,0,0,0,0,0
 1240000,José Tarán,2023,CLIY,48420,False,3,3,0,248,0,0,0,0,1
 1332567,Santiago Zampieri,2025,URUC,37535,False,15,10,0,500,0,2,0,0,0
-1332567,Santiago Zampieri,2025,URP1,37535,False,6,6,0,429,1,0,0,0,1
+1332567,Santiago Zampieri,2025,URP1,37535,False,7,7,0,430,1,0,0,0,1
 1332567,Santiago Zampieri,2025,CS,37535,False,6,0,0,0,0,0,0,0,0
 1332567,Santiago Zampieri,2025,CPP1,14831,False,2,2,0,167,0,0,0,0,0
 1332567,Santiago Zampieri,2025,CLPI,14831,False,18,12,0,977,0,1,0,0,1
@@ -6216,7 +6249,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1467150,Valentino Würth,2025,URUI,37535,False,7,0,0,0,0,0,0,0,0
 1467150,Valentino Würth,2025,URUC,37535,False,15,0,0,0,0,0,0,0,0
 1467150,Valentino Würth,2025,URU1,37535,False,15,1,1,22,0,0,0,0,0
-1467150,Valentino Würth,2025,URP1,37535,False,6,1,0,17,0,0,0,0,0
+1467150,Valentino Würth,2025,URP1,37535,False,7,1,0,17,0,0,0,0,0
 1467150,Valentino Würth,2025,SAM2,22989,True,3,3,0,198,0,0,0,0,2
 1467150,Valentino Würth,2025,CS,37535,False,13,0,0,0,0,0,0,0,0
 1467150,Valentino Würth,2024,URUC,6044,False,7,7,0,557,0,0,0,0,1
@@ -6224,7 +6257,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1339036,Nicolás Pérez,2025,URUI,37535,False,6,1,0,88,0,0,0,0,0
 1339036,Nicolás Pérez,2025,URUC,37535,False,15,2,0,127,0,0,0,0,0
 1339036,Nicolás Pérez,2025,URU1,37535,False,2,1,0,90,0,0,0,0,1
-1339036,Nicolás Pérez,2025,URP1,37535,False,6,5,0,264,0,0,0,0,1
+1339036,Nicolás Pérez,2025,URP1,37535,False,7,5,0,264,0,0,0,0,1
 1339036,Nicolás Pérez,2025,CS,37535,False,10,0,0,0,0,0,0,0,0
 1339036,Nicolás Pérez,2023,URU3,37535,False,1,0,0,0,0,0,0,0,0
 1339036,Nicolás Pérez,2023,URU2,37535,False,3,0,0,0,0,0,0,0,0
@@ -6234,7 +6267,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 58890,Gary Kagelmacher,2025,URUI,37535,False,7,6,0,531,1,0,0,0,0
 58890,Gary Kagelmacher,2025,URUC,37535,False,15,11,2,876,1,0,0,0,1
 58890,Gary Kagelmacher,2025,URU1,37535,False,15,10,0,886,0,1,0,0,2
-58890,Gary Kagelmacher,2025,URP1,37535,False,6,0,0,0,0,0,0,0,0
+58890,Gary Kagelmacher,2025,URP1,37535,False,7,1,0,90,0,0,0,0,0
 58890,Gary Kagelmacher,2025,CS,37535,False,13,13,0,1170,1,0,5,2,0
 58890,Gary Kagelmacher,2024,URUI,37535,False,7,7,0,630,1,0,0,0,1
 58890,Gary Kagelmacher,2024,URUC,37535,False,15,14,1,1260,1,0,0,0,2
@@ -6316,7 +6349,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1512212,Jean López,2025,URP1,37535,False,3,0,0,0,0,0,0,0,0
 1512212,Jean López,2025,CS,37535,False,11,0,0,0,0,0,0,0,0
 1428936,Brian Gutiérrez,2025,URUC,37535,False,15,8,0,575,1,0,0,0,3
-1428936,Brian Gutiérrez,2025,URP1,37535,False,6,5,0,395,0,0,0,0,1
+1428936,Brian Gutiérrez,2025,URP1,37535,False,7,6,0,465,0,0,0,0,1
 1428936,Brian Gutiérrez,2025,CS,37535,False,6,4,0,183,0,0,0,0,0
 1428936,Brian Gutiérrez,2025,CPP1,14837,False,3,3,0,300,0,0,0,0,1
 1428936,Brian Gutiérrez,2025,CLPI,14837,False,18,8,0,445,0,0,0,0,2
@@ -6326,7 +6359,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 294889,Franco Pizzichillo,2025,URUI,37535,False,7,6,0,492,1,1,0,0,3
 294889,Franco Pizzichillo,2025,URUC,37535,False,15,13,1,617,0,0,0,0,1
 294889,Franco Pizzichillo,2025,URU1,37535,False,15,12,0,758,2,0,0,0,1
-294889,Franco Pizzichillo,2025,URP1,37535,False,6,1,0,28,0,1,0,0,0
+294889,Franco Pizzichillo,2025,URP1,37535,False,7,2,0,33,0,1,0,0,1
 294889,Franco Pizzichillo,2025,CS,37535,False,13,12,0,1004,3,2,18,8,1
 294889,Franco Pizzichillo,2024,URUI,37535,False,7,5,0,414,0,0,0,0,1
 294889,Franco Pizzichillo,2024,URUC,37535,False,15,13,2,1006,1,3,0,0,2
@@ -6366,7 +6399,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 511289,Pablo Siles,2025,URUI,37535,False,7,6,0,521,0,1,0,0,1
 511289,Pablo Siles,2025,URUC,37535,False,15,13,2,880,0,0,0,0,6
 511289,Pablo Siles,2025,URU1,37535,False,15,9,1,615,0,1,0,0,3
-511289,Pablo Siles,2025,URP1,37535,False,6,0,0,0,0,0,0,0,0
+511289,Pablo Siles,2025,URP1,37535,False,7,0,0,0,0,0,0,0,0
 511289,Pablo Siles,2025,CS,37535,False,13,11,1,873,0,0,2,0,5
 511289,Pablo Siles,2024,URUI,37535,False,7,7,0,522,0,0,0,0,0
 511289,Pablo Siles,2024,URUC,37535,False,15,14,1,1114,0,3,0,0,5
@@ -6410,7 +6443,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 821903,Sebastián Cáceres,2025,URUI,37535,False,7,5,0,182,0,0,0,0,0
 821903,Sebastián Cáceres,2025,URUC,37535,False,15,3,0,93,0,0,0,0,0
 821903,Sebastián Cáceres,2025,URU1,37535,False,15,13,0,647,1,1,0,0,4
-821903,Sebastián Cáceres,2025,URP1,37535,False,6,4,0,360,0,1,0,0,0
+821903,Sebastián Cáceres,2025,URP1,37535,False,7,4,0,360,0,1,0,0,0
 821903,Sebastián Cáceres,2025,CS,37535,False,13,5,0,18,0,0,0,0,1
 821903,Sebastián Cáceres,2024,URUI,14806,False,7,5,0,400,0,1,0,0,1
 821903,Sebastián Cáceres,2024,URUC,14806,False,15,13,2,965,2,2,0,0,4
@@ -6436,7 +6469,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 830318,Bautista Kociubinski,2025,URU1,37535,False,15,11,0,669,1,0,0,0,3
 830318,Bautista Kociubinski,2025,SCIN,288,False,1,0,0,0,0,0,0,0,0
 830318,Bautista Kociubinski,2025,CS,37535,False,7,6,0,224,0,0,1,0,0
-830318,Bautista Kociubinski,2025,CLI,288,False,6,0,0,0,0,0,0,0,0
+830318,Bautista Kociubinski,2025,CLI,288,False,7,0,0,0,0,0,0,0,0
 830318,Bautista Kociubinski,2025,ARGC,288,False,16,5,0,283,0,0,2,1,1
 830318,Bautista Kociubinski,2025,ARCA,288,False,2,2,0,53,0,0,2,1,0
 830318,Bautista Kociubinski,2024,URUC,37535,False,15,13,0,348,0,0,0,0,1
@@ -6472,7 +6505,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 227096,Gonzalo Montes,2025,URUI,37535,False,7,5,1,427,0,0,0,0,2
 227096,Gonzalo Montes,2025,URUC,37535,False,15,13,1,1015,2,6,0,0,5
 227096,Gonzalo Montes,2025,URU1,37535,False,15,12,0,771,1,1,0,0,3
-227096,Gonzalo Montes,2025,URP1,37535,False,6,1,0,90,0,0,0,0,1
+227096,Gonzalo Montes,2025,URP1,37535,False,7,2,0,180,0,0,0,0,1
 227096,Gonzalo Montes,2025,CS,37535,False,13,12,1,1057,0,3,17,4,4
 227096,Gonzalo Montes,2024,URUC,37535,False,15,8,7,641,0,4,0,0,1
 227096,Gonzalo Montes,2024,CS,1037,False,2,0,0,0,0,0,0,0,0
@@ -6517,7 +6550,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1203762,Diogo Guzmán,2025,URUI,37535,False,7,4,1,160,0,0,0,0,0
 1203762,Diogo Guzmán,2025,URUC,37535,False,15,13,2,906,0,2,0,0,1
 1203762,Diogo Guzmán,2025,URU1,37535,False,15,10,2,507,0,0,0,0,2
-1203762,Diogo Guzmán,2025,URP1,37535,False,6,1,0,61,0,0,0,0,0
+1203762,Diogo Guzmán,2025,URP1,37535,False,7,2,0,151,0,0,0,0,0
 1203762,Diogo Guzmán,2025,CS,37535,False,13,11,0,283,0,0,6,0,3
 1203762,Diogo Guzmán,2024,URUI,37535,False,7,7,0,531,1,0,0,0,2
 1203762,Diogo Guzmán,2024,URUC,37535,False,15,11,1,702,3,0,0,0,6
@@ -6532,7 +6565,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1240474,Lucas Duré,2025,URUI,37535,False,7,1,0,9,0,0,0,0,0
 1240474,Lucas Duré,2025,URUC,37535,False,15,9,0,282,1,0,0,0,1
 1240474,Lucas Duré,2025,URU1,37535,False,15,7,0,343,1,2,0,0,0
-1240474,Lucas Duré,2025,URP1,37535,False,6,6,0,518,1,0,0,0,1
+1240474,Lucas Duré,2025,URP1,37535,False,7,6,0,518,1,0,0,0,1
 1240474,Lucas Duré,2025,CS,37535,False,13,3,0,3,0,0,0,0,0
 1240474,Lucas Duré,2024,URUI,37535,False,7,0,0,0,0,0,0,0,0
 1240474,Lucas Duré,2024,URUC,37535,False,15,4,0,40,0,0,0,0,1
@@ -6551,27 +6584,27 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 745670,Salomón Rodríguez,2025,URUI,37535,False,7,7,0,585,4,0,0,0,1
 745670,Salomón Rodríguez,2025,URUC,37535,False,15,12,1,994,4,2,0,0,2
 745670,Salomón Rodríguez,2025,URU1,37535,False,15,12,1,870,6,2,0,0,5
-745670,Salomón Rodríguez,2025,URP1,37535,False,6,0,0,0,0,0,0,0,0
-745670,Salomón Rodríguez,2025,CS,37535,False,13,13,0,1159,7,1,0,0,2
-745670,Salomón Rodríguez,2024,CSUC,2433,False,1,1,0,57,0,0,0,0,0
-745670,Salomón Rodríguez,2024,CLPD,2433,False,30,17,1,605,1,0,0,0,2
-745670,Salomón Rodríguez,2024,CLI,2433,False,6,3,0,145,0,0,0,0,1
+745670,Salomón Rodríguez,2025,URP1,37535,False,7,1,0,90,0,0,0,0,0
+745670,Salomón Rodríguez,2025,CS,37535,False,13,13,0,1159,7,1,32,17,2
+745670,Salomón Rodríguez,2024,CSUC,2433,False,1,1,0,57,0,0,2,1,0
+745670,Salomón Rodríguez,2024,CLPD,2433,False,30,17,1,605,1,0,20,8,2
+745670,Salomón Rodríguez,2024,CLI,2433,False,6,3,0,145,0,0,2,0,1
 745670,Salomón Rodríguez,2024,CH1C,2433,False,6,5,0,274,2,0,0,0,0
 745670,Salomón Rodríguez,2023,CLI,12574,False,2,0,0,0,0,0,0,0,0
 745670,Salomón Rodríguez,2023,CDLP,12574,False,14,10,0,419,0,0,0,0,0
 745670,Salomón Rodríguez,2023,CDCA,12574,False,1,0,0,0,0,0,0,0,0
-745670,Salomón Rodríguez,2023,ARCA,12574,False,3,2,0,87,0,0,0,0,0
-745670,Salomón Rodríguez,2023,AR1N,12574,False,27,23,1,1660,8,1,0,0,1
+745670,Salomón Rodríguez,2023,ARCA,12574,False,3,2,0,87,0,0,1,0,0
+745670,Salomón Rodríguez,2023,AR1N,12574,False,27,23,1,1660,8,1,51,23,1
 745670,Salomón Rodríguez,2022,CDLP,12574,False,14,14,0,903,0,1,0,0,1
 745670,Salomón Rodríguez,2022,CDCA,12574,False,2,2,0,85,1,0,0,0,0
-745670,Salomón Rodríguez,2022,ARCA,12574,False,2,2,0,151,1,0,0,0,0
-745670,Salomón Rodríguez,2022,AR1N,12574,False,27,26,1,1782,5,4,0,0,5
+745670,Salomón Rodríguez,2022,ARCA,12574,False,2,2,0,151,1,0,1,0,0
+745670,Salomón Rodríguez,2022,AR1N,12574,False,27,26,1,1782,5,4,53,21,5
 745670,Salomón Rodríguez,2021,CDLP,12574,False,14,12,0,783,5,0,0,0,1
-745670,Salomón Rodríguez,2021,ARCA,12574,False,4,4,0,127,2,0,0,0,0
-745670,Salomón Rodríguez,2021,AR1N,12574,False,27,26,0,1897,6,2,0,0,3
+745670,Salomón Rodríguez,2021,ARCA,12574,False,4,4,0,127,2,0,1,1,0
+745670,Salomón Rodríguez,2021,AR1N,12574,False,27,26,0,1897,6,2,53,18,3
 745670,Salomón Rodríguez,2020,URUC,10632,False,15,14,0,1012,10,1,0,0,2
 745670,Salomón Rodríguez,2020,URU1,10632,False,15,10,0,507,0,0,0,0,2
-745670,Salomón Rodríguez,2020,CLI,10632,False,6,6,0,415,1,0,0,0,1
+745670,Salomón Rodríguez,2020,CLI,10632,False,6,6,0,415,1,0,6,3,1
 745670,Salomón Rodríguez,2019,URUP,10632,False,4,4,0,263,0,1,0,0,0
 745670,Salomón Rodríguez,2019,URUI,10632,False,7,5,0,243,1,1,0,0,0
 745670,Salomón Rodríguez,2019,URUC,10632,False,15,11,0,429,1,1,0,0,0
@@ -6579,7 +6612,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 830315,Esteban Obregón,2025,URUI,37535,False,7,5,2,439,1,0,0,0,1
 830315,Esteban Obregón,2025,URUC,37535,False,15,12,1,1004,5,2,0,0,4
 830315,Esteban Obregón,2025,URU1,37535,False,15,13,0,963,3,4,0,0,3
-830315,Esteban Obregón,2025,URP1,37535,False,6,0,0,0,0,0,0,0,0
+830315,Esteban Obregón,2025,URP1,37535,False,7,1,0,85,0,0,0,0,1
 830315,Esteban Obregón,2025,CS,37535,False,13,13,0,1141,0,3,18,5,2
 830315,Esteban Obregón,2024,URUI,37535,False,7,4,0,46,0,0,0,0,0
 830315,Esteban Obregón,2024,URUC,37535,False,15,15,0,1246,2,4,0,0,2
@@ -6598,7 +6631,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1042134,Nahuel Da Silva,2025,URUI,37535,False,7,6,0,182,1,0,0,0,2
 1042134,Nahuel Da Silva,2025,URUC,37535,False,15,14,1,565,8,0,0,0,3
 1042134,Nahuel Da Silva,2025,URU1,37535,False,15,12,1,520,3,0,0,0,1
-1042134,Nahuel Da Silva,2025,URP1,37535,False,6,6,0,443,8,0,0,0,0
+1042134,Nahuel Da Silva,2025,URP1,37535,False,7,7,0,533,8,0,0,0,0
 1042134,Nahuel Da Silva,2025,CS,37535,False,13,7,0,108,1,0,4,2,2
 1042134,Nahuel Da Silva,2024,URUI,37535,False,7,6,0,135,1,0,0,0,1
 1042134,Nahuel Da Silva,2024,URUC,37535,False,15,8,0,194,1,0,0,0,2
@@ -6613,14 +6646,14 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1339033,Ramiro Lecchini,2025,URUI,37535,False,7,6,0,288,1,1,0,0,0
 1339033,Ramiro Lecchini,2025,URUC,37535,False,15,11,0,384,0,2,0,0,1
 1339033,Ramiro Lecchini,2025,URU1,37535,False,15,12,0,641,0,1,0,0,3
-1339033,Ramiro Lecchini,2025,URP1,37535,False,6,6,0,479,1,2,0,0,0
+1339033,Ramiro Lecchini,2025,URP1,37535,False,7,6,0,479,1,2,0,0,0
 1339033,Ramiro Lecchini,2025,CS,37535,False,13,5,0,405,0,1,6,0,1
 1339033,Ramiro Lecchini,2024,FS,116699,True,5,4,0,239,0,0,0,0,0
 1339033,Ramiro Lecchini,2023,URP1,37535,False,1,0,0,0,0,0,0,0,0
 1074956,Luka Andrade,2025,URUI,37535,False,7,6,0,301,0,0,0,0,2
 1074956,Luka Andrade,2025,URUC,37535,False,15,14,0,1074,4,3,0,0,0
 1074956,Luka Andrade,2025,URU1,37535,False,15,7,0,278,0,1,0,0,1
-1074956,Luka Andrade,2025,URP1,37535,False,6,1,0,8,0,0,0,0,0
+1074956,Luka Andrade,2025,URP1,37535,False,7,1,0,8,0,0,0,0,0
 1074956,Luka Andrade,2025,CS,37535,False,13,6,0,96,0,0,2,0,1
 1074956,Luka Andrade,2024,URUI,37535,False,7,5,1,164,0,1,0,0,1
 1074956,Luka Andrade,2024,URUC,37535,False,15,1,0,5,0,0,0,0,0
@@ -6631,8 +6664,8 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 743952,Juan Quintana,2025,URUI,37535,False,7,1,0,62,0,0,0,0,0
 743952,Juan Quintana,2025,URUC,37535,False,15,2,0,104,0,1,0,0,0
 743952,Juan Quintana,2025,URU1,37535,False,15,10,0,492,0,0,0,0,1
-743952,Juan Quintana,2025,URP1,37535,False,6,5,0,384,0,2,0,0,0
-743952,Juan Quintana,2025,CS,37535,False,13,4,0,52,0,1,0,0,0
+743952,Juan Quintana,2025,URP1,37535,False,7,5,0,384,0,2,0,0,0
+743952,Juan Quintana,2025,CS,37535,False,13,4,0,52,0,1,1,0,0
 743952,Juan Quintana,2024,URUI,2419,False,7,5,0,252,0,1,0,0,1
 743952,Juan Quintana,2024,URUC,2419,False,15,7,0,338,0,0,0,0,0
 743952,Juan Quintana,2024,URU1,2419,False,15,15,0,1193,1,0,0,0,4
@@ -7454,7 +7487,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1425952,Nicolás Scotti,2025,URP1,2619,False,3,1,0,45,0,0,0,0,0
 1425952,Nicolás Scotti,2025,SAM7,25512,True,6,6,0,472,2,1,13,8,0
 1425952,Nicolás Scotti,2025,CS,2619,False,1,0,0,0,0,0,0,0,0
-1425952,Nicolás Scotti,2025,17WC,25512,True,2,0,0,0,0,0,0,0,0
+1425952,Nicolás Scotti,2025,17WC,25512,True,4,2,0,122,0,1,2,0,0
 1425952,Nicolás Scotti,2024,FS,120456,True,3,3,0,235,0,0,0,0,0
 1542518,Juan Díaz,2025,URUI,2619,False,7,0,0,0,0,0,0,0,0
 1542518,Juan Díaz,2025,URUC,2619,False,14,2,0,12,0,0,0,0,0
@@ -7463,7 +7496,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 405030,Nicolás Rossi,2025,URUI,17428,False,6,0,0,0,0,0,0,0,0
 405030,Nicolás Rossi,2025,URU1,17428,False,15,5,0,450,0,0,0,0,0
 405030,Nicolás Rossi,2025,PYC1,17484,False,1,1,0,90,0,0,0,0,0
-405030,Nicolás Rossi,2025,PR1C,17484,False,20,20,0,1800,0,0,0,0,2
+405030,Nicolás Rossi,2025,PR1C,17484,False,21,21,0,1890,0,0,0,0,3
 405030,Nicolás Rossi,2025,CS,17428,False,6,0,0,0,0,0,0,0,0
 405030,Nicolás Rossi,2025,CLI,17428,False,6,0,0,0,0,0,0,0,0
 405030,Nicolás Rossi,2024,URUC,17428,False,15,2,0,180,0,0,0,0,0
@@ -7498,9 +7531,9 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 405030,Nicolás Rossi,2015,URU1,10632,False,15,0,0,0,0,0,0,0,0
 743953,Fabrizio Correa,2025,URUI,17428,False,4,2,0,180,0,0,0,0,0
 743953,Fabrizio Correa,2025,URUI,14806,False,4,1,0,90,0,0,0,0,0
-743953,Fabrizio Correa,2025,URUC,17428,False,15,3,0,192,0,0,0,0,0
+743953,Fabrizio Correa,2025,URUC,17428,False,15,4,0,282,0,0,0,0,0
 743953,Fabrizio Correa,2025,URU1,14806,False,15,15,0,1350,0,0,0,0,1
-743953,Fabrizio Correa,2025,URP1,17428,False,6,4,0,348,0,0,0,0,0
+743953,Fabrizio Correa,2025,URP1,17428,False,7,4,0,348,0,0,0,0,0
 743953,Fabrizio Correa,2024,URUI,2419,False,7,7,0,630,1,0,0,0,1
 743953,Fabrizio Correa,2024,URUC,2419,False,15,8,0,637,0,0,0,0,1
 743953,Fabrizio Correa,2024,URU1,2419,False,15,13,0,1141,0,0,0,0,1
@@ -7529,7 +7562,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1134754,Nicolás Ruotola,2025,URUI,17428,False,7,0,0,0,0,0,0,0,0
 1134754,Nicolás Ruotola,2025,URUC,17428,False,15,0,0,0,0,0,0,0,0
 1134754,Nicolás Ruotola,2025,URU1,17428,False,15,1,0,90,0,0,0,0,0
-1134754,Nicolás Ruotola,2025,URP1,17428,False,6,0,0,0,0,0,0,0,0
+1134754,Nicolás Ruotola,2025,URP1,17428,False,7,0,0,0,0,0,0,0,0
 1134754,Nicolás Ruotola,2025,CS,17428,False,6,0,0,0,0,0,0,0,0
 1134754,Nicolás Ruotola,2025,CLI,17428,False,6,0,0,0,0,0,0,0,0
 1134754,Nicolás Ruotola,2024,URU2,41308,False,26,2,0,144,0,0,0,0,0
@@ -7542,9 +7575,9 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1134754,Nicolás Ruotola,2022,URU2,17428,False,26,0,0,0,0,0,0,0,0
 1134754,Nicolás Ruotola,2022,URP1,17428,False,1,0,0,0,0,0,0,0,0
 76592,Sebastián Sosa,2025,URUI,17428,False,7,5,2,450,0,0,0,0,0
-76592,Sebastián Sosa,2025,URUC,17428,False,15,13,1,1158,0,0,0,0,3
+76592,Sebastián Sosa,2025,URUC,17428,False,15,12,3,1068,0,0,0,0,3
 76592,Sebastián Sosa,2025,URU1,17428,False,15,9,3,810,0,0,0,0,0
-76592,Sebastián Sosa,2025,URP1,17428,False,6,3,0,192,0,0,0,0,0
+76592,Sebastián Sosa,2025,URP1,17428,False,7,4,0,282,0,0,0,0,0
 76592,Sebastián Sosa,2025,CS,17428,False,6,6,0,540,0,0,0,0,0
 76592,Sebastián Sosa,2025,CLI,17428,False,6,6,0,540,0,0,0,0,0
 76592,Sebastián Sosa,2024,URUI,17428,False,7,7,0,630,0,0,0,0,0
@@ -7658,7 +7691,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1013852,David Morosini,2025,URUI,17428,False,7,3,4,258,0,0,0,0,1
 1013852,David Morosini,2025,URUC,17428,False,15,9,3,738,0,0,0,0,1
 1013852,David Morosini,2025,URU1,17428,False,15,8,1,656,0,0,0,0,3
-1013852,David Morosini,2025,URP1,17428,False,6,3,0,235,0,0,0,0,1
+1013852,David Morosini,2025,URP1,17428,False,7,4,0,325,0,0,0,0,1
 1013852,David Morosini,2025,CS,17428,False,6,6,0,403,0,0,0,0,0
 1013852,David Morosini,2025,CLI,17428,False,6,6,0,540,0,0,1,0,0
 1013852,David Morosini,2024,URUI,17428,False,7,7,0,630,0,0,0,0,1
@@ -7678,7 +7711,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 856529,Patricio Pernicone,2025,URUI,17428,False,7,6,1,540,1,0,0,0,3
 856529,Patricio Pernicone,2025,URUC,17428,False,15,13,2,1042,0,0,0,0,5
 856529,Patricio Pernicone,2025,URU1,17428,False,15,9,3,585,1,0,0,0,5
-856529,Patricio Pernicone,2025,URP1,17428,False,6,4,0,360,0,0,0,0,3
+856529,Patricio Pernicone,2025,URP1,17428,False,7,4,0,360,0,0,0,0,3
 856529,Patricio Pernicone,2025,CS,17428,False,6,6,0,540,0,0,0,0,1
 856529,Patricio Pernicone,2025,CLI,17428,False,6,6,0,412,1,0,3,2,0
 856529,Patricio Pernicone,2025,ARG1,1029,False,2,0,0,0,0,0,0,0,0
@@ -7708,7 +7741,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 365941,Federico Barrandeguy,2025,URUI,17428,False,7,7,0,542,0,1,0,0,0
 365941,Federico Barrandeguy,2025,URUC,17428,False,15,14,0,1160,0,0,0,0,4
 365941,Federico Barrandeguy,2025,URU1,17428,False,15,1,8,45,0,0,0,0,0
-365941,Federico Barrandeguy,2025,URP1,17428,False,6,3,0,253,0,0,0,0,0
+365941,Federico Barrandeguy,2025,URP1,17428,False,7,4,0,343,0,0,0,0,1
 365941,Federico Barrandeguy,2025,CS,17428,False,6,3,2,138,0,0,1,0,0
 365941,Federico Barrandeguy,2025,CLI,17428,False,6,6,0,540,3,1,5,3,1
 365941,Federico Barrandeguy,2024,URUI,17428,False,7,7,0,630,0,1,0,0,1
@@ -7758,7 +7791,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 411202,Renzo Rabino,2025,URUI,17428,False,7,4,2,273,0,1,0,0,2
 411202,Renzo Rabino,2025,URUC,17428,False,15,5,0,206,0,0,0,0,3
 411202,Renzo Rabino,2025,URU1,17428,False,15,13,0,955,1,2,0,0,5
-411202,Renzo Rabino,2025,URP1,17428,False,6,1,0,90,0,0,0,0,0
+411202,Renzo Rabino,2025,URP1,17428,False,7,1,0,90,0,0,0,0,0
 411202,Renzo Rabino,2025,CS,17428,False,6,5,0,433,0,0,3,0,1
 411202,Renzo Rabino,2025,CLI,17428,False,6,0,0,0,0,0,0,0,0
 411202,Renzo Rabino,2024,URUI,1306,False,7,7,0,530,0,1,0,0,2
@@ -7792,7 +7825,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 860952,Kevin Rolón,2025,URUI,17428,False,4,1,0,90,0,0,0,0,0
 860952,Kevin Rolón,2025,URUC,17428,False,15,14,0,1099,0,0,0,0,2
 860952,Kevin Rolón,2025,URU2,10632,False,8,3,1,149,0,0,0,0,0
-860952,Kevin Rolón,2025,URP1,17428,False,6,5,0,367,0,1,0,0,1
+860952,Kevin Rolón,2025,URP1,17428,False,7,6,0,457,0,1,0,0,1
 860952,Kevin Rolón,2025,UR2T,10632,False,4,3,0,53,0,0,0,0,0
 860952,Kevin Rolón,2024,KAZP,31007,False,2,1,0,90,0,0,0,0,0
 860952,Kevin Rolón,2024,KAS1,31007,False,26,22,0,1857,4,1,0,0,5
@@ -7820,13 +7853,13 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1511509,Franco Risso,2025,URUI,17428,False,7,1,0,90,0,0,0,0,0
 1511509,Franco Risso,2025,URUC,17428,False,15,1,0,45,0,0,0,0,0
 1511509,Franco Risso,2025,URU1,17428,False,15,10,2,792,0,0,0,0,5
-1511509,Franco Risso,2025,URP1,17428,False,6,2,0,180,0,0,0,0,1
+1511509,Franco Risso,2025,URP1,17428,False,7,2,0,180,0,0,0,0,1
 1511509,Franco Risso,2025,CS,17428,False,6,0,0,0,0,0,0,0,0
 1511509,Franco Risso,2025,CLI,17428,False,6,0,0,0,0,0,0,0,0
 1390125,Ignacio Mujica,2025,URUI,17428,False,7,0,7,0,0,0,0,0,0
 1390125,Ignacio Mujica,2025,URUC,17428,False,15,1,0,64,0,0,0,0,0
 1390125,Ignacio Mujica,2025,URU1,17428,False,15,7,5,451,0,2,0,0,2
-1390125,Ignacio Mujica,2025,URP1,17428,False,6,2,0,173,0,0,0,0,1
+1390125,Ignacio Mujica,2025,URP1,17428,False,7,2,0,173,0,0,0,0,1
 1390125,Ignacio Mujica,2025,CS,17428,False,6,1,5,55,0,0,1,0,0
 1390125,Ignacio Mujica,2025,CLI,17428,False,6,0,0,0,0,0,0,0,0
 1390125,Ignacio Mujica,2024,URU2,10632,False,26,5,0,133,0,0,0,0,1
@@ -7865,13 +7898,13 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1512618,Mauricio Rodríguez,2025,URUI,17428,False,7,0,0,0,0,0,0,0,0
 1512618,Mauricio Rodríguez,2025,URUC,17428,False,15,0,0,0,0,0,0,0,0
 1512618,Mauricio Rodríguez,2025,URU1,17428,False,15,2,0,95,0,0,0,0,0
-1512618,Mauricio Rodríguez,2025,URP1,17428,False,6,0,0,0,0,0,0,0,0
+1512618,Mauricio Rodríguez,2025,URP1,17428,False,7,0,0,0,0,0,0,0,0
 1512618,Mauricio Rodríguez,2025,CS,17428,False,6,0,0,0,0,0,0,0,0
 1512618,Mauricio Rodríguez,2025,CLI,17428,False,6,0,0,0,0,0,0,0,0
 77153,Emmanuel Más,2025,URUI,17428,False,7,5,0,449,0,0,0,0,1
 77153,Emmanuel Más,2025,URUC,17428,False,15,10,0,673,0,0,0,0,2
 77153,Emmanuel Más,2025,URU1,17428,False,15,9,0,724,0,2,0,0,0
-77153,Emmanuel Más,2025,URP1,17428,False,6,4,0,360,0,0,0,0,0
+77153,Emmanuel Más,2025,URP1,17428,False,7,5,0,450,0,0,0,0,0
 77153,Emmanuel Más,2025,CS,17428,False,6,6,0,540,0,1,1,0,1
 77153,Emmanuel Más,2025,CLI,17428,False,6,6,0,540,0,0,7,1,2
 77153,Emmanuel Más,2024,URUI,17428,False,7,7,0,619,0,0,0,0,0
@@ -7958,7 +7991,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 54935,Martín Cáceres,2025,URUI,17428,False,7,2,0,180,0,0,0,0,0
 54935,Martín Cáceres,2025,URUC,17428,False,15,2,5,114,0,0,0,0,1
 54935,Martín Cáceres,2025,URU1,17428,False,15,8,7,644,0,0,0,0,3
-54935,Martín Cáceres,2025,URP1,17428,False,6,1,3,35,0,0,0,0,0
+54935,Martín Cáceres,2025,URP1,17428,False,7,1,3,35,0,0,0,0,0
 54935,Martín Cáceres,2025,CS,17428,False,6,0,4,0,0,0,0,0,0
 54935,Martín Cáceres,2025,CLI,17428,False,6,2,0,128,0,0,1,0,0
 54935,Martín Cáceres,2024,PR1A,9875,False,18,2,0,110,0,0,0,0,0
@@ -8070,7 +8103,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1023186,Agustín Pérez,2025,URUI,17428,False,7,0,0,0,0,0,0,0,0
 1023186,Agustín Pérez,2025,URUC,17428,False,15,0,0,0,0,0,0,0,0
 1023186,Agustín Pérez,2025,URU1,17428,False,15,1,0,90,0,0,0,0,0
-1023186,Agustín Pérez,2025,URP1,17428,False,6,0,0,0,0,0,0,0,0
+1023186,Agustín Pérez,2025,URP1,17428,False,7,0,0,0,0,0,0,0,0
 1023186,Agustín Pérez,2025,CS,17428,False,6,0,0,0,0,0,0,0,0
 1023186,Agustín Pérez,2025,CLI,17428,False,6,0,0,0,0,0,0,0,0
 1023186,Agustín Pérez,2024,URU2,14598,False,12,6,0,224,0,0,0,0,2
@@ -8084,12 +8117,12 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1533944,Valentín Barrios,2025,URUI,17428,False,7,0,0,0,0,0,0,0,0
 1533944,Valentín Barrios,2025,URUC,17428,False,15,0,0,0,0,0,0,0,0
 1533944,Valentín Barrios,2025,URU1,17428,False,6,0,0,0,0,0,0,0,0
-1533944,Valentín Barrios,2025,URP1,17428,False,6,0,0,0,0,0,0,0,0
+1533944,Valentín Barrios,2025,URP1,17428,False,7,0,0,0,0,0,0,0,0
 1533944,Valentín Barrios,2025,CS,17428,False,6,0,0,0,0,0,0,0,0
 1041546,Ramiro Peralta,2025,URUI,17428,False,7,7,0,605,1,1,0,0,1
 1041546,Ramiro Peralta,2025,URUC,17428,False,15,14,1,1185,2,1,0,0,5
 1041546,Ramiro Peralta,2025,URU1,17428,False,15,13,0,1028,3,1,0,0,3
-1041546,Ramiro Peralta,2025,URP1,17428,False,6,5,0,353,1,1,0,0,1
+1041546,Ramiro Peralta,2025,URP1,17428,False,7,6,0,415,1,2,0,0,2
 1041546,Ramiro Peralta,2025,CS,17428,False,6,4,0,258,1,0,3,2,0
 1041546,Ramiro Peralta,2025,CLI,17428,False,6,6,0,275,1,0,3,2,1
 1041546,Ramiro Peralta,2024,URUI,17428,False,7,7,0,392,0,1,0,0,1
@@ -8117,7 +8150,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1030317,Rodrigo Chagas,2025,URUI,17428,False,7,5,0,291,0,0,0,0,1
 1030317,Rodrigo Chagas,2025,URUC,17428,False,15,13,0,835,1,0,0,0,2
 1030317,Rodrigo Chagas,2025,URU1,17428,False,15,5,6,249,0,0,0,0,1
-1030317,Rodrigo Chagas,2025,URP1,17428,False,6,6,0,415,0,1,0,0,0
+1030317,Rodrigo Chagas,2025,URP1,17428,False,7,7,0,443,0,1,0,0,0
 1030317,Rodrigo Chagas,2025,CS,17428,False,6,4,2,168,0,1,0,0,0
 1030317,Rodrigo Chagas,2025,CLI,17428,False,6,6,0,489,0,0,4,0,0
 1030317,Rodrigo Chagas,2024,URUI,17428,False,7,4,0,344,0,0,0,0,0
@@ -8152,7 +8185,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1285239,Leonel Roldán,2025,URUI,17428,False,7,5,0,365,0,0,0,0,2
 1285239,Leonel Roldán,2025,URUC,17428,False,15,14,1,1194,0,1,0,0,3
 1285239,Leonel Roldán,2025,URU1,17428,False,15,11,1,753,0,0,0,0,5
-1285239,Leonel Roldán,2025,URP1,17428,False,6,4,0,278,0,0,0,0,0
+1285239,Leonel Roldán,2025,URP1,17428,False,7,5,0,368,1,0,0,0,0
 1285239,Leonel Roldán,2025,CS,17428,False,6,4,0,292,2,0,5,2,0
 1285239,Leonel Roldán,2025,CLI,17428,False,6,5,1,434,0,0,1,0,3
 1285239,Leonel Roldán,2024,SCIN,1029,False,1,0,0,0,0,0,0,0,0
@@ -8181,7 +8214,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 672104,Facundo Pérez,2025,URUI,17428,False,7,7,0,298,1,0,0,0,1
 672104,Facundo Pérez,2025,URUC,17428,False,15,8,1,118,0,0,0,0,1
 672104,Facundo Pérez,2025,URU1,17428,False,15,8,0,366,0,0,0,0,3
-672104,Facundo Pérez,2025,URP1,17428,False,6,6,0,290,0,0,0,0,1
+672104,Facundo Pérez,2025,URP1,17428,False,7,6,0,290,0,0,0,0,1
 672104,Facundo Pérez,2025,FS,3449,True,6,0,0,0,0,0,0,0,0
 672104,Facundo Pérez,2025,FIWC,3449,True,3,0,0,0,0,0,0,0,0
 672104,Facundo Pérez,2025,CS,17428,False,6,6,0,418,1,0,8,4,2
@@ -8199,7 +8232,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 672104,Facundo Pérez,2022,EC2L,25589,False,36,21,2,927,2,1,0,0,11
 672104,Facundo Pérez,2019,URU2,10960,False,22,5,0,71,0,0,0,0,0
 672104,Facundo Pérez,2018,URU2,10960,False,22,8,0,445,0,1,0,0,1
-995989,Mateo Izaguirre,2026,E4G4,2867,False,11,2,0,27,0,0,0,0,0
+995989,Mateo Izaguirre,2026,E4G4,2867,False,13,2,0,27,0,0,0,0,0
 995989,Mateo Izaguirre,2026,CEF1,2867,False,5,3,0,70,0,0,0,0,2
 995989,Mateo Izaguirre,2026,CDR,2867,False,1,1,0,86,0,0,2,1,0
 995989,Mateo Izaguirre,2025,URUI,17428,False,3,0,0,0,0,0,0,0,0
@@ -8224,7 +8257,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 324946,Emanuel Cecchini,2025,URUI,17428,False,7,6,1,493,0,0,0,0,4
 324946,Emanuel Cecchini,2025,URUC,17428,False,15,10,0,715,0,2,0,0,3
 324946,Emanuel Cecchini,2025,URU1,17428,False,14,12,0,807,0,0,0,0,3
-324946,Emanuel Cecchini,2025,URP1,17428,False,6,4,1,284,1,0,0,0,1
+324946,Emanuel Cecchini,2025,URP1,17428,False,7,5,1,374,1,0,0,0,1
 324946,Emanuel Cecchini,2025,CS,17428,False,6,6,0,485,1,0,6,4,0
 324946,Emanuel Cecchini,2025,CLI,17428,False,4,0,0,0,0,0,0,0,0
 324946,Emanuel Cecchini,2024,ARGC,1775,False,16,6,0,60,0,0,1,0,0
@@ -8279,13 +8312,13 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1511679,Gonzalo Gómez,2025,URUI,17428,False,7,3,0,65,0,0,0,0,0
 1511679,Gonzalo Gómez,2025,URUC,17428,False,15,2,0,33,0,0,0,0,0
 1511679,Gonzalo Gómez,2025,URU1,17428,False,15,11,0,489,2,1,0,0,1
-1511679,Gonzalo Gómez,2025,URP1,17428,False,6,3,0,145,0,0,0,0,0
+1511679,Gonzalo Gómez,2025,URP1,17428,False,7,3,0,145,0,0,0,0,0
 1511679,Gonzalo Gómez,2025,CS,17428,False,6,2,0,41,0,0,1,1,1
 1511679,Gonzalo Gómez,2025,CLI,17428,False,6,6,0,105,0,1,7,1,0
 264116,Gastón Pereiro,2025,URUI,17428,False,7,6,0,369,2,0,0,0,0
 264116,Gastón Pereiro,2025,URUC,17428,False,15,13,0,881,1,1,0,0,1
 264116,Gastón Pereiro,2025,URU1,17428,False,10,7,0,271,0,0,0,0,3
-264116,Gastón Pereiro,2025,URP1,17428,False,6,4,0,232,1,0,0,0,2
+264116,Gastón Pereiro,2025,URP1,17428,False,7,5,0,301,2,0,0,0,2
 264116,Gastón Pereiro,2025,IT2,332,False,20,2,0,22,0,0,0,0,0
 264116,Gastón Pereiro,2025,CS,17428,False,6,3,0,140,0,0,4,0,0
 264116,Gastón Pereiro,2025,CIT,332,False,1,1,0,52,0,0,0,0,0
@@ -8384,7 +8417,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1210442,Diego Simoes,2022,URU3,17428,False,1,0,0,0,0,0,0,0,0
 1210442,Diego Simoes,2022,URU2,17428,False,1,1,0,7,0,0,0,0,0
 1377261,Mirko Díaz,2025,URUC,17428,False,11,10,0,353,1,2,0,0,1
-1377261,Mirko Díaz,2025,URP1,17428,False,5,3,0,154,0,1,0,0,0
+1377261,Mirko Díaz,2025,URP1,17428,False,6,4,0,223,1,2,0,0,0
 1377261,Mirko Díaz,2025,CPP1,15372,False,1,1,0,90,0,0,0,0,1
 1377261,Mirko Díaz,2025,CLPI,15372,False,18,18,0,1215,3,2,0,0,1
 1377261,Mirko Díaz,2025,CLPF,15372,False,6,6,0,482,4,1,0,0,0
@@ -8394,7 +8427,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 692612,Agustín Rodríguez,2026,MEXA,8590,False,2,0,0,0,0,0,0,0,0
 692612,Agustín Rodríguez,2025,URUI,17428,False,1,0,0,0,0,0,0,0,0
 692612,Agustín Rodríguez,2025,URUC,17428,False,15,2,0,74,0,0,0,0,0
-692612,Agustín Rodríguez,2025,URP1,17428,False,6,0,0,0,0,0,0,0,0
+692612,Agustín Rodríguez,2025,URP1,17428,False,7,0,0,0,0,0,0,0,0
 692612,Agustín Rodríguez,2025,POME,8590,False,2,2,0,40,0,0,0,0,0
 692612,Agustín Rodríguez,2025,MEX1,8590,False,13,10,0,293,1,0,8,1,0
 692612,Agustín Rodríguez,2025,CLI,17428,False,1,0,0,0,0,0,0,0,0
@@ -8425,7 +8458,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1073078,Fernando Mimbacas,2025,URUI,17428,False,7,7,0,433,0,0,0,0,1
 1073078,Fernando Mimbacas,2025,URUC,17428,False,15,8,7,356,3,1,0,0,1
 1073078,Fernando Mimbacas,2025,URU1,17428,False,15,15,0,941,6,1,0,0,1
-1073078,Fernando Mimbacas,2025,URP1,17428,False,6,3,3,155,1,0,0,0,0
+1073078,Fernando Mimbacas,2025,URP1,17428,False,7,4,3,176,1,0,0,0,0
 1073078,Fernando Mimbacas,2025,ES2,1536,False,5,0,0,0,0,0,0,0,0
 1073078,Fernando Mimbacas,2025,CS,17428,False,6,6,0,451,2,2,10,3,1
 1073078,Fernando Mimbacas,2025,CLI,17428,False,6,6,0,112,0,0,5,3,0
@@ -8446,7 +8479,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 868491,Alejo Cruz,2025,URUI,17428,False,7,1,6,52,1,0,0,0,0
 868491,Alejo Cruz,2025,URUC,17428,False,15,10,2,687,1,0,0,0,0
 868491,Alejo Cruz,2025,URU1,17428,False,15,14,0,999,2,1,0,0,1
-868491,Alejo Cruz,2025,URP1,17428,False,6,5,0,233,1,1,0,0,0
+868491,Alejo Cruz,2025,URP1,17428,False,7,6,0,254,1,1,0,0,0
 868491,Alejo Cruz,2025,CS,17428,False,6,4,2,339,0,4,3,1,1
 868491,Alejo Cruz,2025,CLI,17428,False,6,5,0,85,0,0,1,0,0
 868491,Alejo Cruz,2024,URUP,861,False,3,0,0,0,0,0,0,0,0
@@ -8482,7 +8515,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1115612,Bruno Larregui,2025,URUI,17428,False,7,7,0,295,1,0,0,0,1
 1115612,Bruno Larregui,2025,URUC,17428,False,15,14,0,879,1,0,0,0,0
 1115612,Bruno Larregui,2025,URU1,17428,False,15,7,6,315,0,0,0,0,1
-1115612,Bruno Larregui,2025,URP1,17428,False,6,6,0,278,1,0,0,0,0
+1115612,Bruno Larregui,2025,URP1,17428,False,7,6,0,278,1,0,0,0,0
 1115612,Bruno Larregui,2025,CS,17428,False,6,2,3,97,0,0,3,1,0
 1115612,Bruno Larregui,2025,CLI,17428,False,6,6,0,498,1,2,5,4,0
 1115612,Bruno Larregui,2024,URUI,17428,False,7,7,0,461,0,2,0,0,0
@@ -8501,7 +8534,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 989203,Agustín Alaniz,2025,URUI,17428,False,7,4,0,181,1,0,0,0,0
 989203,Agustín Alaniz,2025,URUC,17428,False,15,15,0,653,3,0,0,0,3
 989203,Agustín Alaniz,2025,URU1,17428,False,15,9,0,388,0,1,0,0,1
-989203,Agustín Alaniz,2025,URP1,17428,False,6,5,0,255,0,1,0,0,0
+989203,Agustín Alaniz,2025,URP1,17428,False,7,6,0,345,0,2,0,0,0
 989203,Agustín Alaniz,2025,CS,17428,False,6,1,0,15,0,0,0,0,0
 989203,Agustín Alaniz,2025,CLI,17428,False,6,6,0,486,0,0,15,4,0
 989203,Agustín Alaniz,2025,ARG1,830,False,1,0,0,0,0,0,0,0,0
@@ -8525,7 +8558,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1196340,Pablo Lago,2025,URUI,17428,False,7,4,2,85,0,0,0,0,1
 1196340,Pablo Lago,2025,URUC,17428,False,15,1,0,21,0,0,0,0,0
 1196340,Pablo Lago,2025,URU1,17428,False,15,11,0,488,0,1,0,0,3
-1196340,Pablo Lago,2025,URP1,17428,False,6,0,0,0,0,0,0,0,0
+1196340,Pablo Lago,2025,URP1,17428,False,7,0,0,0,0,0,0,0,0
 1196340,Pablo Lago,2025,CS,17428,False,6,5,0,153,2,0,1,1,0
 1196340,Pablo Lago,2025,CLI,17428,False,6,5,1,357,1,0,15,5,1
 1196340,Pablo Lago,2024,URUI,17428,False,7,1,0,27,0,0,0,0,0
@@ -8611,7 +8644,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 389538,Martín Boselli,2025,URUI,17428,False,7,2,0,27,0,1,0,0,0
 389538,Martín Boselli,2025,URUC,17428,False,15,3,0,24,0,0,0,0,0
 389538,Martín Boselli,2025,URU1,17428,False,14,6,0,200,1,0,0,0,1
-389538,Martín Boselli,2025,URP1,17428,False,6,5,0,118,1,0,0,0,1
+389538,Martín Boselli,2025,URP1,17428,False,7,5,0,118,1,0,0,0,1
 389538,Martín Boselli,2025,CS,17428,False,6,3,0,149,0,0,2,0,0
 389538,Martín Boselli,2025,CLI,17428,False,6,1,0,5,0,0,1,0,0
 389538,Martín Boselli,2024,URUI,17428,False,7,3,0,33,0,0,0,0,0
@@ -9031,7 +9064,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 902024,Agustín Amado,2020,URUC,3829,False,15,0,0,0,0,0,0,0,0
 902024,Agustín Amado,2020,URU1,3829,False,15,0,0,0,0,0,0,0,0
 898351,Francisco Barrios,2026,ROMP,7769,False,2,2,0,112,0,0,0,0,1
-898351,Francisco Barrios,2026,RO1,7769,False,16,3,0,63,0,0,0,0,0
+898351,Francisco Barrios,2026,RO1,7769,False,17,3,0,63,0,0,0,0,0
 898351,Francisco Barrios,2026,ECLQ,7769,False,4,2,2,90,0,0,0,0,0
 898351,Francisco Barrios,2025,URUI,18074,False,4,0,0,0,0,0,0,0,0
 898351,Francisco Barrios,2025,URU1,18074,False,15,14,0,990,0,0,0,0,2
@@ -9404,7 +9437,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 216375,Felipe Avenatti,2012,20WC,22989,True,7,5,0,293,1,2,0,0,1
 216375,Felipe Avenatti,2011,URUC,2419,False,15,5,0,147,1,0,0,0,0
 1568703,Facundo Aristegui,2025,URUI,18074,False,3,3,0,104,0,0,0,0,1
-1568703,Facundo Aristegui,2025,URUC,18074,False,15,9,0,543,1,1,0,0,1
+1568703,Facundo Aristegui,2025,URUC,18074,False,15,10,0,551,1,1,0,0,1
 1568703,Facundo Aristegui,2025,URP1,18074,False,6,4,0,232,0,1,0,0,2
 1568703,Facundo Aristegui,2024,URP1,18074,False,1,0,0,0,0,0,0,0,0
 745673,Franco Pérez,2025,URUI,18074,False,7,5,1,164,0,0,0,0,1
@@ -9502,7 +9535,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1292317,Gonzalo Reyna,2025,URUI,18074,False,4,3,0,78,0,0,0,0,0
 1292317,Gonzalo Reyna,2025,URU1,18074,False,15,11,0,572,0,1,0,0,1
 1292317,Gonzalo Reyna,2025,CS,18074,False,7,6,0,400,0,2,3,1,1
-1292317,Gonzalo Reyna,2025,CLPD,1037,False,13,7,0,205,2,0,9,4,0
+1292317,Gonzalo Reyna,2025,CLPD,1037,False,14,7,0,205,2,0,9,4,0
 1292317,Gonzalo Reyna,2025,CH1C,1037,False,6,3,0,65,0,0,2,1,0
 1292317,Gonzalo Reyna,2025,ARG1,1444,False,2,0,0,0,0,0,0,0,0
 1292317,Gonzalo Reyna,2024,CPP2,14857,False,1,0,0,0,0,0,0,0,0
@@ -9541,6 +9574,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1034487,Francisco Martinicorena,2021,URUI,1306,False,3,1,0,26,0,0,0,0,0
 1034487,Francisco Martinicorena,2021,URUC,1306,False,15,6,0,110,0,0,0,0,2
 1034487,Francisco Martinicorena,2021,URP1,1306,False,1,1,0,23,0,0,0,0,0
+852961,Mathías Bernatene,2025,URUP,10663,False,1,1,0,120,0,0,0,0,0
 852961,Mathías Bernatene,2025,URUI,10663,False,7,7,0,585,0,0,0,0,1
 852961,Mathías Bernatene,2025,URUC,10663,False,15,14,0,1260,0,0,0,0,0
 852961,Mathías Bernatene,2025,URU1,10663,False,15,0,0,0,0,0,0,0,0
@@ -9569,6 +9603,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 852961,Mathías Bernatene,2019,URUP,866,False,3,0,0,0,0,0,0,0,0
 852961,Mathías Bernatene,2019,URUC,866,False,15,0,0,0,0,0,0,0,0
 852961,Mathías Bernatene,2019,CLIY,16560,False,3,0,0,0,0,0,0,0,0
+91755,Martín Campaña,2025,URUP,10663,False,1,0,0,0,0,0,0,0,0
 91755,Martín Campaña,2025,URUI,10663,False,7,1,3,45,0,0,0,0,1
 91755,Martín Campaña,2025,URUC,10663,False,15,1,0,90,0,0,0,0,0
 91755,Martín Campaña,2025,URU1,10663,False,15,15,0,1350,0,0,0,0,0
@@ -9643,6 +9678,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 91755,Martín Campaña,2008,URUC,20189,False,14,1,0,90,0,0,0,0,0
 91755,Martín Campaña,2008,URU1,20189,False,14,6,0,540,0,0,0,0,1
 91755,Martín Campaña,2008,20WC,22989,True,4,0,0,0,0,0,0,0,0
+531834,Facundo Perdomo,2025,URUP,10663,False,1,0,0,0,0,0,0,0,0
 531834,Facundo Perdomo,2025,URUI,10663,False,7,2,0,135,0,0,0,0,0
 531834,Facundo Perdomo,2025,URUC,10663,False,15,5,4,438,0,0,0,0,0
 531834,Facundo Perdomo,2025,URU1,10663,False,15,12,0,617,0,1,0,0,2
@@ -9672,6 +9708,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 531834,Facundo Perdomo,2019,A2,4383,False,30,10,6,437,0,1,0,0,2
 531834,Facundo Perdomo,2018,A2,4383,False,30,0,30,0,0,0,0,0,0
 531834,Facundo Perdomo,2017,ATRO,4383,False,27,6,3,51,0,0,0,0,0
+855489,Diego Romero,2025,URUP,10663,False,1,1,0,74,0,1,0,0,0
 855489,Diego Romero,2025,URUI,10663,False,7,5,0,386,0,0,0,0,0
 855489,Diego Romero,2025,URUC,10663,False,15,14,0,416,3,1,0,0,3
 855489,Diego Romero,2025,URU1,10663,False,15,15,0,1018,3,2,0,0,1
@@ -9702,6 +9739,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 855489,Diego Romero,2019,URUI,18074,False,7,0,0,0,0,0,0,0,0
 855489,Diego Romero,2019,URUC,18074,False,15,14,0,682,1,0,0,0,1
 855489,Diego Romero,2019,URU1,18074,False,15,0,0,0,0,0,0,0,0
+619234,Enzo Castillo,2025,URUP,10663,False,1,1,0,120,0,0,0,0,0
 619234,Enzo Castillo,2025,URUI,10663,False,7,6,1,540,0,0,0,0,3
 619234,Enzo Castillo,2025,URUC,10663,False,15,14,0,1241,0,0,0,0,4
 619234,Enzo Castillo,2025,URU1,10663,False,15,13,0,1170,0,0,0,0,4
@@ -9725,6 +9763,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 619234,Enzo Castillo,2021,URP1,20762,False,8,7,0,585,0,0,0,0,1
 619234,Enzo Castillo,2021,UR2T,20762,False,5,5,0,416,0,0,0,0,2
 619234,Enzo Castillo,2017,URU2,3858,False,1,0,0,0,0,0,0,0,0
+1118699,Santiago Strasorier,2025,URUP,10663,False,1,1,0,120,0,0,0,0,0
 1118699,Santiago Strasorier,2025,URUI,10663,False,7,6,1,540,0,0,0,0,1
 1118699,Santiago Strasorier,2025,URUC,10663,False,15,14,0,1237,0,0,0,0,5
 1118699,Santiago Strasorier,2025,URU1,10663,False,15,12,0,1080,0,0,0,0,4
@@ -9737,6 +9776,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1118699,Santiago Strasorier,2023,AR3F,14597,False,8,8,0,720,0,0,0,0,2
 1118699,Santiago Strasorier,2023,A3RP,14597,False,2,2,0,180,0,0,0,0,0
 1118699,Santiago Strasorier,2022,ARG3,10129,False,31,13,0,848,0,0,0,0,2
+573203,Agustín Cayetano,2025,URUP,10663,False,1,1,0,120,0,0,0,0,0
 573203,Agustín Cayetano,2025,URUI,10663,False,7,5,0,244,0,0,0,0,0
 573203,Agustín Cayetano,2025,URUC,10663,False,15,14,1,1215,0,1,0,0,5
 573203,Agustín Cayetano,2025,URU1,10663,False,15,2,0,21,0,0,0,0,0
@@ -9772,6 +9812,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 573203,Agustín Cayetano,2018,URU3,1806,False,2,0,0,0,0,0,0,0,0
 573203,Agustín Cayetano,2018,URU2,1806,False,22,0,0,0,0,0,0,0,0
 573203,Agustín Cayetano,2017,URU2,1806,False,26,6,0,432,0,0,0,0,2
+584427,Kevin Lewis,2025,URUP,10663,False,1,1,0,46,0,0,0,0,0
 584427,Kevin Lewis,2025,URUI,10663,False,7,3,0,180,0,0,0,0,0
 584427,Kevin Lewis,2025,URUC,10663,False,15,14,0,1066,0,0,0,0,4
 584427,Kevin Lewis,2025,URU1,10663,False,15,6,0,224,0,0,0,0,0
@@ -9810,6 +9851,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 584427,Kevin Lewis,2019,CLI,861,False,6,1,0,59,0,0,2,0,0
 584427,Kevin Lewis,2017,URUI,861,False,6,2,0,59,0,0,0,0,2
 584427,Kevin Lewis,2017,CLI,861,False,1,0,0,0,0,0,0,0,0
+863398,Santiago Laquidaín,2025,URUP,10663,False,1,1,0,43,1,0,0,0,1
 863398,Santiago Laquidaín,2025,URUI,10663,False,7,6,1,453,0,0,0,0,3
 863398,Santiago Laquidaín,2025,URUC,10663,False,15,8,0,210,0,0,0,0,2
 863398,Santiago Laquidaín,2025,URU1,10663,False,15,12,0,1080,0,0,0,0,2
@@ -9830,6 +9872,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 863398,Santiago Laquidaín,2021,AR1N,12301,False,27,12,0,968,0,0,1,1,3
 863398,Santiago Laquidaín,2020,CDLP,12301,False,13,0,0,0,0,0,0,0,0
 863398,Santiago Laquidaín,2020,AR1N,12301,False,25,0,0,0,0,0,0,0,0
+537792,Jean Rosso,2025,URUP,10663,False,1,0,0,0,0,0,0,0,0
 537792,Jean Rosso,2025,URUI,10663,False,7,0,7,0,0,0,0,0,0
 537792,Jean Rosso,2025,URUC,10663,False,15,0,11,0,0,0,0,0,0
 537792,Jean Rosso,2025,URU1,10663,False,15,0,15,0,0,0,0,0,0
@@ -9874,6 +9917,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1511849,Jorge Castillo,2025,URUC,10663,False,3,0,0,0,0,0,0,0,0
 1511849,Jorge Castillo,2025,URU1,10663,False,15,0,0,0,0,0,0,0,0
 1511849,Jorge Castillo,2025,CLI,10663,False,2,0,0,0,0,0,0,0,0
+744282,Nicolás Garayalde,2025,URUP,10663,False,1,1,0,95,0,1,0,0,1
 744282,Nicolás Garayalde,2025,URUI,10663,False,7,6,1,430,1,1,0,0,3
 744282,Nicolás Garayalde,2025,URUC,10663,False,15,14,1,1123,1,0,0,0,5
 744282,Nicolás Garayalde,2025,URU1,10663,False,15,14,1,937,0,0,0,0,4
@@ -9907,7 +9951,8 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 744282,Nicolás Garayalde,2019,CDCO,1029,False,3,0,0,0,0,0,0,0,0
 744282,Nicolás Garayalde,2019,CDCA,1029,False,1,0,0,0,0,0,0,0,0
 744282,Nicolás Garayalde,2019,ARCA,1029,False,1,0,0,0,0,0,0,0,0
-744282,Nicolás Garayalde,2017,ARY3,14842,False,10,8,0,259,0,0,0,0,0
+744282,Nicolás Garayalde,2017,ARY3,14842,False,11,9,0,349,1,0,0,0,0
+1072712,Lucas Acosta,2025,URUP,10663,False,1,1,0,77,0,0,0,0,0
 1072712,Lucas Acosta,2025,URUI,10663,False,7,6,0,480,1,0,0,0,3
 1072712,Lucas Acosta,2025,URUC,10663,False,15,13,2,1031,0,3,0,0,3
 1072712,Lucas Acosta,2025,URU1,10663,False,15,9,0,371,0,0,0,0,0
@@ -9929,14 +9974,16 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1072712,Lucas Acosta,2021,URUC,37535,False,1,1,0,61,0,0,0,0,0
 1432158,Thiago Brizuela,2026,FS,25512,True,1,1,0,90,0,0,0,0,0
 1432158,Thiago Brizuela,2026,FS,116699,True,5,2,1,180,0,0,0,0,0
+1432158,Thiago Brizuela,2025,URUP,10663,False,1,0,0,0,0,0,0,0,0
 1432158,Thiago Brizuela,2025,URUI,10663,False,7,1,0,25,0,0,0,0,1
 1432158,Thiago Brizuela,2025,URUC,10663,False,15,8,2,307,2,1,0,0,1
 1432158,Thiago Brizuela,2025,URU1,10663,False,15,0,0,0,0,0,0,0,0
 1432158,Thiago Brizuela,2025,URP1,10663,False,6,1,0,45,0,0,0,0,0
 1432158,Thiago Brizuela,2025,SAM7,25512,True,6,6,0,427,3,1,19,6,0
 1432158,Thiago Brizuela,2025,CLI,10663,False,2,0,0,0,0,0,0,0,0
-1432158,Thiago Brizuela,2025,17WC,25512,True,2,2,0,152,0,1,7,3,0
+1432158,Thiago Brizuela,2025,17WC,25512,True,4,4,0,300,0,1,8,3,0
 1432158,Thiago Brizuela,2024,FS,120456,True,2,2,0,103,1,1,0,0,0
+1065221,Ezequiel Olivera,2025,URUP,10663,False,1,0,0,0,0,0,0,0,0
 1065221,Ezequiel Olivera,2025,URUI,10663,False,7,2,0,36,0,0,0,0,0
 1065221,Ezequiel Olivera,2025,URUC,10663,False,15,3,0,17,0,0,0,0,0
 1065221,Ezequiel Olivera,2025,URU1,10663,False,15,7,0,443,0,2,0,0,2
@@ -9957,6 +10004,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1065221,Ezequiel Olivera,2022,URP1,20189,False,1,1,0,90,0,0,0,0,0
 1065221,Ezequiel Olivera,2021,URUC,20189,False,3,0,0,0,0,0,0,0,0
 1065221,Ezequiel Olivera,2021,URP1,20189,False,2,2,0,133,0,0,0,0,2
+856252,Matías Mir,2025,URUP,10663,False,1,0,0,0,0,0,0,0,0
 856252,Matías Mir,2025,URUI,10663,False,7,3,0,66,0,0,0,0,0
 856252,Matías Mir,2025,URUC,10663,False,15,2,0,91,0,0,0,0,0
 856252,Matías Mir,2025,URU1,10663,False,15,5,0,125,0,1,0,0,0
@@ -9990,6 +10038,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 856252,Matías Mir,2020,ITJP,5243,False,1,1,0,30,0,0,0,0,0
 856252,Matías Mir,2020,ITJ7,84451,False,6,5,0,310,0,0,0,0,3
 856252,Matías Mir,2020,IJ2A,5243,False,4,4,0,142,0,0,0,0,0
+972470,Santiago Milano,2025,URUP,10663,False,1,1,0,48,0,0,0,0,0
 972470,Santiago Milano,2025,URUI,10663,False,7,2,0,146,0,0,0,0,0
 972470,Santiago Milano,2025,URUC,10663,False,15,9,0,336,1,1,0,0,2
 972470,Santiago Milano,2025,URU1,10663,False,15,0,0,0,0,0,0,0,0
@@ -10014,6 +10063,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 972470,Santiago Milano,2021,URU1,37535,False,15,0,0,0,0,0,0,0,0
 972470,Santiago Milano,2021,URP1,37535,False,3,3,0,129,0,0,0,0,0
 972470,Santiago Milano,2021,CLI,37535,False,2,0,0,0,0,0,0,0,0
+1371112,Gonzalo de Mello,2025,URUP,10663,False,1,0,0,0,0,0,0,0,0
 1371112,Gonzalo de Mello,2025,URUI,10663,False,7,0,0,0,0,0,0,0,0
 1371112,Gonzalo de Mello,2025,URUC,10663,False,15,2,0,17,0,0,0,0,0
 1371112,Gonzalo de Mello,2025,URU1,10663,False,15,9,0,383,0,1,0,0,1
@@ -10024,6 +10074,11 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1371112,Gonzalo de Mello,2024,URUC,10663,False,14,2,0,22,0,0,0,0,0
 1371112,Gonzalo de Mello,2024,URU1,10663,False,15,1,0,3,0,0,0,0,0
 1371112,Gonzalo de Mello,2024,URP1,10663,False,2,2,0,80,0,0,0,0,0
+1590774,Joaquín Pintos,2025,URUP,10663,False,1,0,0,0,0,0,0,0,0
+1590774,Joaquín Pintos,2025,URUI,10663,False,1,0,0,0,0,0,0,0,0
+1590774,Joaquín Pintos,2025,URUC,10663,False,15,5,0,111,0,0,0,0,0
+1590774,Joaquín Pintos,2025,URP1,10663,False,6,6,0,367,1,0,0,0,1
+1103696,Renzo Machado,2025,URUP,10663,False,1,1,0,46,0,0,0,0,0
 1103696,Renzo Machado,2025,URUI,10663,False,7,7,0,224,0,0,0,0,1
 1103696,Renzo Machado,2025,URUC,10663,False,15,11,4,601,1,1,0,0,0
 1103696,Renzo Machado,2025,URU1,10663,False,15,14,0,494,2,0,0,0,0
@@ -10049,6 +10104,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1103696,Renzo Machado,2022,URSC,10663,False,1,1,0,25,0,0,0,0,0
 1103696,Renzo Machado,2022,URP1,10663,False,3,2,0,104,0,0,0,0,0
 1103696,Renzo Machado,2022,CLI,10663,False,6,1,0,5,0,0,0,0,0
+411433,Federico Martínez,2025,URUP,10663,False,1,1,0,74,0,0,0,0,1
 411433,Federico Martínez,2025,URUI,10663,False,7,7,0,587,1,2,0,0,1
 411433,Federico Martínez,2025,URUC,10663,False,15,13,1,1013,7,0,0,0,2
 411433,Federico Martínez,2025,URU1,10663,False,15,14,1,798,6,0,0,0,2
@@ -10099,6 +10155,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 411433,Federico Martínez,2016,CS,10663,False,2,2,0,98,0,0,0,0,0
 411433,Federico Martínez,2015,URUC,10663,False,15,15,0,933,0,2,0,0,2
 411433,Federico Martínez,2015,URU1,10663,False,15,1,0,21,0,0,0,0,0
+1133078,Ramiro Degregorio,2025,URUP,10663,False,1,1,0,80,0,0,0,0,0
 1133078,Ramiro Degregorio,2025,URUI,10663,False,7,7,0,355,0,1,0,0,2
 1133078,Ramiro Degregorio,2025,URUC,10663,False,15,13,0,523,0,5,0,0,3
 1133078,Ramiro Degregorio,2025,URU1,10663,False,15,11,1,377,1,1,0,0,2
@@ -10128,6 +10185,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1133078,Ramiro Degregorio,2022,ARY3,14857,False,12,1,0,68,0,0,0,0,0
 1133078,Ramiro Degregorio,2022,ARCA,1444,False,2,0,0,0,0,0,0,0,0
 1133078,Ramiro Degregorio,2022,AR1N,1444,False,15,1,0,5,0,0,1,0,0
+259911,Facundo Barceló,2025,URUP,10663,False,1,1,0,25,0,0,0,0,0
 259911,Facundo Barceló,2025,URUI,10663,False,7,7,0,171,0,0,0,0,2
 259911,Facundo Barceló,2025,URUC,10663,False,15,9,1,160,4,1,0,0,0
 259911,Facundo Barceló,2025,URU1,10663,False,15,10,0,434,3,1,0,0,2
@@ -10173,6 +10231,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 259911,Facundo Barceló,2013,URUC,10663,False,15,13,0,718,4,3,0,0,0
 259911,Facundo Barceló,2013,URU1,10663,False,15,13,0,722,3,4,0,0,0
 259911,Facundo Barceló,2012,URUC,10663,False,15,12,0,762,5,3,0,0,0
+197333,Rubén Bentancourt,2025,URUP,10663,False,1,1,0,120,1,0,0,0,0
 197333,Rubén Bentancourt,2025,URUI,10663,False,7,6,1,427,2,0,0,0,2
 197333,Rubén Bentancourt,2025,URUC,10663,False,15,13,1,1018,3,0,0,0,5
 197333,Rubén Bentancourt,2025,URU1,10663,False,15,13,0,897,3,1,0,0,3
@@ -10249,6 +10308,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 197333,Rubén Bentancourt,2011,URU1,1306,False,1,0,0,0,0,0,0,0,0
 197333,Rubén Bentancourt,2011,NLBE,9715,False,25,2,0,30,0,0,0,0,0
 197333,Rubén Bentancourt,2011,NLAJ,4575,False,16,9,0,792,0,0,0,0,0
+177562,Diego Zabala,2025,URUP,10663,False,1,1,0,40,0,0,0,0,0
 177562,Diego Zabala,2025,URUI,10663,False,7,5,0,112,0,0,0,0,0
 177562,Diego Zabala,2025,URUC,10663,False,15,11,0,278,2,1,0,0,0
 177562,Diego Zabala,2025,URU1,10663,False,15,14,1,915,0,4,0,0,1
@@ -10770,7 +10830,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 631887,Tomás Moschión,2018,ARCA,1070,False,4,0,0,0,0,0,0,0,0
 631887,Tomás Moschión,2018,AR1N,1070,False,25,1,0,13,0,0,0,0,0
 631887,Tomás Moschión,2017,CS,1070,False,4,0,0,0,0,0,0,0,0
-631887,Tomás Moschión,2017,ARY3,15944,False,15,6,0,299,0,0,0,0,0
+631887,Tomás Moschión,2017,ARY3,15944,False,16,6,0,299,0,0,0,0,0
 631887,Tomás Moschión,2017,ARCA,1070,False,2,0,0,0,0,0,0,0,0
 1028020,Santiago Costa,2025,URUI,42149,False,7,7,0,565,0,0,0,0,3
 1028020,Santiago Costa,2025,URUC,42149,False,15,14,1,718,0,0,0,0,2
@@ -10846,7 +10906,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 904534,Octavio Perdomo,2025,URUI,42149,False,6,0,0,0,0,0,0,0,0
 904534,Octavio Perdomo,2025,URU1,42149,False,15,0,0,0,0,0,0,0,0
 904534,Octavio Perdomo,2025,BVC1,6985,False,10,9,0,446,1,2,6,3,3
-904534,Octavio Perdomo,2025,BO1A,6985,False,17,9,0,358,0,1,4,1,1
+904534,Octavio Perdomo,2025,BO1A,6985,False,18,9,0,358,0,1,4,1,1
 904534,Octavio Perdomo,2024,URU2,42149,False,26,12,0,510,1,0,0,0,0
 904534,Octavio Perdomo,2024,URP1,42149,False,3,2,0,180,0,0,0,0,0
 904534,Octavio Perdomo,2024,UR2T,42149,False,6,2,0,28,0,0,0,0,0
@@ -11004,7 +11064,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 422740,Nahuel Roldán,2025,URUI,42149,False,6,1,0,28,0,0,0,0,0
 422740,Nahuel Roldán,2025,URU1,42149,False,15,8,0,170,0,0,0,0,0
 422740,Nahuel Roldán,2025,BVC1,6985,False,10,2,0,107,2,0,5,4,1
-422740,Nahuel Roldán,2025,BO1A,6985,False,17,12,0,714,8,1,45,23,4
+422740,Nahuel Roldán,2025,BO1A,6985,False,18,12,0,714,8,1,45,23,4
 422740,Nahuel Roldán,2024,URU2,42149,False,17,15,1,557,4,0,0,0,6
 422740,Nahuel Roldán,2024,URP1,42149,False,3,3,0,201,1,0,0,0,1
 422740,Nahuel Roldán,2024,ARG2,10534,False,21,6,0,126,0,0,0,0,1
@@ -11275,7 +11335,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 959241,Ignacio Rodríguez,2024,URP1,10663,False,2,0,0,0,0,0,0,0,0
 959241,Ignacio Rodríguez,2024,PTRL,110302,False,2,0,0,0,0,0,0,0,0
 959241,Ignacio Rodríguez,2024,POPO,110302,False,2,1,0,90,0,0,0,0,0
-959241,Ignacio Rodríguez,2024,PO1,110302,False,34,16,1,1187,0,0,0,0,4
+959241,Ignacio Rodríguez,2024,PO1,110302,False,34,16,1,1187,0,0,2,1,4
 959241,Ignacio Rodríguez,2023,URUI,10663,False,6,3,0,181,0,0,0,0,0
 959241,Ignacio Rodríguez,2023,URU1,10663,False,15,11,0,612,1,0,0,0,3
 959241,Ignacio Rodríguez,2023,URSC,10663,False,1,1,0,90,0,0,0,0,0
@@ -11684,7 +11744,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1290995,Francisco Montoro,2025,URUC,10960,False,15,6,0,95,0,0,0,0,0
 1290995,Francisco Montoro,2025,URP1,10960,False,4,2,0,135,0,0,0,0,0
 1290995,Francisco Montoro,2025,CCB,54189,False,2,1,0,10,0,0,0,0,0
-1290995,Francisco Montoro,2025,BE2,54189,False,32,17,0,418,0,0,0,0,1
+1290995,Francisco Montoro,2025,BE2,54189,False,32,17,0,418,0,0,5,2,1
 1290995,Francisco Montoro,2024,SCIN,1029,False,1,0,0,0,0,0,0,0,0
 1290995,Francisco Montoro,2024,CLPI,14842,False,8,6,0,373,1,0,0,0,1
 1290995,Francisco Montoro,2024,CLI,1029,False,6,0,0,0,0,0,0,0,0
@@ -12457,7 +12517,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1512759,Thiago Correa,2025,URUC,18075,False,10,0,0,0,0,0,0,0,0
 1512759,Thiago Correa,2025,URU1,18075,False,15,0,0,0,0,0,0,0,0
 1512759,Thiago Correa,2025,URP1,18075,False,4,2,0,33,0,1,0,0,0
-992527,Matías Espíndola,2026,MEXA,1146,False,17,13,0,704,2,1,14,3,1
+992527,Matías Espíndola,2026,MEXA,1146,False,17,13,0,659,2,1,14,3,1
 992527,Matías Espíndola,2025,USMX,1146,False,3,2,0,102,1,0,6,3,0
 992527,Matías Espíndola,2025,URUI,18075,False,4,3,1,261,0,0,0,0,1
 992527,Matías Espíndola,2025,URU1,18075,False,15,15,0,1268,2,4,0,0,4
@@ -12891,10 +12951,8 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1004683,Elías de León,2025,URUI,20189,False,2,2,0,53,0,0,0,0,0
 1004683,Elías de León,2025,URUI,18075,False,5,3,0,40,0,0,0,0,0
 1004683,Elías de León,2025,URUC,20189,False,15,10,0,541,3,0,0,0,0
-1004683,Elías de León,2025,URUC,18074,False,2,1,0,8,0,0,0,0,0
 1004683,Elías de León,2025,URU1,18075,False,15,5,0,45,0,1,0,0,1
 1004683,Elías de León,2025,URP1,20189,False,4,3,0,195,0,0,0,0,0
-1004683,Elías de León,2025,URP1,18074,False,1,0,0,0,0,0,0,0,0
 1004683,Elías de León,2024,URU3,18075,False,4,2,0,156,0,0,0,0,0
 1004683,Elías de León,2024,URU2,18075,False,26,24,2,1548,6,1,0,0,7
 1004683,Elías de León,2024,URP1,18075,False,1,0,0,0,0,0,0,0,0
@@ -13396,7 +13454,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1526013,Federico López,2025,URUI,17595,False,4,0,0,0,0,0,0,0,0
 1526013,Federico López,2025,URUC,17595,False,1,0,0,0,0,0,0,0,0
 1526013,Federico López,2025,URU1,17595,False,10,0,0,0,0,0,0,0,0
-855490,Nicolás Fernández,2026,IRQ1,23806,False,14,7,0,175,0,0,0,0,0
+855490,Nicolás Fernández,2026,IRQ1,23806,False,15,8,0,188,0,0,0,0,0
 855490,Nicolás Fernández,2025,URUI,17595,False,5,3,0,252,0,0,0,0,0
 855490,Nicolás Fernández,2025,URU1,17595,False,15,15,0,1003,1,0,0,0,4
 855490,Nicolás Fernández,2024,URUI,17595,False,7,6,0,469,0,0,0,0,1
@@ -13434,7 +13492,8 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1115959,Agustín Pinheiro,2022,URU2,18077,False,26,23,1,1642,0,0,0,0,7
 1115959,Agustín Pinheiro,2022,URP1,18077,False,2,1,0,90,0,0,0,0,0
 1115959,Agustín Pinheiro,2022,UR2T,18077,False,6,5,0,237,0,0,0,0,1
-203716,Adrián Colombino,2026,NC1A,15758,False,17,5,0,265,0,0,0,0,1
+203716,Adrián Colombino,2026,NCP1,15758,False,1,1,0,90,0,0,0,0,0
+203716,Adrián Colombino,2026,NC1A,15758,False,18,6,0,355,0,0,0,0,1
 203716,Adrián Colombino,2026,CCAC,15758,False,4,4,0,321,0,0,0,0,1
 203716,Adrián Colombino,2025,URUI,17595,False,4,4,0,360,0,0,0,0,2
 203716,Adrián Colombino,2025,URU1,17595,False,15,14,0,1100,0,0,0,0,1
@@ -13780,7 +13839,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1147668,Matteo Copelotti,2023,CLIY,16541,False,3,1,0,90,0,0,0,0,0
 1147668,Matteo Copelotti,2022,CLIY,16541,False,3,3,0,224,2,0,0,0,1
 800806,Juan Rivero,2025,URUI,17595,False,3,0,0,0,0,0,0,0,0
-800806,Juan Rivero,2025,URU3,18124,False,2,0,0,0,0,0,0,0,0
+800806,Juan Rivero,2025,URU3,18124,False,3,1,0,34,0,0,0,0,0
 800806,Juan Rivero,2025,URU2,18124,False,17,15,0,697,0,1,0,0,1
 800806,Juan Rivero,2025,URU1,17595,False,15,6,0,93,0,0,0,0,1
 800806,Juan Rivero,2025,URP1,18124,False,3,0,0,0,0,0,0,0,0
@@ -14183,7 +14242,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 196691,Leandro Zazpe,2014,URU1,3829,False,15,3,0,249,0,0,0,0,1
 196691,Leandro Zazpe,2013,URUC,3829,False,15,3,0,190,0,0,0,0,1
 196691,Leandro Zazpe,2013,URU1,3829,False,15,5,0,298,0,0,0,0,1
-343593,Nicolás Olivera,2026,GU1A,9709,False,21,18,0,1608,1,0,0,0,2
+343593,Nicolás Olivera,2026,GU1A,9709,False,22,19,0,1653,1,0,0,0,3
 343593,Nicolás Olivera,2025,URUI,2403,False,4,3,0,230,0,0,0,0,2
 343593,Nicolás Olivera,2025,URU1,2403,False,15,14,1,1167,1,0,0,0,3
 343593,Nicolás Olivera,2024,URUI,17595,False,7,4,2,360,0,0,0,0,3
@@ -14221,6 +14280,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 343593,Nicolás Olivera,2014,CLI,866,False,2,0,0,0,0,0,0,0,0
 1290518,Lisandro Bajú,2025,URUI,2403,False,4,0,0,0,0,0,0,0,0
 1290518,Lisandro Bajú,2025,URU1,2403,False,15,6,0,147,0,0,0,0,1
+1290518,Lisandro Bajú,2025,CPP2,14837,False,1,0,0,0,0,0,0,0,0
 1290518,Lisandro Bajú,2025,CPP1,14837,False,2,0,0,0,0,0,0,0,0
 1290518,Lisandro Bajú,2025,CLPF,14837,False,18,0,0,0,0,0,0,0,0
 1290518,Lisandro Bajú,2024,CPP2,14837,False,3,3,0,248,0,0,0,0,0
@@ -14249,6 +14309,13 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1276456,Guillermo Borthagaray,2023,URUI,2403,False,5,1,0,5,0,0,0,0,0
 1276456,Guillermo Borthagaray,2023,URUC,2403,False,15,1,0,90,0,0,0,0,0
 1276456,Guillermo Borthagaray,2023,URP1,2403,False,1,0,0,0,0,0,0,0,0
+997815,Tomás Hernández,2025,URUP,2403,False,1,0,0,0,0,0,0,0,0
+997815,Tomás Hernández,2025,URUI,2403,False,1,0,0,0,0,0,0,0,0
+997815,Tomás Hernández,2025,URUC,2403,False,15,4,0,104,0,0,0,0,0
+997815,Tomás Hernández,2025,URP1,2403,False,5,5,0,407,0,0,0,0,1
+997815,Tomás Hernández,2024,FS,22989,True,1,0,0,0,0,0,0,0,0
+997815,Tomás Hernández,2023,FS,22989,True,2,1,0,15,0,0,0,0,0
+997815,Tomás Hernández,2021,FS,25512,True,2,1,0,32,0,0,0,0,0
 421332,José Alberti,2025,URUP,2403,False,1,1,0,90,0,0,0,0,0
 421332,José Alberti,2025,URUI,2403,False,7,7,0,619,1,2,0,0,0
 421332,José Alberti,2025,URUC,2403,False,15,15,0,1234,0,5,0,0,0
@@ -14691,7 +14758,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 538373,Mateo Levato,2025,URUI,2403,False,4,2,0,12,0,0,0,0,0
 538373,Mateo Levato,2025,URU1,2403,False,15,10,0,589,1,1,0,0,2
 538373,Mateo Levato,2025,ARG2,12458,False,18,17,0,1197,5,2,0,0,1
-538373,Mateo Levato,2025,A2TP,12458,False,2,2,0,93,0,0,0,0,0
+538373,Mateo Levato,2025,A2TP,12458,False,3,3,0,131,0,0,0,0,0
 538373,Mateo Levato,2024,ECUP,19304,False,1,0,0,0,0,0,0,0,0
 538373,Mateo Levato,2024,EC1N,19304,False,20,17,2,1116,1,0,31,12,1
 538373,Mateo Levato,2024,CL2B,5622,False,14,12,1,966,2,2,0,0,7
@@ -15204,7 +15271,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1198385,Ezequiel Cabral,2022,URP1,99727,False,3,3,0,270,2,2,0,0,0
 898095,Maximiliano Añasco,2025,URUI,20189,False,4,4,0,332,1,0,0,0,0
 898095,Maximiliano Añasco,2025,URU1,20189,False,15,12,0,606,0,2,0,0,1
-898095,Maximiliano Añasco,2025,PR1C,11855,False,20,17,0,1111,2,2,27,11,2
+898095,Maximiliano Añasco,2025,PR1C,11855,False,21,18,0,1201,2,2,28,11,3
 898095,Maximiliano Añasco,2024,URUI,20189,False,7,7,0,432,0,1,0,0,2
 898095,Maximiliano Añasco,2024,URUC,20189,False,15,13,1,787,3,3,0,0,2
 898095,Maximiliano Añasco,2024,URU1,20189,False,15,13,0,689,1,1,0,0,1
@@ -15388,7 +15455,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 72578,Mauro Goicoechea,2025,URUI,1306,False,7,7,0,630,0,0,0,0,0
 72578,Mauro Goicoechea,2025,URUC,1306,False,15,15,0,1350,0,0,0,0,0
 72578,Mauro Goicoechea,2025,URU1,1306,False,15,15,0,1350,0,0,0,0,0
-72578,Mauro Goicoechea,2025,URP1,1306,False,6,1,0,90,0,0,0,0,0
+72578,Mauro Goicoechea,2025,URP1,1306,False,7,1,0,90,0,0,0,0,0
 72578,Mauro Goicoechea,2024,URUI,1306,False,7,7,0,630,0,0,0,0,0
 72578,Mauro Goicoechea,2024,URUC,1306,False,15,15,0,1350,0,0,0,0,0
 72578,Mauro Goicoechea,2024,URU1,1306,False,15,15,0,1350,0,0,0,0,0
@@ -15460,7 +15527,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1236474,Kevin Martínez,2025,URUI,1306,False,7,0,0,0,0,0,0,0,0
 1236474,Kevin Martínez,2025,URUC,1306,False,15,0,0,0,0,0,0,0,0
 1236474,Kevin Martínez,2025,URU1,1306,False,15,0,0,0,0,0,0,0,0
-1236474,Kevin Martínez,2025,URP1,1306,False,6,5,1,450,0,0,0,0,0
+1236474,Kevin Martínez,2025,URP1,1306,False,7,6,1,540,0,0,0,0,0
 1236474,Kevin Martínez,2025,FS,3449,True,4,0,0,0,0,0,0,0,0
 1236474,Kevin Martínez,2024,URUI,1306,False,7,0,0,0,0,0,0,0,0
 1236474,Kevin Martínez,2024,URUC,1306,False,15,0,0,0,0,0,0,0,0
@@ -15479,7 +15546,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 189458,Emiliano Velázquez,2025,URUI,1306,False,7,6,1,539,0,0,0,0,2
 189458,Emiliano Velázquez,2025,URUC,1306,False,15,9,1,653,0,0,0,0,3
 189458,Emiliano Velázquez,2025,URU1,1306,False,15,14,1,1146,0,0,0,0,1
-189458,Emiliano Velázquez,2025,URP1,1306,False,6,4,0,315,0,0,0,0,0
+189458,Emiliano Velázquez,2025,URP1,1306,False,7,5,0,360,0,0,0,0,0
 189458,Emiliano Velázquez,2024,URUI,1306,False,7,6,0,540,0,0,0,0,1
 189458,Emiliano Velázquez,2024,URUC,1306,False,15,12,3,954,0,0,0,0,4
 189458,Emiliano Velázquez,2024,URU1,1306,False,15,11,1,939,1,0,0,0,3
@@ -15544,7 +15611,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1379674,Facundo Balatti,2025,URUI,1306,False,7,6,1,503,0,0,0,0,0
 1379674,Facundo Balatti,2025,URUC,1306,False,15,4,0,315,0,0,0,0,0
 1379674,Facundo Balatti,2025,URU1,1306,False,15,10,0,507,0,0,0,0,1
-1379674,Facundo Balatti,2025,URP1,1306,False,6,2,0,180,0,0,0,0,0
+1379674,Facundo Balatti,2025,URP1,1306,False,7,3,0,225,0,0,0,0,0
 1379674,Facundo Balatti,2024,URUI,1306,False,7,2,0,30,0,0,0,0,0
 1379674,Facundo Balatti,2024,URUC,1306,False,10,1,0,5,0,0,0,0,0
 1379674,Facundo Balatti,2024,URU1,1306,False,1,0,0,0,0,0,0,0,0
@@ -15554,7 +15621,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 440835,Mauro Brasil,2025,UZ1,15300,False,11,2,0,60,0,0,0,0,0
 440835,Mauro Brasil,2025,URUI,1306,False,3,2,0,151,0,0,0,0,1
 440835,Mauro Brasil,2025,URUC,1306,False,15,13,2,1147,0,0,0,0,6
-440835,Mauro Brasil,2025,URP1,1306,False,6,2,0,180,1,0,0,0,0
+440835,Mauro Brasil,2025,URP1,1306,False,7,3,0,238,1,0,0,0,0
 440835,Mauro Brasil,2025,KOBU,15300,False,3,0,0,0,0,0,0,0,0
 440835,Mauro Brasil,2024,URUI,20189,False,6,1,0,62,0,0,0,0,0
 440835,Mauro Brasil,2024,URUC,20189,False,11,7,1,461,1,2,0,0,2
@@ -15598,7 +15665,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 832090,Tomás Cavanagh,2025,URUI,1306,False,7,7,0,620,0,0,0,0,0
 832090,Tomás Cavanagh,2025,URUC,1306,False,15,8,0,563,0,0,0,0,2
 832090,Tomás Cavanagh,2025,URU1,1306,False,15,12,1,920,0,0,0,0,5
-832090,Tomás Cavanagh,2025,URP1,1306,False,6,0,0,0,0,0,0,0,0
+832090,Tomás Cavanagh,2025,URP1,1306,False,7,0,0,0,0,0,0,0,0
 832090,Tomás Cavanagh,2024,SCIN,1029,False,1,0,0,0,0,0,0,0,0
 832090,Tomás Cavanagh,2024,CLPF,14842,False,1,1,0,70,0,0,0,0,0
 832090,Tomás Cavanagh,2024,CLI,1029,False,10,0,4,0,0,0,0,0,0
@@ -15636,7 +15703,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1247963,Mateo Rinaldi,2025,URUI,1306,False,7,5,1,450,0,0,0,0,2
 1247963,Mateo Rinaldi,2025,URUC,1306,False,15,11,0,922,0,0,0,0,3
 1247963,Mateo Rinaldi,2025,URU1,1306,False,15,5,0,329,0,0,0,0,0
-1247963,Mateo Rinaldi,2025,URP1,1306,False,6,3,0,225,0,0,0,0,0
+1247963,Mateo Rinaldi,2025,URP1,1306,False,7,4,0,270,0,0,0,0,0
 1247963,Mateo Rinaldi,2024,URUC,1306,False,13,7,0,630,1,0,0,0,1
 1247963,Mateo Rinaldi,2024,ARG3,28619,False,18,17,0,1467,0,0,0,0,4
 1247963,Mateo Rinaldi,2024,ARCA,28619,False,1,1,0,90,0,0,0,0,0
@@ -15645,9 +15712,9 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1247963,Mateo Rinaldi,2023,AR3F,28619,False,8,8,0,677,1,1,0,0,3
 1247963,Mateo Rinaldi,2023,A3RP,28619,False,4,4,0,360,0,0,0,0,1
 199856,Leandro Sosa,2025,URUI,1306,False,7,3,0,152,0,0,0,0,1
-199856,Leandro Sosa,2025,URUC,1306,False,15,11,0,705,0,1,0,0,1
+199856,Leandro Sosa,2025,URUC,1306,False,15,10,0,698,0,1,0,0,1
 199856,Leandro Sosa,2025,URU1,1306,False,15,13,0,747,0,0,0,0,3
-199856,Leandro Sosa,2025,URP1,1306,False,6,3,0,180,0,0,0,0,0
+199856,Leandro Sosa,2025,URP1,1306,False,7,4,1,225,0,0,0,0,0
 199856,Leandro Sosa,2024,URUI,1306,False,7,7,0,496,0,0,0,0,1
 199856,Leandro Sosa,2024,URUC,1306,False,15,14,0,1141,0,1,0,0,1
 199856,Leandro Sosa,2024,URU1,1306,False,15,7,2,363,0,1,0,0,1
@@ -15700,7 +15767,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 856606,Martín Jourdan,2025,URUI,1306,False,7,2,0,35,0,0,0,0,0
 856606,Martín Jourdan,2025,URUC,1306,False,15,1,0,45,0,0,0,0,1
 856606,Martín Jourdan,2025,URU1,1306,False,15,3,0,141,0,1,0,0,0
-856606,Martín Jourdan,2025,URP1,1306,False,6,3,0,270,0,0,0,0,1
+856606,Martín Jourdan,2025,URP1,1306,False,7,3,0,270,0,0,0,0,1
 856606,Martín Jourdan,2024,AR3C,12677,False,2,0,0,0,0,0,0,0,0
 856606,Martín Jourdan,2023,ARG3,7468,False,15,0,0,0,0,0,0,0,0
 856606,Martín Jourdan,2023,ARCA,7468,False,1,0,0,0,0,0,0,0,0
@@ -15721,16 +15788,16 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1380229,Felipe Cabrera,2025,URUI,1306,False,7,0,0,0,0,0,0,0,0
 1380229,Felipe Cabrera,2025,URUC,1306,False,15,0,0,0,0,0,0,0,0
 1380229,Felipe Cabrera,2025,URU1,1306,False,15,0,0,0,0,0,0,0,0
-1380229,Felipe Cabrera,2025,URP1,1306,False,6,1,0,73,0,0,0,0,0
+1380229,Felipe Cabrera,2025,URP1,1306,False,7,1,0,73,0,0,0,0,0
 1380229,Felipe Cabrera,2024,URUC,1306,False,2,1,0,8,0,0,0,0,0
 1380229,Felipe Cabrera,2024,CLIY,20352,False,5,2,0,59,0,0,0,0,0
 1521054,Damián García,2025,URUI,1306,False,7,1,0,21,0,0,0,0,1
-1521054,Damián García,2025,URUC,1306,False,13,1,0,45,0,0,0,0,0
+1521054,Damián García,2025,URUC,1306,False,15,1,0,45,0,0,0,0,0
 1521054,Damián García,2025,URU1,1306,False,12,3,1,128,0,0,0,0,0
-1521054,Damián García,2025,URP1,1306,False,6,2,0,161,0,0,0,0,0
+1521054,Damián García,2025,URP1,1306,False,7,2,0,161,0,0,0,0,0
 1380214,Gonzalo Rodríguez,2025,URUI,1306,False,4,0,0,0,0,0,0,0,0
 1380214,Gonzalo Rodríguez,2025,URUC,1306,False,15,7,0,573,0,0,0,0,2
-1380214,Gonzalo Rodríguez,2025,URP1,1306,False,6,1,0,90,0,0,0,0,0
+1380214,Gonzalo Rodríguez,2025,URP1,1306,False,7,2,0,180,0,0,0,0,0
 1380214,Gonzalo Rodríguez,2025,MXBC,100124,False,2,0,0,0,0,0,0,0,0
 1380214,Gonzalo Rodríguez,2025,MEXB,100124,False,10,1,0,90,0,0,0,0,1
 1380214,Gonzalo Rodríguez,2025,MEX2,100124,False,14,0,0,0,0,0,0,0,0
@@ -15740,7 +15807,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 997829,Mateo Peralta,2025,URUI,1306,False,7,7,0,534,1,0,0,0,1
 997829,Mateo Peralta,2025,URUC,1306,False,15,15,0,1231,3,0,0,0,2
 997829,Mateo Peralta,2025,URU1,1306,False,15,15,0,1210,3,1,0,0,2
-997829,Mateo Peralta,2025,URP1,1306,False,6,1,0,32,1,0,0,0,0
+997829,Mateo Peralta,2025,URP1,1306,False,7,2,0,122,1,0,0,0,0
 997829,Mateo Peralta,2024,URUI,1306,False,7,7,0,429,1,0,0,0,2
 997829,Mateo Peralta,2024,URUC,1306,False,15,12,0,669,1,2,0,0,1
 997829,Mateo Peralta,2024,URU1,1306,False,15,12,3,765,0,0,0,0,1
@@ -15761,7 +15828,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 267433,Iván Rossi,2025,URUC,1306,False,15,10,0,642,0,0,0,0,3
 267433,Iván Rossi,2025,URU1,17428,False,2,0,0,0,0,0,0,0,0
 267433,Iván Rossi,2025,URU1,1306,False,13,13,0,1032,0,0,0,0,3
-267433,Iván Rossi,2025,URP1,1306,False,6,2,0,135,0,0,0,0,0
+267433,Iván Rossi,2025,URP1,1306,False,7,2,0,135,0,0,0,0,0
 267433,Iván Rossi,2025,CLI,17428,False,2,0,0,0,0,0,0,0,0
 267433,Iván Rossi,2024,URUI,17428,False,7,7,0,609,0,1,0,0,2
 267433,Iván Rossi,2024,URUC,17428,False,15,13,1,1134,0,0,0,0,5
@@ -15820,7 +15887,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 131114,Sebastián Rodríguez,2025,URUI,1306,False,7,5,2,399,1,0,0,0,1
 131114,Sebastián Rodríguez,2025,URUC,1306,False,15,10,0,585,0,0,0,0,1
 131114,Sebastián Rodríguez,2025,URU1,1306,False,15,15,0,1252,1,2,0,0,4
-131114,Sebastián Rodríguez,2025,URP1,1306,False,6,2,0,180,0,0,0,0,0
+131114,Sebastián Rodríguez,2025,URP1,1306,False,7,2,0,180,0,0,0,0,0
 131114,Sebastián Rodríguez,2024,URUI,37535,False,7,7,0,616,2,2,0,0,1
 131114,Sebastián Rodríguez,2024,URU1,37535,False,15,14,1,1252,3,1,0,0,5
 131114,Sebastián Rodríguez,2024,CSUC,1037,False,1,1,0,5,0,0,0,0,0
@@ -15880,7 +15947,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 893963,Juan Millán,2025,URUI,1306,False,7,3,0,157,0,0,0,0,0
 893963,Juan Millán,2025,URUC,1306,False,15,12,0,730,0,0,0,0,5
 893963,Juan Millán,2025,URU1,1306,False,15,1,0,19,0,0,0,0,0
-893963,Juan Millán,2025,URP1,1306,False,6,4,0,225,0,0,0,0,0
+893963,Juan Millán,2025,URP1,1306,False,7,5,0,315,0,0,0,0,0
 893963,Juan Millán,2024,URUI,1306,False,7,0,7,0,0,0,0,0,0
 893963,Juan Millán,2024,URUC,1306,False,15,0,15,0,0,0,0,0,0
 893963,Juan Millán,2024,URU1,1306,False,15,7,5,461,1,0,0,0,2
@@ -15903,44 +15970,22 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1333457,Alexander Velázquez,2025,URUI,1306,False,7,1,0,7,0,0,0,0,0
 1333457,Alexander Velázquez,2025,URUC,1306,False,15,3,0,206,0,0,0,0,0
 1333457,Alexander Velázquez,2025,URU1,1306,False,15,3,0,121,0,0,0,0,1
-1333457,Alexander Velázquez,2025,URP1,1306,False,6,6,0,378,1,1,0,0,1
+1333457,Alexander Velázquez,2025,URP1,1306,False,7,6,0,378,1,1,0,0,1
 1333457,Alexander Velázquez,2024,URUI,1306,False,7,3,2,109,0,0,0,0,0
 1333457,Alexander Velázquez,2024,URUC,1306,False,15,2,0,27,0,0,0,0,0
 1333457,Alexander Velázquez,2024,URU1,1306,False,15,10,0,379,0,0,0,0,1
 1333457,Alexander Velázquez,2024,FS,22989,True,1,0,0,0,0,0,0,0,0
 1333457,Alexander Velázquez,2024,FS,116699,True,5,5,0,363,0,0,0,0,0
 1333457,Alexander Velázquez,2024,CS,1306,False,1,0,0,0,0,0,0,0,0
-999081,Axel Montaña,2026,FS,25512,True,1,0,0,0,0,0,0,0,0
-999081,Axel Montaña,2025,URUI,1306,False,6,1,0,6,0,0,0,0,0
-999081,Axel Montaña,2025,URUC,1306,False,11,1,0,7,0,0,0,0,0
-999081,Axel Montaña,2025,URU1,1306,False,15,1,0,13,0,0,0,0,0
-999081,Axel Montaña,2025,URP1,1306,False,6,2,0,97,1,0,0,0,0
-999081,Axel Montaña,2025,SAM7,25512,True,6,0,0,0,0,0,0,0,0
-999081,Axel Montaña,2025,17WC,25512,True,2,0,0,0,0,0,0,0,0
-999081,Axel Montaña,2024,URU2,18077,False,26,15,1,386,0,0,0,0,3
-999081,Axel Montaña,2024,URU1,1306,False,4,2,0,26,0,0,0,0,0
-999081,Axel Montaña,2024,UR2T,18077,False,6,4,0,232,1,1,0,0,1
-999081,Axel Montaña,2024,SAM7,25512,True,4,0,0,0,0,0,0,0,0
-999081,Axel Montaña,2024,FS,25512,True,2,0,0,0,0,0,0,0,0
-999081,Axel Montaña,2023,URUI,1306,False,7,0,0,0,0,0,0,0,0
-999081,Axel Montaña,2023,URUC,1306,False,15,0,0,0,0,0,0,0,0
-999081,Axel Montaña,2023,URU1,1306,False,15,8,0,305,0,0,0,0,0
-999081,Axel Montaña,2023,URP1,1306,False,1,0,0,0,0,0,0,0,0
-999081,Axel Montaña,2023,FS,25512,True,1,0,0,0,0,0,0,0,0
-999081,Axel Montaña,2023,CS,1306,False,7,2,0,54,0,0,1,1,0
-999081,Axel Montaña,2022,URUC,1306,False,1,0,0,0,0,0,0,0,0
-999081,Axel Montaña,2022,URP1,1306,False,2,1,0,55,0,0,0,0,0
-999081,Axel Montaña,2022,SAM7,25512,True,4,0,0,0,0,0,0,0,0
-999081,Axel Montaña,2022,FS,25512,True,2,0,0,0,0,0,0,0,0
 1414579,Emiliano Figueroa,2025,URUI,1306,False,7,4,0,53,0,0,0,0,0
 1414579,Emiliano Figueroa,2025,URUC,1306,False,15,4,0,154,0,0,0,0,0
 1414579,Emiliano Figueroa,2025,URU1,1306,False,15,2,0,7,0,0,0,0,0
-1414579,Emiliano Figueroa,2025,URP1,1306,False,6,4,0,341,0,1,0,0,0
+1414579,Emiliano Figueroa,2025,URP1,1306,False,7,4,0,341,0,1,0,0,0
 1414579,Emiliano Figueroa,2024,URUC,1306,False,4,2,0,47,0,0,0,0,0
 1414579,Emiliano Figueroa,2024,FS,116699,True,4,3,0,171,0,0,0,0,1
 606753,Joaquín Trasante,2025,URUI,1306,False,3,3,0,163,1,0,0,0,0
 606753,Joaquín Trasante,2025,URUC,1306,False,15,9,0,530,0,0,0,0,1
-606753,Joaquín Trasante,2025,URP1,1306,False,6,5,0,270,0,1,0,0,1
+606753,Joaquín Trasante,2025,URP1,1306,False,7,6,0,315,0,1,0,0,1
 606753,Joaquín Trasante,2025,ARG2,1771,False,19,6,0,127,0,0,0,0,1
 606753,Joaquín Trasante,2025,ARCA,1771,False,1,1,0,70,0,0,0,0,0
 606753,Joaquín Trasante,2024,ARG2,10885,False,34,13,0,493,1,0,0,0,1
@@ -15984,7 +16029,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 650227,Maicol Ferreira,2025,URUI,1306,False,7,4,0,118,1,1,0,0,0
 650227,Maicol Ferreira,2025,URUC,1306,False,15,12,0,425,1,0,0,0,2
 650227,Maicol Ferreira,2025,URU1,1306,False,15,14,1,855,2,2,0,0,1
-650227,Maicol Ferreira,2025,URP1,1306,False,6,4,0,247,1,2,0,0,1
+650227,Maicol Ferreira,2025,URP1,1306,False,7,5,0,279,1,2,0,0,1
 650227,Maicol Ferreira,2024,URU3,18124,False,2,2,0,180,1,0,0,0,0
 650227,Maicol Ferreira,2024,URU2,18124,False,26,25,1,2192,10,9,0,0,5
 650227,Maicol Ferreira,2024,UR2T,18124,False,6,5,1,450,2,2,0,0,3
@@ -16015,14 +16060,14 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1305127,Enzo Cabrera,2025,URUI,1306,False,7,7,0,437,0,2,0,0,0
 1305127,Enzo Cabrera,2025,URUC,1306,False,15,13,0,656,1,0,0,0,1
 1305127,Enzo Cabrera,2025,URU1,1306,False,15,15,0,772,4,2,0,0,1
-1305127,Enzo Cabrera,2025,URP1,1306,False,6,4,0,283,2,1,0,0,0
+1305127,Enzo Cabrera,2025,URP1,1306,False,7,5,0,300,2,1,0,0,0
 1305127,Enzo Cabrera,2024,URP1,99725,False,1,1,0,71,0,0,0,0,0
 1305127,Enzo Cabrera,2023,URP1,99725,False,4,0,0,0,0,0,0,0,0
 1305127,Enzo Cabrera,2022,URP1,99725,False,1,0,0,0,0,0,0,0,0
 1017779,Enrique Femia,2025,URUI,1306,False,7,5,0,169,0,0,0,0,0
 1017779,Enrique Femia,2025,URUC,1306,False,15,9,0,652,0,0,0,0,2
 1017779,Enrique Femia,2025,URU1,1306,False,15,14,0,334,0,0,0,0,0
-1017779,Enrique Femia,2025,URP1,1306,False,6,4,0,173,0,1,0,0,0
+1017779,Enrique Femia,2025,URP1,1306,False,7,5,0,218,0,1,0,0,0
 1017779,Enrique Femia,2024,URUI,1306,False,7,6,0,228,0,0,0,0,0
 1017779,Enrique Femia,2024,URUC,1306,False,15,13,0,726,1,2,0,0,0
 1017779,Enrique Femia,2024,URU1,1306,False,15,15,0,899,1,1,0,0,1
@@ -16038,7 +16083,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1017779,Enrique Femia,2021,URP1,17595,False,5,1,0,9,0,0,0,0,0
 1017779,Enrique Femia,2021,UR2T,17595,False,5,0,0,0,0,0,0,0,0
 672132,Cristhian Tizón,2025,URUC,1306,False,11,8,0,205,0,0,0,0,2
-672132,Cristhian Tizón,2025,URP1,1306,False,5,3,0,193,1,1,0,0,1
+672132,Cristhian Tizón,2025,URP1,1306,False,6,3,0,193,1,1,0,0,1
 672132,Cristhian Tizón,2025,TDeC,99517,False,7,0,0,0,0,0,0,0,0
 672132,Cristhian Tizón,2025,TDeA,99517,False,17,12,0,753,1,1,15,4,1
 672132,Cristhian Tizón,2025,COBI,99517,False,2,1,0,19,0,0,0,0,0
@@ -16067,7 +16112,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 672132,Cristhian Tizón,2018,URU2,3858,False,22,7,0,221,0,0,0,0,1
 548685,John Kleber,2025,URUI,1306,False,3,2,0,131,0,0,0,0,0
 548685,John Kleber,2025,URUC,1306,False,15,5,0,187,0,0,0,0,0
-548685,John Kleber,2025,URP1,1306,False,6,3,0,129,0,1,0,0,1
+548685,John Kleber,2025,URP1,1306,False,7,3,0,129,0,1,0,0,1
 548685,John Kleber,2025,HOCP,9708,False,6,6,0,144,1,0,0,0,0
 548685,John Kleber,2025,HOC1,9708,False,19,13,0,438,7,0,0,0,2
 548685,John Kleber,2025,HOAP,9708,False,4,4,0,342,0,0,0,0,1
@@ -16087,10 +16132,32 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 548685,John Kleber,2019,CB20,14876,False,19,0,0,0,0,0,0,0,0
 548685,John Kleber,2019,C20P,14876,False,4,0,0,0,0,0,0,0,0
 548685,John Kleber,2016,BRA1,1134,False,2,1,0,12,0,0,0,0,0
+999081,Axel Montaña,2026,FS,25512,True,1,0,0,0,0,0,0,0,0
+999081,Axel Montaña,2025,URUI,1306,False,6,1,0,6,0,0,0,0,0
+999081,Axel Montaña,2025,URUC,1306,False,11,1,0,7,0,0,0,0,0
+999081,Axel Montaña,2025,URU1,1306,False,15,1,0,13,0,0,0,0,0
+999081,Axel Montaña,2025,URP1,1306,False,6,2,0,97,1,0,0,0,0
+999081,Axel Montaña,2025,SAM7,25512,True,6,0,0,0,0,0,0,0,0
+999081,Axel Montaña,2025,17WC,25512,True,4,0,0,0,0,0,0,0,0
+999081,Axel Montaña,2024,URU2,18077,False,26,15,1,386,0,0,0,0,3
+999081,Axel Montaña,2024,URU1,1306,False,4,2,0,26,0,0,0,0,0
+999081,Axel Montaña,2024,UR2T,18077,False,6,4,0,232,1,1,0,0,1
+999081,Axel Montaña,2024,SAM7,25512,True,4,0,0,0,0,0,0,0,0
+999081,Axel Montaña,2024,FS,25512,True,2,0,0,0,0,0,0,0,0
+999081,Axel Montaña,2023,URUI,1306,False,7,0,0,0,0,0,0,0,0
+999081,Axel Montaña,2023,URUC,1306,False,15,0,0,0,0,0,0,0,0
+999081,Axel Montaña,2023,URU1,1306,False,15,8,0,305,0,0,0,0,0
+999081,Axel Montaña,2023,URP1,1306,False,1,0,0,0,0,0,0,0,0
+999081,Axel Montaña,2023,FS,25512,True,1,0,0,0,0,0,0,0,0
+999081,Axel Montaña,2023,CS,1306,False,7,2,0,54,0,0,1,1,0
+999081,Axel Montaña,2022,URUC,1306,False,1,0,0,0,0,0,0,0,0
+999081,Axel Montaña,2022,URP1,1306,False,2,1,0,55,0,0,0,0,0
+999081,Axel Montaña,2022,SAM7,25512,True,4,0,0,0,0,0,0,0,0
+999081,Axel Montaña,2022,FS,25512,True,2,0,0,0,0,0,0,0,0
 727821,Ivo Costantino,2025,URUI,1306,False,7,0,7,0,0,0,0,0,0
 727821,Ivo Costantino,2025,URUC,1306,False,15,7,3,220,0,0,0,0,2
 727821,Ivo Costantino,2025,URU1,1306,False,15,8,7,158,0,0,0,0,0
-727821,Ivo Costantino,2025,URP1,1306,False,6,2,0,78,1,0,0,0,0
+727821,Ivo Costantino,2025,URP1,1306,False,7,2,0,78,1,0,0,0,0
 727821,Ivo Costantino,2024,ARG2,12458,False,34,33,0,2524,8,1,0,0,3
 727821,Ivo Costantino,2024,A2TP,12458,False,5,5,0,421,1,0,0,0,1
 727821,Ivo Costantino,2023,ARG2,8057,False,38,32,0,1631,4,1,0,0,2
@@ -16104,7 +16171,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1236473,Diego Píriz,2025,URUI,1306,False,7,1,0,21,0,0,0,0,0
 1236473,Diego Píriz,2025,URUC,1306,False,15,2,0,49,0,0,0,0,0
 1236473,Diego Píriz,2025,URU1,1306,False,15,2,0,32,0,0,0,0,1
-1236473,Diego Píriz,2025,URP1,1306,False,6,1,0,34,1,0,0,0,0
+1236473,Diego Píriz,2025,URP1,1306,False,7,1,0,34,1,0,0,0,0
 1236473,Diego Píriz,2024,URUI,1306,False,7,1,0,3,0,0,0,0,1
 1236473,Diego Píriz,2024,URUC,1306,False,15,0,0,0,0,0,0,0,0
 1236473,Diego Píriz,2024,URU1,1306,False,15,2,0,11,0,0,0,0,0
@@ -16118,7 +16185,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 64545,Sebastián Fernández,2025,URUI,1306,False,7,4,0,94,0,0,0,0,0
 64545,Sebastián Fernández,2025,URUC,1306,False,15,13,0,608,3,0,0,0,0
 64545,Sebastián Fernández,2025,URU1,1306,False,15,11,1,481,4,0,0,0,0
-64545,Sebastián Fernández,2025,URP1,1306,False,6,3,0,223,2,2,0,0,0
+64545,Sebastián Fernández,2025,URP1,1306,False,7,4,0,313,3,2,0,0,0
 64545,Sebastián Fernández,2024,URUI,1306,False,7,7,0,422,4,1,0,0,0
 64545,Sebastián Fernández,2024,URUC,1306,False,15,15,0,829,3,1,0,0,0
 64545,Sebastián Fernández,2024,URU1,1306,False,15,14,1,1022,2,3,0,0,2
@@ -16209,17 +16276,17 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 64545,Sebastián Fernández,2006,CS,2619,False,8,7,0,328,0,1,0,0,0
 64545,Sebastián Fernández,2006,COPA,3449,True,6,0,0,0,0,0,0,0,0
 64545,Sebastián Fernández,2006,CLI,2619,False,10,7,0,335,0,0,0,0,2
-64545,Sebastián Fernández,2005,URU1,7477,False,11,6,0,421,2,0,0,0,0
+64545,Sebastián Fernández,2005,URU1,7477,False,11,8,0,506,3,0,0,0,0
 64545,Sebastián Fernández,2005,FS,3449,True,5,1,0,5,0,0,0,0,0
 1380218,Bautista Pereira,2025,URUI,1306,False,7,0,0,0,0,0,0,0,0
-1380218,Bautista Pereira,2025,URUC,1306,False,15,4,0,282,0,0,0,0,0
+1380218,Bautista Pereira,2025,URUC,1306,False,15,7,0,403,1,0,0,0,1
 1380218,Bautista Pereira,2025,URU1,1306,False,8,1,0,27,0,0,0,0,1
-1380218,Bautista Pereira,2025,URP1,1306,False,6,3,0,137,1,0,0,0,0
+1380218,Bautista Pereira,2025,URP1,1306,False,7,4,0,210,1,0,0,0,0
 1380218,Bautista Pereira,2024,CLIY,20352,False,5,5,0,403,1,0,0,0,1
 1536343,Benjamín Azambuja,2025,URUI,1306,False,7,1,0,19,0,0,0,0,0
-1536343,Benjamín Azambuja,2025,URUC,1306,False,13,3,0,134,0,0,0,0,0
+1536343,Benjamín Azambuja,2025,URUC,1306,False,15,3,0,134,0,0,0,0,0
 1536343,Benjamín Azambuja,2025,URU1,1306,False,5,1,0,1,0,0,0,0,0
-1536343,Benjamín Azambuja,2025,URP1,1306,False,6,2,0,29,0,0,0,0,0
+1536343,Benjamín Azambuja,2025,URP1,1306,False,7,2,0,29,0,0,0,0,0
 261182,Darío Denis,2025,URUI,14806,False,1,0,0,0,0,0,0,0,0
 261182,Darío Denis,2025,URUC,14806,False,15,0,0,0,0,0,0,0,0
 261182,Darío Denis,2025,URP1,14806,False,3,3,0,270,0,0,0,0,0
@@ -16999,13 +17066,6 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 692611,Cristian Barros,2019,CLPD,1037,False,15,7,0,120,0,1,6,0,0
 692611,Cristian Barros,2018,URUI,2619,False,7,0,0,0,0,0,0,0,0
 692611,Cristian Barros,2018,URUC,2619,False,15,4,0,93,1,0,0,0,1
-1237379,Nahuel Sena,2025,URUI,14806,False,7,0,7,0,0,0,0,0,0
-1237379,Nahuel Sena,2025,URUC,14806,False,15,0,15,0,0,0,0,0,0
-1237379,Nahuel Sena,2025,URU1,14806,False,15,7,8,390,0,1,0,0,1
-1237379,Nahuel Sena,2025,URP1,14806,False,3,0,3,0,0,0,0,0,0
-1237379,Nahuel Sena,2024,URUC,2619,False,14,3,0,132,0,0,0,0,0
-1237379,Nahuel Sena,2024,URP1,2619,False,4,4,0,128,0,0,0,0,0
-1237379,Nahuel Sena,2023,CLIY,16541,False,3,3,0,185,1,2,0,0,1
 1015627,Bruno Morales,2025,URUI,14806,False,7,3,0,82,0,0,0,0,1
 1015627,Bruno Morales,2025,URUC,14806,False,15,8,0,246,1,0,0,0,1
 1015627,Bruno Morales,2025,URU1,14806,False,15,11,0,681,0,0,0,0,3
@@ -17029,11 +17089,18 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1015627,Bruno Morales,2021,URP1,37535,False,3,2,0,167,0,0,0,0,1
 1015627,Bruno Morales,2021,FS,22989,True,1,1,0,32,0,0,0,0,0
 1015627,Bruno Morales,2021,CLI,37535,False,2,0,0,0,0,0,0,0,0
+1237379,Nahuel Sena,2025,URUI,14806,False,7,0,7,0,0,0,0,0,0
+1237379,Nahuel Sena,2025,URUC,14806,False,15,0,15,0,0,0,0,0,0
+1237379,Nahuel Sena,2025,URU1,14806,False,15,7,8,390,0,1,0,0,1
+1237379,Nahuel Sena,2025,URP1,14806,False,3,0,3,0,0,0,0,0,0
+1237379,Nahuel Sena,2024,URUC,2619,False,14,3,0,132,0,0,0,0,0
+1237379,Nahuel Sena,2024,URP1,2619,False,4,4,0,128,0,0,0,0,0
+1237379,Nahuel Sena,2023,CLIY,16541,False,3,3,0,185,1,2,0,0,1
 1500644,Tiago Rijo,2025,URUI,14806,False,7,4,0,233,0,1,0,0,2
 1500644,Tiago Rijo,2025,URUC,14806,False,15,0,0,0,0,0,0,0,0
 1500644,Tiago Rijo,2025,URU1,14806,False,15,6,0,201,0,1,0,0,1
 1500644,Tiago Rijo,2025,URP1,14806,False,3,3,0,147,0,0,0,0,0
-936714,Mariano Nichele,2026,D1P1,47345,False,1,1,0,68,0,0,0,0,0
+936714,Mariano Nichele,2026,D1P1,47345,False,2,2,0,141,0,0,0,0,0
 936714,Mariano Nichele,2026,D1AP,47345,False,14,14,0,854,0,6,0,0,0
 936714,Mariano Nichele,2026,CCC1,47345,False,4,3,0,265,2,0,6,2,1
 936714,Mariano Nichele,2025,URUI,14806,False,4,0,0,0,0,0,0,0,0

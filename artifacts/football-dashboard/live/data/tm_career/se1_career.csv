@@ -100,7 +100,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 866082,Danilo Al-Saed,2025,UCOL,1109,False,6,1,0,45,0,0,2,0,0
 866082,Danilo Al-Saed,2025,SEC,1109,False,4,1,0,90,0,0,0,0,0
 866082,Danilo Al-Saed,2025,SE1,1109,False,13,1,0,1,0,0,0,0,0
-866082,Danilo Al-Saed,2025,NO1,4309,False,15,11,0,241,1,0,6,2,0
+866082,Danilo Al-Saed,2025,NO1,4309,False,17,11,0,241,1,0,6,2,0
 866082,Danilo Al-Saed,2025,ELQ,1109,False,5,0,0,0,0,0,0,0,0
 866082,Danilo Al-Saed,2025,ECLQ,1109,False,2,0,0,0,0,0,0,0,0
 866082,Danilo Al-Saed,2024,SEC,272,False,3,0,0,0,0,0,0,0,0
@@ -175,8 +175,8 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 495438,Kevin Ackermann,2015,FS,41525,True,1,0,0,0,0,0,0,0,0
 405375,Colin Rösler,2026,UCOL,678,False,4,4,0,360,0,0,4,0,1
 405375,Colin Rösler,2026,ELQ,678,False,2,2,0,78,0,0,0,0,0
-405375,Colin Rösler,2026,DKP,678,False,2,2,0,135,0,0,1,1,0
-405375,Colin Rösler,2026,DK1,678,False,14,9,1,672,0,0,2,0,1
+405375,Colin Rösler,2026,DKP,678,False,3,3,0,196,0,0,2,1,0
+405375,Colin Rösler,2026,DK1,678,False,15,10,1,762,0,0,3,1,1
 405375,Colin Rösler,2026,CLQ,678,False,2,2,0,162,0,0,1,0,0
 405375,Colin Rösler,2025,SEC,496,False,5,5,0,450,0,0,0,0,0
 405375,Colin Rösler,2025,SE1,496,False,14,10,0,850,0,1,6,2,0
@@ -253,7 +253,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 579280,Rasmus Forsell,2017,SE3N,22165,False,1,0,0,0,0,0,0,0,0
 579280,Rasmus Forsell,2017,FS,41525,True,3,2,0,120,0,0,0,0,0
 716897,Rony Jansson,2026,RLN3,225,False,1,1,0,45,0,0,0,0,0
-716897,Rony Jansson,2026,L2,35,False,13,1,4,11,0,0,0,0,0
+716897,Rony Jansson,2026,L2,35,False,14,1,4,11,0,0,0,0,0
 716897,Rony Jansson,2026,DFB,35,False,1,0,1,0,0,0,0,0,0
 716897,Rony Jansson,2025,U21Q,20796,True,7,6,0,540,0,0,0,0,1
 716897,Rony Jansson,2025,SEC,3654,False,4,4,0,360,0,0,0,0,0
@@ -373,7 +373,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 511852,Anthony Olusanya,2017,FI2,3650,False,27,20,0,1202,1,0,0,0,3
 511852,Anthony Olusanya,2016,FI3C,21041,False,17,4,0,177,0,0,0,0,0
 687622,Elliot Stroud,2026,UNLB,3557,True,6,3,0,189,0,0,2,0,0
-687622,Elliot Stroud,2026,GB1,3008,False,12,10,0,661,0,1,6,2,3
+687622,Elliot Stroud,2026,GB1,3008,False,14,11,0,706,0,1,6,2,3
 687622,Elliot Stroud,2026,CLQ,2719,False,3,3,0,233,1,0,0,0,0
 687622,Elliot Stroud,2026,CGB,3008,False,2,2,0,27,0,0,0,0,1
 687622,Elliot Stroud,2025,SEC,2719,False,7,7,0,660,5,1,0,0,1
@@ -391,20 +391,21 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 687622,Elliot Stroud,2021,SE3S,6018,False,30,28,0,2450,6,0,0,0,3
 687622,Elliot Stroud,2018,SE3S,6018,False,17,9,0,548,0,0,0,0,2
 1449278,Zebedee Kennedy,2026,U17Q,23487,True,3,2,0,57,0,0,0,0,0
-1449278,Zebedee Kennedy,2026,ITJ5,49777,False,8,8,0,672,8,1,0,0,0
-1449278,Zebedee Kennedy,2026,IT1,1047,False,3,0,0,0,0,0,0,0,0
-1449278,Zebedee Kennedy,2026,IJ1,14694,False,12,0,0,0,0,0,0,0,0
+1449278,Zebedee Kennedy,2026,ITJ5,49777,False,10,9,0,748,8,1,0,0,0
+1449278,Zebedee Kennedy,2026,IT1,1047,False,5,0,0,0,0,0,0,0,0
+1449278,Zebedee Kennedy,2026,IJ1,14694,False,13,0,0,0,0,0,0,0,0
 1449278,Zebedee Kennedy,2026,FS,41525,True,5,2,0,90,1,0,0,0,0
 1449278,Zebedee Kennedy,2026,FS,23487,True,1,1,0,20,0,0,0,0,0
 1449278,Zebedee Kennedy,2026,CLQ,2719,False,3,0,0,0,0,0,0,0,0
 1449278,Zebedee Kennedy,2026,CL,1047,False,2,0,0,0,0,0,0,0,0
-1449278,Zebedee Kennedy,2026,CITP,14694,False,1,0,0,0,0,0,0,0,0
+1449278,Zebedee Kennedy,2026,CITP,14694,False,2,0,0,0,0,0,0,0,0
+1449278,Zebedee Kennedy,2026,CIT,1047,False,1,0,0,0,0,0,0,0,0
 1449278,Zebedee Kennedy,2025,SEC,2719,False,6,0,0,0,0,0,0,0,0
 1449278,Zebedee Kennedy,2025,SE1,2719,False,14,0,0,0,0,0,0,0,0
 1449278,Zebedee Kennedy,2025,FS,57021,True,6,5,0,182,3,0,0,0,2
 1449278,Zebedee Kennedy,2025,FS,41525,True,6,5,0,201,1,0,0,0,0
 490288,Mamadouba Diaby,2026,SEC,3641,False,1,0,0,0,0,0,0,0,0
-490288,Mamadouba Diaby,2026,E3G2,43454,False,14,10,1,616,0,2,0,0,5
+490288,Mamadouba Diaby,2026,E3G2,43454,False,15,11,1,649,0,2,0,0,6
 490288,Mamadouba Diaby,2025,SEC,3641,False,4,1,0,22,0,0,0,0,0
 490288,Mamadouba Diaby,2025,SE1,3641,False,17,1,0,23,0,0,0,0,0
 490288,Mamadouba Diaby,2024,SEC,3641,False,4,4,0,292,0,0,0,0,3
@@ -469,7 +470,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 295572,Stefano Vecchia,2026,NOPO,5619,False,2,2,0,124,1,0,0,0,0
 295572,Stefano Vecchia,2025,SEC,496,False,5,1,0,31,0,0,0,0,0
 295572,Stefano Vecchia,2025,SE1,496,False,15,2,0,5,0,0,1,1,0
-295572,Stefano Vecchia,2025,NO1,5619,False,9,4,0,111,0,1,3,0,0
+295572,Stefano Vecchia,2025,NO1,5619,False,10,4,0,111,0,1,3,0,0
 295572,Stefano Vecchia,2025,ELQ,496,False,2,0,0,0,0,0,0,0,0
 295572,Stefano Vecchia,2025,EL,496,False,8,3,0,30,0,0,1,0,1
 295572,Stefano Vecchia,2025,CLQ,496,False,6,0,1,0,0,0,0,0,0
@@ -513,7 +514,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 333323,Filip Manojlovic,2026,NOPO,267,False,3,1,2,90,0,0,0,0,0
 333323,Filip Manojlovic,2025,SEC,1044,False,5,3,0,270,0,0,0,0,0
 333323,Filip Manojlovic,2025,SE1,1044,False,14,1,0,90,0,0,0,0,0
-333323,Filip Manojlovic,2025,NO1,267,False,12,4,8,360,0,0,0,0,0
+333323,Filip Manojlovic,2025,NO1,267,False,13,4,8,360,0,0,0,0,0
 333323,Filip Manojlovic,2024,UCOL,3900,False,10,9,0,840,0,0,0,0,1
 333323,Filip Manojlovic,2024,UCOL,1044,False,4,0,0,0,0,0,0,0,0
 333323,Filip Manojlovic,2024,SER1,15276,False,3,0,0,0,0,0,0,0,0
@@ -566,7 +567,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 664349,Leon Hien,2025,SEC,1044,False,4,1,0,1,0,0,0,0,0
 664349,Leon Hien,2025,SE1,1044,False,14,5,0,132,0,0,5,1,0
 664349,Leon Hien,2025,NO45,35028,False,11,2,0,90,0,0,0,0,0
-664349,Leon Hien,2025,NO1,1293,False,12,9,2,664,0,0,4,1,1
+664349,Leon Hien,2025,NO1,1293,False,13,9,2,664,0,0,4,1,1
 664349,Leon Hien,2024,SEC,3641,False,3,3,0,190,0,0,0,0,1
 664349,Leon Hien,2024,SE1,3641,False,30,26,1,2193,2,1,25,3,7
 664349,Leon Hien,2023,NOPO,1058,False,3,0,3,0,0,0,0,0,0
@@ -586,7 +587,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 664349,Leon Hien,2019,SE1,1059,False,30,0,0,0,0,0,0,0,0
 664349,Leon Hien,2018,JUNO,8842,False,10,8,0,643,7,0,0,0,2
 1368526,Sion Oppong,2026,U19Q,23488,True,3,0,0,0,0,0,0,0,0
-1368526,Sion Oppong,2026,FR1,415,False,12,9,0,339,2,2,4,2,1
+1368526,Sion Oppong,2026,FR1,415,False,13,10,0,417,2,2,5,2,1
 1368526,Sion Oppong,2025,U21Q,8595,True,2,2,0,49,0,0,0,0,0
 1368526,Sion Oppong,2025,U19Q,23488,True,6,6,0,268,0,0,0,0,0
 1368526,Sion Oppong,2025,SEC,62885,False,1,0,0,0,0,0,0,0,0
@@ -614,7 +615,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1072185,Elohim Kaboré,2026,FS,5872,True,1,0,0,0,0,0,0,0,0
 1072185,Elohim Kaboré,2026,ELQ,1059,False,2,1,0,14,0,0,0,0,0
 1072185,Elohim Kaboré,2026,ECLQ,1059,False,1,0,0,0,0,0,0,0,0
-1072185,Elohim Kaboré,2026,CCB,28643,False,1,1,0,45,0,0,0,0,0
+1072185,Elohim Kaboré,2026,CCB,28643,False,2,2,0,123,0,0,0,0,0
 1072185,Elohim Kaboré,2026,BE1,28643,False,12,12,0,664,2,0,16,6,1
 1072185,Elohim Kaboré,2026,AFCQ,5872,True,4,4,0,65,2,0,4,2,0
 1072185,Elohim Kaboré,2025,SEC,1059,False,7,5,0,229,3,0,0,0,1
@@ -628,7 +629,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1072185,Elohim Kaboré,2022,CAFC,3891,False,10,1,0,4,0,0,0,0,0
 1072185,Elohim Kaboré,2022,ACL,3891,False,1,1,0,4,0,0,0,0,0
 786613,Gustav Friberg,2026,DKP,12275,False,2,2,0,120,0,0,0,0,1
-786613,Gustav Friberg,2026,DK2,12275,False,14,12,0,752,0,3,2,0,2
+786613,Gustav Friberg,2026,DK2,12275,False,15,12,0,752,0,3,2,0,2
 786613,Gustav Friberg,2025,SEC,1011,False,4,0,0,0,0,0,0,0,0
 786613,Gustav Friberg,2025,SE1,1011,False,15,4,0,199,0,0,1,0,1
 786613,Gustav Friberg,2024,SEC,4414,False,1,1,0,90,0,0,0,0,0
@@ -647,7 +648,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 786613,Gustav Friberg,2019,SE3S,5965,False,30,18,0,822,0,0,0,0,0
 783373,Robbie Ure,2026,UNLB,3380,True,6,4,0,116,0,0,2,0,0
 783373,Robbie Ure,2026,ES1,368,False,14,13,0,603,1,3,14,3,2
-783373,Robbie Ure,2026,CDR,368,False,1,1,0,90,1,0,5,1,0
+783373,Robbie Ure,2026,CDR,368,False,2,2,0,180,4,1,9,5,0
 783373,Robbie Ure,2025,U21Q,16868,True,1,0,0,0,0,0,0,0,0
 783373,Robbie Ure,2025,SEC,7945,False,6,5,0,480,5,1,0,0,0
 783373,Robbie Ure,2025,SE1,7945,False,16,15,0,1346,15,2,46,23,0
@@ -677,7 +678,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 783373,Robbie Ure,2021,SSC,12573,False,4,2,0,23,0,0,0,0,0
 783373,Robbie Ure,2021,19YL,76795,False,5,4,0,258,2,0,0,0,0
 1229808,Abdoulie Manneh,2026,CLQ,2719,False,4,2,0,48,0,0,0,0,0
-1229808,Abdoulie Manneh,2026,CCB,520,False,1,1,0,90,1,0,0,0,0
+1229808,Abdoulie Manneh,2026,CCB,520,False,2,1,1,90,1,0,0,0,0
 1229808,Abdoulie Manneh,2026,BE1,520,False,12,3,9,201,1,0,5,2,0
 1229808,Abdoulie Manneh,2025,SEC,2719,False,7,5,0,315,0,0,0,0,0
 1229808,Abdoulie Manneh,2025,SE1,2719,False,15,11,0,804,2,3,32,10,0
@@ -688,7 +689,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1229808,Abdoulie Manneh,2023,WMQ2,6186,True,4,1,0,77,3,2,0,0,0
 1229808,Abdoulie Manneh,2023,SEC,2719,False,4,4,0,179,0,0,0,0,0
 1229808,Abdoulie Manneh,2023,SE1,2719,False,30,21,0,741,2,1,40,15,4
-375391,Joel Asoro,2026,ZYP1,429,False,11,10,0,480,1,0,0,0,0
+375391,Joel Asoro,2026,ZYP1,429,False,13,12,0,600,2,0,0,0,0
 375391,Joel Asoro,2026,ECLQ,429,False,1,0,0,0,0,0,0,0,0
 375391,Joel Asoro,2025,SE1,1044,False,14,12,0,236,2,0,9,4,1
 375391,Joel Asoro,2025,FRC,347,False,2,1,0,31,0,0,0,0,0
@@ -757,9 +758,9 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 375391,Joel Asoro,2014,JUNO,8955,False,13,5,0,450,3,0,0,0,1
 375391,Joel Asoro,2014,FS,41525,True,3,3,0,153,2,0,0,0,0
 375391,Joel Asoro,2009,FS,8595,True,1,1,0,23,0,0,0,0,0
-1149188,Rockson Yeboah,2026,ES1,331,False,14,3,0,210,0,0,0,0,1
+1149188,Rockson Yeboah,2026,ES1,331,False,15,3,0,210,0,0,0,0,1
 1149188,Rockson Yeboah,2026,ECLQ,801,False,3,3,0,300,0,0,0,0,0
-1149188,Rockson Yeboah,2026,CDR,331,False,1,1,0,90,0,0,1,0,0
+1149188,Rockson Yeboah,2026,CDR,331,False,2,1,0,90,0,0,1,0,0
 1149188,Rockson Yeboah,2026,AFCQ,3441,True,2,0,0,0,0,0,0,0,0
 1149188,Rockson Yeboah,2025,SEC,801,False,5,5,0,471,0,0,0,0,0
 1149188,Rockson Yeboah,2025,SE1,801,False,16,15,0,1196,2,1,9,4,2
@@ -801,7 +802,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 392655,Bogdan Milovanov,2015,ES3B,8510,False,38,9,0,672,0,0,0,0,1
 666951,Saidou Alioum,2026,UCOL,1322,False,4,4,0,284,0,0,8,2,0
 666951,Saidou Alioum,2026,TSP,1322,False,2,0,0,0,0,0,0,0,0
-666951,Saidou Alioum,2026,TS1,1322,False,13,12,1,590,2,1,24,12,5
+666951,Saidou Alioum,2026,TS1,1322,False,14,13,1,650,2,2,24,12,5
 666951,Saidou Alioum,2026,ECLQ,801,False,4,2,0,64,2,0,0,0,1
 666951,Saidou Alioum,2026,ECLQ,1322,False,2,0,2,0,0,0,0,0,0
 666951,Saidou Alioum,2026,AFCQ,3434,True,4,4,0,190,2,0,4,2,1
@@ -831,6 +832,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 156937,Johan Hammar,2025,SEC,1109,False,4,3,0,270,0,0,0,0,0
 156937,Johan Hammar,2025,SE1,1118,False,14,12,0,669,0,0,8,1,1
 156937,Johan Hammar,2025,SE1,1109,False,16,6,0,274,0,0,3,1,0
+156937,Johan Hammar,2025,RESE,1118,False,2,2,0,62,0,0,0,0,0
 156937,Johan Hammar,2025,ELQ,1109,False,6,0,0,0,0,0,0,0,0
 156937,Johan Hammar,2025,ECLQ,1109,False,2,0,0,0,0,0,0,0,0
 156937,Johan Hammar,2024,SEC,1109,False,7,4,0,360,1,0,0,0,2
@@ -885,7 +887,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 156937,Johan Hammar,2012,CNAT,1098,False,7,6,0,465,0,0,0,0,0
 156937,Johan Hammar,2011,GBR,9261,False,1,1,0,90,0,0,0,0,0
 1065043,Pontus Dahbo,2026,NLP,499,False,1,1,0,18,0,0,0,0,0
-1065043,Pontus Dahbo,2026,NL2,499,False,16,10,0,443,0,0,6,1,2
+1065043,Pontus Dahbo,2026,NL2,499,False,17,11,0,448,0,0,6,1,2
 1065043,Pontus Dahbo,2025,UCOL,1109,False,6,4,0,213,0,0,3,1,2
 1065043,Pontus Dahbo,2025,SEC,1109,False,4,4,0,174,1,0,0,0,0
 1065043,Pontus Dahbo,2025,SE1,1109,False,16,9,0,177,0,0,7,0,1
@@ -908,7 +910,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1065043,Pontus Dahbo,2022,FS,24978,True,7,4,0,188,1,0,0,0,0
 1065043,Pontus Dahbo,2022,FS,23488,True,1,1,0,90,0,0,0,0,0
 806994,Mikkel Ladefoged,2026,SEC,5202,False,1,0,0,0,0,0,0,0,0
-806994,Mikkel Ladefoged,2026,GB2,1198,False,15,11,0,446,3,1,17,5,1
+806994,Mikkel Ladefoged,2026,GB2,1198,False,16,12,0,491,3,1,17,5,1
 806994,Mikkel Ladefoged,2026,CGB,1198,False,1,1,0,58,0,0,0,0,0
 806994,Mikkel Ladefoged,2025,SEC,5202,False,4,0,0,0,0,0,0,0,0
 806994,Mikkel Ladefoged,2025,SE1,5202,False,19,14,1,1089,9,2,34,16,4
@@ -934,7 +936,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 806994,Mikkel Ladefoged,2020,DKDD,21135,False,28,19,0,1232,20,1,0,0,2
 980081,Demirel Hodzic,2026,PLIC,41107,False,1,0,0,0,0,0,0,0,0
 980081,Demirel Hodzic,2026,KRC,999,False,2,1,0,25,0,0,0,0,0
-980081,Demirel Hodzic,2026,KR1,999,False,9,7,0,504,0,0,1,0,3
+980081,Demirel Hodzic,2026,KR1,999,False,10,7,0,504,0,0,1,0,3
 980081,Demirel Hodzic,2026,ITC4,41107,False,1,0,0,0,0,0,0,0,0
 980081,Demirel Hodzic,2026,IT4B,41107,False,1,0,0,0,0,0,0,0,0
 980081,Demirel Hodzic,2025,SE1,1118,False,14,7,0,140,0,0,0,0,2
@@ -959,7 +961,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 980081,Demirel Hodzic,2021,ITJ7,91714,False,20,18,0,1113,3,0,0,0,2
 980081,Demirel Hodzic,2021,ITJ4,49759,False,1,1,0,25,0,0,0,0,0
 980081,Demirel Hodzic,2021,IT18,91714,False,2,2,0,12,0,0,0,0,0
-986786,Salifou Soumah,2026,GR1,6418,False,12,7,0,162,1,0,2,1,1
+986786,Salifou Soumah,2026,GR1,6418,False,13,7,1,162,1,0,2,1,1
 986786,Salifou Soumah,2025,SEC,496,False,1,1,0,59,0,0,0,0,0
 986786,Salifou Soumah,2025,SE1,496,False,7,0,0,0,0,0,0,0,0
 986786,Salifou Soumah,2025,PL1,7154,False,15,12,0,279,1,0,12,3,0
@@ -984,7 +986,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 986786,Salifou Soumah,2020,CAFC,3199,False,1,1,0,8,0,0,0,0,0
 989508,Victor Gonçalves Andersson,2026,SEC,272,False,1,0,0,0,0,0,0,0,0
 989508,Victor Gonçalves Andersson,2026,POPO,2420,False,2,2,0,135,0,0,0,0,1
-989508,Victor Gonçalves Andersson,2026,PO1,2420,False,10,3,0,56,0,0,1,0,0
+989508,Victor Gonçalves Andersson,2026,PO1,2420,False,11,3,0,56,0,0,1,0,0
 989508,Victor Gonçalves Andersson,2025,U21Q,8595,True,8,0,0,0,0,0,0,0,0
 989508,Victor Gonçalves Andersson,2025,SEC,272,False,5,0,0,0,0,0,0,0,0
 989508,Victor Gonçalves Andersson,2025,SE1,272,False,17,14,0,506,2,1,15,6,1
@@ -1003,7 +1005,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 989508,Victor Gonçalves Andersson,2021,SE1,272,False,15,1,0,3,0,0,0,0,0
 667869,Johan Karlsson,2026,DKRE,67889,False,1,1,0,45,0,0,0,0,0
 667869,Johan Karlsson,2026,DKP,443,False,2,2,0,47,0,1,1,0,0
-667869,Johan Karlsson,2026,DK2,443,False,12,11,0,975,1,0,5,1,0
+667869,Johan Karlsson,2026,DK2,443,False,13,12,0,1065,1,0,5,1,0
 667869,Johan Karlsson,2025,SEC,496,False,5,5,0,386,0,0,0,0,0
 667869,Johan Karlsson,2025,SE1,496,False,17,10,0,296,0,0,0,0,0
 667869,Johan Karlsson,2025,ELQ,496,False,2,0,0,0,0,0,0,0,0
@@ -1034,7 +1036,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1584715,Philip Abrahamsson,2026,CLQ,2719,False,1,0,0,0,0,0,0,0,0
 1584715,Philip Abrahamsson,2025,SE1,2719,False,2,0,0,0,0,0,0,0,0
 1010277,Bork Bang-Kittilsen,2026,ELQ,2719,False,2,0,0,0,0,0,0,0,0
-1010277,Bork Bang-Kittilsen,2026,DK2,5776,False,11,9,0,334,0,1,13,5,0
+1010277,Bork Bang-Kittilsen,2026,DK2,5776,False,12,10,0,368,0,1,15,6,0
 1010277,Bork Bang-Kittilsen,2026,CLQ,2719,False,4,0,0,0,0,0,0,0,0
 1010277,Bork Bang-Kittilsen,2025,SEC,2719,False,7,4,0,186,0,0,0,0,0
 1010277,Bork Bang-Kittilsen,2025,SE1,2719,False,16,6,0,145,0,0,6,1,0
@@ -1055,8 +1057,8 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1010277,Bork Bang-Kittilsen,2021,NO31,35023,False,22,1,0,23,0,0,0,0,0
 695868,Filip Jakobsson,2021,LNR2,49127,False,1,1,0,2,0,0,0,0,0
 695868,Filip Jakobsson,2019,BJ2,32710,False,21,9,0,252,0,0,0,0,0
-405313,Hampus Finndell,2026,POPU,2300,False,1,0,0,0,0,0,0,0,0
-405313,Hampus Finndell,2026,PL1,2300,False,12,4,0,164,0,0,0,0,1
+405313,Hampus Finndell,2026,POPU,2300,False,2,0,0,0,0,0,0,0,0
+405313,Hampus Finndell,2026,PL1,2300,False,13,4,0,164,0,0,0,0,1
 405313,Hampus Finndell,2026,ELQ,2300,False,1,0,0,0,0,0,0,0,0
 405313,Hampus Finndell,2026,EL,2300,False,5,2,0,72,0,0,0,0,0
 405313,Hampus Finndell,2025,SEC,1044,False,5,4,0,264,0,0,0,0,1
@@ -1174,7 +1176,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 496989,Nino Zugelj,2016,U17Q,22906,True,2,1,0,12,0,0,0,0,0
 1303481,Frode Aronsson,2026,SEC,1101,False,1,1,0,86,1,0,0,0,0
 1303481,Frode Aronsson,2026,DKP,3426,False,2,1,1,45,0,0,0,0,0
-1303481,Frode Aronsson,2026,DK2,3426,False,11,4,4,153,0,0,0,0,0
+1303481,Frode Aronsson,2026,DK2,3426,False,12,4,4,153,0,0,0,0,0
 1303481,Frode Aronsson,2025,SEC,1101,False,4,2,0,98,0,0,0,0,1
 1303481,Frode Aronsson,2025,SE1,1101,False,18,4,0,42,0,0,1,1,0
 1303481,Frode Aronsson,2024,SEC,1101,False,5,1,0,42,0,0,0,0,0
@@ -1182,7 +1184,8 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1303481,Frode Aronsson,2024,ELQ,1101,False,2,0,0,0,0,0,0,0,0
 1303481,Frode Aronsson,2024,EL,1101,False,8,0,0,0,0,0,0,0,0
 1303481,Frode Aronsson,2023,SE1,1101,False,12,0,0,0,0,0,0,0,0
-620696,Ibrahim Diabate,2026,TR1,39722,False,11,11,0,422,2,0,17,5,0
+620696,Ibrahim Diabate,2026,TRP,39722,False,1,1,0,55,0,0,0,0,0
+620696,Ibrahim Diabate,2026,TR1,39722,False,12,12,0,445,2,1,17,5,0
 620696,Ibrahim Diabate,2026,ECLQ,7009,False,2,0,0,0,0,0,0,0,0
 620696,Ibrahim Diabate,2025,SEC,7009,False,1,1,0,15,0,0,0,0,0
 620696,Ibrahim Diabate,2025,SE1,7009,False,7,0,0,0,0,0,0,0,0
@@ -1268,7 +1271,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 418559,Erik Botheim,2026,CL,239,False,5,5,0,356,2,1,7,2,0
 418559,Erik Botheim,2025,SEC,496,False,5,4,1,318,4,0,0,0,1
 418559,Erik Botheim,2025,SE1,496,False,19,19,0,1522,10,3,31,17,0
-418559,Erik Botheim,2025,NO1,239,False,10,10,0,763,6,2,36,17,1
+418559,Erik Botheim,2025,NO1,239,False,11,11,0,848,6,3,40,17,2
 418559,Erik Botheim,2025,FS,3440,True,6,0,2,0,0,0,0,0,0
 418559,Erik Botheim,2025,FIWC,3440,True,6,0,0,0,0,0,0,0,0
 418559,Erik Botheim,2025,ELQ,496,False,2,0,2,0,0,0,0,0,0
@@ -1357,7 +1360,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 864665,Henry Atola Meja,2019,AFCQ,8987,True,2,0,0,0,0,0,0,0,0
 805190,Sebastian Clemmensen,2026,SEC,801,False,1,0,0,0,0,0,0,0,0
 805190,Sebastian Clemmensen,2026,POPO,2425,False,2,2,0,146,0,0,0,0,0
-805190,Sebastian Clemmensen,2026,PO1,2425,False,8,7,0,408,1,1,6,2,0
+805190,Sebastian Clemmensen,2026,PO1,2425,False,9,8,0,453,1,1,7,2,0
 805190,Sebastian Clemmensen,2026,ECLQ,801,False,4,4,0,333,0,0,0,0,0
 805190,Sebastian Clemmensen,2025,SEC,801,False,5,4,0,198,1,0,0,0,0
 805190,Sebastian Clemmensen,2025,SE1,801,False,19,16,0,980,3,3,36,8,1
@@ -1380,7 +1383,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 369911,Filip Ottosson,2025,SEC,801,False,4,4,0,353,0,0,0,0,0
 369911,Filip Ottosson,2025,SE1,801,False,19,14,0,761,1,0,8,2,2
 369911,Filip Ottosson,2025,NOPO,6399,False,1,0,0,0,0,0,0,0,0
-369911,Filip Ottosson,2025,NO1,353,False,9,9,0,624,0,1,3,0,0
+369911,Filip Ottosson,2025,NO1,353,False,11,11,0,804,0,2,4,0,1
 369911,Filip Ottosson,2024,NOPO,6399,False,3,1,0,45,0,0,0,0,0
 369911,Filip Ottosson,2024,NO1,6399,False,30,30,0,2693,1,2,14,4,3
 369911,Filip Ottosson,2023,NOPO,6399,False,1,1,0,90,0,0,0,0,0
@@ -1470,8 +1473,8 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 258561,Tim Erlandsson,2012,17EU,23487,True,4,0,0,0,0,0,0,0,0
 875631,Sanders Ngabo,2026,SEC,1109,False,1,0,0,0,0,0,0,0,0
 875631,Sanders Ngabo,2026,DKRE,62691,False,1,1,0,60,0,0,0,0,0
-875631,Sanders Ngabo,2026,DKP,369,False,2,2,0,149,0,0,2,0,1
-875631,Sanders Ngabo,2026,DK1,369,False,10,3,0,25,0,0,1,1,0
+875631,Sanders Ngabo,2026,DKP,369,False,3,2,0,149,0,0,2,0,1
+875631,Sanders Ngabo,2026,DK1,369,False,11,3,0,25,0,0,1,1,0
 875631,Sanders Ngabo,2025,UCOL,1109,False,6,3,0,62,0,0,1,0,0
 875631,Sanders Ngabo,2025,SEC,1109,False,4,3,0,173,0,0,0,0,0
 875631,Sanders Ngabo,2025,SE1,1109,False,19,10,0,235,0,0,6,1,0
@@ -1508,7 +1511,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 875631,Sanders Ngabo,2020,DKDL,14363,False,13,7,0,358,2,0,0,0,0
 673173,Frederik Ihler,2026,SEC,1101,False,1,1,0,90,1,0,0,0,0
 673173,Frederik Ihler,2026,NLP,724,False,1,1,0,90,0,0,2,1,0
-673173,Frederik Ihler,2026,NL2,724,False,13,11,0,226,3,1,12,9,1
+673173,Frederik Ihler,2026,NL2,724,False,13,12,0,238,3,1,12,9,1
 673173,Frederik Ihler,2025,SEC,1101,False,4,4,0,296,0,0,0,0,0
 673173,Frederik Ihler,2025,SE1,1101,False,19,14,0,546,2,1,16,6,2
 673173,Frederik Ihler,2024,UCOL,687,False,10,9,0,294,4,0,8,5,0
@@ -1539,8 +1542,8 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 673173,Frederik Ihler,2018,DKDL,9066,False,2,2,0,72,1,2,0,0,0
 501454,Noah Christoffersson,2026,UCOL,938,False,4,3,0,58,0,0,2,0,0
 501454,Noah Christoffersson,2026,SEC,1118,False,1,0,0,0,0,0,0,0,0
-501454,Noah Christoffersson,2026,SCC,938,False,1,1,0,71,0,0,0,0,0
-501454,Noah Christoffersson,2026,C1,938,False,11,11,0,373,1,2,8,5,0
+501454,Noah Christoffersson,2026,SCC,938,False,2,2,0,128,3,0,0,0,0
+501454,Noah Christoffersson,2026,C1,938,False,12,12,0,415,1,2,9,5,0
 501454,Noah Christoffersson,2025,SEC,1118,False,4,3,0,160,0,0,0,0,0
 501454,Noah Christoffersson,2025,SE1,1118,False,19,18,0,1338,8,1,39,17,0
 501454,Noah Christoffersson,2024,SEC,1118,False,4,2,0,168,1,0,0,0,0
@@ -1661,6 +1664,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 469852,Ian Hoffmann,2026,UCOL,2719,False,4,2,0,99,0,0,1,0,0
 469852,Ian Hoffmann,2026,SEC,2719,False,1,0,0,0,0,0,0,0,0
 469852,Ian Hoffmann,2026,PLSC,238,False,1,0,0,0,0,0,0,0,0
+469852,Ian Hoffmann,2026,PL1,238,False,1,0,0,0,0,0,0,0,0
 469852,Ian Hoffmann,2026,ELQ,2719,False,2,1,0,20,0,0,0,0,0
 469852,Ian Hoffmann,2026,CLQ,2719,False,4,1,0,56,0,0,0,0,0
 469852,Ian Hoffmann,2025,SE1,2719,False,18,8,0,272,0,0,1,0,2
@@ -1700,6 +1704,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1595180,Paul Colley,2026,UCOL,2719,False,4,0,0,0,0,0,0,0,0
 1595180,Paul Colley,2026,SEC,2719,False,1,0,0,0,0,0,0,0,0
 1595180,Paul Colley,2025,SE1,2719,False,14,0,0,0,0,0,0,0,0
+867678,Harun Ibrahim,2026,UAE1,13613,False,1,0,0,0,0,0,0,0,0
 867678,Harun Ibrahim,2026,SEC,1109,False,1,1,0,90,0,0,0,0,0
 867678,Harun Ibrahim,2025,UASC,13613,False,1,0,0,0,0,0,0,0,0
 867678,Harun Ibrahim,2025,UALC,13613,False,2,1,0,28,0,0,0,0,0
@@ -1732,7 +1737,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 877260,Markus Haaland,2025,U21Q,16854,True,2,2,0,68,0,0,0,0,0
 877260,Markus Haaland,2025,SE1,1109,False,14,6,0,80,0,0,2,0,0
 877260,Markus Haaland,2025,NOPO,1100,False,5,5,0,285,0,0,0,0,0
-877260,Markus Haaland,2025,NO1,1100,False,16,10,0,250,2,0,7,3,0
+877260,Markus Haaland,2025,NO1,1100,False,17,10,0,250,2,0,7,3,0
 877260,Markus Haaland,2025,ELQ,1100,False,4,4,0,121,0,0,0,0,0
 877260,Markus Haaland,2025,EL,1100,False,10,8,0,306,0,0,1,0,0
 877260,Markus Haaland,2025,CLQ,1100,False,2,1,0,32,0,0,1,0,0
@@ -1783,43 +1788,6 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 934722,Viktor Andersson,2021,SE1,496,False,21,0,0,0,0,0,0,0,0
 934722,Viktor Andersson,2021,FS,24978,True,2,1,0,90,0,0,0,0,0
 934722,Viktor Andersson,2021,19YL,45506,False,6,1,0,90,0,0,0,0,0
-627760,Noah Shamoun,2026,SEC,3654,False,1,0,0,0,0,0,0,0,0
-627760,Noah Shamoun,2026,FS,13674,True,4,4,0,196,0,0,0,0,0
-627760,Noah Shamoun,2026,DK1,5724,False,2,0,0,0,0,0,0,0,0
-627760,Noah Shamoun,2025,SEC,3622,False,1,0,0,0,0,0,0,0,0
-627760,Noah Shamoun,2025,SE2,3622,False,14,7,0,327,0,1,0,0,0
-627760,Noah Shamoun,2025,SE1,3654,False,15,7,0,203,0,0,4,1,0
-627760,Noah Shamoun,2025,FS,13674,True,3,0,0,0,0,0,0,0,0
-627760,Noah Shamoun,2025,DKAR,5724,False,2,0,0,0,0,0,0,0,0
-627760,Noah Shamoun,2025,DK1,5724,False,4,0,0,0,0,0,0,0,0
-627760,Noah Shamoun,2024,SE1,3622,False,16,14,0,865,2,3,20,4,1
-627760,Noah Shamoun,2024,FS,13674,True,5,4,0,168,0,1,1,0,0
-627760,Noah Shamoun,2024,FARQ,13674,True,1,0,0,0,0,0,0,0,0
-627760,Noah Shamoun,2024,DKRE,62688,False,6,4,0,299,0,0,0,0,0
-627760,Noah Shamoun,2024,DKPL,5724,False,1,0,0,0,0,0,0,0,0
-627760,Noah Shamoun,2024,DKP,5724,False,2,1,0,61,0,0,0,0,0
-627760,Noah Shamoun,2024,DKMR,5724,False,10,3,0,47,0,0,0,0,1
-627760,Noah Shamoun,2024,DK1,5724,False,22,8,0,190,0,0,2,1,0
-627760,Noah Shamoun,2024,ARCP,13674,True,4,0,0,0,0,0,0,0,0
-627760,Noah Shamoun,2024,ACQU,13674,True,6,0,0,0,0,0,0,0,0
-627760,Noah Shamoun,2023,WMQ1,13674,True,4,2,0,39,0,0,0,0,0
-627760,Noah Shamoun,2023,SEC,3654,False,1,1,0,87,1,0,0,0,0
-627760,Noah Shamoun,2023,ECLQ,3654,False,2,2,0,83,0,0,0,0,0
-627760,Noah Shamoun,2023,DKPL,5724,False,1,0,0,0,0,0,0,0,0
-627760,Noah Shamoun,2023,DKAR,5724,False,10,2,0,55,0,0,1,1,0
-627760,Noah Shamoun,2023,DK1,5724,False,5,2,0,65,0,0,3,2,0
-627760,Noah Shamoun,2022,SEC,3654,False,5,4,0,210,0,1,0,0,0
-627760,Noah Shamoun,2022,SE1,3654,False,30,27,1,1152,3,1,23,7,3
-627760,Noah Shamoun,2022,FS,8595,True,1,1,0,12,0,0,0,0,0
-627760,Noah Shamoun,2021,SEC,3654,False,5,4,0,275,0,0,0,0,0
-627760,Noah Shamoun,2021,SE1,3654,False,30,27,0,1119,3,2,27,10,0
-627760,Noah Shamoun,2021,FS,46607,True,2,2,0,70,0,0,0,0,0
-627760,Noah Shamoun,2020,SEC,3654,False,3,0,0,0,0,0,0,0,0
-627760,Noah Shamoun,2020,SE1,3654,False,30,20,0,654,0,0,13,3,1
-627760,Noah Shamoun,2019,SE3S,45537,False,30,26,0,2035,4,2,0,0,2
-627760,Noah Shamoun,2018,SEC,45537,False,3,0,0,0,0,0,0,0,0
-627760,Noah Shamoun,2018,SE3S,45537,False,30,19,0,724,2,1,0,0,0
-627760,Noah Shamoun,2017,SE3S,7556,False,1,0,0,0,0,0,0,0,0
 1129935,Momoh Kamara,2026,SEC,1101,False,1,0,0,0,0,0,0,0,0
 1129935,Momoh Kamara,2026,AFCQ,6187,True,4,4,0,314,0,0,4,0,0
 1129935,Momoh Kamara,2025,SE1,1101,False,30,26,0,1744,6,3,56,16,2
@@ -1833,6 +1801,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1129935,Momoh Kamara,2023,P23Q,75123,False,6,2,0,178,1,0,0,0,0
 1129935,Momoh Kamara,2022,TDV,106485,False,3,3,0,263,0,0,0,0,0
 492104,Abdelrahman Boudah,2026,SEC,5202,False,1,1,0,71,1,0,0,0,0
+492104,Abdelrahman Boudah,2026,JAP2,8344,False,1,0,0,0,0,0,0,0,0
 492104,Abdelrahman Boudah,2025,SEC,5202,False,1,0,0,0,0,0,0,0,0
 492104,Abdelrahman Boudah,2025,SE1,5202,False,30,22,0,1189,1,4,29,8,1
 492104,Abdelrahman Boudah,2025,J2J3,8344,False,4,3,0,65,0,0,0,0,0
@@ -1865,9 +1834,10 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 800230,Viktor Ekblom,2026,ECLQ,1293,False,4,0,0,0,0,0,0,0,0
 800230,Viktor Ekblom,2025,SEC,5196,False,1,1,0,62,0,0,0,0,0
 800230,Viktor Ekblom,2025,SE1,1118,False,11,9,0,349,4,0,15,6,2
+800230,Viktor Ekblom,2025,RESE,1118,False,1,1,0,63,0,1,0,0,0
 800230,Viktor Ekblom,2025,NOPO,1293,False,1,0,0,0,0,0,0,0,0
 800230,Viktor Ekblom,2025,NO45,35028,False,1,1,0,90,0,0,0,0,0
-800230,Viktor Ekblom,2025,NO1,1293,False,18,1,0,20,0,0,0,0,0
+800230,Viktor Ekblom,2025,NO1,1293,False,19,1,0,20,0,0,0,0,0
 800230,Viktor Ekblom,2024,SE2,5196,False,30,15,0,1140,9,1,0,0,3
 800230,Viktor Ekblom,2023,SE3S,22970,False,30,23,1,1808,12,0,0,0,5
 800230,Viktor Ekblom,2023,RESU,22970,False,2,2,0,155,2,0,0,0,2
@@ -1913,7 +1883,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 773062,Robin Dzabic,2026,SEC,3641,False,1,1,0,45,0,0,0,0,0
 773062,Robin Dzabic,2025,SE1,3641,False,19,16,1,893,0,1,22,5,3
 773062,Robin Dzabic,2025,NOPO,6399,False,1,0,0,0,0,0,0,0,0
-773062,Robin Dzabic,2025,NO1,6399,False,11,9,0,81,0,0,2,0,0
+773062,Robin Dzabic,2025,NO1,6399,False,12,9,0,81,0,0,2,0,0
 773062,Robin Dzabic,2024,SEC,2294,False,3,1,0,30,0,0,0,0,0
 773062,Robin Dzabic,2024,NOPO,6399,False,3,3,0,270,0,1,0,0,0
 773062,Robin Dzabic,2024,NO1,6399,False,30,21,0,767,3,2,19,7,3
@@ -2277,7 +2247,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1104139,Victor Ekström,2023,SE1,7945,False,30,6,0,79,0,0,0,0,0
 1104139,Victor Ekström,2022,SE3N,46434,False,30,27,0,2399,0,1,0,0,0
 1069499,Ben Magnusson,2026,SEC,7945,False,1,1,0,90,0,0,0,0,0
-1069499,Ben Magnusson,2026,FS,57021,True,3,0,0,0,0,0,0,0,0
+1069499,Ben Magnusson,2026,FS,57021,True,4,0,0,0,0,0,0,0,0
 1069499,Ben Magnusson,2026,FS,24978,True,6,0,0,0,0,0,0,0,0
 1069499,Ben Magnusson,2025,SEC,7945,False,6,0,0,0,0,0,0,0,0
 1069499,Ben Magnusson,2025,SE3N,75341,False,16,7,0,585,0,0,0,0,1
@@ -2794,7 +2764,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 41653,Johan Dahlin,2004,NOPO,175,False,3,0,0,0,0,0,0,0,0
 41653,Johan Dahlin,2004,NO1,175,False,26,0,0,0,0,0,0,0,0
 1016314,William Nieroth Lundgren,2026,SEC,496,False,1,1,0,90,0,0,0,0,0
-1016314,William Nieroth Lundgren,2026,FS,57021,True,3,0,0,0,0,0,0,0,0
+1016314,William Nieroth Lundgren,2026,FS,57021,True,4,0,0,0,0,0,0,0,0
 1016314,William Nieroth Lundgren,2025,SEC,496,False,4,0,0,0,0,0,0,0,0
 1016314,William Nieroth Lundgren,2025,SEC,45631,False,2,1,0,90,0,0,0,0,0
 1016314,William Nieroth Lundgren,2025,SE1,496,False,30,1,0,90,0,0,0,0,0
@@ -3232,7 +3202,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1376817,Vicente Ponnert Hidalgo,2025,EL,496,False,2,0,0,0,0,0,0,0,0
 1376817,Vicente Ponnert Hidalgo,2024,FS,57021,True,2,2,0,180,0,0,0,0,0
 1376817,Vicente Ponnert Hidalgo,2024,FS,41525,True,6,3,0,167,0,0,0,0,0
-1069507,Amadeus Sundgren,2026,FS,57021,True,3,0,0,0,0,0,0,0,0
+1069507,Amadeus Sundgren,2026,FS,57021,True,4,0,0,0,0,0,0,0,0
 1069507,Amadeus Sundgren,2026,FS,24978,True,6,0,0,0,0,0,0,0,0
 1069507,Amadeus Sundgren,2025,SE1,496,False,8,2,0,51,0,0,1,1,0
 1069507,Amadeus Sundgren,2025,FS,57021,True,6,0,0,0,0,0,0,0,0
@@ -3657,8 +3627,8 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 795274,Mayckel Lahdo,2019,SE3N,6012,False,23,21,0,1441,5,1,0,0,1
 795274,Mayckel Lahdo,2019,SE1,1059,False,7,0,0,0,0,0,0,0,0
 795274,Mayckel Lahdo,2019,JUNO,8842,False,3,1,0,90,1,0,0,0,0
-731771,Taha Ali,2026,GRP,1091,False,3,2,1,91,0,0,0,0,0
-731771,Taha Ali,2026,GR1,1091,False,12,4,8,194,1,1,2,1,0
+731771,Taha Ali,2026,GRP,1091,False,4,2,2,91,0,0,0,0,0
+731771,Taha Ali,2026,GR1,1091,False,13,4,9,194,1,1,2,1,0
 731771,Taha Ali,2026,ELQ,1091,False,4,1,3,14,0,0,0,0,0
 731771,Taha Ali,2026,ECLQ,1091,False,2,0,1,0,0,0,0,0,0
 731771,Taha Ali,2025,SEC,496,False,5,5,0,362,0,0,0,0,0
@@ -3692,8 +3662,8 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 731771,Taha Ali,2019,SEC,23224,False,3,3,0,270,1,0,0,0,0
 731771,Taha Ali,2019,SE3N,23224,False,30,29,0,2126,10,5,0,0,2
 377665,Arnór Sigurdsson,2026,UNLC,3574,True,6,4,0,126,0,0,5,1,0
-377665,Arnór Sigurdsson,2026,GRP,9,False,4,2,0,72,0,0,0,0,1
-377665,Arnór Sigurdsson,2026,GR1,9,False,12,8,1,522,1,0,4,2,1
+377665,Arnór Sigurdsson,2026,GRP,9,False,5,2,1,72,0,0,0,0,1
+377665,Arnór Sigurdsson,2026,GR1,9,False,13,8,1,522,1,0,4,2,1
 377665,Arnór Sigurdsson,2025,SEC,496,False,5,4,0,308,1,0,0,0,0
 377665,Arnór Sigurdsson,2025,SE1,496,False,10,4,0,106,0,0,0,0,0
 377665,Arnór Sigurdsson,2025,FS,3574,True,5,2,0,92,0,0,0,0,0
@@ -4249,7 +4219,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 933725,Waylon Renecke,2021,FAYC,6898,False,1,0,0,0,0,0,0,0,0
 933725,Waylon Renecke,2020,FS,53638,True,1,1,0,90,0,0,0,0,0
 1016301,Oscar Steinke Brånby,2026,SEC,1059,False,1,1,0,90,0,0,0,0,0
-1016301,Oscar Steinke Brånby,2026,FS,57021,True,3,0,0,0,0,0,0,0,0
+1016301,Oscar Steinke Brånby,2026,FS,57021,True,4,0,0,0,0,0,0,0,0
 1016301,Oscar Steinke Brånby,2026,ELQ,1059,False,2,0,0,0,0,0,0,0,0
 1016301,Oscar Steinke Brånby,2026,ECLQ,1059,False,2,1,0,12,0,0,0,0,0
 1016301,Oscar Steinke Brånby,2025,SEC,1059,False,6,3,0,29,0,0,0,0,0
@@ -4696,7 +4666,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 579289,Paulos Abraham,2019,U21Q,8595,True,4,3,0,62,2,0,0,0,0
 579289,Paulos Abraham,2019,SEC,272,False,1,1,0,71,1,0,0,0,1
 579289,Paulos Abraham,2019,SEC,1092,False,3,3,0,270,1,1,0,0,0
-579289,Paulos Abraham,2019,SE1,272,False,30,27,0,2044,3,4,35,12,1
+579289,Paulos Abraham,2019,SE1,272,False,30,26,0,1954,3,4,35,12,1
 579289,Paulos Abraham,2019,FS,24978,True,1,1,0,18,0,0,0,0,0
 579289,Paulos Abraham,2018,JUNO,8955,False,7,5,0,450,7,0,0,0,1
 579289,Paulos Abraham,2017,FS,41525,True,3,3,0,120,0,0,0,0,0
@@ -5210,6 +5180,90 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 912072,Bo Hegland,2020,NOPO,30831,False,1,0,0,0,0,0,0,0,0
 912072,Bo Hegland,2020,NO44,30831,False,13,7,0,132,2,0,0,0,0
 912072,Bo Hegland,2018,NO42,30831,False,3,2,0,8,0,0,0,0,0
+403673,Mikael Anderson,2026,UNLC,3574,True,6,3,0,195,0,1,2,0,0
+403673,Mikael Anderson,2026,UCOL,678,False,4,1,2,21,0,0,0,0,0
+403673,Mikael Anderson,2026,ELQ,678,False,2,2,0,71,0,0,1,0,0
+403673,Mikael Anderson,2026,DKP,678,False,3,2,1,130,1,0,1,0,0
+403673,Mikael Anderson,2026,DK1,678,False,17,10,4,604,0,0,13,1,2
+403673,Mikael Anderson,2026,CLQ,678,False,4,4,0,276,0,0,5,1,1
+403673,Mikael Anderson,2025,SEC,1044,False,5,4,0,249,2,0,0,0,2
+403673,Mikael Anderson,2025,SE1,1044,False,9,4,0,200,2,1,12,7,0
+403673,Mikael Anderson,2025,FS,3574,True,5,2,0,86,0,0,0,0,1
+403673,Mikael Anderson,2024,WMQ6,3574,True,6,4,0,94,0,0,2,1,1
+403673,Mikael Anderson,2024,UNPO,3574,True,2,0,0,0,0,0,0,0,0
+403673,Mikael Anderson,2024,UNLB,3574,True,6,3,0,190,0,1,3,0,0
+403673,Mikael Anderson,2024,SE1,1044,False,16,14,1,1127,4,2,30,14,4
+403673,Mikael Anderson,2024,FS,3574,True,2,2,0,46,0,0,0,0,0
+403673,Mikael Anderson,2024,DKP,678,False,4,4,0,247,0,0,3,1,0
+403673,Mikael Anderson,2024,DKMR,678,False,10,8,1,561,1,1,19,5,1
+403673,Mikael Anderson,2024,DK1,678,False,22,22,0,1957,5,8,54,23,4
+403673,Mikael Anderson,2023,POEM,3574,True,2,2,0,15,0,0,0,0,0
+403673,Mikael Anderson,2023,FS,3574,True,4,2,0,126,0,0,0,0,0
+403673,Mikael Anderson,2023,ECLQ,678,False,2,2,0,92,0,0,0,0,0
+403673,Mikael Anderson,2023,DKP,678,False,7,7,0,592,1,1,9,2,1
+403673,Mikael Anderson,2023,DKMR,678,False,10,10,0,838,0,2,11,0,0
+403673,Mikael Anderson,2023,DK1,678,False,22,20,1,1589,1,3,43,22,3
+403673,Mikael Anderson,2022,UNLB,3574,True,4,3,0,61,1,0,2,2,0
+403673,Mikael Anderson,2022,FS,3574,True,7,3,0,108,0,0,0,0,1
+403673,Mikael Anderson,2022,EMQ,3574,True,10,6,0,193,0,0,4,0,0
+403673,Mikael Anderson,2022,DKP,678,False,3,1,0,90,0,0,2,0,0
+403673,Mikael Anderson,2022,DKMR,678,False,10,10,0,840,3,0,29,9,2
+403673,Mikael Anderson,2022,DK1,678,False,22,16,0,1166,2,2,34,13,2
+403673,Mikael Anderson,2021,FS,3574,True,5,1,0,90,0,0,0,0,0
+403673,Mikael Anderson,2021,DKRQ,62687,False,1,1,0,90,0,0,0,0,0
+403673,Mikael Anderson,2021,DKRE,62685,False,1,1,0,62,0,0,0,0,0
+403673,Mikael Anderson,2021,DKP,678,False,2,1,0,46,0,0,2,1,0
+403673,Mikael Anderson,2021,DKAR,678,False,10,7,1,577,0,0,19,6,2
+403673,Mikael Anderson,2021,DK1,865,False,7,4,2,126,0,0,3,0,0
+403673,Mikael Anderson,2021,DK1,678,False,15,13,0,986,5,1,22,8,5
+403673,Mikael Anderson,2021,CLQ,865,False,4,1,2,72,0,0,0,0,0
+403673,Mikael Anderson,2020,WMQ6,3574,True,10,2,0,69,0,0,0,0,0
+403673,Mikael Anderson,2020,UNLA,3574,True,6,2,0,63,0,0,1,1,0
+403673,Mikael Anderson,2020,FS,3574,True,3,2,0,102,1,0,0,0,1
+403673,Mikael Anderson,2020,DKP,865,False,6,5,0,347,0,0,0,0,0
+403673,Mikael Anderson,2020,DKMR,865,False,10,10,0,375,1,1,8,5,1
+403673,Mikael Anderson,2020,DK1,865,False,22,16,0,693,0,1,17,4,1
+403673,Mikael Anderson,2020,CLQ,865,False,4,3,0,30,0,0,0,0,0
+403673,Mikael Anderson,2020,CL,865,False,6,5,0,164,0,0,4,1,1
+403673,Mikael Anderson,2020,21EU,22414,True,3,3,0,205,0,0,0,0,1
+403673,Mikael Anderson,2019,U21Q,22414,True,10,3,0,206,0,2,0,0,0
+403673,Mikael Anderson,2019,POEM,3574,True,2,0,0,0,0,0,0,0,0
+403673,Mikael Anderson,2019,FS,3574,True,2,1,0,89,0,0,0,0,0
+403673,Mikael Anderson,2019,FS,22414,True,1,0,0,0,0,0,0,0,0
+403673,Mikael Anderson,2019,ELQ,865,False,2,2,0,100,0,0,0,0,0
+403673,Mikael Anderson,2019,DKRQ,62685,False,1,1,0,90,0,0,0,0,0
+403673,Mikael Anderson,2019,DKRE,62685,False,6,2,0,140,0,1,0,0,0
+403673,Mikael Anderson,2019,DKP,865,False,1,0,0,0,0,0,0,0,0
+403673,Mikael Anderson,2019,DKMR,865,False,10,9,1,628,0,2,9,0,1
+403673,Mikael Anderson,2019,DK1,865,False,26,22,0,1253,4,2,17,7,4
+403673,Mikael Anderson,2018,UNLA,3574,True,4,0,0,0,0,0,0,0,0
+403673,Mikael Anderson,2018,PON2,798,False,2,1,0,4,0,0,0,0,0
+403673,Mikael Anderson,2018,NLP,798,False,1,0,0,0,0,0,0,0,0
+403673,Mikael Anderson,2018,NLBV,18333,False,5,2,1,180,0,0,0,0,0
+403673,Mikael Anderson,2018,NLBB,18333,False,10,6,3,512,6,0,0,0,0
+403673,Mikael Anderson,2018,NL1,798,False,34,17,5,708,1,1,12,4,1
+403673,Mikael Anderson,2018,FS,3574,True,4,0,0,0,0,0,0,0,0
+403673,Mikael Anderson,2018,FS,22414,True,5,3,0,141,0,0,0,0,0
+403673,Mikael Anderson,2018,EMQ,3574,True,10,2,0,60,0,1,0,0,0
+403673,Mikael Anderson,2017,U21Q,22414,True,7,5,0,433,0,0,0,0,2
+403673,Mikael Anderson,2017,FS,3574,True,5,0,0,0,0,0,0,0,0
+403673,Mikael Anderson,2017,FS,22414,True,1,1,0,18,0,0,0,0,0
+403673,Mikael Anderson,2017,FIWC,3574,True,3,0,0,0,0,0,0,0,0
+403673,Mikael Anderson,2017,ELQ,865,False,8,0,0,0,0,0,0,0,0
+403673,Mikael Anderson,2017,DKRL,19657,False,2,2,0,180,2,0,0,0,0
+403673,Mikael Anderson,2017,DKRE,62685,False,2,2,0,165,1,0,0,0,0
+403673,Mikael Anderson,2017,DKP,19657,False,2,1,0,59,0,0,0,0,0
+403673,Mikael Anderson,2017,DK2,19657,False,27,18,0,904,5,1,0,0,1
+403673,Mikael Anderson,2017,DK1,865,False,7,0,0,0,0,0,0,0,0
+403673,Mikael Anderson,2016,FS,20902,True,1,1,0,63,0,0,0,0,0
+403673,Mikael Anderson,2016,DKRL,865,False,1,0,0,0,0,0,0,0,0
+403673,Mikael Anderson,2016,DKP,865,False,3,1,0,29,0,0,0,0,0
+403673,Mikael Anderson,2016,DKMR,865,False,10,0,0,0,0,0,0,0,0
+403673,Mikael Anderson,2016,DKDL,9054,False,22,4,0,309,0,0,0,0,0
+403673,Mikael Anderson,2016,DK1,865,False,8,2,0,21,0,0,0,0,0
+403673,Mikael Anderson,2016,19YL,50935,False,1,1,0,72,0,0,0,0,0
+403673,Mikael Anderson,2015,DKDL,9054,False,22,1,0,90,1,0,0,0,0
+403673,Mikael Anderson,2015,19YL,50935,False,5,5,0,391,2,2,0,0,2
 1018035,Matias Siltanen,2026,SEC,1044,False,1,0,0,0,0,0,0,0,0
 1018035,Matias Siltanen,2025,U21Q,20796,True,12,12,0,1096,4,5,0,0,2
 1018035,Matias Siltanen,2025,SEC,1044,False,5,5,0,450,0,0,0,0,1
@@ -5328,7 +5382,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 302319,Daniel Stensson,2013,JUNO,8955,False,26,16,0,1440,3,0,0,0,2
 302319,Daniel Stensson,2012,JUNO,8955,False,13,0,0,0,0,0,0,0,0
 1567007,Hannes Hyllenbom,2025,SE1,1044,False,7,0,0,0,0,0,0,0,0
-1395811,Carl Selfvén,2026,FS,57021,True,3,0,0,0,0,0,0,0,0
+1395811,Carl Selfvén,2026,FS,57021,True,4,0,0,0,0,0,0,0,0
 1395811,Carl Selfvén,2025,SEC,1044,False,3,0,0,0,0,0,0,0,0
 1395811,Carl Selfvén,2025,SE3N,75341,False,15,9,0,212,0,0,0,0,0
 1395811,Carl Selfvén,2025,SE1,1044,False,12,1,0,7,0,0,0,0,0
@@ -5353,90 +5407,6 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1271029,Alexander Johansson,2024,FS,57021,True,2,2,0,84,0,0,0,0,0
 1271029,Alexander Johansson,2024,FS,41525,True,5,4,0,292,2,0,0,0,1
 1271029,Alexander Johansson,2023,SE3N,75341,False,20,1,0,45,0,0,0,0,0
-403673,Mikael Anderson,2026,UNLC,3574,True,6,3,0,195,0,1,2,0,0
-403673,Mikael Anderson,2026,UCOL,678,False,4,1,2,21,0,0,0,0,0
-403673,Mikael Anderson,2026,ELQ,678,False,2,2,0,71,0,0,1,0,0
-403673,Mikael Anderson,2026,DKP,678,False,2,1,1,55,1,0,0,0,0
-403673,Mikael Anderson,2026,DK1,678,False,16,9,4,592,0,0,13,1,2
-403673,Mikael Anderson,2026,CLQ,678,False,4,4,0,276,0,0,5,1,1
-403673,Mikael Anderson,2025,SEC,1044,False,5,4,0,249,2,0,0,0,2
-403673,Mikael Anderson,2025,SE1,1044,False,9,4,0,200,2,1,12,7,0
-403673,Mikael Anderson,2025,FS,3574,True,5,2,0,86,0,0,0,0,1
-403673,Mikael Anderson,2024,WMQ6,3574,True,6,4,0,94,0,0,2,1,1
-403673,Mikael Anderson,2024,UNPO,3574,True,2,0,0,0,0,0,0,0,0
-403673,Mikael Anderson,2024,UNLB,3574,True,6,3,0,190,0,1,3,0,0
-403673,Mikael Anderson,2024,SE1,1044,False,16,14,1,1127,4,2,30,14,4
-403673,Mikael Anderson,2024,FS,3574,True,2,2,0,46,0,0,0,0,0
-403673,Mikael Anderson,2024,DKP,678,False,4,4,0,247,0,0,3,1,0
-403673,Mikael Anderson,2024,DKMR,678,False,10,8,1,561,1,1,19,5,1
-403673,Mikael Anderson,2024,DK1,678,False,22,22,0,1957,5,8,54,23,4
-403673,Mikael Anderson,2023,POEM,3574,True,2,2,0,15,0,0,0,0,0
-403673,Mikael Anderson,2023,FS,3574,True,4,2,0,126,0,0,0,0,0
-403673,Mikael Anderson,2023,ECLQ,678,False,2,2,0,92,0,0,0,0,0
-403673,Mikael Anderson,2023,DKP,678,False,7,7,0,592,1,1,9,2,1
-403673,Mikael Anderson,2023,DKMR,678,False,10,10,0,838,0,2,11,0,0
-403673,Mikael Anderson,2023,DK1,678,False,22,20,1,1589,1,3,43,22,3
-403673,Mikael Anderson,2022,UNLB,3574,True,4,3,0,61,1,0,2,2,0
-403673,Mikael Anderson,2022,FS,3574,True,7,3,0,108,0,0,0,0,1
-403673,Mikael Anderson,2022,EMQ,3574,True,10,6,0,193,0,0,4,0,0
-403673,Mikael Anderson,2022,DKP,678,False,3,1,0,90,0,0,2,0,0
-403673,Mikael Anderson,2022,DKMR,678,False,10,10,0,840,3,0,29,9,2
-403673,Mikael Anderson,2022,DK1,678,False,22,16,0,1166,2,2,34,13,2
-403673,Mikael Anderson,2021,FS,3574,True,5,1,0,90,0,0,0,0,0
-403673,Mikael Anderson,2021,DKRQ,62687,False,1,1,0,90,0,0,0,0,0
-403673,Mikael Anderson,2021,DKRE,62685,False,1,1,0,62,0,0,0,0,0
-403673,Mikael Anderson,2021,DKP,678,False,2,1,0,46,0,0,2,1,0
-403673,Mikael Anderson,2021,DKAR,678,False,10,7,1,577,0,0,19,6,2
-403673,Mikael Anderson,2021,DK1,865,False,7,4,2,126,0,0,3,0,0
-403673,Mikael Anderson,2021,DK1,678,False,15,13,0,986,5,1,22,8,5
-403673,Mikael Anderson,2021,CLQ,865,False,4,1,2,72,0,0,0,0,0
-403673,Mikael Anderson,2020,WMQ6,3574,True,10,2,0,69,0,0,0,0,0
-403673,Mikael Anderson,2020,UNLA,3574,True,6,2,0,63,0,0,1,1,0
-403673,Mikael Anderson,2020,FS,3574,True,3,2,0,102,1,0,0,0,1
-403673,Mikael Anderson,2020,DKP,865,False,6,5,0,347,0,0,0,0,0
-403673,Mikael Anderson,2020,DKMR,865,False,10,10,0,375,1,1,8,5,1
-403673,Mikael Anderson,2020,DK1,865,False,22,16,0,693,0,1,17,4,1
-403673,Mikael Anderson,2020,CLQ,865,False,4,3,0,30,0,0,0,0,0
-403673,Mikael Anderson,2020,CL,865,False,6,5,0,164,0,0,4,1,1
-403673,Mikael Anderson,2020,21EU,22414,True,3,3,0,205,0,0,0,0,1
-403673,Mikael Anderson,2019,U21Q,22414,True,10,3,0,206,0,2,0,0,0
-403673,Mikael Anderson,2019,POEM,3574,True,2,0,0,0,0,0,0,0,0
-403673,Mikael Anderson,2019,FS,3574,True,2,1,0,89,0,0,0,0,0
-403673,Mikael Anderson,2019,FS,22414,True,1,0,0,0,0,0,0,0,0
-403673,Mikael Anderson,2019,ELQ,865,False,2,2,0,100,0,0,0,0,0
-403673,Mikael Anderson,2019,DKRQ,62685,False,1,1,0,90,0,0,0,0,0
-403673,Mikael Anderson,2019,DKRE,62685,False,6,2,0,140,0,1,0,0,0
-403673,Mikael Anderson,2019,DKP,865,False,1,0,0,0,0,0,0,0,0
-403673,Mikael Anderson,2019,DKMR,865,False,10,9,1,628,0,2,9,0,1
-403673,Mikael Anderson,2019,DK1,865,False,26,22,0,1253,4,2,17,7,4
-403673,Mikael Anderson,2018,UNLA,3574,True,4,0,0,0,0,0,0,0,0
-403673,Mikael Anderson,2018,PON2,798,False,2,1,0,4,0,0,0,0,0
-403673,Mikael Anderson,2018,NLP,798,False,1,0,0,0,0,0,0,0,0
-403673,Mikael Anderson,2018,NLBV,18333,False,5,2,1,180,0,0,0,0,0
-403673,Mikael Anderson,2018,NLBB,18333,False,10,6,3,512,6,0,0,0,0
-403673,Mikael Anderson,2018,NL1,798,False,34,17,5,708,1,1,12,4,1
-403673,Mikael Anderson,2018,FS,3574,True,4,0,0,0,0,0,0,0,0
-403673,Mikael Anderson,2018,FS,22414,True,5,3,0,141,0,0,0,0,0
-403673,Mikael Anderson,2018,EMQ,3574,True,10,2,0,60,0,1,0,0,0
-403673,Mikael Anderson,2017,U21Q,22414,True,7,5,0,433,0,0,0,0,2
-403673,Mikael Anderson,2017,FS,3574,True,5,0,0,0,0,0,0,0,0
-403673,Mikael Anderson,2017,FS,22414,True,1,1,0,18,0,0,0,0,0
-403673,Mikael Anderson,2017,FIWC,3574,True,3,0,0,0,0,0,0,0,0
-403673,Mikael Anderson,2017,ELQ,865,False,8,0,0,0,0,0,0,0,0
-403673,Mikael Anderson,2017,DKRL,19657,False,2,2,0,180,2,0,0,0,0
-403673,Mikael Anderson,2017,DKRE,62685,False,2,2,0,165,1,0,0,0,0
-403673,Mikael Anderson,2017,DKP,19657,False,2,1,0,59,0,0,0,0,0
-403673,Mikael Anderson,2017,DK2,19657,False,27,18,0,904,5,1,0,0,1
-403673,Mikael Anderson,2017,DK1,865,False,7,0,0,0,0,0,0,0,0
-403673,Mikael Anderson,2016,FS,20902,True,1,1,0,63,0,0,0,0,0
-403673,Mikael Anderson,2016,DKRL,865,False,1,0,0,0,0,0,0,0,0
-403673,Mikael Anderson,2016,DKP,865,False,3,1,0,29,0,0,0,0,0
-403673,Mikael Anderson,2016,DKMR,865,False,10,0,0,0,0,0,0,0,0
-403673,Mikael Anderson,2016,DKDL,9054,False,22,4,0,309,0,0,0,0,0
-403673,Mikael Anderson,2016,DK1,865,False,8,2,0,21,0,0,0,0,0
-403673,Mikael Anderson,2016,19YL,50935,False,1,1,0,72,0,0,0,0,0
-403673,Mikael Anderson,2015,DKDL,9054,False,22,1,0,90,1,0,0,0,0
-403673,Mikael Anderson,2015,19YL,50935,False,5,5,0,391,2,2,0,0,2
 667378,Kristian Strømland Lien,2026,SEC,1044,False,1,0,0,0,0,0,0,0,0
 667378,Kristian Strømland Lien,2025,SEC,1044,False,4,4,0,360,2,0,0,0,0
 667378,Kristian Strømland Lien,2025,SE1,1044,False,30,30,0,2517,17,7,78,36,2
@@ -6020,6 +5990,43 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 281252,Mads Thychosen,2013,DKP,443,False,4,0,0,0,0,0,0,0,0
 281252,Mads Thychosen,2013,DK2,443,False,30,2,0,6,0,0,0,0,0
 281252,Mads Thychosen,2012,FS,28143,True,5,3,0,236,1,0,0,0,0
+696598,Ibrahim Cissé,2026,SEC,272,False,1,0,1,0,0,0,0,0,0
+696598,Ibrahim Cissé,2025,UCOL,6251,False,6,6,0,527,1,0,2,1,2
+696598,Ibrahim Cissé,2025,SEC,272,False,4,2,0,180,0,0,0,0,1
+696598,Ibrahim Cissé,2025,SE1,272,False,30,8,22,720,1,0,7,4,2
+696598,Ibrahim Cissé,2025,ELQ,6251,False,4,3,0,270,0,0,0,0,1
+696598,Ibrahim Cissé,2025,CLQ,6251,False,4,4,0,360,0,0,0,0,1
+696598,Ibrahim Cissé,2024,FIS,6251,False,5,3,0,270,0,0,0,0,0
+696598,Ibrahim Cissé,2024,FIL,6251,False,6,4,0,315,1,0,0,0,1
+696598,Ibrahim Cissé,2024,FI1,6251,False,22,18,0,1600,1,0,11,3,5
+696598,Ibrahim Cissé,2024,F1CL,6251,False,10,8,0,715,1,0,5,2,4
+696598,Ibrahim Cissé,2024,ECLQ,6251,False,4,3,0,181,0,0,0,0,1
+696598,Ibrahim Cissé,2023,FIS,6251,False,5,4,0,360,0,0,0,0,0
+696598,Ibrahim Cissé,2023,FIL,6251,False,7,5,0,282,0,0,0,0,0
+696598,Ibrahim Cissé,2023,FI1,6251,False,22,19,0,1651,0,0,8,1,5
+696598,Ibrahim Cissé,2023,F1CL,6251,False,5,5,0,450,0,0,3,0,0
+696598,Ibrahim Cissé,2023,ECLQ,6251,False,2,1,0,90,0,0,0,0,0
+696598,Ibrahim Cissé,2022,FRC,1159,False,3,3,0,270,0,0,0,0,0
+696598,Ibrahim Cissé,2022,FR5I,10840,False,12,2,0,135,0,0,0,0,0
+696598,Ibrahim Cissé,2022,FR3,1159,False,20,8,0,513,0,0,0,0,2
+696598,Ibrahim Cissé,2022,FR1,417,False,5,0,0,0,0,0,0,0,0
+696598,Ibrahim Cissé,2022,FIS,6251,False,3,3,0,228,0,0,0,0,0
+696598,Ibrahim Cissé,2022,FIL,6251,False,1,0,0,0,0,0,0,0,0
+696598,Ibrahim Cissé,2022,FI1,6251,False,22,20,0,1684,0,0,9,1,3
+696598,Ibrahim Cissé,2022,F1CL,6251,False,5,5,0,450,0,0,1,0,1
+696598,Ibrahim Cissé,2022,ECLQ,417,False,2,0,0,0,0,0,0,0,0
+696598,Ibrahim Cissé,2021,FRC,1164,False,4,2,0,180,0,0,0,0,1
+696598,Ibrahim Cissé,2021,FR3,1164,False,34,27,0,2292,0,0,0,0,9
+696598,Ibrahim Cissé,2020,FRC,1175,False,1,0,0,0,0,0,0,0,0
+696598,Ibrahim Cissé,2020,FR2,1175,False,38,17,0,1291,0,0,3,1,7
+696598,Ibrahim Cissé,2019,PT23,75337,False,1,1,0,90,0,0,0,0,1
+696598,Ibrahim Cissé,2019,POPO,3329,False,3,0,0,0,0,0,0,0,0
+696598,Ibrahim Cissé,2019,PO1,3329,False,13,1,0,90,0,0,0,0,0
+696598,Ibrahim Cissé,2019,FRL,417,False,1,0,0,0,0,0,0,0,0
+696598,Ibrahim Cissé,2019,FRC,417,False,1,0,0,0,0,0,0,0,0
+696598,Ibrahim Cissé,2019,FR5A,8158,False,11,4,0,344,0,0,0,0,0
+696598,Ibrahim Cissé,2019,FR1,417,False,18,2,0,49,0,0,1,1,0
+696598,Ibrahim Cissé,2018,FR4A,8158,False,30,6,0,537,0,0,0,0,2
 203558,Hervé Matthys,2026,SEC,272,False,1,1,0,90,0,0,0,0,0
 203558,Hervé Matthys,2025,SE1,272,False,18,16,0,1224,0,0,5,0,2
 203558,Hervé Matthys,2025,POPU,3527,False,1,0,0,0,0,0,0,0,0
@@ -6069,43 +6076,6 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 203558,Hervé Matthys,2012,FS,23219,True,6,4,0,263,1,0,0,0,0
 203558,Hervé Matthys,2011,FS,23282,True,4,4,0,269,0,0,0,0,0
 203558,Hervé Matthys,2010,FS,34680,True,2,2,0,81,0,0,0,0,1
-696598,Ibrahim Cissé,2026,SEC,272,False,1,0,1,0,0,0,0,0,0
-696598,Ibrahim Cissé,2025,UCOL,6251,False,6,6,0,527,1,0,2,1,2
-696598,Ibrahim Cissé,2025,SEC,272,False,4,2,0,180,0,0,0,0,1
-696598,Ibrahim Cissé,2025,SE1,272,False,30,8,22,720,1,0,7,4,2
-696598,Ibrahim Cissé,2025,ELQ,6251,False,4,3,0,270,0,0,0,0,1
-696598,Ibrahim Cissé,2025,CLQ,6251,False,4,4,0,360,0,0,0,0,1
-696598,Ibrahim Cissé,2024,FIS,6251,False,5,3,0,270,0,0,0,0,0
-696598,Ibrahim Cissé,2024,FIL,6251,False,6,4,0,315,1,0,0,0,1
-696598,Ibrahim Cissé,2024,FI1,6251,False,22,18,0,1600,1,0,11,3,5
-696598,Ibrahim Cissé,2024,F1CL,6251,False,10,8,0,715,1,0,5,2,4
-696598,Ibrahim Cissé,2024,ECLQ,6251,False,4,3,0,181,0,0,0,0,1
-696598,Ibrahim Cissé,2023,FIS,6251,False,5,4,0,360,0,0,0,0,0
-696598,Ibrahim Cissé,2023,FIL,6251,False,7,5,0,282,0,0,0,0,0
-696598,Ibrahim Cissé,2023,FI1,6251,False,22,19,0,1651,0,0,8,1,5
-696598,Ibrahim Cissé,2023,F1CL,6251,False,5,5,0,450,0,0,3,0,0
-696598,Ibrahim Cissé,2023,ECLQ,6251,False,2,1,0,90,0,0,0,0,0
-696598,Ibrahim Cissé,2022,FRC,1159,False,3,3,0,270,0,0,0,0,0
-696598,Ibrahim Cissé,2022,FR5I,10840,False,12,2,0,135,0,0,0,0,0
-696598,Ibrahim Cissé,2022,FR3,1159,False,20,8,0,513,0,0,0,0,2
-696598,Ibrahim Cissé,2022,FR1,417,False,5,0,0,0,0,0,0,0,0
-696598,Ibrahim Cissé,2022,FIS,6251,False,3,3,0,228,0,0,0,0,0
-696598,Ibrahim Cissé,2022,FIL,6251,False,1,0,0,0,0,0,0,0,0
-696598,Ibrahim Cissé,2022,FI1,6251,False,22,20,0,1684,0,0,9,1,3
-696598,Ibrahim Cissé,2022,F1CL,6251,False,5,5,0,450,0,0,1,0,1
-696598,Ibrahim Cissé,2022,ECLQ,417,False,2,0,0,0,0,0,0,0,0
-696598,Ibrahim Cissé,2021,FRC,1164,False,4,2,0,180,0,0,0,0,1
-696598,Ibrahim Cissé,2021,FR3,1164,False,34,27,0,2292,0,0,0,0,9
-696598,Ibrahim Cissé,2020,FRC,1175,False,1,0,0,0,0,0,0,0,0
-696598,Ibrahim Cissé,2020,FR2,1175,False,38,17,0,1291,0,0,3,1,7
-696598,Ibrahim Cissé,2019,PT23,75337,False,1,1,0,90,0,0,0,0,1
-696598,Ibrahim Cissé,2019,POPO,3329,False,3,0,0,0,0,0,0,0,0
-696598,Ibrahim Cissé,2019,PO1,3329,False,13,1,0,90,0,0,0,0,0
-696598,Ibrahim Cissé,2019,FRL,417,False,1,0,0,0,0,0,0,0,0
-696598,Ibrahim Cissé,2019,FRC,417,False,1,0,0,0,0,0,0,0,0
-696598,Ibrahim Cissé,2019,FR5A,8158,False,11,4,0,344,0,0,0,0,0
-696598,Ibrahim Cissé,2019,FR1,417,False,18,2,0,49,0,0,1,1,0
-696598,Ibrahim Cissé,2018,FR4A,8158,False,30,6,0,537,0,0,0,0,2
 975139,Wilmer Olofsson,2026,SEC,272,False,1,1,0,90,1,0,0,0,0
 975139,Wilmer Olofsson,2025,U21Q,8595,True,2,1,0,3,0,0,0,0,0
 975139,Wilmer Olofsson,2025,SEC,272,False,4,0,0,0,0,0,0,0,0
@@ -6311,7 +6281,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1140116,Ladji Camara,2022,F17D,107690,False,25,21,0,1580,1,0,0,0,3
 719926,Áron Csongvai,2026,UNLB,3468,True,6,5,0,243,0,0,2,0,1
 719926,Áron Csongvai,2026,FRC,618,False,2,1,0,27,0,0,0,0,0
-719926,Áron Csongvai,2026,FR2,618,False,13,13,0,1125,1,2,13,5,1
+719926,Áron Csongvai,2026,FR2,618,False,14,14,0,1215,1,2,14,5,2
 719926,Áron Csongvai,2025,SEC,272,False,5,5,0,450,0,1,0,0,0
 719926,Áron Csongvai,2025,SE1,272,False,12,12,0,1052,1,1,8,3,1
 719926,Áron Csongvai,2025,FS,3468,True,4,0,0,0,0,0,0,0,0
@@ -6433,7 +6403,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 718213,Lucas Assadi,2020,CH1C,1037,False,3,2,0,27,0,0,0,0,0
 718213,Lucas Assadi,2018,17WC,48616,True,4,1,0,4,0,0,0,0,0
 229695,Bersant Celina,2026,SAKC,7732,False,1,0,0,0,0,0,0,0,0
-229695,Bersant Celina,2026,SA1,7732,False,13,13,0,848,3,2,20,10,0
+229695,Bersant Celina,2026,SA1,7732,False,14,14,0,938,3,2,21,10,0
 229695,Bersant Celina,2025,SEC,272,False,5,4,0,315,3,0,0,0,0
 229695,Bersant Celina,2025,SE1,272,False,12,9,0,783,2,1,18,10,2
 229695,Bersant Celina,2025,ECLQ,272,False,4,4,0,312,2,1,5,2,0
@@ -6712,7 +6682,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1564118,Mohammed Shilla,2026,SEC,272,False,1,1,0,6,0,0,0,0,0
 1564118,Mohammed Shilla,2025,SE1,272,False,17,0,0,0,0,0,0,0,0
 1421433,Zadok Yohanna,2026,UCOL,1237,False,4,0,3,0,0,0,0,0,0
-1421433,Zadok Yohanna,2026,GB1,1237,False,12,1,9,12,0,0,0,0,0
+1421433,Zadok Yohanna,2026,GB1,1237,False,14,1,9,12,0,0,0,0,0
 1421433,Zadok Yohanna,2026,ECLQ,1237,False,2,2,0,27,0,0,0,0,0
 1421433,Zadok Yohanna,2026,CGB,1237,False,2,0,2,0,0,0,0,0,0
 1421433,Zadok Yohanna,2025,SEC,272,False,5,5,0,297,3,1,0,0,1
@@ -6765,7 +6735,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1016056,Linus Carlstrand,2021,SE1,801,False,17,5,0,42,0,0,0,0,0
 1016056,Linus Carlstrand,2021,FS,24978,True,1,1,0,28,1,0,0,0,0
 1146598,Sixten Gustafsson,2026,SEC,272,False,1,1,0,85,0,0,0,0,0
-1146598,Sixten Gustafsson,2026,FS,57021,True,3,0,0,0,0,0,0,0,0
+1146598,Sixten Gustafsson,2026,FS,57021,True,4,0,0,0,0,0,0,0,0
 1146598,Sixten Gustafsson,2026,FS,41525,True,8,0,0,0,0,0,0,0,0
 1146598,Sixten Gustafsson,2025,U21Q,8595,True,2,1,0,15,0,0,0,0,0
 1146598,Sixten Gustafsson,2025,SEC,272,False,4,0,0,0,0,0,0,0,0
@@ -6780,8 +6750,32 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1146598,Sixten Gustafsson,2023,FS,41525,True,13,0,0,0,0,0,0,0,0
 1146598,Sixten Gustafsson,2022,FS,57021,True,1,1,0,53,0,0,0,0,0
 1146598,Sixten Gustafsson,2022,FS,41525,True,1,1,0,73,0,0,0,0,0
-893929,Erik Flataker,2026,NLP,1435,False,1,1,0,11,0,0,0,0,0
-893929,Erik Flataker,2026,NL1,1435,False,14,10,0,329,1,0,12,7,0
+920310,Taha Ayari,2026,SEC,272,False,1,0,0,0,0,0,0,0,0
+920310,Taha Ayari,2025,U21Q,8595,True,3,1,0,28,0,0,0,0,0
+920310,Taha Ayari,2025,SEC,272,False,5,4,0,169,0,0,0,0,1
+920310,Taha Ayari,2025,SE1,272,False,30,16,3,878,2,2,21,6,2
+920310,Taha Ayari,2025,ECLQ,272,False,4,4,0,142,0,2,0,0,0
+920310,Taha Ayari,2024,SEC,272,False,4,1,0,25,0,0,0,0,0
+920310,Taha Ayari,2024,SE1,272,False,30,18,0,968,0,2,16,3,1
+920310,Taha Ayari,2024,FS,8595,True,6,0,0,0,0,0,0,0,0
+920310,Taha Ayari,2023,U21Q,8595,True,5,0,0,0,0,0,0,0,0
+920310,Taha Ayari,2023,U19Q,23488,True,3,3,0,253,1,1,0,0,0
+920310,Taha Ayari,2023,SEC,272,False,6,5,0,339,1,0,0,0,1
+920310,Taha Ayari,2023,SE1,272,False,30,15,0,668,0,2,9,2,1
+920310,Taha Ayari,2023,FS,8595,True,3,1,0,34,0,0,0,0,0
+920310,Taha Ayari,2023,FS,23488,True,2,2,0,166,1,0,0,0,0
+920310,Taha Ayari,2022,SEC,272,False,5,3,0,82,0,0,0,0,0
+920310,Taha Ayari,2022,SE1,272,False,30,20,0,878,1,0,21,4,1
+920310,Taha Ayari,2022,FS,24978,True,8,5,0,322,0,1,0,0,0
+920310,Taha Ayari,2022,FS,23488,True,1,1,0,26,0,0,0,0,0
+920310,Taha Ayari,2022,ECLQ,272,False,2,0,0,0,0,0,0,0,0
+920310,Taha Ayari,2022,19YL,55957,False,4,4,0,353,0,0,0,0,0
+920310,Taha Ayari,2021,U17Q,23487,True,6,5,0,263,1,2,0,0,0
+920310,Taha Ayari,2021,SE1,272,False,12,5,0,117,0,0,4,1,0
+920310,Taha Ayari,2021,FS,23487,True,6,6,0,276,2,0,0,0,0
+920310,Taha Ayari,2021,17EU,23487,True,3,3,0,243,0,3,2,0,0
+893929,Erik Flataker,2026,NLP,1435,False,2,2,0,101,0,0,3,0,0
+893929,Erik Flataker,2026,NL1,1435,False,15,11,0,413,1,0,13,8,0
 893929,Erik Flataker,2025,U21Q,16854,True,1,0,0,0,0,0,0,0,0
 893929,Erik Flataker,2025,SEC,272,False,5,5,0,272,3,0,0,0,0
 893929,Erik Flataker,2025,SE1,272,False,11,7,0,403,0,1,4,2,0
@@ -6807,30 +6801,6 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 893929,Erik Flataker,2020,NOPO,2038,False,3,0,0,0,0,0,0,0,0
 893929,Erik Flataker,2020,NO44,35025,False,13,8,0,718,0,0,0,0,0
 893929,Erik Flataker,2020,NO2,2038,False,30,0,0,0,0,0,0,0,0
-920310,Taha Ayari,2026,SEC,272,False,1,0,0,0,0,0,0,0,0
-920310,Taha Ayari,2025,U21Q,8595,True,3,1,0,28,0,0,0,0,0
-920310,Taha Ayari,2025,SEC,272,False,5,4,0,169,0,0,0,0,1
-920310,Taha Ayari,2025,SE1,272,False,30,16,3,878,2,2,21,6,2
-920310,Taha Ayari,2025,ECLQ,272,False,4,4,0,142,0,2,0,0,0
-920310,Taha Ayari,2024,SEC,272,False,4,1,0,25,0,0,0,0,0
-920310,Taha Ayari,2024,SE1,272,False,30,18,0,968,0,2,16,3,1
-920310,Taha Ayari,2024,FS,8595,True,6,0,0,0,0,0,0,0,0
-920310,Taha Ayari,2023,U21Q,8595,True,5,0,0,0,0,0,0,0,0
-920310,Taha Ayari,2023,U19Q,23488,True,3,3,0,253,1,1,0,0,0
-920310,Taha Ayari,2023,SEC,272,False,6,5,0,339,1,0,0,0,1
-920310,Taha Ayari,2023,SE1,272,False,30,15,0,668,0,2,9,2,1
-920310,Taha Ayari,2023,FS,8595,True,3,1,0,34,0,0,0,0,0
-920310,Taha Ayari,2023,FS,23488,True,2,2,0,166,1,0,0,0,0
-920310,Taha Ayari,2022,SEC,272,False,5,3,0,82,0,0,0,0,0
-920310,Taha Ayari,2022,SE1,272,False,30,20,0,878,1,0,21,4,1
-920310,Taha Ayari,2022,FS,24978,True,8,5,0,322,0,1,0,0,0
-920310,Taha Ayari,2022,FS,23488,True,1,1,0,26,0,0,0,0,0
-920310,Taha Ayari,2022,ECLQ,272,False,2,0,0,0,0,0,0,0,0
-920310,Taha Ayari,2022,19YL,55957,False,4,4,0,353,0,0,0,0,0
-920310,Taha Ayari,2021,U17Q,23487,True,6,5,0,263,1,2,0,0,0
-920310,Taha Ayari,2021,SE1,272,False,12,5,0,117,0,0,4,1,0
-920310,Taha Ayari,2021,FS,23487,True,6,6,0,276,2,0,0,0,0
-920310,Taha Ayari,2021,17EU,23487,True,3,3,0,243,0,3,2,0,0
 1434779,Nana-Kofi Donkor,2026,SEC,272,False,1,0,0,0,0,0,0,0,0
 1434779,Nana-Kofi Donkor,2026,ECLQ,32017,False,4,2,1,65,0,0,0,0,0
 1434779,Nana-Kofi Donkor,2025,SE1,272,False,15,0,0,0,0,0,0,0,0
@@ -7437,7 +7407,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 692608,Ben Engdahl,2019,FS,23487,True,7,2,0,32,1,0,0,0,0
 685657,Silas Andersen,2026,POPO,336,False,1,1,0,45,0,0,0,0,0
 685657,Silas Andersen,2026,POCP,336,False,1,1,0,90,0,0,0,0,0
-685657,Silas Andersen,2026,PO1,336,False,12,10,0,401,0,0,2,0,1
+685657,Silas Andersen,2026,PO1,336,False,13,11,0,491,0,0,3,0,1
 685657,Silas Andersen,2026,CL,336,False,5,4,0,213,0,1,2,0,0
 685657,Silas Andersen,2025,UCOL,1109,False,6,6,0,517,1,1,10,3,0
 685657,Silas Andersen,2025,U21Q,16783,True,10,9,0,583,2,1,0,0,3
@@ -7645,8 +7615,8 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1138038,Philip Pawlowski,2023,FS,23487,True,5,5,0,249,1,1,0,0,0
 1138038,Philip Pawlowski,2022,FS,41525,True,3,2,0,163,0,1,0,0,0
 1057820,Jeremy Agbonifo,2026,U19Q,23488,True,6,0,0,0,0,0,0,0,0
-1057820,Jeremy Agbonifo,2026,POPU,2300,False,1,0,0,0,0,0,0,0,0
-1057820,Jeremy Agbonifo,2026,PL1,2300,False,15,11,0,328,0,0,12,1,2
+1057820,Jeremy Agbonifo,2026,POPU,2300,False,2,1,0,19,1,0,0,0,0
+1057820,Jeremy Agbonifo,2026,PL1,2300,False,16,12,0,383,0,0,13,2,3
 1057820,Jeremy Agbonifo,2026,FS,23488,True,3,0,0,0,0,0,0,0,0
 1057820,Jeremy Agbonifo,2026,ELQ,2300,False,4,4,0,137,1,1,1,1,0
 1057820,Jeremy Agbonifo,2026,EL,2300,False,5,5,0,110,0,0,5,2,1
@@ -7736,7 +7706,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 900199,Gustav Lindgren,2021,SE3N,23224,False,30,19,0,1461,10,0,0,0,4
 900199,Gustav Lindgren,2019,JUNO,59439,False,13,2,0,180,0,0,0,0,0
 900199,Gustav Lindgren,2018,JUNO,59439,False,10,0,0,0,0,0,0,0,0
-208880,Amor Layouni,2026,ZYP1,2156,False,11,11,0,806,2,1,0,0,0
+208880,Amor Layouni,2026,ZYP1,2156,False,13,13,0,986,3,1,0,0,0
 208880,Amor Layouni,2026,ECLQ,2156,False,2,2,0,124,0,0,0,0,0
 208880,Amor Layouni,2026,CPO1,2156,False,1,1,0,51,0,1,0,0,0
 208880,Amor Layouni,2025,UCOL,1109,False,6,5,0,361,0,0,9,4,1
@@ -8184,7 +8154,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1172441,Benjamin Brantlind,2026,U19Q,23488,True,6,6,0,526,5,1,0,0,1
 1172441,Benjamin Brantlind,2026,FS,23488,True,3,3,0,185,2,0,0,0,1
 1172441,Benjamin Brantlind,2026,FR5E,7968,False,1,1,0,90,0,0,0,0,0
-1172441,Benjamin Brantlind,2026,FR1,667,False,12,0,0,0,0,0,0,0,0
+1172441,Benjamin Brantlind,2026,FR1,667,False,13,1,0,6,0,0,0,0,0
 1172441,Benjamin Brantlind,2025,U19Q,23488,True,3,0,0,0,0,0,0,0,0
 1172441,Benjamin Brantlind,2025,SEC,801,False,5,3,0,70,0,0,0,0,0
 1172441,Benjamin Brantlind,2025,SE1,801,False,10,9,0,367,1,0,10,5,1
@@ -8409,8 +8379,8 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 464447,Kolbeinn Thórdarson,2016,FS,53670,True,2,0,0,0,0,0,0,0,0
 464447,Kolbeinn Thórdarson,2016,19YL,55954,False,2,2,0,143,0,0,0,0,0
 464447,Kolbeinn Thórdarson,2015,FS,53670,True,1,1,0,46,0,0,0,0,0
-692609,Imam Jagne,2026,GRP,30120,False,4,4,0,304,1,0,0,0,0
-692609,Imam Jagne,2026,GR1,30120,False,12,10,2,705,0,1,11,2,3
+692609,Imam Jagne,2026,GRP,30120,False,5,5,0,349,1,0,0,0,0
+692609,Imam Jagne,2026,GR1,30120,False,13,11,2,784,0,1,11,2,3
 692609,Imam Jagne,2025,SEC,801,False,5,3,0,209,0,0,0,0,0
 692609,Imam Jagne,2025,SE1,801,False,12,6,0,113,0,0,2,1,1
 692609,Imam Jagne,2024,SEC,801,False,5,5,0,408,1,0,0,0,1
@@ -8504,7 +8474,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 527340,Lucas Kåhed,2025,SEC,801,False,5,0,0,0,0,0,0,0,0
 527340,Lucas Kåhed,2025,SE2,10507,False,16,8,0,162,1,0,0,0,0
 527340,Lucas Kåhed,2025,SE1,801,False,10,0,0,0,0,0,0,0,0
-527340,Lucas Kåhed,2025,RESE,10507,False,2,0,0,0,0,0,0,0,0
+527340,Lucas Kåhed,2025,RESE,10507,False,4,0,0,0,0,0,0,0,0
 527340,Lucas Kåhed,2024,SEC,801,False,6,1,0,82,2,0,0,0,0
 527340,Lucas Kåhed,2024,SE1,801,False,30,0,0,0,0,0,0,0,0
 527340,Lucas Kåhed,2023,SEC,801,False,4,3,0,125,0,0,0,0,0
@@ -8937,6 +8907,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 205307,Lucas Hägg Johansson,2011,SE1,3654,False,15,0,0,0,0,0,0,0,0
 205307,Lucas Hägg Johansson,2011,JUSÖ,9338,False,22,16,0,1440,0,0,0,0,1
 205307,Lucas Hägg Johansson,2010,SE3S,22162,False,20,0,0,0,0,0,0,0,0
+1632115,Olof Ivarsson,2025,SE1,1101,False,1,0,0,0,0,0,0,0,0
 503865,Alexander Jensen,2026,SEC,1101,False,1,1,0,20,0,0,0,0,0
 503865,Alexander Jensen,2025,UCOL,370,False,6,4,0,346,0,0,0,0,0
 503865,Alexander Jensen,2025,SFA,370,False,3,0,0,0,0,0,0,0,0
@@ -8974,7 +8945,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 503865,Alexander Jensen,2016,FS,28143,True,2,2,0,120,0,0,0,0,0
 743024,Ibrahim Buhari,2026,ofb,14,False,3,2,0,72,0,0,0,0,1
 743024,Ibrahim Buhari,2026,ECLQ,14,False,6,4,1,278,0,0,1,0,0
-743024,Ibrahim Buhari,2026,A1,14,False,14,7,1,604,0,0,3,1,1
+743024,Ibrahim Buhari,2026,A1,14,False,15,7,1,604,0,0,3,1,1
 743024,Ibrahim Buhari,2025,SEC,1101,False,4,3,0,250,0,0,0,0,1
 743024,Ibrahim Buhari,2025,SE1,1101,False,12,5,0,126,0,0,1,0,0
 743024,Ibrahim Buhari,2024,SEC,1101,False,5,2,0,93,0,0,0,0,0
@@ -9611,7 +9582,6 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1383448,Ozor Victor Okeke,2024,SE1,1101,False,25,0,0,0,0,0,0,0,0
 1443514,Kasper Örtegren,2025,SE1,1101,False,3,0,0,0,0,0,0,0,0
 1443514,Kasper Örtegren,2024,SE1,1101,False,1,0,0,0,0,0,0,0,0
-1632115,Olof Ivarsson,2025,SE1,1101,False,1,0,0,0,0,0,0,0,0
 1596952,Abdulmuiz Oluwatimil Oladimeji,2026,SEC,1101,False,1,0,0,0,0,0,0,0,0
 1596952,Abdulmuiz Oluwatimil Oladimeji,2025,SE1,1101,False,18,0,0,0,0,0,0,0,0
 1290658,Leo Östman,2026,SEC,1101,False,1,1,0,11,0,0,0,0,0
@@ -9722,7 +9692,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 920297,Gottfrid Rapp,2025,U21Q,8595,True,6,1,0,1,0,0,0,0,0
 920297,Gottfrid Rapp,2025,SEC,1101,False,4,4,0,313,0,0,0,0,0
 920297,Gottfrid Rapp,2025,SE1,1101,False,13,3,0,45,0,0,1,0,0
-920297,Gottfrid Rapp,2025,RTIP,1274,False,1,1,0,45,0,0,0,0,0
+920297,Gottfrid Rapp,2025,RTIP,1274,False,2,1,0,45,0,0,0,0,0
 920297,Gottfrid Rapp,2025,NO2,1274,False,16,11,0,551,3,0,0,0,0
 920297,Gottfrid Rapp,2024,SEC,1101,False,5,5,0,344,3,0,0,0,0
 920297,Gottfrid Rapp,2024,SE1,1101,False,30,21,0,795,0,1,15,3,0
@@ -10260,7 +10230,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 675285,Ludvig Svanberg,2019,FS,23487,True,1,1,0,90,0,0,0,0,0
 675285,Ludvig Svanberg,2018,JUNO,8842,False,1,0,0,0,0,0,0,0,0
 1245971,Christian Tchouante,2026,SERP,59358,False,1,0,0,0,0,0,0,0,0
-1245971,Christian Tchouante,2026,SER1,59358,False,17,2,0,65,0,0,0,0,0
+1245971,Christian Tchouante,2026,SER1,59358,False,18,2,0,65,0,0,0,0,0
 1245971,Christian Tchouante,2026,ECLQ,59358,False,2,0,0,0,0,0,0,0,0
 1245971,Christian Tchouante,2025,SEC,2719,False,7,3,0,114,0,0,0,0,0
 1245971,Christian Tchouante,2025,SE1,2719,False,12,1,0,27,0,0,1,0,0
@@ -10391,9 +10361,9 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 752778,Mads Enggård,2020,DKDL,15709,False,13,11,0,901,0,0,0,0,5
 752778,Mads Enggård,2020,DK1,5724,False,22,0,0,0,0,0,0,0,0
 920272,Ludwig Malachowski Thorell,2026,U19Q,23488,True,6,0,0,0,0,0,0,0,0
-920272,Ludwig Malachowski Thorell,2026,SCC,26,False,2,2,0,67,1,0,0,0,0
+920272,Ludwig Malachowski Thorell,2026,SCC,26,False,3,3,0,85,1,0,0,0,0
 920272,Ludwig Malachowski Thorell,2026,FS,23488,True,3,0,0,0,0,0,0,0,0
-920272,Ludwig Malachowski Thorell,2026,C1,26,False,15,14,0,587,0,1,2,0,2
+920272,Ludwig Malachowski Thorell,2026,C1,26,False,16,15,0,604,0,1,4,0,2
 920272,Ludwig Malachowski Thorell,2025,U21Q,8595,True,8,4,0,82,0,0,0,0,0
 920272,Ludwig Malachowski Thorell,2025,U19Q,23488,True,6,0,0,0,0,0,0,0,0
 920272,Ludwig Malachowski Thorell,2025,SEC,2719,False,7,7,0,458,1,1,0,0,0
@@ -10675,7 +10645,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1147893,Kimmen Nennesson,2022,SE1,2719,False,30,0,0,0,0,0,0,0,0
 1069502,Måns Isaksson,2026,UCOL,2719,False,4,0,0,0,0,0,0,0,0
 1069502,Måns Isaksson,2026,SEC,2719,False,1,0,0,0,0,0,0,0,0
-1069502,Måns Isaksson,2026,FS,57021,True,3,0,0,0,0,0,0,0,0
+1069502,Måns Isaksson,2026,FS,57021,True,4,0,0,0,0,0,0,0,0
 1069502,Måns Isaksson,2026,FS,24978,True,6,0,0,0,0,0,0,0,0
 1069502,Måns Isaksson,2026,ELQ,2719,False,2,0,0,0,0,0,0,0,0
 1069502,Måns Isaksson,2026,CLQ,2719,False,4,0,0,0,0,0,0,0,0
@@ -10988,7 +10958,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 566823,Achraf Dari,2026,EGYP,7,False,1,1,0,90,0,0,0,0,0
 566823,Achraf Dari,2026,EGY1,7,False,9,3,4,270,1,0,4,1,0
 566823,Achraf Dari,2026,EGLC,7,False,2,1,0,90,0,0,0,0,0
-566823,Achraf Dari,2026,CAFC,7,False,3,3,0,225,0,0,1,1,0
+566823,Achraf Dari,2026,CAFC,7,False,4,4,0,315,0,0,2,1,0
 566823,Achraf Dari,2025,SEC,3654,False,1,0,0,0,0,0,0,0,0
 566823,Achraf Dari,2025,SE1,3654,False,10,9,0,748,1,0,8,3,1
 566823,Achraf Dari,2025,ESCU,7,False,2,0,2,0,0,0,0,0,0
@@ -11597,7 +11567,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1093464,Wilmer Andersson,2022,SE1,3654,False,26,0,0,0,0,0,0,0,0
 1093464,Wilmer Andersson,2021,SE1,3654,False,10,0,0,0,0,0,0,0,0
 1016312,William Andersson,2026,SEC,57117,False,1,0,0,0,0,0,0,0,0
-1016312,William Andersson,2026,FS,57021,True,3,0,0,0,0,0,0,0,0
+1016312,William Andersson,2026,FS,57021,True,4,0,0,0,0,0,0,0,0
 1016312,William Andersson,2025,SEC,3654,False,1,1,0,45,0,0,0,0,1
 1016312,William Andersson,2025,FS,57021,True,6,0,0,0,0,0,0,0,0
 1016312,William Andersson,2024,U19Q,23488,True,3,1,0,68,0,0,0,0,0
@@ -11660,6 +11630,43 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 796037,Charles Sagoe Jr,2020,FAYC,5679,False,4,0,0,0,0,0,0,0,0
 1481942,Amara Camara,2025,SE1,3654,False,11,6,0,302,1,0,9,2,0
 1481942,Amara Camara,2025,ACL,2871,False,2,2,0,133,0,0,0,0,0
+627760,Noah Shamoun,2026,SEC,3654,False,1,0,0,0,0,0,0,0,0
+627760,Noah Shamoun,2026,FS,13674,True,4,4,0,196,0,0,0,0,0
+627760,Noah Shamoun,2026,DK1,5724,False,2,0,0,0,0,0,0,0,0
+627760,Noah Shamoun,2025,SEC,3622,False,1,0,0,0,0,0,0,0,0
+627760,Noah Shamoun,2025,SE2,3622,False,14,7,0,327,0,1,0,0,0
+627760,Noah Shamoun,2025,SE1,3654,False,15,7,0,203,0,0,4,1,0
+627760,Noah Shamoun,2025,FS,13674,True,3,0,0,0,0,0,0,0,0
+627760,Noah Shamoun,2025,DKAR,5724,False,2,0,0,0,0,0,0,0,0
+627760,Noah Shamoun,2025,DK1,5724,False,4,0,0,0,0,0,0,0,0
+627760,Noah Shamoun,2024,SE1,3622,False,16,14,0,865,2,3,20,4,1
+627760,Noah Shamoun,2024,FS,13674,True,5,4,0,168,0,1,1,0,0
+627760,Noah Shamoun,2024,FARQ,13674,True,1,0,0,0,0,0,0,0,0
+627760,Noah Shamoun,2024,DKRE,62688,False,6,4,0,299,0,0,0,0,0
+627760,Noah Shamoun,2024,DKPL,5724,False,1,0,0,0,0,0,0,0,0
+627760,Noah Shamoun,2024,DKP,5724,False,2,1,0,61,0,0,0,0,0
+627760,Noah Shamoun,2024,DKMR,5724,False,10,3,0,47,0,0,0,0,1
+627760,Noah Shamoun,2024,DK1,5724,False,22,8,0,190,0,0,2,1,0
+627760,Noah Shamoun,2024,ARCP,13674,True,4,0,0,0,0,0,0,0,0
+627760,Noah Shamoun,2024,ACQU,13674,True,6,0,0,0,0,0,0,0,0
+627760,Noah Shamoun,2023,WMQ1,13674,True,4,2,0,39,0,0,0,0,0
+627760,Noah Shamoun,2023,SEC,3654,False,1,1,0,87,1,0,0,0,0
+627760,Noah Shamoun,2023,ECLQ,3654,False,2,2,0,83,0,0,0,0,0
+627760,Noah Shamoun,2023,DKPL,5724,False,1,0,0,0,0,0,0,0,0
+627760,Noah Shamoun,2023,DKAR,5724,False,10,2,0,55,0,0,1,1,0
+627760,Noah Shamoun,2023,DK1,5724,False,5,2,0,65,0,0,3,2,0
+627760,Noah Shamoun,2022,SEC,3654,False,5,4,0,210,0,1,0,0,0
+627760,Noah Shamoun,2022,SE1,3654,False,30,27,1,1152,3,1,23,7,3
+627760,Noah Shamoun,2022,FS,8595,True,1,1,0,12,0,0,0,0,0
+627760,Noah Shamoun,2021,SEC,3654,False,5,4,0,275,0,0,0,0,0
+627760,Noah Shamoun,2021,SE1,3654,False,30,27,0,1119,3,2,27,10,0
+627760,Noah Shamoun,2021,FS,46607,True,2,2,0,70,0,0,0,0,0
+627760,Noah Shamoun,2020,SEC,3654,False,3,0,0,0,0,0,0,0,0
+627760,Noah Shamoun,2020,SE1,3654,False,30,20,0,654,0,0,13,3,1
+627760,Noah Shamoun,2019,SE3S,45537,False,30,26,0,2035,4,2,0,0,2
+627760,Noah Shamoun,2018,SEC,45537,False,3,0,0,0,0,0,0,0,0
+627760,Noah Shamoun,2018,SE3S,45537,False,30,19,0,724,2,1,0,0,0
+627760,Noah Shamoun,2017,SE3S,7556,False,1,0,0,0,0,0,0,0,0
 1164781,Vilmer Tyrén,2026,SEC,8882,False,1,0,0,0,0,0,0,0,0
 1164781,Vilmer Tyrén,2025,SEC,801,False,2,1,0,3,0,0,0,0,0
 1164781,Vilmer Tyrén,2025,SEC,3654,False,2,0,0,0,0,0,0,0,0
@@ -12210,8 +12217,8 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 116944,Jonas Lindberg,2009,SE1,7009,False,15,13,0,781,1,1,0,0,1
 116944,Jonas Lindberg,2008,SEC,5965,False,1,1,0,80,0,0,0,0,0
 116944,Jonas Lindberg,2008,RESU,5965,False,2,0,0,0,0,0,0,0,0
-1519093,Andrej Zovko,2026,IJ1,5618,False,12,2,0,89,0,0,0,0,1
-1519093,Andrej Zovko,2026,CITP,5618,False,1,1,0,45,0,0,0,0,0
+1519093,Andrej Zovko,2026,IJ1,5618,False,13,2,0,89,0,0,0,0,1
+1519093,Andrej Zovko,2026,CITP,5618,False,2,1,0,45,0,0,0,0,0
 1519093,Andrej Zovko,2025,SEC,7009,False,5,0,0,0,0,0,0,0,0
 1519093,Andrej Zovko,2025,SE1,7009,False,11,0,0,0,0,0,0,0,0
 1630158,Lucas Hellstadius,2025,SE1,7009,False,2,2,0,120,0,0,0,0,0
@@ -12895,7 +12902,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 952989,Lucas Sibelius,2025,SEC,5196,False,1,0,0,0,0,0,0,0,0
 952989,Lucas Sibelius,2025,SE2,10507,False,16,13,0,701,0,3,0,0,0
 952989,Lucas Sibelius,2025,SE1,5202,False,12,2,0,6,0,0,2,0,0
-952989,Lucas Sibelius,2025,RESE,10507,False,2,2,0,131,0,0,3,0,0
+952989,Lucas Sibelius,2025,RESE,10507,False,4,4,0,273,0,0,7,1,1
 952989,Lucas Sibelius,2024,SEC,5196,False,2,2,0,180,0,0,0,0,0
 952989,Lucas Sibelius,2024,SE2,5196,False,30,30,0,2312,5,10,0,0,0
 952989,Lucas Sibelius,2023,SEC,5196,False,2,2,0,165,1,1,0,0,0
@@ -13338,7 +13345,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 959047,Wilmer Odefalk,2021,FS,24978,True,3,3,0,100,0,0,0,0,0
 959047,Wilmer Odefalk,2020,SE3N,1092,False,19,1,0,12,0,0,0,0,0
 454628,Alex Timossi Andersson,2026,POPU,759,False,2,2,0,140,0,1,0,0,0
-454628,Alex Timossi Andersson,2026,PL1,759,False,16,15,0,998,0,1,4,1,2
+454628,Alex Timossi Andersson,2026,PL1,759,False,17,16,0,1078,0,1,4,1,2
 454628,Alex Timossi Andersson,2025,SEC,1092,False,4,4,0,351,0,0,0,0,0
 454628,Alex Timossi Andersson,2025,SE1,1092,False,11,9,1,810,1,0,6,2,3
 454628,Alex Timossi Andersson,2024,SEC,1092,False,4,4,0,302,0,0,0,0,0
@@ -13383,22 +13390,6 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 454628,Alex Timossi Andersson,2016,FS,41525,True,8,3,0,171,2,0,0,0,0
 454628,Alex Timossi Andersson,2015,S21S,8821,False,1,1,0,90,0,0,0,0,0
 454628,Alex Timossi Andersson,2015,FS,41525,True,1,1,0,77,1,0,0,0,0
-1180835,Issiaga Camara,2026,FR1,417,False,12,0,0,0,0,0,0,0,0
-1180835,Issiaga Camara,2025,SEC,1092,False,4,1,0,28,0,0,0,0,1
-1180835,Issiaga Camara,2025,SE1,1092,False,10,2,0,16,0,0,0,0,0
-1180835,Issiaga Camara,2024,SE1,1092,False,14,10,1,540,0,0,3,1,3
-1180835,Issiaga Camara,2024,OQPO,39099,True,1,1,0,68,0,0,0,0,0
-1180835,Issiaga Camara,2024,FRC,417,False,2,1,0,70,0,0,1,1,1
-1180835,Issiaga Camara,2024,FR5G,16664,False,6,2,0,111,0,0,0,0,0
-1180835,Issiaga Camara,2024,FR3,2969,False,15,3,0,64,0,0,0,0,0
-1180835,Issiaga Camara,2024,FR1,417,False,19,4,0,16,0,0,0,0,0
-1180835,Issiaga Camara,2024,EL,417,False,8,5,0,336,0,0,9,1,3
-1180835,Issiaga Camara,2023,PLIC,8158,False,4,3,0,225,0,0,0,0,1
-1180835,Issiaga Camara,2023,OLYM,53930,True,3,3,0,45,0,0,1,0,0
-1180835,Issiaga Camara,2023,FS,53930,True,1,1,0,19,0,0,0,0,0
-1180835,Issiaga Camara,2023,FRC,417,False,4,0,0,0,0,0,0,0,0
-1180835,Issiaga Camara,2023,FR1,417,False,17,0,0,0,0,0,0,0,0
-1180835,Issiaga Camara,2023,F19D,12763,False,10,5,0,376,1,0,0,0,2
 709982,Kaare Barslund,2026,SEC,1092,False,1,1,0,30,0,0,0,0,0
 709982,Kaare Barslund,2025,SEC,1092,False,4,2,0,99,0,0,0,0,0
 709982,Kaare Barslund,2025,SE1,1092,False,30,26,0,1815,1,0,15,5,2
@@ -13494,6 +13485,22 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 340784,Rasmus Örqvist,2017,SE3S,5965,False,30,21,0,1671,3,3,0,0,5
 340784,Rasmus Örqvist,2016,SE3S,5965,False,26,21,0,1568,7,2,0,0,1
 340784,Rasmus Örqvist,2013,SE3S,5965,False,7,2,0,3,0,0,0,0,0
+1180835,Issiaga Camara,2026,FR1,417,False,13,0,0,0,0,0,0,0,0
+1180835,Issiaga Camara,2025,SEC,1092,False,4,1,0,28,0,0,0,0,1
+1180835,Issiaga Camara,2025,SE1,1092,False,10,2,0,16,0,0,0,0,0
+1180835,Issiaga Camara,2024,SE1,1092,False,14,10,1,540,0,0,3,1,3
+1180835,Issiaga Camara,2024,OQPO,39099,True,1,1,0,68,0,0,0,0,0
+1180835,Issiaga Camara,2024,FRC,417,False,2,1,0,70,0,0,1,1,1
+1180835,Issiaga Camara,2024,FR5G,16664,False,6,2,0,111,0,0,0,0,0
+1180835,Issiaga Camara,2024,FR3,2969,False,15,3,0,64,0,0,0,0,0
+1180835,Issiaga Camara,2024,FR1,417,False,19,4,0,16,0,0,0,0,0
+1180835,Issiaga Camara,2024,EL,417,False,8,5,0,336,0,0,9,1,3
+1180835,Issiaga Camara,2023,PLIC,8158,False,4,3,0,225,0,0,0,0,1
+1180835,Issiaga Camara,2023,OLYM,53930,True,3,3,0,45,0,0,1,0,0
+1180835,Issiaga Camara,2023,FS,53930,True,1,1,0,19,0,0,0,0,0
+1180835,Issiaga Camara,2023,FRC,417,False,4,0,0,0,0,0,0,0,0
+1180835,Issiaga Camara,2023,FR1,417,False,17,0,0,0,0,0,0,0,0
+1180835,Issiaga Camara,2023,F19D,12763,False,10,5,0,376,1,0,0,0,2
 946783,Mohamed Wael Derbali,2026,SEC,1092,False,1,1,0,60,0,0,0,0,0
 946783,Mohamed Wael Derbali,2025,TUNP,3342,False,5,0,0,0,0,0,0,0,0
 946783,Mohamed Wael Derbali,2025,TUN1,3342,False,30,2,0,11,0,0,0,0,0
@@ -13515,7 +13522,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 946783,Mohamed Wael Derbali,2022,TUN1,8117,False,14,11,0,737,0,4,0,0,2
 946783,Mohamed Wael Derbali,2022,FS,43903,True,4,4,0,343,0,0,0,0,0
 946783,Mohamed Wael Derbali,2022,FS,3670,True,1,0,0,0,0,0,0,0,0
-946783,Mohamed Wael Derbali,2022,ARBC,3342,False,3,0,0,0,0,0,0,0,0
+946783,Mohamed Wael Derbali,2022,ARBC,3342,False,2,0,0,0,0,0,0,0,0
 946783,Mohamed Wael Derbali,2022,20WC,43903,True,4,4,0,360,0,1,3,0,1
 946783,Mohamed Wael Derbali,2022,20AC,43903,True,6,5,0,450,0,1,1,1,0
 946783,Mohamed Wael Derbali,2021,TUPL,8117,False,6,5,0,333,0,0,0,0,0
@@ -13749,7 +13756,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1219873,Carlos Jacinto,2024,REET,4414,False,2,2,0,29,0,0,0,0,0
 1219873,Carlos Jacinto,2023,SEC,23438,False,2,2,0,145,1,0,0,0,0
 929626,William Lykke,2026,DKP,3426,False,4,3,0,270,0,0,0,0,1
-929626,William Lykke,2026,DK2,3426,False,16,16,0,1440,0,0,0,0,0
+929626,William Lykke,2026,DK2,3426,False,17,17,0,1479,0,0,0,0,0
 929626,William Lykke,2025,U21Q,16783,True,5,0,0,0,0,0,0,0,0
 929626,William Lykke,2025,SEC,1011,False,3,1,0,90,0,0,0,0,0
 929626,William Lykke,2025,SE1,1011,False,10,1,0,90,0,0,0,0,0
@@ -14095,10 +14102,6 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 274373,Rami Kaib,2014,JUSÖ,7916,False,26,22,0,1980,2,0,0,0,4
 274373,Rami Kaib,2013,JUSÖ,7916,False,5,1,0,90,0,0,0,0,0
 274373,Rami Kaib,2012,SE3N,8010,False,1,0,0,0,0,0,0,0,0
-1519662,Hjalmar Åberg,2026,SEC,1011,False,1,0,0,0,0,0,0,0,0
-1519662,Hjalmar Åberg,2025,SEC,1011,False,3,0,0,0,0,0,0,0,0
-1519662,Hjalmar Åberg,2025,SE3S,7949,False,30,7,0,289,0,0,0,0,1
-1519662,Hjalmar Åberg,2025,SE1,1011,False,8,0,0,0,0,0,0,0,0
 620318,Rocco Ascone,2026,SEC,1011,False,1,1,0,27,0,0,0,0,0
 620318,Rocco Ascone,2025,SEC,1011,False,4,3,0,242,0,0,0,0,0
 620318,Rocco Ascone,2025,SE1,1011,False,30,28,1,2278,5,1,37,15,5
@@ -14135,6 +14138,10 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 620318,Rocco Ascone,2019,19YL,76577,False,4,2,0,180,0,0,0,0,0
 620318,Rocco Ascone,2018,FS,10844,True,2,2,0,90,0,0,0,0,1
 620318,Rocco Ascone,2018,F17M,107691,False,3,0,0,0,0,0,0,0,0
+1519662,Hjalmar Åberg,2026,SEC,1011,False,1,0,0,0,0,0,0,0,0
+1519662,Hjalmar Åberg,2025,SEC,1011,False,3,0,0,0,0,0,0,0,0
+1519662,Hjalmar Åberg,2025,SE3S,7949,False,30,7,0,289,0,0,0,0,1
+1519662,Hjalmar Åberg,2025,SE1,1011,False,8,0,0,0,0,0,0,0,0
 1381052,Marvin Illary,2026,SEC,1011,False,1,1,0,27,0,0,0,0,0
 1381052,Marvin Illary,2025,SEC,1011,False,4,4,0,201,1,0,0,0,0
 1381052,Marvin Illary,2025,SE1,1011,False,30,25,0,970,1,2,21,10,0
@@ -14410,8 +14417,8 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1291830,Ludvig Arvidsson,2024,SE1,1011,False,30,25,0,936,0,1,4,1,1
 1291830,Ludvig Arvidsson,2024,FS,41525,True,5,5,0,163,1,0,0,0,0
 1291830,Ludvig Arvidsson,2024,FS,23487,True,5,3,0,166,1,0,0,0,0
-1011469,Emmanuel Yeboah,2026,ROMP,41061,False,3,3,0,147,1,0,0,0,1
-1011469,Emmanuel Yeboah,2026,RO1,41061,False,17,16,1,1346,1,3,27,7,4
+1011469,Emmanuel Yeboah,2026,ROMP,41061,False,4,4,0,237,1,0,0,0,1
+1011469,Emmanuel Yeboah,2026,RO1,41061,False,18,17,1,1436,2,3,29,8,4
 1011469,Emmanuel Yeboah,2025,SEC,1011,False,4,4,0,145,2,0,0,0,1
 1011469,Emmanuel Yeboah,2025,SE1,1011,False,10,3,0,59,0,0,0,0,0
 1011469,Emmanuel Yeboah,2024,SE1,1011,False,15,11,1,710,1,0,20,8,3
@@ -14551,6 +14558,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 594364,Hampus Gustafsson,2026,SEC,1118,False,1,0,0,0,0,0,0,0,0
 594364,Hampus Gustafsson,2025,SEC,1118,False,4,2,0,180,0,0,0,0,0
 594364,Hampus Gustafsson,2025,SE1,1118,False,30,27,0,2430,0,0,0,0,0
+594364,Hampus Gustafsson,2025,RESE,1118,False,2,0,0,0,0,0,0,0,0
 594364,Hampus Gustafsson,2024,SEC,1118,False,4,1,0,90,0,0,0,0,0
 594364,Hampus Gustafsson,2024,SE2,1118,False,30,25,0,2250,0,0,0,0,2
 594364,Hampus Gustafsson,2024,RESE,1118,False,2,2,0,180,0,0,0,0,0
@@ -14571,6 +14579,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 396298,Mathias Nilsson,2025,SEC,701,False,1,0,0,0,0,0,0,0,0
 396298,Mathias Nilsson,2025,SEC,1118,False,3,1,0,90,0,0,0,0,0
 396298,Mathias Nilsson,2025,SE1,1118,False,30,0,0,0,0,0,0,0,0
+396298,Mathias Nilsson,2025,RESE,1118,False,2,0,0,0,0,0,0,0,0
 396298,Mathias Nilsson,2024,SEC,701,False,4,2,0,210,0,0,0,0,0
 396298,Mathias Nilsson,2024,SEC,4414,False,1,1,0,90,0,0,0,0,1
 396298,Mathias Nilsson,2024,SE2,701,False,30,19,0,1671,0,0,0,0,1
@@ -14623,6 +14632,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1038521,Alex Rahm,2026,SEC,1118,False,1,1,0,120,0,0,0,0,0
 1038521,Alex Rahm,2025,SEC,1118,False,4,0,0,0,0,0,0,0,0
 1038521,Alex Rahm,2025,SE1,1118,False,30,3,0,270,0,0,0,0,1
+1038521,Alex Rahm,2025,RESE,1118,False,2,2,0,180,0,0,0,0,0
 1038521,Alex Rahm,2024,SEC,1118,False,4,3,0,270,0,0,0,0,0
 1038521,Alex Rahm,2024,SE2,1118,False,30,5,0,450,0,0,0,0,0
 1038521,Alex Rahm,2024,RESE,1118,False,2,0,0,0,0,0,0,0,0
@@ -14638,6 +14648,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1093823,Michael Parker,2026,SEC,1118,False,1,1,0,120,0,0,0,0,1
 1093823,Michael Parker,2025,SEC,1118,False,3,3,0,270,0,0,0,0,1
 1093823,Michael Parker,2025,SE1,1118,False,30,27,0,1515,0,1,6,1,2
+1093823,Michael Parker,2025,RESE,1118,False,2,1,0,11,0,0,0,0,0
 1093823,Michael Parker,2025,PLIC,29990,False,4,3,0,225,0,0,0,0,0
 1093823,Michael Parker,2025,NLN6,46842,False,10,10,0,855,1,0,0,0,0
 1093823,Michael Parker,2025,NLC,29990,False,2,2,0,180,0,0,0,0,0
@@ -14657,6 +14668,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 669445,Christoffer Styffe,2026,SEC,1118,False,1,1,0,60,0,0,0,0,0
 669445,Christoffer Styffe,2025,SEC,1118,False,4,1,0,45,0,0,0,0,0
 669445,Christoffer Styffe,2025,SE1,1118,False,30,27,0,2190,2,1,19,9,2
+669445,Christoffer Styffe,2025,RESE,1118,False,2,2,0,169,1,0,1,1,0
 669445,Christoffer Styffe,2024,SEC,1118,False,4,4,0,241,0,0,0,0,1
 669445,Christoffer Styffe,2024,SE2,1118,False,30,28,0,2176,0,2,0,0,3
 669445,Christoffer Styffe,2024,RESE,1118,False,2,2,0,180,0,0,0,0,0
@@ -14678,6 +14690,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 906676,Sebastian Lagerlund,2025,SEC,13653,False,1,1,0,90,0,0,0,0,0
 906676,Sebastian Lagerlund,2025,SEC,1118,False,3,2,0,180,0,0,0,0,0
 906676,Sebastian Lagerlund,2025,SE1,1118,False,30,22,1,1711,2,0,12,3,5
+906676,Sebastian Lagerlund,2025,RESE,1118,False,2,2,0,180,0,0,2,1,0
 906676,Sebastian Lagerlund,2024,SEC,13653,False,4,4,0,360,0,0,0,0,0
 906676,Sebastian Lagerlund,2024,SE2,13653,False,30,26,3,2265,3,1,0,0,8
 906676,Sebastian Lagerlund,2024,RESU,13653,False,2,2,0,180,0,0,0,0,0
@@ -14695,6 +14708,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 888215,William Svensson,2026,SEC,1118,False,1,0,0,0,0,0,0,0,0
 888215,William Svensson,2025,SEC,1118,False,4,3,0,143,0,0,0,0,0
 888215,William Svensson,2025,SE1,1118,False,30,10,0,335,0,0,3,0,0
+888215,William Svensson,2025,RESE,1118,False,2,0,0,0,0,0,0,0,0
 888215,William Svensson,2024,SEC,1118,False,4,4,0,257,0,0,0,0,0
 888215,William Svensson,2024,SE2,1118,False,30,30,0,1575,2,1,0,0,2
 888215,William Svensson,2024,RESE,1118,False,2,2,0,49,0,0,1,1,0
@@ -14710,6 +14724,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 888215,William Svensson,2019,JUSÖ,7957,False,1,0,0,0,0,0,0,0,0
 255468,Adam Andersson,2026,SEC,1118,False,1,1,0,60,0,0,0,0,0
 255468,Adam Andersson,2025,SE1,1118,False,19,16,0,1014,1,4,10,4,2
+255468,Adam Andersson,2025,RESE,1118,False,2,2,0,81,0,1,2,0,0
 255468,Adam Andersson,2025,DKP,1053,False,2,1,0,59,0,0,1,0,0
 255468,Adam Andersson,2025,DK2R,1053,False,10,4,0,202,0,0,0,0,0
 255468,Adam Andersson,2025,DK2,1053,False,14,11,0,667,0,2,4,2,2
@@ -14734,7 +14749,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 255468,Adam Andersson,2019,SE1,1109,False,30,24,0,1282,1,0,22,6,1
 255468,Adam Andersson,2019,FS,3557,True,2,2,0,135,0,0,0,0,0
 255468,Adam Andersson,2019,ELQ,1109,False,2,2,0,18,0,0,1,0,0
-255468,Adam Andersson,2018,SEC,1109,False,7,1,0,120,0,0,0,0,0
+255468,Adam Andersson,2018,SEC,1109,False,7,2,0,210,0,1,0,0,0
 255468,Adam Andersson,2018,SE1,1109,False,30,28,0,2320,2,2,27,7,1
 255468,Adam Andersson,2018,FS,3557,True,2,2,0,117,0,0,0,0,0
 255468,Adam Andersson,2018,EMQ,3557,True,10,0,0,0,0,0,0,0,0
@@ -14764,6 +14779,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 138406,Jonathan Azulay,2026,SEC,1118,False,1,1,0,120,0,0,0,0,0
 138406,Jonathan Azulay,2025,SEC,1118,False,4,3,0,270,0,0,0,0,0
 138406,Jonathan Azulay,2025,SE1,1118,False,30,8,0,181,0,0,1,0,0
+138406,Jonathan Azulay,2025,RESE,1118,False,2,0,0,0,0,0,0,0,0
 138406,Jonathan Azulay,2024,SEC,1118,False,4,3,0,270,0,0,0,0,0
 138406,Jonathan Azulay,2024,SE2,1118,False,30,23,0,1777,0,0,0,0,0
 138406,Jonathan Azulay,2024,RESE,1118,False,2,1,0,55,0,0,0,0,1
@@ -14808,6 +14824,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 96043,Mikael Dyrestam,2026,SEC,1118,False,1,0,0,0,0,0,0,0,0
 96043,Mikael Dyrestam,2025,SEC,1118,False,4,2,0,180,1,0,0,0,0
 96043,Mikael Dyrestam,2025,SE1,1118,False,30,28,0,2431,1,2,22,6,2
+96043,Mikael Dyrestam,2025,RESE,1118,False,2,2,0,129,0,0,0,0,0
 96043,Mikael Dyrestam,2024,SEC,1118,False,4,2,0,174,0,0,0,0,0
 96043,Mikael Dyrestam,2024,SE2,1118,False,30,27,0,2363,0,1,0,0,3
 96043,Mikael Dyrestam,2024,RESE,1118,False,2,2,0,180,0,0,0,0,0
@@ -14880,6 +14897,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 276874,Hampus Dahlqvist,2026,SEC,1118,False,1,1,0,87,0,0,0,0,0
 276874,Hampus Dahlqvist,2025,SEC,1118,False,4,3,0,88,0,0,0,0,0
 276874,Hampus Dahlqvist,2025,SE1,1118,False,30,7,0,131,0,0,2,0,0
+276874,Hampus Dahlqvist,2025,RESE,1118,False,2,0,0,0,0,0,0,0,0
 276874,Hampus Dahlqvist,2024,SEC,78287,False,2,2,0,150,0,0,0,0,0
 276874,Hampus Dahlqvist,2024,SE2,1118,False,30,8,0,77,0,0,0,0,0
 276874,Hampus Dahlqvist,2024,RESE,1118,False,2,0,0,0,0,0,0,0,0
@@ -14919,6 +14937,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1236037,Carl Millard Javette,2025,SEC,1118,False,2,1,0,90,0,0,0,0,0
 1236037,Carl Millard Javette,2025,SE3N,4414,False,14,10,0,764,0,0,0,0,1
 1236037,Carl Millard Javette,2025,SE1,1118,False,5,0,0,0,0,0,0,0,0
+1236037,Carl Millard Javette,2025,RESE,1118,False,2,0,0,0,0,0,0,0,0
 1236037,Carl Millard Javette,2024,SEC,1118,False,3,0,0,0,0,0,0,0,0
 1236037,Carl Millard Javette,2024,SE2,1118,False,30,1,0,1,0,0,0,0,0
 1236037,Carl Millard Javette,2024,RESE,1118,False,2,0,0,0,0,0,0,0,0
@@ -14927,11 +14946,13 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1445465,Love Kyhlén,2026,SEC,1118,False,1,0,0,0,0,0,0,0,0
 1445465,Love Kyhlén,2025,SEC,1118,False,4,0,0,0,0,0,0,0,0
 1445465,Love Kyhlén,2025,SE1,1118,False,19,0,0,0,0,0,0,0,0
+1445465,Love Kyhlén,2025,RESE,1118,False,2,0,0,0,0,0,0,0,0
 1445465,Love Kyhlén,2024,SE2,1118,False,11,0,0,0,0,0,0,0,0
 1445465,Love Kyhlén,2024,RESE,1118,False,2,0,0,0,0,0,0,0,0
 1087013,Benjamin Laturnus,2026,SEC,1118,False,1,1,0,47,0,0,0,0,0
 1087013,Benjamin Laturnus,2025,SEC,1118,False,3,3,0,206,0,0,0,0,0
 1087013,Benjamin Laturnus,2025,SE1,1118,False,30,28,1,2250,1,1,10,2,5
+1087013,Benjamin Laturnus,2025,RESE,1118,False,2,2,0,179,0,0,1,0,1
 1087013,Benjamin Laturnus,2024,SE3N,17938,False,30,27,2,2236,1,4,0,0,6
 1087013,Benjamin Laturnus,2024,RESU,17938,False,2,2,0,210,0,0,0,0,1
 1087013,Benjamin Laturnus,2023,SEC,50885,False,5,4,0,360,0,0,0,0,0
@@ -14944,6 +14965,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 400799,Owen Parker-Price,2025,SEC,22170,False,1,0,0,0,0,0,0,0,0
 400799,Owen Parker-Price,2025,SEC,1118,False,4,4,0,316,2,0,0,0,1
 400799,Owen Parker-Price,2025,SE1,1118,False,30,29,0,2406,0,5,14,4,3
+400799,Owen Parker-Price,2025,RESE,1118,False,2,2,0,180,0,0,1,0,1
 400799,Owen Parker-Price,2025,FS,9171,True,8,3,0,20,0,0,1,1,0
 400799,Owen Parker-Price,2025,FIWC,9171,True,3,0,0,0,0,0,0,0,0
 400799,Owen Parker-Price,2024,SEC,22170,False,2,2,0,210,2,0,0,0,1
@@ -14962,6 +14984,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 223881,Anton Andreasson,2026,SEC,1118,False,1,1,0,120,0,0,0,0,0
 223881,Anton Andreasson,2025,SEC,1118,False,4,3,0,205,1,0,0,0,0
 223881,Anton Andreasson,2025,SE1,1118,False,30,29,0,1466,3,0,26,7,0
+223881,Anton Andreasson,2025,RESE,1118,False,2,1,0,88,1,0,3,1,0
 223881,Anton Andreasson,2024,SEC,1118,False,4,4,0,354,0,0,0,0,1
 223881,Anton Andreasson,2024,SE2,1118,False,30,29,1,1546,6,4,0,0,5
 223881,Anton Andreasson,2024,RESE,1118,False,2,2,0,103,0,0,1,1,0
@@ -15008,6 +15031,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 299394,Charlie Vindehall,2026,SEC,1118,False,1,1,0,73,0,0,0,0,0
 299394,Charlie Vindehall,2025,SEC,1118,False,4,2,0,108,0,0,0,0,1
 299394,Charlie Vindehall,2025,SE1,1118,False,30,13,0,471,0,1,4,0,0
+299394,Charlie Vindehall,2025,RESE,1118,False,2,1,0,1,0,0,0,0,0
 299394,Charlie Vindehall,2024,SEC,1118,False,4,4,0,254,1,0,0,0,0
 299394,Charlie Vindehall,2024,SE2,1118,False,30,27,1,1688,1,3,0,0,4
 299394,Charlie Vindehall,2024,RESE,1118,False,2,2,0,145,0,0,1,0,1
@@ -15029,6 +15053,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 256432,William Kenndal,2026,SEC,1118,False,1,1,0,105,0,0,0,0,0
 256432,William Kenndal,2025,SEC,1118,False,4,1,0,90,0,0,0,0,0
 256432,William Kenndal,2025,SE1,1118,False,30,9,0,220,0,0,3,0,2
+256432,William Kenndal,2025,RESE,1118,False,2,1,0,1,0,0,0,0,0
 256432,William Kenndal,2024,SEC,1118,False,4,2,0,145,0,0,0,0,0
 256432,William Kenndal,2024,SE2,1118,False,30,20,0,246,0,0,0,0,1
 256432,William Kenndal,2024,RESE,1118,False,2,2,0,5,0,0,0,0,0
@@ -15053,6 +15078,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 792155,Aydarus Abukar,2026,SEC,1118,False,1,0,0,0,0,0,0,0,0
 792155,Aydarus Abukar,2025,SEC,1118,False,4,0,0,0,0,0,0,0,0
 792155,Aydarus Abukar,2025,SE1,1118,False,30,0,0,0,0,0,0,0,0
+792155,Aydarus Abukar,2025,RESE,1118,False,2,0,0,0,0,0,0,0,0
 792155,Aydarus Abukar,2024,SEC,1118,False,4,2,0,104,0,0,0,0,0
 792155,Aydarus Abukar,2024,SE2,1118,False,30,3,0,34,0,0,0,0,0
 792155,Aydarus Abukar,2024,RESE,1118,False,2,0,0,0,0,0,0,0,0
@@ -15071,6 +15097,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 290085,Rasmus Alm,2026,SEC,1118,False,1,0,0,0,0,0,0,0,0
 290085,Rasmus Alm,2025,SEC,1118,False,3,2,1,44,0,0,0,0,1
 290085,Rasmus Alm,2025,SE1,1118,False,30,7,0,213,0,0,3,2,1
+290085,Rasmus Alm,2025,RESE,1118,False,2,2,0,80,1,0,2,1,0
 290085,Rasmus Alm,2024,MNP3,95339,False,4,2,0,32,0,0,0,0,0
 290085,Rasmus Alm,2024,MLSP,82686,False,2,0,0,0,0,0,0,0,0
 290085,Rasmus Alm,2024,MLS1,82686,False,34,1,29,7,0,0,1,0,0
@@ -15112,6 +15139,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 891757,William Hofvander,2026,SEC,1118,False,1,1,0,60,2,0,0,0,0
 891757,William Hofvander,2025,SEC,1118,False,4,4,0,319,1,0,0,0,0
 891757,William Hofvander,2025,SE1,1118,False,30,29,0,1810,3,5,50,20,3
+891757,William Hofvander,2025,RESE,1118,False,2,2,0,100,0,1,5,0,0
 891757,William Hofvander,2024,SEC,272,False,3,0,0,0,0,0,0,0,0
 891757,William Hofvander,2024,SE2,1118,False,16,13,1,422,2,2,0,0,0
 891757,William Hofvander,2024,SE1,272,False,16,0,0,0,0,0,0,0,0
@@ -15125,6 +15153,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 224313,Daniel Paulson,2026,SEC,1118,False,1,1,0,47,0,0,0,0,0
 224313,Daniel Paulson,2025,SEC,1118,False,4,4,0,248,0,0,0,0,0
 224313,Daniel Paulson,2025,SE1,1118,False,30,28,1,2257,2,0,24,9,3
+224313,Daniel Paulson,2025,RESE,1118,False,2,2,0,180,1,0,3,2,0
 224313,Daniel Paulson,2024,SEC,1118,False,4,2,0,180,2,0,0,0,0
 224313,Daniel Paulson,2024,SE2,1118,False,30,29,0,2046,4,2,0,0,1
 224313,Daniel Paulson,2024,RESE,1118,False,2,2,0,180,1,0,2,1,0
@@ -15164,6 +15193,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 395451,Jerome Tibbling Ugwo,2025,SEC,4380,False,2,1,0,90,0,0,0,0,0
 395451,Jerome Tibbling Ugwo,2025,SEC,1118,False,3,3,0,120,0,0,0,0,0
 395451,Jerome Tibbling Ugwo,2025,SE1,1118,False,30,20,1,672,3,1,16,7,4
+395451,Jerome Tibbling Ugwo,2025,RESE,1118,False,2,2,0,100,0,0,0,0,0
 395451,Jerome Tibbling Ugwo,2024,SE3N,4380,False,30,29,0,2302,14,3,0,0,0
 395451,Jerome Tibbling Ugwo,2023,SE3N,4380,False,30,24,0,876,5,0,0,0,1
 395451,Jerome Tibbling Ugwo,2023,CYP2,21958,False,13,0,0,0,0,0,0,0,0
@@ -15180,6 +15210,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 75901,Tobias Sana,2026,SEC,1118,False,1,0,0,0,0,0,0,0,0
 75901,Tobias Sana,2025,SEC,1118,False,4,2,0,170,0,0,0,0,0
 75901,Tobias Sana,2025,SE1,1118,False,30,29,1,2553,7,8,33,13,4
+75901,Tobias Sana,2025,RESE,1118,False,2,2,0,180,0,0,4,0,0
 75901,Tobias Sana,2024,SEC,1118,False,4,3,0,270,0,0,0,0,0
 75901,Tobias Sana,2024,SE2,1118,False,30,27,1,2403,6,9,0,0,2
 75901,Tobias Sana,2024,RESE,1118,False,2,2,0,170,0,1,1,0,0
@@ -15262,9 +15293,11 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1445469,Marlon Ebietomere,2026,FS,24978,True,6,5,0,202,1,0,0,0,0
 1445469,Marlon Ebietomere,2025,SEC,1118,False,4,4,0,110,1,0,0,0,0
 1445469,Marlon Ebietomere,2025,SE1,1118,False,30,12,0,204,0,0,1,1,1
+1445469,Marlon Ebietomere,2025,RESE,1118,False,2,0,0,0,0,0,0,0,0
 944202,Liam Filip Andersson,2026,SEC,1118,False,1,1,0,60,0,0,0,0,0
 944202,Liam Filip Andersson,2025,SEC,1118,False,4,0,0,0,0,0,0,0,0
 944202,Liam Filip Andersson,2025,SE1,1118,False,30,9,0,382,1,0,3,1,1
+944202,Liam Filip Andersson,2025,RESE,1118,False,2,1,0,17,0,0,0,0,0
 944202,Liam Filip Andersson,2024,SEC,22170,False,2,2,0,140,0,0,0,0,0
 944202,Liam Filip Andersson,2024,SEC,1118,False,3,2,0,102,0,0,0,0,0
 944202,Liam Filip Andersson,2024,SE2,1118,False,30,4,2,19,0,0,0,0,0
@@ -15275,6 +15308,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 944202,Liam Filip Andersson,2021,REET,6139,False,2,0,0,0,0,0,0,0,0
 944202,Liam Filip Andersson,2020,SE3S,6139,False,7,2,0,83,0,0,0,0,0
 860079,David Obou,2025,SE1,1118,False,11,5,0,90,0,0,1,0,0
+860079,David Obou,2025,RESE,1118,False,2,0,0,0,0,0,0,0,0
 860079,David Obou,2025,PLIC,6945,False,5,3,0,40,0,0,0,0,0
 860079,David Obou,2025,GBFL,6945,False,3,0,0,0,0,0,0,0,0
 860079,David Obou,2025,GB21,6945,False,20,7,0,228,2,1,3,3,1
@@ -15294,12 +15328,14 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1303498,Månz Karlsson,2026,SEC,1118,False,1,1,0,33,0,0,0,0,0
 1303498,Månz Karlsson,2025,SEC,1118,False,4,1,0,90,0,0,0,0,0
 1303498,Månz Karlsson,2025,SE1,1118,False,1,0,0,0,0,0,0,0,0
+1303498,Månz Karlsson,2025,RESE,1118,False,2,0,0,0,0,0,0,0,0
 1303498,Månz Karlsson,2024,SEC,1118,False,4,2,0,41,1,0,0,0,0
 1303498,Månz Karlsson,2024,SE2,1118,False,30,9,0,73,0,0,0,0,1
 1303498,Månz Karlsson,2024,RESE,1118,False,2,0,0,0,0,0,0,0,0
 1303498,Månz Karlsson,2024,FS,24978,True,2,2,0,82,0,0,2,0,0
 1303498,Månz Karlsson,2023,SE2,1118,False,13,2,0,2,0,0,0,0,0
 868630,Philip Bergqvist,2025,SE1,1118,False,4,0,0,0,0,0,0,0,0
+868630,Philip Bergqvist,2025,RESE,1118,False,2,0,0,0,0,0,0,0,0
 868630,Philip Bergqvist,2022,ITJ5,55773,False,26,11,0,596,1,0,0,0,0
 198981,Matvei Igonen,2026,UNLC,6133,True,6,2,0,180,0,0,0,0,0
 198981,Matvei Igonen,2026,SEC,3641,False,1,0,0,0,0,0,0,0,0
@@ -15852,8 +15888,8 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1446292,Alexander Lindgren,2024,FS,57021,True,2,2,0,73,1,0,0,0,0
 1601672,Filip Tärnler,2025,SE1,3641,False,1,0,0,0,0,0,0,0,0
 1632114,Liam Karlsson,2025,SE1,3641,False,1,0,0,0,0,0,0,0,0
-944822,Marcus Rafferty,2026,TRP,10484,False,1,1,0,55,0,0,0,0,0
-944822,Marcus Rafferty,2026,TR1,10484,False,13,11,0,310,1,1,5,2,0
+944822,Marcus Rafferty,2026,TRP,10484,False,2,1,0,55,0,0,0,0,0
+944822,Marcus Rafferty,2026,TR1,10484,False,14,12,0,320,1,1,5,2,0
 944822,Marcus Rafferty,2025,U21Q,8595,True,8,3,0,171,1,0,0,0,0
 944822,Marcus Rafferty,2025,SEC,3641,False,4,4,0,256,1,0,0,0,0
 944822,Marcus Rafferty,2025,SE1,3641,False,10,10,0,867,2,0,22,9,1

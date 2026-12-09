@@ -40,9 +40,9 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 626847,Ussa,2018,POPO,8617,False,2,0,0,0,0,0,0,0,0
 626847,Ussa,2018,CPSB,8617,False,34,9,0,576,1,0,0,0,1
 972352,Bubacarr Tambedou,2026,ECLQ,5771,False,4,4,0,376,1,3,0,0,0
-972352,Bubacarr Tambedou,2026,DKRE,62692,False,3,2,0,135,0,0,0,0,0
+972352,Bubacarr Tambedou,2026,DKRE,62692,False,4,3,0,205,0,0,0,0,0
 972352,Bubacarr Tambedou,2026,DKP,5817,False,2,2,0,135,1,0,0,0,1
-972352,Bubacarr Tambedou,2026,DK1,5817,False,14,8,0,170,1,0,6,4,0
+972352,Bubacarr Tambedou,2026,DK1,5817,False,15,8,0,170,1,0,6,4,0
 972352,Bubacarr Tambedou,2025,ESTP,5771,False,2,0,0,0,0,0,0,0,0
 972352,Bubacarr Tambedou,2025,EST1,5771,False,20,18,0,1437,14,3,0,0,3
 972352,Bubacarr Tambedou,2025,ECLQ,5771,False,4,4,0,154,1,0,0,0,1
@@ -136,7 +136,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1450428,Moussa Sambe,2025,EST1,43214,False,17,14,1,1162,7,5,0,0,3
 1450428,Moussa Sambe,2024,EST2,57781,False,2,2,0,174,1,0,0,0,0
 1450428,Moussa Sambe,2024,EST1,23370,False,12,11,0,666,1,0,0,0,2
-199000,Rauno Sappinen,2026,ZYP1,1402,False,11,5,0,209,0,0,0,0,0
+199000,Rauno Sappinen,2026,ZYP1,1402,False,13,7,0,329,0,0,0,0,0
 199000,Rauno Sappinen,2026,ECLQ,1002,False,4,4,0,375,0,0,0,0,0
 199000,Rauno Sappinen,2026,CPO1,1402,False,1,0,0,0,0,0,0,0,0
 199000,Rauno Sappinen,2026,CLQ,1002,False,2,2,0,180,1,0,0,0,0
@@ -312,7 +312,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 574237,Aleksander Svedovski,2026,ESTP,23368,False,1,1,0,90,0,0,0,0,0
 574237,Aleksander Svedovski,2026,ECLQ,5771,False,4,0,0,0,0,0,0,0,0
 574237,Aleksander Svedovski,2025,FS,28243,True,3,0,0,0,0,0,0,0,0
-574237,Aleksander Svedovski,2025,ESTR,23368,False,2,1,0,76,1,0,0,0,0
+574237,Aleksander Svedovski,2025,ESTR,23368,False,2,2,0,139,1,0,0,0,0
 574237,Aleksander Svedovski,2025,ESTP,23370,False,3,1,0,45,1,0,0,0,0
 574237,Aleksander Svedovski,2025,EST2,52311,False,22,16,0,1362,7,2,0,0,2
 574237,Aleksander Svedovski,2025,EST1,5771,False,22,3,0,17,0,0,0,0,0
@@ -393,7 +393,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 412770,Shalva Burjanadze,2015,GEO1,253,False,3,0,0,0,0,0,0,0,0
 412770,Shalva Burjanadze,2015,FS,48174,True,1,1,0,57,0,0,0,0,0
 1369811,Abdourahman Badamosi,2026,TSP,814,False,2,2,0,79,0,0,0,0,0
-1369811,Abdourahman Badamosi,2026,TS1,814,False,9,3,0,33,0,0,1,0,0
+1369811,Abdourahman Badamosi,2026,TS1,814,False,10,4,0,59,0,0,1,0,0
 1369811,Abdourahman Badamosi,2026,ESTP,23371,False,1,1,0,57,1,0,0,0,0
 1369811,Abdourahman Badamosi,2026,ECLQ,23371,False,6,5,0,338,2,1,2,1,0
 1369811,Abdourahman Badamosi,2026,CZ3C,12864,False,8,3,0,254,0,0,0,0,0
@@ -644,6 +644,23 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 899388,Gregor Roivassepp,2021,EE19,25527,False,6,0,0,0,0,0,0,0,0
 899388,Gregor Roivassepp,2020,EST3,52312,False,15,9,0,438,1,0,0,0,0
 899388,Gregor Roivassepp,2020,ES17,47143,False,22,18,0,1365,2,0,0,0,1
+1195971,Alexander Medvedev,2026,ESTP,23368,False,1,0,0,0,0,0,0,0,0
+1195971,Alexander Medvedev,2025,FS,25907,True,2,2,0,135,0,0,0,0,0
+1195971,Alexander Medvedev,2025,ESTR,23368,False,2,0,0,0,0,0,0,0,0
+1195971,Alexander Medvedev,2025,ESTP,28780,False,4,0,0,0,0,0,0,0,0
+1195971,Alexander Medvedev,2025,EST2,88481,False,22,16,0,1289,0,0,0,0,3
+1195971,Alexander Medvedev,2025,EST1,28780,False,17,0,0,0,0,0,0,0,0
+1195971,Alexander Medvedev,2025,EST1,23368,False,13,0,0,0,0,0,0,0,0
+1195971,Alexander Medvedev,2025,EST1,1002,False,1,0,0,0,0,0,0,0,0
+1195971,Alexander Medvedev,2025,ELMP,34555,False,1,1,0,90,0,0,0,0,1
+1195971,Alexander Medvedev,2025,ELME,34555,False,3,3,0,270,0,0,0,0,0
+1195971,Alexander Medvedev,2025,EE19,34555,False,2,0,0,0,0,0,0,0,0
+1195971,Alexander Medvedev,2024,EST3,88481,False,36,30,0,2667,3,0,0,0,4
+1195971,Alexander Medvedev,2024,EST2,28780,False,33,2,0,49,0,0,0,0,0
+1195971,Alexander Medvedev,2024,ELME,34555,False,1,1,0,90,0,0,0,0,0
+1195971,Alexander Medvedev,2023,ES17,47130,False,14,3,0,156,0,0,0,0,1
+1195971,Alexander Medvedev,2023,EE19,34555,False,12,9,0,544,4,0,0,0,0
+1195971,Alexander Medvedev,2022,ES17,72097,False,20,9,0,690,1,0,0,0,0
 117401,Karl Andre Vallner,2026,UNLC,6133,True,6,0,0,0,0,0,0,0,0
 117401,Karl Andre Vallner,2026,ESTP,5771,False,2,0,0,0,0,0,0,0,0
 117401,Karl Andre Vallner,2026,ECLQ,5771,False,4,4,0,390,0,0,0,0,0
@@ -2080,34 +2097,6 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 707973,Mihhail Kolobov,2019,ELMP,34166,False,2,0,0,0,0,0,0,0,0
 707973,Mihhail Kolobov,2019,ELME,34166,False,3,0,0,0,0,0,0,0,0
 707973,Mihhail Kolobov,2019,EE19,34166,False,15,5,0,248,0,0,0,0,0
-944806,Sander Tovstik,2026,ESTP,1002,False,2,2,0,39,0,0,0,0,0
-944806,Sander Tovstik,2026,ECLQ,1002,False,4,3,0,177,0,0,0,0,0
-944806,Sander Tovstik,2026,CLQ,1002,False,2,2,0,180,0,0,0,0,1
-944806,Sander Tovstik,2025,U21Q,24958,True,10,6,0,453,0,1,0,0,0
-944806,Sander Tovstik,2025,FS,6133,True,2,1,0,39,0,0,0,0,0
-944806,Sander Tovstik,2025,FS,24958,True,2,1,0,71,0,0,0,0,1
-944806,Sander Tovstik,2025,ESTS,1002,False,1,1,0,54,0,0,0,0,0
-944806,Sander Tovstik,2025,ESTP,1002,False,5,3,0,212,1,0,0,0,0
-944806,Sander Tovstik,2025,EST1,1002,False,36,28,0,2218,2,0,0,0,5
-944806,Sander Tovstik,2025,ECLQ,1002,False,2,2,0,169,0,0,0,0,1
-944806,Sander Tovstik,2024,FS,25907,True,2,1,0,75,0,1,0,0,0
-944806,Sander Tovstik,2024,FS,24958,True,1,1,0,45,0,1,0,0,0
-944806,Sander Tovstik,2024,ESTP,52310,False,3,3,0,250,1,0,0,0,0
-944806,Sander Tovstik,2024,ESTP,1002,False,1,0,0,0,0,0,0,0,0
-944806,Sander Tovstik,2024,EST1,1002,False,36,27,2,2268,1,3,0,0,4
-944806,Sander Tovstik,2024,ECLQ,1002,False,4,0,0,0,0,0,0,0,0
-944806,Sander Tovstik,2024,CLQ,1002,False,2,0,0,0,0,0,0,0,0
-944806,Sander Tovstik,2023,FS,25907,True,5,3,0,67,0,0,0,0,0
-944806,Sander Tovstik,2023,ESTP,52818,False,4,3,0,191,0,0,0,0,0
-944806,Sander Tovstik,2023,ESTP,1002,False,1,0,0,0,0,0,0,0,0
-944806,Sander Tovstik,2023,EST2,52310,False,36,27,1,2224,2,2,0,0,9
-944806,Sander Tovstik,2023,EST1,1002,False,36,0,0,0,0,0,0,0,0
-944806,Sander Tovstik,2023,ELME,25527,False,3,3,0,211,0,0,0,0,0
-944806,Sander Tovstik,2022,ESTR,52818,False,2,0,0,0,0,0,0,0,0
-944806,Sander Tovstik,2022,EST2,52818,False,36,22,0,1443,3,0,0,0,7
-944806,Sander Tovstik,2021,EST2,52818,False,1,0,0,0,0,0,0,0,0
-944806,Sander Tovstik,2021,ES17,53206,False,21,16,0,1348,4,0,0,0,9
-944806,Sander Tovstik,2020,ES17,52819,False,13,6,0,540,0,0,0,0,2
 898490,Robert Veering,2026,ESTP,1002,False,2,2,0,135,1,0,0,0,0
 898490,Robert Veering,2026,ECLQ,1002,False,4,2,0,130,0,0,0,0,0
 898490,Robert Veering,2026,CLQ,1002,False,2,2,0,115,0,0,0,0,1
@@ -2157,6 +2146,34 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 898490,Robert Veering,2021,EE19,25527,False,6,0,0,0,0,0,0,0,0
 898490,Robert Veering,2020,EST2,52310,False,18,3,0,157,0,0,0,0,0
 898490,Robert Veering,2020,ES17,47136,False,22,16,0,1338,3,0,0,0,2
+944806,Sander Tovstik,2026,ESTP,1002,False,2,2,0,39,0,0,0,0,0
+944806,Sander Tovstik,2026,ECLQ,1002,False,4,3,0,177,0,0,0,0,0
+944806,Sander Tovstik,2026,CLQ,1002,False,2,2,0,180,0,0,0,0,1
+944806,Sander Tovstik,2025,U21Q,24958,True,10,6,0,453,0,1,0,0,0
+944806,Sander Tovstik,2025,FS,6133,True,2,1,0,39,0,0,0,0,0
+944806,Sander Tovstik,2025,FS,24958,True,2,1,0,71,0,0,0,0,1
+944806,Sander Tovstik,2025,ESTS,1002,False,1,1,0,54,0,0,0,0,0
+944806,Sander Tovstik,2025,ESTP,1002,False,5,3,0,212,1,0,0,0,0
+944806,Sander Tovstik,2025,EST1,1002,False,36,28,0,2218,2,0,0,0,5
+944806,Sander Tovstik,2025,ECLQ,1002,False,2,2,0,169,0,0,0,0,1
+944806,Sander Tovstik,2024,FS,25907,True,2,1,0,75,0,1,0,0,0
+944806,Sander Tovstik,2024,FS,24958,True,1,1,0,45,0,1,0,0,0
+944806,Sander Tovstik,2024,ESTP,52310,False,3,3,0,250,1,0,0,0,0
+944806,Sander Tovstik,2024,ESTP,1002,False,1,0,0,0,0,0,0,0,0
+944806,Sander Tovstik,2024,EST1,1002,False,36,27,2,2268,1,3,0,0,4
+944806,Sander Tovstik,2024,ECLQ,1002,False,4,0,0,0,0,0,0,0,0
+944806,Sander Tovstik,2024,CLQ,1002,False,2,0,0,0,0,0,0,0,0
+944806,Sander Tovstik,2023,FS,25907,True,5,3,0,67,0,0,0,0,0
+944806,Sander Tovstik,2023,ESTP,52818,False,4,3,0,191,0,0,0,0,0
+944806,Sander Tovstik,2023,ESTP,1002,False,1,0,0,0,0,0,0,0,0
+944806,Sander Tovstik,2023,EST2,52310,False,36,27,1,2224,2,2,0,0,9
+944806,Sander Tovstik,2023,EST1,1002,False,36,0,0,0,0,0,0,0,0
+944806,Sander Tovstik,2023,ELME,25527,False,3,3,0,211,0,0,0,0,0
+944806,Sander Tovstik,2022,ESTR,52818,False,2,0,0,0,0,0,0,0,0
+944806,Sander Tovstik,2022,EST2,52818,False,36,22,0,1443,3,0,0,0,7
+944806,Sander Tovstik,2021,EST2,52818,False,1,0,0,0,0,0,0,0,0
+944806,Sander Tovstik,2021,ES17,53206,False,21,16,0,1348,4,0,0,0,9
+944806,Sander Tovstik,2020,ES17,52819,False,13,6,0,540,0,0,0,0,2
 999948,Airon Kollo,2026,ESTP,1002,False,2,2,0,180,0,0,0,0,0
 999948,Airon Kollo,2026,ECLQ,1002,False,4,4,0,390,0,0,0,0,1
 999948,Airon Kollo,2026,CLQ,1002,False,2,1,1,63,0,0,0,0,0
@@ -8318,7 +8335,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 180806,Pavel Marin,2011,EST2,29350,False,36,33,0,2401,6,0,0,0,2
 180806,Pavel Marin,2010,FS,26032,True,5,5,0,359,1,0,0,0,0
 180806,Pavel Marin,2010,EST2,29350,False,36,28,0,1437,2,0,0,0,0
-1396132,Chilem Williams Ignatius,2026,GRS2,7185,False,13,12,0,826,0,0,0,0,2
+1396132,Chilem Williams Ignatius,2026,GRS2,7185,False,14,12,0,826,0,0,0,0,2
 1396132,Chilem Williams Ignatius,2026,GRP,7185,False,1,1,0,21,0,0,0,0,0
 1396132,Chilem Williams Ignatius,2026,ESTP,43214,False,2,0,0,0,0,0,0,0,0
 1396132,Chilem Williams Ignatius,2025,ESTP,43214,False,3,3,0,127,3,0,0,0,0
@@ -9941,7 +9958,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1195980,Kaspar Anton,2024,EE19,88043,False,9,8,0,609,5,0,0,0,2
 1195980,Kaspar Anton,2022,ES17,72097,False,21,12,0,808,0,0,0,0,0
 242044,Karl-Romet Nomm,2026,ESTP,23368,False,3,2,0,180,0,0,0,0,0
-242044,Karl-Romet Nomm,2025,ESTR,23368,False,2,1,0,90,0,0,0,0,0
+242044,Karl-Romet Nomm,2025,ESTR,23368,False,2,2,0,180,0,0,0,0,0
 242044,Karl-Romet Nomm,2025,ESTP,23368,False,2,1,0,90,0,0,0,0,0
 242044,Karl-Romet Nomm,2025,EST1,23368,False,36,36,0,3240,0,0,0,0,3
 242044,Karl-Romet Nomm,2024,ESTR,23368,False,2,2,0,180,0,0,0,0,0
@@ -10020,7 +10037,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1044258,Sander Ristna,2022,FS,28243,True,2,2,0,90,0,0,0,0,0
 1044258,Sander Ristna,2022,ES17,68057,False,21,21,0,1821,0,0,0,0,1
 263968,Marco Lukka,2026,ESTP,23368,False,3,1,0,90,0,0,0,0,0
-263968,Marco Lukka,2025,ESTR,23368,False,2,0,0,0,0,0,0,0,0
+263968,Marco Lukka,2025,ESTR,23368,False,2,1,0,90,0,0,0,0,0
 263968,Marco Lukka,2025,ESTP,1002,False,2,2,0,165,0,0,0,0,0
 263968,Marco Lukka,2025,EST1,23368,False,36,35,0,3150,0,1,0,0,8
 263968,Marco Lukka,2025,ECLQ,1002,False,2,2,0,26,0,0,0,0,0
@@ -10096,7 +10113,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1000194,Rico Piil,2026,ESTP,23368,False,3,2,0,142,1,0,0,0,1
 1000194,Rico Piil,2025,U21Q,24958,True,5,0,0,0,0,0,0,0,0
 1000194,Rico Piil,2025,FS,24958,True,2,1,0,90,0,0,0,0,1
-1000194,Rico Piil,2025,ESTR,23368,False,2,1,0,90,0,0,0,0,0
+1000194,Rico Piil,2025,ESTR,23368,False,2,2,0,180,0,0,0,0,0
 1000194,Rico Piil,2025,ESTP,52310,False,2,1,0,90,0,0,0,0,0
 1000194,Rico Piil,2025,EST1,23368,False,36,32,0,2868,0,3,0,0,2
 1000194,Rico Piil,2024,ESTP,52310,False,3,3,0,300,1,0,0,0,0
@@ -10112,7 +10129,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 356734,Rasmus Saar,2026,FS,28243,True,5,0,0,0,0,0,0,0,0
 356734,Rasmus Saar,2026,ESTP,23368,False,3,3,0,163,0,0,0,0,0
 356734,Rasmus Saar,2025,FS,28243,True,3,0,0,0,0,0,0,0,0
-356734,Rasmus Saar,2025,ESTR,23368,False,2,1,0,90,0,0,0,0,0
+356734,Rasmus Saar,2025,ESTR,23368,False,2,2,0,180,0,0,0,0,0
 356734,Rasmus Saar,2025,ESTP,23368,False,2,1,0,90,0,0,0,0,0
 356734,Rasmus Saar,2025,EST1,23368,False,36,29,0,2505,0,0,0,0,2
 356734,Rasmus Saar,2024,FS,28243,True,6,0,0,0,0,0,0,0,0
@@ -10169,7 +10186,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 356734,Rasmus Saar,2014,E17S,28243,True,5,0,0,0,0,0,0,0,0
 356734,Rasmus Saar,2013,EE17,28243,True,20,6,0,254,2,0,0,0,0
 805481,Sten Prunn,2026,ESTP,23368,False,3,2,0,109,0,0,0,0,0
-805481,Sten Prunn,2025,ESTR,23368,False,2,1,0,90,0,0,0,0,0
+805481,Sten Prunn,2025,ESTR,23368,False,2,2,0,180,0,1,0,0,0
 805481,Sten Prunn,2025,ESTP,23368,False,2,2,0,135,0,0,0,0,0
 805481,Sten Prunn,2025,EST1,23368,False,36,24,0,1825,1,2,0,0,3
 805481,Sten Prunn,2024,ESTR,23368,False,2,2,0,25,0,0,0,0,0
@@ -10313,26 +10330,9 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1105131,Oscar Joost,2023,ELME,34558,False,3,3,0,270,0,0,0,0,0
 1105131,Oscar Joost,2022,EST3,32395,False,34,11,0,801,0,0,0,0,3
 1105131,Oscar Joost,2022,ELME,34558,False,3,3,0,258,0,0,0,0,0
-1195971,Alexander Medvedev,2026,ESTP,23368,False,1,0,0,0,0,0,0,0,0
-1195971,Alexander Medvedev,2025,FS,25907,True,2,2,0,135,0,0,0,0,0
-1195971,Alexander Medvedev,2025,ESTR,23368,False,2,0,0,0,0,0,0,0,0
-1195971,Alexander Medvedev,2025,ESTP,28780,False,4,0,0,0,0,0,0,0,0
-1195971,Alexander Medvedev,2025,EST2,88481,False,22,16,0,1289,0,0,0,0,3
-1195971,Alexander Medvedev,2025,EST1,28780,False,17,0,0,0,0,0,0,0,0
-1195971,Alexander Medvedev,2025,EST1,23368,False,13,0,0,0,0,0,0,0,0
-1195971,Alexander Medvedev,2025,EST1,1002,False,1,0,0,0,0,0,0,0,0
-1195971,Alexander Medvedev,2025,ELMP,34555,False,1,1,0,90,0,0,0,0,1
-1195971,Alexander Medvedev,2025,ELME,34555,False,3,3,0,270,0,0,0,0,0
-1195971,Alexander Medvedev,2025,EE19,34555,False,2,0,0,0,0,0,0,0,0
-1195971,Alexander Medvedev,2024,EST3,88481,False,36,30,0,2667,3,0,0,0,4
-1195971,Alexander Medvedev,2024,EST2,28780,False,33,2,0,49,0,0,0,0,0
-1195971,Alexander Medvedev,2024,ELME,34555,False,1,1,0,90,0,0,0,0,0
-1195971,Alexander Medvedev,2023,ES17,47130,False,14,3,0,156,0,0,0,0,1
-1195971,Alexander Medvedev,2023,EE19,34555,False,12,9,0,544,4,0,0,0,0
-1195971,Alexander Medvedev,2022,ES17,72097,False,20,9,0,690,1,0,0,0,0
 529519,Deivid Andreas,2026,ESTP,23368,False,3,1,0,90,2,0,0,0,0
 529519,Deivid Andreas,2025,ESTS,1002,False,1,0,0,0,0,0,0,0,0
-529519,Deivid Andreas,2025,ESTR,23368,False,2,1,0,90,0,0,0,0,0
+529519,Deivid Andreas,2025,ESTR,23368,False,2,2,0,180,0,0,0,0,0
 529519,Deivid Andreas,2025,ESTP,1002,False,2,2,0,126,1,0,0,0,0
 529519,Deivid Andreas,2025,EST1,23368,False,36,35,0,3133,1,4,0,0,4
 529519,Deivid Andreas,2024,EST2,52310,False,4,2,0,107,1,0,0,0,0
@@ -10349,7 +10349,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 529519,Deivid Andreas,2017,FS,29376,True,2,2,0,150,0,0,0,0,0
 529519,Deivid Andreas,2017,FS,26032,True,6,6,0,307,1,0,0,0,0
 125596,Sander Sinilaid,2026,ESTP,23368,False,3,1,0,18,0,0,0,0,0
-125596,Sander Sinilaid,2025,ESTR,23368,False,2,0,0,0,0,0,0,0,0
+125596,Sander Sinilaid,2025,ESTR,23368,False,2,1,0,1,0,0,0,0,0
 125596,Sander Sinilaid,2025,ESTP,23368,False,2,2,0,180,0,0,0,0,0
 125596,Sander Sinilaid,2025,EST1,23368,False,36,29,0,2364,1,0,0,0,3
 125596,Sander Sinilaid,2024,ESTR,23368,False,2,2,0,180,0,0,0,0,1
@@ -10412,7 +10412,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 125596,Sander Sinilaid,2006,EST2,25410,False,36,33,0,2614,0,0,0,0,1
 1000192,Roland Lukas,2026,ESTP,23368,False,3,3,0,252,1,0,0,0,1
 1000192,Roland Lukas,2025,ESTS,1002,False,1,0,0,0,0,0,0,0,0
-1000192,Roland Lukas,2025,ESTR,23368,False,2,1,0,90,0,0,0,0,1
+1000192,Roland Lukas,2025,ESTR,23368,False,2,2,0,180,0,0,0,0,2
 1000192,Roland Lukas,2025,ESTP,33579,False,2,1,0,66,0,0,0,0,0
 1000192,Roland Lukas,2025,EST1,23368,False,36,25,0,1383,0,0,0,0,1
 1000192,Roland Lukas,2025,ECLQ,1002,False,2,0,0,0,0,0,0,0,0
@@ -10501,7 +10501,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 866857,Taavi Jürisoo,2026,ESTP,23368,False,3,2,0,73,2,0,0,0,0
 866857,Taavi Jürisoo,2025,U21Q,24958,True,10,6,0,187,0,1,0,0,0
 866857,Taavi Jürisoo,2025,FS,24958,True,2,1,0,90,0,0,0,0,0
-866857,Taavi Jürisoo,2025,ESTR,23368,False,2,1,0,90,0,1,0,0,0
+866857,Taavi Jürisoo,2025,ESTR,23368,False,2,2,0,180,0,1,0,0,0
 866857,Taavi Jürisoo,2025,ESTP,23370,False,3,2,0,60,0,0,0,0,0
 866857,Taavi Jürisoo,2025,EST1,23368,False,36,36,0,3134,9,6,0,0,3
 866857,Taavi Jürisoo,2024,FS,24958,True,1,1,0,31,0,0,0,0,0
@@ -10537,7 +10537,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 866857,Taavi Jürisoo,2020,ELME,25534,False,3,1,0,25,0,0,0,0,0
 866857,Taavi Jürisoo,2020,EE19,25534,False,13,0,0,0,0,0,0,0,0
 711979,Andero Kivi,2026,ESTP,23368,False,3,2,0,118,0,0,0,0,0
-711979,Andero Kivi,2025,ESTR,23368,False,2,1,0,76,0,0,0,0,0
+711979,Andero Kivi,2025,ESTR,23368,False,2,2,0,166,0,0,0,0,0
 711979,Andero Kivi,2025,ESTP,23368,False,2,1,0,33,1,0,0,0,0
 711979,Andero Kivi,2025,EST1,23368,False,36,33,0,2123,7,1,0,0,1
 711979,Andero Kivi,2024,ESTR,23368,False,2,1,0,85,2,0,0,0,1
@@ -10558,7 +10558,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 711979,Andero Kivi,2018,ESTR,23368,False,2,0,0,0,0,0,0,0,0
 711979,Andero Kivi,2018,EST1,23368,False,6,0,0,0,0,0,0,0,0
 356699,Jevgeni Demidov,2026,ESTP,23368,False,3,2,0,135,2,0,0,0,0
-356699,Jevgeni Demidov,2025,ESTR,23368,False,2,1,0,90,0,1,0,0,0
+356699,Jevgeni Demidov,2025,ESTR,23368,False,2,2,0,180,0,1,0,0,0
 356699,Jevgeni Demidov,2025,ESTP,23368,False,2,2,0,102,1,0,0,0,0
 356699,Jevgeni Demidov,2025,EST1,23368,False,36,35,0,2882,5,2,0,0,4
 356699,Jevgeni Demidov,2024,ESTR,23368,False,2,2,0,172,1,0,0,0,0
@@ -10628,7 +10628,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1296851,Aston Visse,2026,ESTP,23368,False,3,2,0,146,1,0,0,0,0
 1296851,Aston Visse,2025,U17Q,26032,True,6,6,0,393,1,0,0,0,0
 1296851,Aston Visse,2025,FS,26032,True,9,5,0,299,0,1,0,0,1
-1296851,Aston Visse,2025,ESTR,23368,False,2,1,0,14,1,0,0,0,0
+1296851,Aston Visse,2025,ESTR,23368,False,2,2,0,41,2,0,0,0,0
 1296851,Aston Visse,2025,ESTP,52818,False,1,1,0,90,2,0,0,0,0
 1296851,Aston Visse,2025,ESTP,23368,False,1,0,0,0,0,0,0,0,0
 1296851,Aston Visse,2025,EST1,23368,False,36,27,0,962,2,3,0,0,0

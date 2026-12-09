@@ -38,6 +38,18 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1108183,Egill Otti Vilhjálmsson,2022,ISL,3832,False,5,4,0,71,0,0,0,0,0
 1108183,Egill Otti Vilhjálmsson,2022,IS1P,3832,False,5,0,0,0,0,0,0,0,0
 1108183,Egill Otti Vilhjálmsson,2022,IS1,3832,False,14,2,0,17,0,0,1,1,0
+1055604,Vidir Jökull Valdimarsson,2025,ISL3,21862,False,22,3,0,270,0,0,0,0,0
+1055604,Vidir Jökull Valdimarsson,2025,ISL,21864,False,5,0,0,0,0,0,0,0,0
+1055604,Vidir Jökull Valdimarsson,2025,IS1,21864,False,5,0,0,0,0,0,0,0,0
+1055604,Vidir Jökull Valdimarsson,2024,ISP,21864,False,4,0,0,0,0,0,0,0,0
+1055604,Vidir Jökull Valdimarsson,2024,ISL,21864,False,4,0,0,0,0,0,0,0,0
+1055604,Vidir Jökull Valdimarsson,2024,IS2,21864,False,22,0,0,0,0,0,0,0,0
+1055604,Vidir Jökull Valdimarsson,2023,ISP,32354,False,2,0,0,0,0,0,0,0,0
+1055604,Vidir Jökull Valdimarsson,2023,ISLS,1033,False,1,0,0,0,0,0,0,0,0
+1055604,Vidir Jökull Valdimarsson,2023,ISL,1033,False,6,0,0,0,0,0,0,0,0
+1055604,Vidir Jökull Valdimarsson,2022,ISP,32354,False,3,2,0,210,0,0,0,0,0
+1055604,Vidir Jökull Valdimarsson,2022,FS,70766,True,2,2,0,81,0,0,0,0,0
+1055604,Vidir Jökull Valdimarsson,2022,FS,53670,True,3,2,0,116,0,0,0,0,0
 358057,Guðmundur Andri Tryggvason,2025,ISL,3237,False,7,1,0,27,0,0,0,0,1
 358057,Guðmundur Andri Tryggvason,2025,IS1P,1185,False,5,4,0,158,1,0,4,1,1
 358057,Guðmundur Andri Tryggvason,2025,IS1,3237,False,15,3,0,46,0,0,2,2,0
@@ -98,18 +110,6 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 358057,Guðmundur Andri Tryggvason,2014,ISP,3237,False,3,0,0,0,0,0,0,0,0
 358057,Guðmundur Andri Tryggvason,2014,ISL,3237,False,7,3,0,144,0,0,0,0,1
 358057,Guðmundur Andri Tryggvason,2014,IS1,3237,False,22,1,0,20,0,0,0,0,0
-1055604,Vidir Jökull Valdimarsson,2025,ISL3,21862,False,22,3,0,270,0,0,0,0,0
-1055604,Vidir Jökull Valdimarsson,2025,ISL,21864,False,5,0,0,0,0,0,0,0,0
-1055604,Vidir Jökull Valdimarsson,2025,IS1,21864,False,5,0,0,0,0,0,0,0,0
-1055604,Vidir Jökull Valdimarsson,2024,ISP,21864,False,4,0,0,0,0,0,0,0,0
-1055604,Vidir Jökull Valdimarsson,2024,ISL,21864,False,4,0,0,0,0,0,0,0,0
-1055604,Vidir Jökull Valdimarsson,2024,IS2,21864,False,22,0,0,0,0,0,0,0,0
-1055604,Vidir Jökull Valdimarsson,2023,ISP,32354,False,2,0,0,0,0,0,0,0,0
-1055604,Vidir Jökull Valdimarsson,2023,ISLS,1033,False,1,0,0,0,0,0,0,0,0
-1055604,Vidir Jökull Valdimarsson,2023,ISL,1033,False,6,0,0,0,0,0,0,0,0
-1055604,Vidir Jökull Valdimarsson,2022,ISP,32354,False,3,2,0,210,0,0,0,0,0
-1055604,Vidir Jökull Valdimarsson,2022,FS,70766,True,2,2,0,81,0,0,0,0,0
-1055604,Vidir Jökull Valdimarsson,2022,FS,53670,True,3,2,0,116,0,0,0,0,0
 941543,Logi Mar Hjaltested,2025,ISL3,32672,False,22,3,0,270,0,0,0,0,0
 941543,Logi Mar Hjaltested,2025,ISL,1231,False,3,0,0,0,0,0,0,0,0
 941543,Logi Mar Hjaltested,2025,IS1,1231,False,4,0,0,0,0,0,0,0,0
@@ -129,8 +129,8 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 941543,Logi Mar Hjaltested,2020,IS1,1231,False,22,0,0,0,0,0,0,0,0
 941543,Logi Mar Hjaltested,2019,IS1,1231,False,1,0,0,0,0,0,0,0,0
 941543,Logi Mar Hjaltested,2019,FS,70766,True,2,2,0,67,0,0,0,0,0
-1130618,Davíd Helgi Aronsson,2026,DKP,369,False,3,3,0,300,0,0,0,0,1
-1130618,Davíd Helgi Aronsson,2026,DK1,369,False,16,12,0,846,1,0,1,1,1
+1130618,Davíd Helgi Aronsson,2026,DKP,369,False,4,4,0,390,0,0,0,0,1
+1130618,Davíd Helgi Aronsson,2026,DK1,369,False,17,13,0,936,1,0,1,1,1
 1130618,Davíd Helgi Aronsson,2025,U21Q,22414,True,5,5,0,449,1,0,0,0,1
 1130618,Davíd Helgi Aronsson,2025,U19Q,25785,True,3,3,0,270,0,0,0,0,0
 1130618,Davíd Helgi Aronsson,2025,ISL,8037,False,1,0,0,0,0,0,0,0,0
@@ -169,7 +169,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 981714,Viktor Vidarsson,2022,FS,23282,True,15,11,0,552,0,0,0,0,1
 981714,Viktor Vidarsson,2021,FS,34680,True,7,7,0,307,1,1,0,0,0
 652274,Arnór Gauti Jónsson,2026,KRC,2362,False,2,0,0,0,0,0,0,0,0
-652274,Arnór Gauti Jónsson,2026,KR1,2362,False,15,5,0,110,0,0,1,0,0
+652274,Arnór Gauti Jónsson,2026,KR1,2362,False,16,5,0,110,0,0,1,0,0
 652274,Arnór Gauti Jónsson,2025,UCOL,3737,False,6,5,0,342,0,0,3,1,1
 652274,Arnór Gauti Jónsson,2025,ISL,3737,False,4,0,0,0,0,0,0,0,0
 652274,Arnór Gauti Jónsson,2025,IS1,3737,False,15,11,0,632,0,0,3,0,1
@@ -297,7 +297,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 598274,Marcel Zapytowski,2018,POPU,2118,False,3,0,0,0,0,0,0,0,0
 598274,Marcel Zapytowski,2018,PL1,2118,False,37,2,0,101,0,0,0,0,0
 930082,Ingimar Arnar Kristjánsson,2026,DKP,5784,False,4,1,0,90,0,0,0,0,0
-930082,Ingimar Arnar Kristjánsson,2026,DK2,5784,False,15,6,0,72,0,0,2,1,0
+930082,Ingimar Arnar Kristjánsson,2026,DK2,5784,False,16,6,0,72,0,0,2,1,0
 930082,Ingimar Arnar Kristjánsson,2025,ISL,21864,False,5,0,0,0,0,0,0,0,0
 930082,Ingimar Arnar Kristjánsson,2025,IS1,21864,False,16,11,0,381,3,1,7,3,1
 930082,Ingimar Arnar Kristjánsson,2024,ISP,21864,False,4,0,0,0,0,0,0,0,0
@@ -505,8 +505,8 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 456716,Elvar Baldvinsson,2017,ISP,28433,False,2,1,0,120,1,0,0,0,0
 456716,Elvar Baldvinsson,2016,ISP,28433,False,2,1,0,90,0,0,0,0,0
 456716,Elvar Baldvinsson,2015,ISP,28433,False,2,1,0,62,0,0,0,0,0
-908857,Ágúst Orri Thorsteinsson,2026,NLP,798,False,1,1,0,29,0,0,0,0,0
-908857,Ágúst Orri Thorsteinsson,2026,NL1,798,False,12,11,0,765,0,4,7,2,2
+908857,Ágúst Orri Thorsteinsson,2026,NLP,798,False,2,2,0,75,0,0,0,0,0
+908857,Ágúst Orri Thorsteinsson,2026,NL1,798,False,13,11,0,765,0,4,7,2,2
 908857,Ágúst Orri Thorsteinsson,2025,UCOL,3737,False,6,6,0,514,0,1,9,0,2
 908857,Ágúst Orri Thorsteinsson,2025,U21Q,22414,True,12,7,0,531,1,2,0,0,2
 908857,Ágúst Orri Thorsteinsson,2025,ISL,3737,False,4,0,0,0,0,0,0,0,0
@@ -546,7 +546,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 908857,Ágúst Orri Thorsteinsson,2020,IS1,3737,False,8,1,0,1,0,0,0,0,0
 908857,Ágúst Orri Thorsteinsson,2019,FS,70766,True,2,2,0,119,0,0,0,0,0
 63821,Aron Gunnarsson,2026,UNLC,3574,True,6,3,0,89,0,0,0,0,0
-63821,Aron Gunnarsson,2026,QSL,965,False,11,7,0,362,1,0,2,1,1
+63821,Aron Gunnarsson,2026,QSL,965,False,12,8,0,452,1,0,2,1,1
 63821,Aron Gunnarsson,2026,QSCP,965,False,2,0,0,0,0,0,0,0,0
 63821,Aron Gunnarsson,2025,QSL,6297,False,22,18,0,1331,1,1,4,3,4
 63821,Aron Gunnarsson,2025,QSCP,6297,False,10,0,1,0,0,0,0,0,0
@@ -716,7 +716,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 286825,Bjarni Mark Antonsson Duffield,2013,IS2,1839,False,22,2,0,80,0,0,0,0,0
 286825,Bjarni Mark Antonsson Duffield,2012,ISL,1839,False,7,1,0,1,0,0,0,0,0
 286825,Bjarni Mark Antonsson Duffield,2012,IS2,1839,False,22,0,0,0,0,0,0,0,0
-819831,Halid Al-Ghoul,2026,KR2,22559,False,13,7,0,257,0,2,0,0,0
+819831,Halid Al-Ghoul,2026,KR2,22559,False,14,8,0,347,0,2,0,0,0
 819831,Halid Al-Ghoul,2025,KR2,45478,False,17,16,0,1042,0,2,0,0,3
 819831,Halid Al-Ghoul,2025,ISL,8037,False,4,1,0,56,0,0,0,0,0
 819831,Halid Al-Ghoul,2025,IS1,8037,False,20,9,0,87,0,1,5,0,1
@@ -730,9 +730,9 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 819831,Halid Al-Ghoul,2021,FS,64297,True,1,1,0,90,0,0,0,0,0
 819831,Halid Al-Ghoul,2020,KR2,44796,False,28,3,0,32,0,0,0,0,0
 1172622,Jón Sölvi Símonarson,2026,DKRE,62691,False,1,0,0,0,0,0,0,0,0
-1172622,Jón Sölvi Símonarson,2026,DKP,369,False,2,0,0,0,0,0,0,0,0
-1172622,Jón Sölvi Símonarson,2026,DKDL,14363,False,5,1,0,90,0,0,0,0,0
-1172622,Jón Sölvi Símonarson,2026,DK1,369,False,10,0,0,0,0,0,0,0,0
+1172622,Jón Sölvi Símonarson,2026,DKP,369,False,3,0,0,0,0,0,0,0,0
+1172622,Jón Sölvi Símonarson,2026,DKDL,14363,False,7,2,0,180,0,0,0,0,0
+1172622,Jón Sölvi Símonarson,2026,DK1,369,False,11,0,0,0,0,0,0,0,0
 1172622,Jón Sölvi Símonarson,2025,U19Q,25785,True,3,3,0,270,0,0,0,0,0
 1172622,Jón Sölvi Símonarson,2025,ISL,1231,False,1,0,0,0,0,0,0,0,0
 1172622,Jón Sölvi Símonarson,2025,IS1,3737,False,6,0,0,0,0,0,0,0,0
@@ -753,7 +753,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 291070,Gunnar Vatnhamar,2026,ELQ,5849,False,2,2,0,180,0,0,0,0,1
 291070,Gunnar Vatnhamar,2026,ECLQ,5849,False,2,2,0,172,0,0,0,0,0
 291070,Gunnar Vatnhamar,2026,DKP,443,False,1,0,0,0,0,0,0,0,0
-291070,Gunnar Vatnhamar,2026,DK2,443,False,10,9,0,728,1,0,12,5,0
+291070,Gunnar Vatnhamar,2026,DK2,443,False,11,10,0,818,1,0,14,5,0
 291070,Gunnar Vatnhamar,2026,CLQ,5849,False,4,2,0,166,0,0,0,0,1
 291070,Gunnar Vatnhamar,2025,ISLS,5849,False,1,0,0,0,0,0,0,0,0
 291070,Gunnar Vatnhamar,2025,ISL,5849,False,5,0,0,0,0,0,0,0,0
@@ -3090,7 +3090,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1062729,Amin Cosic,2026,CLQ,239,False,2,0,0,0,0,0,0,0,0
 1062729,Amin Cosic,2026,CL,239,False,5,2,0,29,0,0,2,1,0
 1062729,Amin Cosic,2025,U21Q,22414,True,7,6,0,306,0,1,0,0,1
-1062729,Amin Cosic,2025,NO1,239,False,17,7,0,203,0,0,4,1,0
+1062729,Amin Cosic,2025,NO1,239,False,18,7,0,203,0,0,4,1,0
 1062729,Amin Cosic,2025,ISL,3237,False,7,1,0,90,1,0,0,0,0
 1062729,Amin Cosic,2025,IS1,3237,False,15,14,0,1123,4,1,38,14,2
 1062729,Amin Cosic,2024,ISP,21877,False,2,1,0,117,0,0,0,0,0
@@ -3172,7 +3172,8 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 150732,Aron Sigurdarson,2008,IS1,21855,False,5,0,0,0,0,0,0,0,0
 1294009,Alexander Rafn Pálmason,2026,U19Q,25785,True,5,5,0,358,0,1,0,0,0
 1294009,Alexander Rafn Pálmason,2026,U17Q,26034,True,3,0,0,0,0,0,0,0,0
-1294009,Alexander Rafn Pálmason,2026,DKDL,14355,False,11,1,0,90,2,0,0,0,0
+1294009,Alexander Rafn Pálmason,2026,PLIC,62689,False,1,1,0,52,0,0,0,0,0
+1294009,Alexander Rafn Pálmason,2026,DKDL,14355,False,12,2,0,176,2,0,0,0,0
 1294009,Alexander Rafn Pálmason,2025,U17Q,26034,True,5,5,0,386,1,2,0,0,0
 1294009,Alexander Rafn Pálmason,2025,ISL,3237,False,7,1,0,63,0,0,0,0,0
 1294009,Alexander Rafn Pálmason,2025,IS1,3237,False,13,10,0,561,2,0,11,4,2
@@ -5058,7 +5059,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1334360,Markús Andri Daníelsson Martin,2026,NLVB,51646,False,8,0,0,0,0,0,0,0,0
 1334360,Markús Andri Daníelsson Martin,2026,FS,70766,True,3,0,0,0,0,0,0,0,0
 1334360,Markús Andri Daníelsson Martin,2026,ECLQ,21875,False,3,0,0,0,0,0,0,0,0
-1334360,Markús Andri Daníelsson Martin,2026,7NP1,51646,False,2,0,0,0,0,0,0,0,0
+1334360,Markús Andri Daníelsson Martin,2026,7NP1,51646,False,3,0,0,0,0,0,0,0,0
 1334360,Markús Andri Daníelsson Martin,2025,U17Q,26034,True,5,5,0,297,1,0,0,0,0
 1334360,Markús Andri Daníelsson Martin,2025,IS1,21875,False,16,0,0,0,0,0,0,0,0
 1334360,Markús Andri Daníelsson Martin,2025,FS,70766,True,3,0,0,0,0,0,0,0,0
@@ -5275,26 +5276,6 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 426882,Daníel Finns Matthíasson,2015,ISP,21860,False,3,1,0,15,0,0,0,0,0
 426882,Daníel Finns Matthíasson,2015,ISL,21860,False,3,0,0,0,0,0,0,0,0
 426882,Daníel Finns Matthíasson,2015,IS2,21860,False,5,0,0,0,0,0,0,0,0
-824080,Ibrahim Turay,2026,ECLQ,21875,False,4,0,0,0,0,0,0,0,0
-824080,Ibrahim Turay,2026,AFCQ,6187,True,4,1,0,45,0,0,0,0,0
-824080,Ibrahim Turay,2025,ISL,21875,False,6,1,0,73,1,0,0,0,0
-824080,Ibrahim Turay,2025,IS1P,21875,False,5,3,0,173,0,0,0,0,0
-824080,Ibrahim Turay,2025,IS1,21875,False,22,10,0,536,0,0,4,2,2
-824080,Ibrahim Turay,2025,FS,6187,True,3,0,0,0,0,0,0,0,0
-824080,Ibrahim Turay,2024,IS1P,21875,False,5,0,0,0,0,0,0,0,0
-824080,Ibrahim Turay,2024,IS1,21875,False,4,0,0,0,0,0,0,0,0
-824080,Ibrahim Turay,2024,AFCQ,6187,True,6,0,0,0,0,0,0,0,0
-824080,Ibrahim Turay,2024,ACL,82754,False,2,1,0,90,0,0,0,0,0
-824080,Ibrahim Turay,2023,WMQ2,6187,True,10,1,0,12,1,0,0,0,0
-824080,Ibrahim Turay,2023,FS,6187,True,3,1,0,90,0,0,0,0,0
-824080,Ibrahim Turay,2023,ACL,82754,False,4,3,0,154,1,0,0,0,0
-824080,Ibrahim Turay,2022,FS,6187,True,1,0,0,0,0,0,0,0,0
-824080,Ibrahim Turay,2022,ACL,82754,False,2,2,0,180,0,0,0,0,0
-824080,Ibrahim Turay,2021,FS,6187,True,8,0,0,0,0,0,0,0,0
-824080,Ibrahim Turay,2021,AFCQ,6187,True,6,1,0,12,0,0,0,0,0
-824080,Ibrahim Turay,2021,AFCN,6187,True,3,0,0,0,0,0,0,0,0
-824080,Ibrahim Turay,2020,FS,6187,True,1,1,0,13,0,0,0,0,0
-824080,Ibrahim Turay,2019,AFCQ,6187,True,4,0,0,0,0,0,0,0,0
 392377,Alex Thór Hauksson,2026,ECLQ,21875,False,4,4,0,105,0,0,0,0,1
 392377,Alex Thór Hauksson,2025,ISL,21875,False,6,0,0,0,0,0,0,0,0
 392377,Alex Thór Hauksson,2025,IS1P,21875,False,5,4,0,263,0,0,0,0,2
@@ -5353,6 +5334,26 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 392377,Alex Thór Hauksson,2015,FS,53670,True,1,1,0,80,0,0,0,0,0
 392377,Alex Thór Hauksson,2015,19YL,50924,False,2,2,0,180,0,0,0,0,0
 392377,Alex Thór Hauksson,2014,IS1,21875,False,7,0,0,0,0,0,0,0,0
+824080,Ibrahim Turay,2026,ECLQ,21875,False,4,0,0,0,0,0,0,0,0
+824080,Ibrahim Turay,2026,AFCQ,6187,True,4,1,0,45,0,0,0,0,0
+824080,Ibrahim Turay,2025,ISL,21875,False,6,1,0,73,1,0,0,0,0
+824080,Ibrahim Turay,2025,IS1P,21875,False,5,3,0,173,0,0,0,0,0
+824080,Ibrahim Turay,2025,IS1,21875,False,22,10,0,536,0,0,4,2,2
+824080,Ibrahim Turay,2025,FS,6187,True,3,0,0,0,0,0,0,0,0
+824080,Ibrahim Turay,2024,IS1P,21875,False,5,0,0,0,0,0,0,0,0
+824080,Ibrahim Turay,2024,IS1,21875,False,4,0,0,0,0,0,0,0,0
+824080,Ibrahim Turay,2024,AFCQ,6187,True,6,0,0,0,0,0,0,0,0
+824080,Ibrahim Turay,2024,ACL,82754,False,2,1,0,90,0,0,0,0,0
+824080,Ibrahim Turay,2023,WMQ2,6187,True,10,1,0,12,1,0,0,0,0
+824080,Ibrahim Turay,2023,FS,6187,True,3,1,0,90,0,0,0,0,0
+824080,Ibrahim Turay,2023,ACL,82754,False,4,3,0,154,1,0,0,0,0
+824080,Ibrahim Turay,2022,FS,6187,True,1,0,0,0,0,0,0,0,0
+824080,Ibrahim Turay,2022,ACL,82754,False,2,2,0,180,0,0,0,0,0
+824080,Ibrahim Turay,2021,FS,6187,True,8,0,0,0,0,0,0,0,0
+824080,Ibrahim Turay,2021,AFCQ,6187,True,6,1,0,12,0,0,0,0,0
+824080,Ibrahim Turay,2021,AFCN,6187,True,3,0,0,0,0,0,0,0,0
+824080,Ibrahim Turay,2020,FS,6187,True,1,1,0,13,0,0,0,0,0
+824080,Ibrahim Turay,2019,AFCQ,6187,True,4,0,0,0,0,0,0,0,0
 1554466,Arnar Breki Björnsson,2026,ECLQ,21875,False,4,0,0,0,0,0,0,0,0
 1554466,Arnar Breki Björnsson,2025,IS1P,21875,False,5,2,0,103,0,0,0,0,2
 1554466,Arnar Breki Björnsson,2025,IS1,21875,False,20,2,0,5,0,1,0,0,0
@@ -5690,7 +5691,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1334363,Bjarki Gardarsson,2026,U17Q,26034,True,3,2,0,151,3,0,0,0,0
 1334363,Bjarki Gardarsson,2026,DFBJ,1464,False,1,1,0,90,3,0,0,0,0
 1334363,Bjarki Gardarsson,2026,19YL,41570,False,4,4,0,268,3,0,0,0,0
-1334363,Bjarki Gardarsson,2026,19D8,1464,False,11,10,0,629,11,0,0,0,0
+1334363,Bjarki Gardarsson,2026,19D8,1464,False,12,11,0,719,11,0,0,0,0
 1334363,Bjarki Gardarsson,2025,U17Q,26034,True,5,5,0,176,2,1,0,0,0
 1334363,Bjarki Gardarsson,2025,IS1,21875,False,11,3,0,31,0,0,2,2,0
 1334363,Bjarki Gardarsson,2025,FS,53670,True,5,5,0,347,3,1,0,0,0
@@ -7849,6 +7850,14 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1461508,Maron Páll Sigvaldason,2025,IS1,1839,False,1,0,0,0,0,0,0,0,0
 1461508,Maron Páll Sigvaldason,2025,19YL,134131,False,4,2,0,180,0,0,0,0,0
 1461508,Maron Páll Sigvaldason,2024,IS1P,1839,False,1,0,0,0,0,0,0,0,0
+1260526,Óskar Morales,2025,IS1P,1839,False,5,0,0,0,0,0,0,0,0
+1260526,Óskar Morales,2025,IS1,1839,False,6,0,0,0,0,0,0,0,0
+1260526,Óskar Morales,2025,FS,25785,True,3,3,0,120,0,0,0,0,0
+1260526,Óskar Morales,2025,DKRE,62698,False,1,1,0,28,0,0,0,0,0
+1260526,Óskar Morales,2025,DKDL,14349,False,26,25,1,2149,0,0,0,0,2
+1260526,Óskar Morales,2024,DKRE,62698,False,3,2,0,74,0,0,0,0,0
+1260526,Óskar Morales,2024,DKDL,14349,False,26,19,0,1324,1,0,0,0,2
+1260526,Óskar Morales,2023,DKDL,14349,False,1,0,0,0,0,0,0,0,0
 218085,André Rømer,2025,IS1P,1839,False,5,5,0,450,0,0,5,3,0
 218085,André Rømer,2025,IS1,1839,False,8,8,0,701,2,0,2,2,3
 218085,André Rømer,2025,DKRE,62688,False,4,4,0,345,1,0,0,0,0
@@ -7917,14 +7926,6 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 218085,André Rømer,2011,DK1,865,False,1,0,0,0,0,0,0,0,0
 218085,André Rømer,2010,TDV,9054,False,3,0,0,0,0,0,0,0,0
 218085,André Rømer,2010,DKDL,9054,False,26,0,0,0,0,0,0,0,0
-1260526,Óskar Morales,2025,IS1P,1839,False,5,0,0,0,0,0,0,0,0
-1260526,Óskar Morales,2025,IS1,1839,False,6,0,0,0,0,0,0,0,0
-1260526,Óskar Morales,2025,FS,25785,True,3,3,0,120,0,0,0,0,0
-1260526,Óskar Morales,2025,DKRE,62698,False,1,1,0,28,0,0,0,0,0
-1260526,Óskar Morales,2025,DKDL,14349,False,26,25,1,2149,0,0,0,0,2
-1260526,Óskar Morales,2024,DKRE,62698,False,3,2,0,74,0,0,0,0,0
-1260526,Óskar Morales,2024,DKDL,14349,False,26,19,0,1324,1,0,0,0,2
-1260526,Óskar Morales,2023,DKDL,14349,False,1,0,0,0,0,0,0,0,0
 579571,Danijel Djuric,2025,KRC,999,False,2,1,0,90,0,0,0,0,0
 579571,Danijel Djuric,2025,KR1,999,False,25,9,0,199,0,1,10,2,1
 579571,Danijel Djuric,2025,IS1P,1839,False,5,4,0,100,0,0,3,1,1
@@ -10602,7 +10603,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1376035,Emil Gautason,2024,IS1P,8036,False,5,0,0,0,0,0,0,0,0
 1376035,Emil Gautason,2024,IS1,8036,False,8,1,0,1,0,0,0,0,0
 442337,Filip Stuparevic,2026,SERP,788,False,1,1,0,21,0,0,0,0,0
-442337,Filip Stuparevic,2026,SER2,788,False,20,18,0,1048,6,0,0,0,2
+442337,Filip Stuparevic,2026,SER2,788,False,21,19,0,1061,6,0,0,0,2
 442337,Filip Stuparevic,2025,SFA,987,False,2,0,2,0,0,0,0,0,0
 442337,Filip Stuparevic,2025,SCP,987,False,7,0,7,0,0,0,0,0,0
 442337,Filip Stuparevic,2025,SC1,987,False,31,0,30,0,0,0,0,0,0

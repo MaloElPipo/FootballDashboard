@@ -3,7 +3,7 @@ player_id,player_name,game_date_utc,season,competition_id,competition_type_id,is
 703564,Francisco González,2026-11-07T01:00:00+00:00,2026,MEXA,1,False,5065293,16,13353,away,1146,0,1,played,11,12,False,77,0,0,2,0,2,0,,,77,0,0
 703564,Francisco González,2026-11-01T01:05:00+00:00,2026,MEXA,1,False,5065316,15,13353,away,2407,3,3,played,11,14,False,78,0,1,0,0,0,0,,,78,0,0
 703564,Francisco González,2026-10-29T03:00:00+00:00,2026,MEXA,1,False,4926775,7,13353,away,3631,1,1,in squad,11,,False,0,0,0,0,0,0,0,,,,0,0
-703564,Francisco González,2026-10-26T03:10:00+00:00,2026,MEXA,1,False,5065336,14,13353,home,1403,4,1,not in squad,,,False,0,0,0,2,1,0,1,,,,0,0
+703564,Francisco González,2026-10-26T03:10:00+00:00,2026,MEXA,1,False,5065336,14,13353,home,1403,4,1,played,11,12,False,75,1,0,2,1,0,1,27,,75,0,0
 703564,Francisco González,2026-10-22T01:00:00+00:00,2026,MEXA,1,False,5065344,13,13353,away,1804,2,2,played,11,12,False,8,0,0,1,0,1,0,,82,,0,0
 703564,Francisco González,2026-10-17T03:05:00+00:00,2026,MEXA,1,False,5065291,12,13353,home,5662,0,0,played,11,13,False,90,0,0,4,2,1,1,,,,0,0
 703564,Francisco González,2026-10-10T23:00:00+00:00,2026,MEXA,1,False,5065305,11,13353,away,49283,1,1,played,11,14,False,4,0,0,0,0,0,0,,86,,0,0
@@ -20,7 +20,7 @@ player_id,player_name,game_date_utc,season,competition_id,competition_type_id,is
 505002,Martín Sarrafiore,2026-09-26T01:00:00+00:00,2026,MEXA,1,False,5065278,10,6709,home,2407,4,2,played,30,10,False,72,0,0,3,0,1,2,,,72,0,0
 505002,Martín Sarrafiore,2026-09-19T01:00:00+00:00,2026,MEXA,1,False,4926794,9,6709,away,5662,1,1,played,30,13,False,90,0,0,4,1,2,1,,,90,0,0
 505002,Martín Sarrafiore,2026-09-12T03:00:00+00:00,2026,MEXA,1,False,4926780,8,6709,home,4035,0,3,played,30,10,False,90,0,0,6,1,2,3,,,,0,0
-505002,Martín Sarrafiore,2026-09-06T03:00:00+00:00,2026,MEXA,1,False,4926776,7,6709,away,8590,1,1,played,30,7,False,90,1,0,1,1,0,0,,,,0,0
+1124128,Santiago Londoño,2026-11-30T03:00:00+00:00,2026,POMX,1,False,5147749,1,4941,away,3711,2,2,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
 1124128,Santiago Londoño,2026-11-27T03:10:00+00:00,2026,POMX,1,False,5143487,1,4941,home,3711,0,4,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
 1124128,Santiago Londoño,2026-11-21T23:00:00+00:00,2026,MEXA,1,False,5065300,17,4941,away,1403,2,1,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
 1124128,Santiago Londoño,2026-11-09T02:10:00+00:00,2026,MEXA,1,False,5065345,16,4941,home,6711,1,1,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
@@ -31,13 +31,11 @@ player_id,player_name,game_date_utc,season,competition_id,competition_type_id,is
 1124128,Santiago Londoño,2026-10-10T01:00:00+00:00,2026,MEXA,1,False,5065290,11,4941,away,5662,1,1,played for a different team,,,False,0,0,0,0,0,0,0,,,,0,0
 1124128,Santiago Londoño,2026-10-09T15:00:00+00:00,2026,M21A,7,False,4921966,11,110460,away,110450,2,1,played,21,0,False,61,1,0,0,0,0,0,,,61,0,0
 1124128,Santiago Londoño,2026-09-28T01:00:00+00:00,2026,MEXA,1,False,5065338,10,4941,home,49283,2,1,played for a different team,,,False,0,0,0,0,0,0,0,,,,0,0
-1124128,Santiago Londoño,2026-09-27T15:00:00+00:00,2026,M21A,7,False,4921963,10,110460,home,110446,1,0,played,21,0,False,59,0,0,0,0,0,0,53,,59,0,0
+1124128,Santiago Londoño,2026-09-27T15:00:00+00:00,2026,M21A,7,False,4921963,10,110460,home,110446,1,0,played,21,14,False,59,0,0,0,0,0,0,53,,59,0,0
 1124128,Santiago Londoño,2026-09-21T02:10:00+00:00,2026,MEXA,1,False,4926802,9,4941,away,4961,1,1,played,21,14,False,2,0,0,0,0,0,0,90,88,,0,0
 1124128,Santiago Londoño,2026-09-20T15:00:00+00:00,2026,M21A,7,False,4921954,9,110460,away,110467,2,0,played for a different team,,,False,0,0,0,0,0,0,0,,,,0,0
 1124128,Santiago Londoño,2026-09-15T01:00:00+00:00,2026,MEXA,1,False,4926784,8,4941,home,40188,2,0,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
 1124128,Santiago Londoño,2026-09-12T15:00:00+00:00,2026,M21A,7,False,4921941,8,110460,home,110468,3,2,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
-1124128,Santiago Londoño,2026-09-11T03:05:00+00:00,2026,MEXA,1,False,4926777,7,4941,away,7633,1,3,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
-1124128,Santiago Londoño,2026-09-06T15:00:00+00:00,2026,M21A,7,False,4921936,7,110460,away,110448,1,1,played,21,0,False,54,0,0,0,0,0,0,,,,0,0
 982627,Daniel Piña,2026-11-21T03:00:00+00:00,2026,MEXA,1,False,5065287,17,49283,home,8590,3,3,played,26,3,False,90,0,0,0,0,0,0,,,,0,0
 982627,Daniel Piña,2026-11-07T01:00:00+00:00,2026,MEXA,1,False,5065284,16,49283,away,40188,1,0,played,26,3,False,90,0,0,1,0,1,0,,,,0,0
 982627,Daniel Piña,2026-10-31T01:00:00+00:00,2026,MEXA,1,False,5065285,15,49283,home,4961,3,1,played,26,3,False,90,0,0,1,0,1,0,,,,0,0
@@ -48,6 +46,8 @@ player_id,player_name,game_date_utc,season,competition_id,competition_type_id,is
 982627,Daniel Piña,2026-09-28T01:00:00+00:00,2026,MEXA,1,False,5065338,10,49283,away,4941,1,2,played,26,3,False,90,0,0,0,0,0,0,,,,0,0
 982627,Daniel Piña,2026-09-19T03:00:00+00:00,2026,MEXA,1,False,4926795,9,49283,home,7055,2,0,played,26,3,False,90,0,0,0,0,0,0,,,,0,0
 982627,Daniel Piña,2026-09-14T01:00:00+00:00,2026,MEXA,1,False,4926785,8,49283,away,1403,1,2,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
+662458,Andrés Arroyo,2026-11-30T01:07:00+00:00,2026,POMX,1,False,5147748,1,4035,away,6711,1,4,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
+662458,Andrés Arroyo,2026-11-30T01:07:00+00:00,2026,POMX,1,False,5147752,1,4035,away,6711,1,4,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
 662458,Andrés Arroyo,2026-11-27T01:00:00+00:00,2026,POMX,1,False,5143796,1,4035,home,6711,2,1,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
 662458,Andrés Arroyo,2026-11-21T22:50:00+00:00,2026,MEXA,1,False,5065307,17,4035,home,1804,2,0,in squad,28,,False,0,0,0,0,0,0,0,,,,0,0
 662458,Andrés Arroyo,2026-11-07T23:00:00+00:00,2026,MEXA,1,False,5065310,16,4035,away,8590,4,1,in squad,28,,False,0,0,0,0,0,0,0,,,,0,0
@@ -59,6 +59,7 @@ player_id,player_name,game_date_utc,season,competition_id,competition_type_id,is
 662458,Andrés Arroyo,2026-09-27T03:05:00+00:00,2026,MEXA,1,False,5065304,10,4035,away,1403,0,1,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
 662458,Andrés Arroyo,2026-09-21T00:00:00+00:00,2026,MEXA,1,False,4926800,9,4035,home,13353,2,2,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
 662458,Andrés Arroyo,2026-09-12T03:00:00+00:00,2026,MEXA,1,False,4926780,8,4035,away,6709,3,0,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
+549273,Rodrigo Holgado,2026-12-05T13:00:00+00:00,2026,MYS1,1,False,4966103,9,14320,away,15831,3,3,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
 242277,Vozinha,2026-11-17T19:00:00+00:00,2026,AFCQ,19,True,5074887,6,4311,away,9172,0,2,played,1,1,False,90,0,0,0,0,0,0,,,,0,0
 242277,Vozinha,2026-11-13T16:00:00+00:00,2026,AFCQ,19,True,5074863,5,4311,home,9172,4,2,played,1,1,False,90,0,0,0,0,0,0,,,,0,0
 242277,Vozinha,2026-09-29T16:00:00+00:00,2026,AFCQ,19,True,5047023,4,4311,home,3855,1,2,played,1,1,False,90,0,0,0,0,0,0,,,,0,0
@@ -94,12 +95,12 @@ player_id,player_name,game_date_utc,season,competition_id,competition_type_id,is
 737923,Clemente Montes,2026-09-30T00:00:00+00:00,2026,FS,11,True,5004444,2,3700,away,3505,2,4,injured,,,False,0,0,0,0,0,0,0,,,,152,0
 737923,Clemente Montes,2026-09-26T23:00:00+00:00,2026,FS,11,True,5046184,10,3700,away,3510,0,1,injured,,,False,0,0,0,0,0,0,0,,,,152,0
 1386488,Amaro Pérez,2026-10-05T10:30:00+00:00,2026,FS,11,True,5115836,38,49330,away,28207,1,0,played,9,14,False,64,1,0,0,0,0,0,,,64,0,0
-209513,Igor Lichnovsky,2026-10-07T02:30:00+00:00,2026,FS,11,True,5052882,4,3700,away,6303,2,0,played,13,3,False,1,0,0,0,0,0,0,,90,,0,0
-209513,Igor Lichnovsky,2026-09-30T00:00:00+00:00,2026,FS,11,True,5004444,2,3700,away,3505,2,4,in squad,13,,False,0,0,0,0,0,0,0,,,,0,0
-209513,Igor Lichnovsky,2026-09-26T23:00:00+00:00,2026,FS,11,True,5046184,10,3700,away,3510,0,1,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
 841340,Marcelo Morales,2026-10-07T02:30:00+00:00,2026,FS,11,True,5052882,4,3700,away,6303,2,0,in squad,3,,False,0,0,0,0,0,0,0,,,,0,0
 841340,Marcelo Morales,2026-09-30T00:00:00+00:00,2026,FS,11,True,5004444,2,3700,away,3505,2,4,played,3,4,False,20,0,0,0,0,0,0,,70,,0,0
 841340,Marcelo Morales,2026-09-26T23:00:00+00:00,2026,FS,11,True,5046184,10,3700,away,3510,0,1,in squad,3,,False,0,0,0,0,0,0,0,,,,0,0
+209513,Igor Lichnovsky,2026-10-07T02:30:00+00:00,2026,FS,11,True,5052882,4,3700,away,6303,2,0,played,13,3,False,1,0,0,0,0,0,0,,90,,0,0
+209513,Igor Lichnovsky,2026-09-30T00:00:00+00:00,2026,FS,11,True,5004444,2,3700,away,3505,2,4,in squad,13,,False,0,0,0,0,0,0,0,,,,0,0
+209513,Igor Lichnovsky,2026-09-26T23:00:00+00:00,2026,FS,11,True,5046184,10,3700,away,3510,0,1,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
 980152,Bianneider Tamayo,2026-10-06T17:00:00+00:00,2026,FS,11,True,5052794,9,3504,away,15737,0,0,in squad,27,,False,0,0,0,0,0,0,0,,,,0,0
 980152,Bianneider Tamayo,2026-10-02T11:00:00+00:00,2026,FS,11,True,4973349,42,3504,away,3589,0,0,absent,,,False,0,0,0,0,0,0,0,,,,0,5
 980152,Bianneider Tamayo,2026-09-28T10:25:00+00:00,2026,FS,11,True,4975528,2,3504,away,3435,1,2,in squad,27,,False,0,0,0,0,0,0,0,,,,0,0
@@ -118,6 +119,8 @@ player_id,player_name,game_date_utc,season,competition_id,competition_type_id,is
 1127335,Lucas Romero,2026-09-28T01:00:00+00:00,2026,MEXA,1,False,5065338,10,49283,away,4941,1,2,injured,,,False,0,0,0,0,0,0,0,,,,1,0
 1127335,Lucas Romero,2026-09-19T03:00:00+00:00,2026,MEXA,1,False,4926795,9,49283,home,7055,2,0,injured,,,False,0,0,0,0,0,0,0,,,,1,0
 1127335,Lucas Romero,2026-09-14T01:00:00+00:00,2026,MEXA,1,False,4926785,8,49283,away,1403,1,2,injured,,,False,0,0,0,0,0,0,0,,,,1,0
+1530330,Nicolás Marinetti,2026-10-05T10:30:00+00:00,2026,FS,11,True,5115836,38,49330,away,28207,1,0,played,14,0,False,15,0,0,0,0,0,0,,75,,0,0
+1331446,Andher González,2026-10-05T10:30:00+00:00,2026,FS,11,True,5115836,38,49330,away,28207,1,0,played,19,8,False,64,0,0,0,0,0,0,,,64,0,0
 1119917,Felipe Faúndez,2026-11-17T23:00:00+00:00,2026,FS,11,True,5075911,19,3700,home,3816,0,0,in squad,2,,False,0,0,0,0,0,0,0,,,,0,0
 1119917,Felipe Faúndez,2026-11-14T00:00:00+00:00,2026,FS,11,True,5046185,16,3700,away,3816,0,1,in squad,2,,False,0,0,0,0,0,0,0,,,,0,0
 1119917,Felipe Faúndez,2026-10-07T02:30:00+00:00,2026,FS,11,True,5052882,4,3700,away,6303,2,0,in squad,2,,False,0,0,0,0,0,0,0,,,,0,0
@@ -149,6 +152,7 @@ player_id,player_name,game_date_utc,season,competition_id,competition_type_id,is
 1005970,Emiliano Ramos,2026-09-30T00:00:00+00:00,2026,FS,11,True,5004444,2,3700,away,3505,2,4,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
 1005970,Emiliano Ramos,2026-09-26T23:00:00+00:00,2026,FS,11,True,5046184,10,3700,away,3510,0,1,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
 1370756,Esteban Páez,2026-10-05T10:30:00+00:00,2026,FS,11,True,5115836,38,49330,away,28207,1,0,played,2,5,False,90,0,0,0,0,0,0,,,,0,0
+636441,Agustín Urzi,2026-12-06T13:00:00+00:00,2026,GR1,1,False,4973594,13,2672,away,9,1,3,played,11,0,False,45,0,0,0,0,0,0,,46,,0,0
 636441,Agustín Urzi,2026-11-29T15:30:00+00:00,2026,GR1,1,False,4973553,12,2672,away,653,0,1,played,11,12,False,51,0,0,0,0,0,0,,,51,0,0
 636441,Agustín Urzi,2026-11-22T14:00:00+00:00,2026,GR1,1,False,4973588,11,2672,home,3060,1,1,in squad,11,,False,0,0,0,0,0,0,0,,,,0,0
 636441,Agustín Urzi,2026-11-08T15:00:00+00:00,2026,GR1,1,False,4973579,10,2672,away,2441,1,2,played,11,0,False,5,0,0,0,0,0,0,,85,,0,0
@@ -158,13 +162,13 @@ player_id,player_name,game_date_utc,season,competition_id,competition_type_id,is
 636441,Agustín Urzi,2026-10-11T14:00:00+00:00,2026,GR1,1,False,4973536,6,2672,away,47,0,2,played,11,12,False,62,0,0,1,0,1,0,,,62,0,0
 636441,Agustín Urzi,2026-09-20T14:00:00+00:00,2026,GR1,1,False,4973541,5,2672,home,683,0,1,played,11,10,False,61,0,0,1,1,0,0,,,61,0,0
 636441,Agustín Urzi,2026-09-13T18:00:00+00:00,2026,GR1,1,False,4973546,4,2672,away,30120,0,0,played,11,12,False,52,0,0,0,0,0,0,,,52,0,0
-636441,Agustín Urzi,2026-09-06T17:00:00+00:00,2026,GR1,1,False,4973526,3,2672,home,6418,0,2,played,11,11,False,90,0,0,3,0,0,3,,,,0,0
 1119915,Christian Bravo,2026-11-17T23:00:00+00:00,2026,FS,11,True,5075911,19,3700,home,3816,0,0,in squad,1,,False,0,0,0,0,0,0,0,,,,0,0
 1119915,Christian Bravo,2026-11-14T00:00:00+00:00,2026,FS,11,True,5046185,16,3700,away,3816,0,1,in squad,1,,False,0,0,0,0,0,0,0,,,,0,0
 1119915,Christian Bravo,2026-10-07T02:30:00+00:00,2026,FS,11,True,5052882,4,3700,away,6303,2,0,in squad,1,,False,0,0,0,0,0,0,0,,,,0,0
 1119915,Christian Bravo,2026-09-30T00:00:00+00:00,2026,FS,11,True,5004444,2,3700,away,3505,2,4,in squad,1,,False,0,0,0,0,0,0,0,,,,0,0
 1119915,Christian Bravo,2026-09-26T23:00:00+00:00,2026,FS,11,True,5046184,10,3700,away,3510,0,1,in squad,1,,False,0,0,0,0,0,0,0,,,,0,0
 1369253,Sebastián Melgarejo,2026-10-05T10:30:00+00:00,2026,FS,11,True,5115836,38,49330,away,28207,1,0,played,6,6,True,81,0,0,0,0,0,0,,,81,0,0
+965323,Maximiliano Gutiérrez,2026-12-06T14:00:00+00:00,2026,RU1,1,False,4974196,17,121,away,232,3,1,in squad,28,,False,0,0,0,0,0,0,0,,,,0,0
 965323,Maximiliano Gutiérrez,2026-11-29T14:30:00+00:00,2026,RU1,1,False,4974188,16,121,away,2696,0,0,played,28,12,False,64,0,0,1,0,1,0,,,64,0,0
 965323,Maximiliano Gutiérrez,2026-11-26T16:30:00+00:00,2026,RUP,8,False,4904822,12,121,home,1124,2,1,played,28,11,False,19,0,0,0,0,0,0,,71,,0,0
 965323,Maximiliano Gutiérrez,2026-11-22T11:00:00+00:00,2026,RU1,1,False,4974180,15,121,home,16704,1,1,played,28,11,False,83,0,0,1,0,1,0,,,83,0,0
@@ -183,6 +187,8 @@ player_id,player_name,game_date_utc,season,competition_id,competition_type_id,is
 965323,Maximiliano Gutiérrez,2026-09-17T15:30:00+00:00,2026,RU1,1,False,4904755,9,121,away,1083,3,0,played,28,12,False,21,0,0,1,0,1,0,,69,,0,0
 965323,Maximiliano Gutiérrez,2026-09-12T15:30:00+00:00,2026,RU1,1,False,4904745,8,121,home,14589,1,0,played,28,12,False,6,0,0,0,0,0,0,,84,,0,0
 1450794,Benjamín Villarroel,2026-10-05T10:30:00+00:00,2026,FS,11,True,5115836,38,49330,away,28207,1,0,played,3,0,False,9,0,0,0,0,0,0,,81,,0,0
+697408,Mauricio Vera,2026-12-09T12:00:00+00:00,2026,IN1L,1,False,5047170,13,53944,home,72750,2,0,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
+697408,Mauricio Vera,2026-12-04T12:00:00+00:00,2026,IN1L,1,False,5018679,12,53944,home,14107,0,0,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
 697408,Mauricio Vera,2026-11-28T08:30:00+00:00,2026,IN1L,1,False,5018671,11,53944,away,49425,0,4,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
 697408,Mauricio Vera,2026-11-24T12:00:00+00:00,2026,ILC3,14,False,5098991,2,53944,home,34826,1,1,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
 697408,Mauricio Vera,2026-11-21T12:00:00+00:00,2026,IN1L,1,False,5018664,10,53944,home,14108,1,0,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
@@ -195,6 +201,8 @@ player_id,player_name,game_date_utc,season,competition_id,competition_type_id,is
 697408,Mauricio Vera,2026-10-10T08:30:00+00:00,2026,IN1L,1,False,5018603,4,53944,away,12971,2,2,played,28,6,False,90,0,0,0,0,0,0,85,,,0,0
 697408,Mauricio Vera,2026-09-19T12:00:00+00:00,2026,IN1L,1,False,5017623,3,53944,home,100752,2,0,played,28,7,False,90,0,0,0,0,0,0,,,,0,0
 697408,Mauricio Vera,2026-09-11T12:00:00+00:00,2026,IN1L,1,False,5009547,2,53944,away,72710,2,2,played,28,7,False,90,0,1,0,0,0,0,,,,0,0
+921606,Ángel Gillard,2026-12-07T15:00:00+00:00,2026,RO1,1,False,4914648,18,41061,away,54585,2,0,played,32,14,False,82,0,1,0,0,0,0,,,82,0,0
+921606,Ángel Gillard,2026-12-02T17:30:00+00:00,2026,ROMP,8,False,5146587,7,41061,away,39835,1,1,played,32,14,False,68,0,0,0,0,0,0,,,68,0,0
 921606,Ángel Gillard,2026-11-28T15:00:00+00:00,2026,RO1,1,False,4914536,17,41061,home,29831,2,1,played,32,14,False,90,0,0,6,2,3,1,,,90,0,0
 921606,Ángel Gillard,2026-11-21T13:00:00+00:00,2026,RO1,1,False,4914640,16,41061,away,37255,4,0,played,32,14,False,80,2,1,4,3,0,1,,,80,0,0
 921606,Ángel Gillard,2026-11-07T18:30:00+00:00,2026,RO1,1,False,4914663,15,41061,away,301,1,0,played,32,14,False,82,0,0,3,1,1,1,,,82,0,0
@@ -205,4 +213,3 @@ player_id,player_name,game_date_utc,season,competition_id,competition_type_id,is
 921606,Ángel Gillard,2026-10-09T15:00:00+00:00,2026,RO1,1,False,4914523,11,41061,home,40843,3,2,played,32,14,False,73,0,1,3,1,2,0,,,73,0,0
 921606,Ángel Gillard,2026-09-21T15:00:00+00:00,2026,RO1,1,False,4914570,10,41061,away,4959,3,2,played,32,14,False,34,1,0,3,1,1,1,,56,,0,0
 921606,Ángel Gillard,2026-09-13T17:30:00+00:00,2026,RO1,1,False,4914713,9,41061,home,40812,0,1,played,32,14,False,24,0,0,1,0,1,0,,66,,0,0
-921606,Ángel Gillard,2026-09-06T12:00:00+00:00,2026,RO1,1,False,4914688,8,41061,away,9465,0,2,played,32,14,False,21,0,0,0,0,0,0,,69,,0,0

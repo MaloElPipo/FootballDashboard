@@ -1,0 +1,1841 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Football Career Data — Portail CSV</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      margin: 0; padding: 0; background: #f7f8fa; color: #1a1a1a;
+    }
+    .container { max-width: 1200px; margin: 0 auto; padding: 32px 24px; }
+    header { background: linear-gradient(135deg, #1e3a8a 0%, #1e40af 100%); color: white; padding: 40px 24px; }
+    header h1 { margin: 0 0 8px 0; font-size: 28px; }
+    header p { margin: 4px 0; opacity: 0.9; font-size: 14px; }
+    .stats-bar {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 16px; margin: 24px 0;
+    }
+    .stat-card { background: white; padding: 16px; border-radius: 8px; box-shadow: 0 1px 3px rgba(0,0,0,0.05); }
+    .stat-card .num { font-size: 24px; font-weight: 700; color: #1e3a8a; }
+    .stat-card .lbl { font-size: 12px; color: #666; text-transform: uppercase; letter-spacing: 0.5px; margin-top: 4px; }
+    section { background: white; border-radius: 10px; box-shadow: 0 1px 3px rgba(0,0,0,0.05); margin: 16px 0; padding: 20px 24px; }
+    section h2 { margin: 0 0 16px 0; font-size: 18px; color: #1e3a8a; padding-bottom: 12px; border-bottom: 2px solid #e5e7eb; }
+    section h2 .count { color: #999; font-weight: 400; font-size: 14px; }
+    table { width: 100%; border-collapse: collapse; }
+    th { text-align: left; font-size: 11px; text-transform: uppercase; letter-spacing: 0.5px; color: #666; padding: 8px 12px; border-bottom: 1px solid #e5e7eb; }
+    td { padding: 14px 12px; border-bottom: 1px solid #f0f0f0; vertical-align: middle; font-size: 14px; }
+    tr:last-child td { border-bottom: none; }
+    tr:hover { background: #fafbfc; }
+    .cell-name { display: flex; flex-direction: column; gap: 2px; }
+    .flag { font-size: 20px; margin-right: 6px; display: inline; }
+    .league-name { font-weight: 600; color: #111; }
+    .country-tier { font-size: 12px; color: #888; }
+    .cell-stats { font-size: 13px; color: #555; }
+    .update-date { font-size: 12px; color: #555; }
+    .badge { display: inline-block; padding: 2px 8px; border-radius: 12px; font-size: 11px; font-weight: 600; margin-top: 4px; }
+    .badge.fresh { background: #dcfce7; color: #166534; }
+    .badge.medium { background: #fef3c7; color: #854d0e; }
+    .badge.old { background: #fee2e2; color: #991b1b; }
+    .badge.stale { background: #f3f4f6; color: #6b7280; }
+    .cell-actions { display: flex; flex-direction: column; gap: 6px; align-items: flex-start; }
+    .btn {
+      display: inline-block; padding: 6px 12px; border-radius: 6px;
+      font-size: 12px; font-weight: 500; text-decoration: none; white-space: nowrap;
+    }
+    .btn-primary { background: #1e3a8a; color: white; }
+    .btn-primary:hover { background: #1e40af; }
+    .btn-secondary { background: #e5e7eb; color: #1e3a8a; }
+    .btn-secondary:hover { background: #d1d5db; }
+    .btn-disabled { background: #f3f4f6; color: #9ca3af; cursor: not-allowed; }
+    .size { opacity: 0.7; font-size: 11px; }
+    footer { text-align: center; padding: 24px; color: #888; font-size: 13px; }
+    footer a { color: #1e3a8a; }
+    .bundle { margin: 12px 0 20px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+    .bundle .btn { padding: 10px 16px; font-size: 14px; }
+    .bundle span { font-size: 12px; color: #666; }
+    .language { display: flex; justify-content: flex-end; align-items: center; gap: 10px; margin-bottom: 20px; }
+    .language select { padding: 9px 12px; border-radius: 6px; background: white; color: #1e3a8a; border: 1px solid #cbd5e1; font: inherit; }
+    a:focus-visible, select:focus-visible { outline: 3px solid #f97316; outline-offset: 3px; }
+    @media(max-width: 700px) {
+      .container { padding: 20px 12px; }
+      header { padding: 20px 8px; }
+      section { padding: 16px 12px; overflow-x: auto; }
+      th, td { min-width: 130px; }
+      .language { justify-content: flex-start; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="language"><label for="language">Langue</label>
+        <select id="language" translate="no">
+          <option value="fr">Français</option><option value="es">Español</option>
+          <option value="de">Deutsch</option><option value="it">Italiano</option><option value="en">English</option>
+        </select>
+      </div>
+      <h1>⚽ Football Career Data — Portail CSV</h1>
+      <p>Données de carrière des joueurs actifs des championnats trackés par <strong>V-Pin FR</strong>.</p>
+      <p>Source : Transfermarkt (endpoint ceapi). Mise à jour hebdomadaire programmée le <strong>lundi à 5h15 (Paris)</strong>. Le démarrage peut être retardé par GitHub.</p>
+    </div>
+  </header>
+
+  <div class="container">
+    <div class="stats-bar">
+      <div class="stat-card"><div class="num">78/78</div><div class="lbl">Datasets disponibles</div></div>
+      <div class="stat-card"><div class="num">60853</div><div class="lbl">Joueurs trackés</div></div>
+      <div class="stat-card"><div class="num">1851805</div><div class="lbl">Lignes career totales</div></div>
+      <div class="stat-card"><div class="num">42.15 Mo</div><div class="lbl">Volume total</div></div>
+    </div>
+
+    <section style="background: #fff7ed; border-left: 4px solid #f97316;">
+      <h2 style="border: none; padding: 0; color: #9a3412;">📖 Comment ça marche ?</h2>
+      <p style="margin: 8px 0; font-size: 14px; line-height: 1.6;">
+        Pour chaque championnat, deux téléchargements sont proposés :
+      </p>
+      <p>La disponibilité ne garantit pas une actualisation récente. La date de génération de la page ne change pas la date de collecte.</p>
+      <ul style="font-size: 14px; line-height: 1.7;">
+        <li><strong>⬇️ Tout télécharger</strong> — ZIP des 4 CSV complets : <code>summary</code> (1 ligne/joueur, totaux carrière), <code>career</code> (1 ligne par saison × compétition × club), <code>matches</code> (10 derniers matchs ou 3 derniers mois), <code>competitions_seen</code> (référentiel des codes compétitions rencontrés). Idéal pour une analyse complète.<div class="bundle"><a class="btn btn-primary" href="data/collect_all_career_2026-12-11.zip" download>Collect all career</a> <span>78 championnats · 31.80 Mo</span></div></li>
+        <li><strong>🔄 Mise à jour saison</strong> — ZIP léger contenant uniquement les lignes de la <strong>saison en cours</strong> (career + matches). À télécharger chaque semaine pour suivre l'actualité sans tout retéléverser.<div class="bundle"><a class="btn btn-primary" href="data/collect_all_updates_2026-12-11.zip" download>Collect all updates</a> <span>78 championnats · 10.35 Mo</span></div></li>
+      </ul>
+    </section>
+
+    
+          <section>
+            <h2>Afrique — D1 <span class="count">(4)</span></h2>
+            <table>
+              <thead>
+                <tr>
+                  <th>Championnat</th>
+                  <th>Contenu</th>
+                  <th>Dernière collecte complète réussie</th>
+                  <th>Téléchargement</th>
+                </tr>
+              </thead>
+              <tbody>
+                
+                <tr>
+                  <td class="cell-name">
+                    <span class="flag">🇿🇦</span>
+                    <span class="league-name">Premier Division</span>
+                    <span class="country-tier">Afrique du Sud · D1</span>
+                  </td>
+                  <td class="cell-stats">861 joueurs · 16670 lignes career · 9112 matchs</td>
+                  <td class="cell-update">
+                    <div class="update-date">2026-12-08 09:04 UTC</div>
+                    <span class="badge fresh">2 j</span>
+                    <div class="update-date">Actualisées lors de la dernière tentative</div>
+                    
+                  </td>
+                  <td class="cell-actions">
+                    <a class="btn btn-primary" href="data/sfa1_all.zip" download>⬇️ Tout télécharger <span class="size">(287.1 Ko)</span></a>
+                    <a class="btn btn-secondary" href="data/sfa1_current.zip" download>🔄 Mise à jour saison <span class="size">(102.2 Ko)</span></a>
+                  </td>
+                </tr>
+            
+                <tr>
+                  <td class="cell-name">
+                    <span class="flag">🇩🇿</span>
+                    <span class="league-name">Ligue Professionnelle 1</span>
+                    <span class="country-tier">Algérie · D1</span>
+                  </td>
+                  <td class="cell-stats">722 joueurs · 10592 lignes career · 7441 matchs</td>
+                  <td class="cell-update">
+                    <div class="update-date">2026-12-08 10:46 UTC</div>
+                    <span class="badge fresh">2 j</span>
+                    <div class="update-date">Actualisées lors de la dernière tentative</div>
+                    
+                  </td>
+                  <td class="cell-actions">
+                    <a class="btn btn-primary" href="data/alg1_all.zip" download>⬇️ Tout télécharger <span class="size">(232.0 Ko)</span></a>
+                    <a class="btn btn-secondary" href="data/alg1_current.zip" download>🔄 Mise à jour saison <span class="size">(79.8 Ko)</span></a>
+                  </td>
+                </tr>
+            
+                <tr>
+                  <td class="cell-name">
+                    <span class="flag">🇲🇦</span>
+                    <span class="league-name">Botola Pro</span>
+                    <span class="country-tier">Maroc · D1</span>
+                  </td>
+                  <td class="cell-stats">817 joueurs · 13782 lignes career · 8563 matchs</td>
+                  <td class="cell-update">
+                    <div class="update-date">2026-12-07 10:53 UTC</div>
+                    <span class="badge fresh">3 j</span>
+                    <div class="update-date">Actualisées lors de la dernière tentative</div>
+                    
+                  </td>
+                  <td class="cell-actions">
+                    <a class="btn btn-primary" href="data/mar1_all.zip" download>⬇️ Tout télécharger <span class="size">(275.4 Ko)</span></a>
+                    <a class="btn btn-secondary" href="data/mar1_current.zip" download>🔄 Mise à jour saison <span class="size">(85.3 Ko)</span></a>
+                  </td>
+                </tr>
+            
+                <tr>
+                  <td class="cell-name">
+                    <span class="flag">🏳️</span>
+                    <span class="league-name">Premier League</span>
+                    <span class="country-tier">Égypte · D1</span>
+                  </td>
+                  <td class="cell-stats">1011 joueurs · 23101 lignes career · 10952 matchs</td>
+                  <td class="cell-update">
+                    <div class="update-date">2026-12-07 09:45 UTC</div>
+                    <span class="badge fresh">3 j</span>
+                    <div class="update-date">Actualisées lors de la dernière tentative</div>
+                    
+                  </td>
+                  <td class="cell-actions">
+                    <a class="btn btn-primary" href="data/egy1_all.zip" download>⬇️ Tout télécharger <span class="size">(371.8 Ko)</span></a>
+                    <a class="btn btn-secondary" href="data/egy1_current.zip" download>🔄 Mise à jour saison <span class="size">(128.6 Ko)</span></a>
+                  </td>
+                </tr>
+            
+              </tbody>
+            </table>
+          </section>
+        
+          <section>
+            <h2>Amériques — D1 <span class="count">(10)</span></h2>
+            <table>
+              <thead>
+                <tr>
+                  <th>Championnat</th>
+                  <th>Contenu</th>
+                  <th>Dernière collecte complète réussie</th>
+                  <th>Téléchargement</th>
+                </tr>
+              </thead>
+              <tbody>
+                
+                <tr>
+                  <td class="cell-name">
+                    <span class="flag">🇦🇷</span>
+                    <span class="league-name">Primera División</span>
+                    <span class="country-tier">Argentine · D1</span>
+                  </td>
+                  <td class="cell-stats">1173 joueurs · 39039 lignes career · 13836 matchs</td>
+                  <td class="cell-update">
+                    <div class="update-date">2026-12-07 09:28 UTC</div>
+                    <span class="badge fresh">3 j</span>
+                    <div class="update-date">Actualisées lors de la dernière tentative</div>
+                    
+                  </td>
+                  <td class="cell-actions">
+                    <a class="btn btn-primary" href="data/arg1_all.zip" download>⬇️ Tout télécharger <span class="size">(618.4 Ko)</span></a>
+                    <a class="btn btn-secondary" href="data/arg1_current.zip" download>🔄 Mise à jour saison <span class="size">(16.9 Ko)</span></a>
+                  </td>
+                </tr>
+            
+                <tr>
+                  <td class="cell-name">
+                    <span class="flag">🇧🇷</span>
+                    <span class="league-name">Brasileirão Série A</span>
+                    <span class="country-tier">Brésil · D1</span>
+                  </td>
+                  <td class="cell-stats">935 joueurs · 37053 lignes career · 12828 matchs</td>
+                  <td class="cell-update">
+                    <div class="update-date">2026-12-07 09:03 UTC</div>
+                    <span class="badge fresh">3 j</span>
+                    <div class="update-date">Actualisées lors de la dernière tentative</div>
+                    
+                  </td>
+                  <td class="cell-actions">
+                    <a class="btn btn-primary" href="data/bra1_all.zip" download>⬇️ Tout télécharger <span class="size">(562.6 Ko)</span></a>
+                    <a class="btn btn-secondary" href="data/bra1_current.zip" download>🔄 Mise à jour saison <span class="size">(31.4 Ko)</span></a>
+                  </td>
+                </tr>
+            
+                <tr>
+                  <td class="cell-name">
+                    <span class="flag">🏳️</span>
+                    <span class="league-name">Canadian Premier League</span>
+                    <span class="country-tier">Canada · D1</span>
+                  </td>
+                  <td class="cell-stats">250 joueurs · 4985 lignes career · 2599 matchs</td>
+                  <td class="cell-update">
+                    <div class="update-date">2026-12-08 11:26 UTC</div>
+                    <span class="badge fresh">2 j</span>
+                    <div class="update-date">Actualisées lors de la dernière tentative</div>
+                    
+                  </td>
+                  <td class="cell-actions">
+                    <a class="btn btn-primary" href="data/cdn1_all.zip" download>⬇️ Tout télécharger <span class="size">(95.6 Ko)</span></a>
+                    <a class="btn btn-secondary" href="data/cdn1_current.zip" download>🔄 Mise à jour saison <span class="size">(4.5 Ko)</span></a>
+                  </td>
+                </tr>
+            
+                <tr>
+                  <td class="cell-name">
+                    <span class="flag">🇨🇱</span>
+                    <span class="league-name">Primera División</span>
+                    <span class="country-tier">Chili · D1</span>
+                  </td>
+                  <td class="cell-stats">569 joueurs · 15333 lignes career · 6351 matchs</td>
+                  <td class="cell-update">
+                    <div class="update-date">2026-12-07 10:26 UTC</div>
+                    <span class="badge fresh">3 j</span>
+                    <div class="update-date">Actualisées lors de la dernière tentative</div>
+                    
+                  </td>
+                  <td class="cell-actions">
+                    <a class="btn btn-primary" href="data/clpd_all.zip" download>⬇️ Tout télécharger <span class="size">(253.3 Ko)</span></a>
+                    <a class="btn btn-secondary" href="data/clpd_current.zip" download>🔄 Mise à jour saison <span class="size">(6.2 Ko)</span></a>
+                  </td>
+                </tr>
+            
+                <tr>
+                  <td class="cell-name">
+                    <span class="flag">🇨🇴</span>
+                    <span class="league-name">Liga BetPlay</span>
+                    <span class="country-tier">Colombie · D1</span>
+                  </td>
+                  <td class="cell-stats">839 joueurs · 25950 lignes career · 11670 matchs</td>
+                  <td class="cell-update">
+                    <div class="update-date">2026-12-07 09:59 UTC</div>
+                    <span class="badge fresh">3 j</span>
+                    <div class="update-date">Actualisées lors de la dernière tentative</div>
+                    
+                  </td>
+                  <td class="cell-actions">
+                    <a class="btn btn-primary" href="data/col1_all.zip" download>⬇️ Tout télécharger <span class="size">(422.2 Ko)</span></a>
+                    <a class="btn btn-secondary" href="data/col1_current.zip" download>🔄 Mise à jour saison <span class="size">(12.6 Ko)</span></a>
+                  </td>
+                </tr>
+            
+                <tr>
+                  <td class="cell-name">
+                    <span class="flag">🇲🇽</span>
+                    <span class="league-name">Liga MX</span>
+                    <span class="country-tier">Mexique · D1</span>
+                  </td>
+                  <td class="cell-stats">691 joueurs · 31633 lignes career · 9480 matchs</td>
+                  <td class="cell-update">
+                    <div class="update-date">2026-12-07 09:14 UTC</div>
+                    <span class="badge fresh">3 j</span>
+                    <div class="update-date">Actualisées lors de la dernière tentative</div>
+                    
+                  </td>
+                  <td class="cell-actions">
+                    <a class="btn btn-primary" href="data/mex1_all.zip" download>⬇️ Tout télécharger <span class="size">(451.6 Ko)</span></a>
+                    <a class="btn btn-secondary" href="data/mex1_current.zip" download>🔄 Mise à jour saison <span class="size">(121.7 Ko)</span></a>
+                  </td>
+                </tr>
+            
+                <tr>
+                  <td class="cell-name">
+                    <span class="flag">🇵🇾</span>
+                    <span class="league-name">Primera División Apertura</span>
+                    <span class="country-tier">Paraguay · D1</span>
+                  </td>
+                  <td class="cell-stats">514 joueurs · 11939 lignes career · 7144 matchs</td>
+                  <td class="cell-update">
+                    <div class="update-date">2026-12-08 09:17 UTC</div>
+                    <span class="badge fresh">2 j</span>
+                    <div class="update-date">Actualisées lors de la dernière tentative</div>
+                    
+                  </td>
+                  <td class="cell-actions">
+                    <a class="btn btn-primary" href="data/pr1a_all.zip" download>⬇️ Tout télécharger <span class="size">(224.2 Ko)</span></a>
+                    <a class="btn btn-secondary" href="data/pr1a_current.zip" download>🔄 Mise à jour saison <span class="size">(5.2 Ko)</span></a>
+                  </td>
+                </tr>
+            
+                <tr>
+                  <td class="cell-name">
+                    <span class="flag">🏳️</span>
+                    <span class="league-name">Primera División</span>
+                    <span class="country-tier">Uruguay · D1</span>
+                  </td>
+                  <td class="cell-stats">603 joueurs · 17127 lignes career · 7994 matchs</td>
+                  <td class="cell-update">
+                    <div class="update-date">2026-12-08 09:20 UTC</div>
+                    <span class="badge fresh">2 j</span>
+                    <div class="update-date">Actualisées lors de la dernière tentative</div>
+                    
+                  </td>
+                  <td class="cell-actions">
+                    <a class="btn btn-primary" href="data/uru1_all.zip" download>⬇️ Tout télécharger <span class="size">(282.5 Ko)</span></a>
+                    <a class="btn btn-secondary" href="data/uru1_current.zip" download>🔄 Mise à jour saison <span class="size">(8.4 Ko)</span></a>
+                  </td>
+                </tr>
+            
+                <tr>
+                  <td class="cell-name">
+                    <span class="flag">🇪🇨</span>
+                    <span class="league-name">LigaPro Serie A</span>
+                    <span class="country-tier">Équateur · D1</span>
+                  </td>
+                  <td class="cell-stats">578 joueurs · 14982 lignes career · 6493 matchs</td>
+                  <td class="cell-update">
+                    <div class="update-date">2026-12-07 09:16 UTC</div>
+                    <span class="badge fresh">3 j</span>
+                    <div class="update-date">Actualisées lors de la dernière tentative</div>
+                    
+                  </td>
+                  <td class="cell-actions">
+                    <a class="btn btn-primary" href="data/ec1n_all.zip" download>⬇️ Tout télécharger <span class="size">(251.7 Ko)</span></a>
+                    <a class="btn btn-secondary" href="data/ec1n_current.zip" download>🔄 Mise à jour saison <span class="size">(7.0 Ko)</span></a>
+                  </td>
+                </tr>
+            
+                <tr>
+                  <td class="cell-name">
+                    <span class="flag">🇺🇸</span>
+                    <span class="league-name">MLS</span>
+                    <span class="country-tier">États-Unis · D1</span>
+                  </td>
+                  <td class="cell-stats">1095 joueurs · 37163 lignes career · 14912 matchs</td>
+                  <td class="cell-update">
+                    <div class="update-date">2026-12-07 09:00 UTC</div>
+                    <span class="badge fresh">3 j</span>
+                    <div class="update-date">Actualisées lors de la dernière tentative</div>
+                    
+                  </td>
+                  <td class="cell-actions">
+                    <a class="btn btn-primary" href="data/mls1_all.zip" download>⬇️ Tout télécharger <span class="size">(611.9 Ko)</span></a>
+                    <a class="btn btn-secondary" href="data/mls1_current.zip" download>🔄 Mise à jour saison <span class="size">(46.5 Ko)</span></a>
+                  </td>
+                </tr>
+            
+              </tbody>
+            </table>
+          </section>
+        
+          <section>
+            <h2>Amériques — D2 <span class="count">(1)</span></h2>
+            <table>
+              <thead>
+                <tr>
+                  <th>Championnat</th>
+                  <th>Contenu</th>
+                  <th>Dernière collecte complète réussie</th>
+                  <th>Téléchargement</th>
+                </tr>
+              </thead>
+              <tbody>
+                
+                <tr>
+                  <td class="cell-name">
+                    <span class="flag">🇧🇷</span>
+                    <span class="league-name">Brasileirão Série B</span>
+                    <span class="country-tier">Brésil · D2</span>
+                  </td>
+                  <td class="cell-stats">928 joueurs · 28578 lignes career · 10546 matchs</td>
+                  <td class="cell-update">
+                    <div class="update-date">2026-12-07 09:44 UTC</div>
+                    <span class="badge fresh">3 j</span>
+                    <div class="update-date">Actualisées lors de la dernière tentative</div>
+                    
+                  </td>
+                  <td class="cell-actions">
+                    <a class="btn btn-primary" href="data/bra2_all.zip" download>⬇️ Tout télécharger <span class="size">(453.0 Ko)</span></a>
+                    <a class="btn btn-secondary" href="data/bra2_current.zip" download>🔄 Mise à jour saison <span class="size">(21.0 Ko)</span></a>
+                  </td>
+                </tr>
+            
+              </tbody>
+            </table>
+          </section>
+        
+          <section>
+            <h2>Asie/Océanie — D1 <span class="count">(6)</span></h2>
+            <table>
+              <thead>
+                <tr>
+                  <th>Championnat</th>
+                  <th>Contenu</th>
+                  <th>Dernière collecte complète réussie</th>
+                  <th>Téléchargement</th>
+                </tr>
+              </thead>
+              <tbody>
+                
+                <tr>
+                  <td class="cell-name">
+                    <span class="flag">🇸🇦</span>
+                    <span class="league-name">Saudi Pro League</span>
+                    <span class="country-tier">Arabie Saoudite · D1</span>
+                  </td>
+                  <td class="cell-stats">873 joueurs · 29180 lignes career · 10117 matchs</td>
+                  <td class="cell-update">
+                    <div class="update-date">2026-12-07 09:00 UTC</div>
+                    <span class="badge fresh">3 j</span>
+                    <div class="update-date">Actualisées lors de la dernière tentative</div>
+                    
+                  </td>
+                  <td class="cell-actions">
+                    <a class="btn btn-primary" href="data/sa1_all.zip" download>⬇️ Tout télécharger <span class="size">(472.7 Ko)</span></a>
+                    <a class="btn btn-secondary" href="data/sa1_current.zip" download>🔄 Mise à jour saison <span class="size">(154.0 Ko)</span></a>
+                  </td>
+                </tr>
+            
+                <tr>
+                  <td class="cell-name">
+                    <span class="flag">🇦🇺</span>
+                    <span class="league-name">A-League</span>
+                    <span class="country-tier">Australie · D1</span>
+                  </td>
+                  <td class="cell-stats">499 joueurs · 13643 lignes career · 5477 matchs</td>
+                  <td class="cell-update">
+                    <div class="update-date">2026-12-07 09:17 UTC</div>
+                    <span class="badge fresh">3 j</span>
+                    <div class="update-date">Actualisées lors de la dernière tentative</div>
+                    
+                  </td>
+                  <td class="cell-actions">
+                    <a class="btn btn-primary" href="data/aus1_all.zip" download>⬇️ Tout télécharger <span class="size">(239.3 Ko)</span></a>
+                    <a class="btn btn-secondary" href="data/aus1_current.zip" download>🔄 Mise à jour saison <span class="size">(60.4 Ko)</span></a>
+                  </td>
+                </tr>
+            
+                <tr>
+                  <td class="cell-name">
+                    <span class="flag">🇨🇳</span>
+                    <span class="league-name">Chinese Super League</span>
+                    <span class="country-tier">Chine · D1</span>
+                  </td>
+                  <td class="cell-stats">559 joueurs · 16387 lignes career · 6126 matchs</td>
+                  <td class="cell-update">
+                    <div class="update-date">2026-12-07 09:12 UTC</div>
+                    <span class="badge fresh">3 j</span>
+                    <div class="update-date">Actualisées lors de la dernière tentative</div>
+                    
+                  </td>
+                  <td class="cell-actions">
+                    <a class="btn btn-primary" href="data/csl_all.zip" download>⬇️ Tout télécharger <span class="size">(246.7 Ko)</span></a>
+                    <a class="btn btn-secondary" href="data/csl_current.zip" download>🔄 Mise à jour saison <span class="size">(14.8 Ko)</span></a>
+                  </td>
+                </tr>
+            
+                <tr>
+                  <td class="cell-name">
+                    <span class="flag">🇰🇷</span>
+                    <span class="league-name">K League 1</span>
+                    <span class="country-tier">Corée du Sud · D1</span>
+                  </td>
+                  <td class="cell-stats">494 joueurs · 14118 lignes career · 6814 matchs</td>
+                  <td class="cell-update">
+                    <div class="update-date">2026-12-08 08:55 UTC</div>
+                    <span class="badge fresh">2 j</span>
+                    <div class="update-date">Actualisées lors de la dernière tentative</div>
+                    
+                  </td>
+                  <td class="cell-actions">
+                    <a class="btn btn-primary" href="data/rsk1_all.zip" download>⬇️ Tout télécharger <span class="size">(222.3 Ko)</span></a>
+                    <a class="btn btn-secondary" href="data/rsk1_current.zip" download>🔄 Mise à jour saison <span class="size">(30.6 Ko)</span></a>
+                  </td>
+                </tr>
+            
+                <tr>
+                  <td class="cell-name">
+                    <span class="flag">🇯🇵</span>
+                    <span class="league-name">J1 League</span>
+                    <span class="country-tier">Japon · D1</span>
+                  </td>
+                  <td class="cell-stats">838 joueurs · 25454 lignes career · 14587 matchs</td>
+                  <td class="cell-update">
+                    <div class="update-date">2026-12-07 09:00 UTC</div>
+                    <span class="badge fresh">3 j</span>
+                    <div class="update-date">Actualisées lors de la dernière tentative</div>
+                    
+                  </td>
+                  <td class="cell-actions">
+                    <a class="btn btn-primary" href="data/jap1_all.zip" download>⬇️ Tout télécharger <span class="size">(451.6 Ko)</span></a>
+                    <a class="btn btn-secondary" href="data/jap1_current.zip" download>🔄 Mise à jour saison <span class="size">(168.2 Ko)</span></a>
+                  </td>
+                </tr>
+            
+                <tr>
+                  <td class="cell-name">
+                    <span class="flag">🏳️</span>
+                    <span class="league-name">UAE Pro League</span>
+                    <span class="country-tier">Émirats arabes unis · D1</span>
+                  </td>
+                  <td class="cell-stats">718 joueurs · 22290 lignes career · 7629 matchs</td>
+                  <td class="cell-update">
+                    <div class="update-date">2026-12-07 09:08 UTC</div>
+                    <span class="badge fresh">3 j</span>
+                    <div class="update-date">Actualisées lors de la dernière tentative</div>
+                    
+                  </td>
+                  <td class="cell-actions">
+                    <a class="btn btn-primary" href="data/uae1_all.zip" download>⬇️ Tout télécharger <span class="size">(345.4 Ko)</span></a>
+                    <a class="btn btn-secondary" href="data/uae1_current.zip" download>🔄 Mise à jour saison <span class="size">(102.1 Ko)</span></a>
+                  </td>
+                </tr>
+            
+              </tbody>
+            </table>
+          </section>
+        
+          <section>
+            <h2>Europe — D1 <span class="count">(43)</span></h2>
+            <table>
+              <thead>
+                <tr>
+                  <th>Championnat</th>
+                  <th>Contenu</th>
+                  <th>Dernière collecte complète réussie</th>
+                  <th>Téléchargement</th>
+                </tr>
+              </thead>
+              <tbody>
+                
+                <tr>
+                  <td class="cell-name">
+                    <span class="flag">🇦🇱</span>
+                    <span class="league-name">Kategoria Superiore</span>
+                    <span class="country-tier">Albanie · D1</span>
+                  </td>
+                  <td class="cell-stats">547 joueurs · 13450 lignes career · 6838 matchs</td>
+                  <td class="cell-update">
+                    <div class="update-date">2026-12-08 09:03 UTC</div>
+                    <span class="badge fresh">2 j</span>
+                    <div class="update-date">Actualisées lors de la dernière tentative</div>
+                    
+                  </td>
+                  <td class="cell-actions">
+                    <a class="btn btn-primary" href="data/alb1_all.zip" download>⬇️ Tout télécharger <span class="size">(253.3 Ko)</span></a>
+                    <a class="btn btn-secondary" href="data/alb1_current.zip" download>🔄 Mise à jour saison <span class="size">(93.1 Ko)</span></a>
+                  </td>
+                </tr>
+            
+                <tr>
+                  <td class="cell-name">
+                    <span class="flag">🇩🇪</span>
+                    <span class="league-name">Bundesliga</span>
+                    <span class="country-tier">Allemagne · D1</span>
+                  </td>
+                  <td class="cell-stats">883 joueurs · 36594 lignes career · 14182 matchs</td>
+                  <td class="cell-update">
+                    <div class="update-date">2026-12-07 08:58 UTC</div>
+                    <span class="badge fresh">3 j</span>
+                    <div class="update-date">Actualisées lors de la dernière tentative</div>
+                    
+                  </td>
+                  <td class="cell-actions">
+                    <a class="btn btn-primary" href="data/l1_all.zip" download>⬇️ Tout télécharger <span class="size">(637.2 Ko)</span></a>
+                    <a class="btn btn-secondary" href="data/l1_current.zip" download>🔄 Mise à jour saison <span class="size">(242.4 Ko)</span></a>
+                  </td>
+                </tr>
+            
+                <tr>
+                  <td class="cell-name">
+                    <span class="flag">🏴󠁧󠁢󠁥󠁮󠁧󠁿</span>
+                    <span class="league-name">Premier League</span>
+                    <span class="country-tier">Angleterre · D1</span>
+                  </td>
+                  <td class="cell-stats">971 joueurs · 50561 lignes career · 17075 matchs</td>
+                  <td class="cell-update">
+                    <div class="update-date">2026-12-07 08:59 UTC</div>
+                    <span class="badge fresh">3 j</span>
+                    <div class="update-date">Actualisées lors de la dernière tentative</div>
+                    
+                  </td>
+                  <td class="cell-actions">
+                    <a class="btn btn-primary" href="data/gb1_all.zip" download>⬇️ Tout télécharger <span class="size">(803.7 Ko)</span></a>
+                    <a class="btn btn-secondary" href="data/gb1_current.zip" download>🔄 Mise à jour saison <span class="size">(292.6 Ko)</span></a>
+                  </td>
+                </tr>
+            
+                <tr>
+                  <td class="cell-name">
+                    <span class="flag">🇦🇹</span>
+                    <span class="league-name">Bundesliga</span>
+                    <span class="country-tier">Autriche · D1</span>
+                  </td>
+                  <td class="cell-stats">556 joueurs · 17296 lignes career · 7632 matchs</td>
+                  <td class="cell-update">
+                    <div class="update-date">2026-12-07 08:59 UTC</div>
+                    <span class="badge fresh">3 j</span>
+                    <div class="update-date">Actualisées lors de la dernière tentative</div>
+                    
+                  </td>
+                  <td class="cell-actions">
+                    <a class="btn btn-primary" href="data/a1_all.zip" download>⬇️ Tout télécharger <span class="size">(318.5 Ko)</span></a>
+                    <a class="btn btn-secondary" href="data/a1_current.zip" download>🔄 Mise à jour saison <span class="size">(126.6 Ko)</span></a>
+                  </td>
+                </tr>
+            
+                <tr>
+                  <td class="cell-name">
+                    <span class="flag">🇦🇿</span>
+                    <span class="league-name">Premier League</span>
+                    <span class="country-tier">Azerbaïdjan · D1</span>
+                  </td>
+                  <td class="cell-stats">529 joueurs · 15533 lignes career · 6505 matchs</td>
+                  <td class="cell-update">
+                    <div class="update-date">2026-12-07 11:05 UTC</div>
+                    <span class="badge fresh">3 j</span>
+                    <div class="update-date">Actualisées lors de la dernière tentative</div>
+                    
+                  </td>
+                  <td class="cell-actions">
+                    <a class="btn btn-primary" href="data/az1_all.zip" download>⬇️ Tout télécharger <span class="size">(265.6 Ko)</span></a>
+                    <a class="btn btn-secondary" href="data/az1_current.zip" download>🔄 Mise à jour saison <span class="size">(86.6 Ko)</span></a>
+                  </td>
+                </tr>
+            
+                <tr>
+                  <td class="cell-name">
+                    <span class="flag">🇧🇪</span>
+                    <span class="league-name">Jupiler Pro League</span>
+                    <span class="country-tier">Belgique · D1</span>
+                  </td>
+                  <td class="cell-stats">860 joueurs · 27334 lignes career · 11921 matchs</td>
+                  <td class="cell-update">
+                    <div class="update-date">2026-12-07 08:59 UTC</div>
+                    <span class="badge fresh">3 j</span>
+                    <div class="update-date">Actualisées lors de la dernière tentative</div>
+                    
+                  </td>
+                  <td class="cell-actions">
+                    <a class="btn btn-primary" href="data/be1_all.zip" download>⬇️ Tout télécharger <span class="size">(506.8 Ko)</span></a>
+                    <a class="btn btn-secondary" href="data/be1_current.zip" download>🔄 Mise à jour saison <span class="size">(207.8 Ko)</span></a>
+                  </td>
+                </tr>
+            
+                <tr>
+                  <td class="cell-name">
+                    <span class="flag">🇧🇦</span>
+                    <span class="league-name">Premijer Liga</span>
+                    <span class="country-tier">Bosnie-Herzégovine · D1</span>
+                  </td>
+                  <td class="cell-stats">596 joueurs · 16087 lignes career · 7783 matchs</td>
+                  <td class="cell-update">
+                    <div class="update-date">2026-12-07 09:37 UTC</div>
+                    <span class="badge fresh">3 j</span>
+                    <div class="update-date">Actualisées lors de la dernière tentative</div>
+                    
+                  </td>
+                  <td class="cell-actions">
+                    <a class="btn btn-primary" href="data/bos1_all.zip" download>⬇️ Tout télécharger <span class="size">(302.4 Ko)</span></a>
+                    <a class="btn btn-secondary" href="data/bos1_current.zip" download>🔄 Mise à jour saison <span class="size">(115.6 Ko)</span></a>
+                  </td>
+                </tr>
+            
+                <tr>
+                  <td class="cell-name">
+                    <span class="flag">🇧🇬</span>
+                    <span class="league-name">Parva Liga</span>
+                    <span class="country-tier">Bulgarie · D1</span>
+                  </td>
+                  <td class="cell-stats">703 joueurs · 19973 lignes career · 8088 matchs</td>
+                  <td class="cell-update">
+                    <div class="update-date">2026-12-07 10:12 UTC</div>
+                    <span class="badge fresh">3 j</span>
+                    <div class="update-date">Actualisées lors de la dernière tentative</div>
+                    
+                  </td>
+                  <td class="cell-actions">
+                    <a class="btn btn-primary" href="data/bu1_all.zip" download>⬇️ Tout télécharger <span class="size">(350.7 Ko)</span></a>
+                    <a class="btn btn-secondary" href="data/bu1_current.zip" download>🔄 Mise à jour saison <span class="size">(118.8 Ko)</span></a>
+                  </td>
+                </tr>
+            
+                <tr>
+                  <td class="cell-name">
+                    <span class="flag">🇨🇾</span>
+                    <span class="league-name">First Division</span>
+                    <span class="country-tier">Chypre · D1</span>
+                  </td>
+                  <td class="cell-stats">776 joueurs · 27548 lignes career · 9592 matchs</td>
+                  <td class="cell-update">
+                    <div class="update-date">2026-12-07 09:27 UTC</div>
+                    <span class="badge fresh">3 j</span>
+                    <div class="update-date">Actualisées lors de la dernière tentative</div>
+                    
+                  </td>
+                  <td class="cell-actions">
+                    <a class="btn btn-primary" href="data/zyp1_all.zip" download>⬇️ Tout télécharger <span class="size">(452.7 Ko)</span></a>
+                    <a class="btn btn-secondary" href="data/zyp1_current.zip" download>🔄 Mise à jour saison <span class="size">(148.6 Ko)</span></a>
+                  </td>
+                </tr>
+            
+                <tr>
+                  <td class="cell-name">
+                    <span class="flag">🇭🇷</span>
+                    <span class="league-name">SuperSport HNL</span>
+                    <span class="country-tier">Croatie · D1</span>
+                  </td>
+                  <td class="cell-stats">630 joueurs · 17800 lignes career · 8317 matchs</td>
+                  <td class="cell-update">
+                    <div class="update-date">2026-12-07 09:02 UTC</div>
+                    <span class="badge fresh">3 j</span>
+                    <div class="update-date">Actualisées lors de la dernière tentative</div>
+                    
+                  </td>
+                  <td class="cell-actions">
+                    <a class="btn btn-primary" href="data/kr1_all.zip" download>⬇️ Tout télécharger <span class="size">(328.3 Ko)</span></a>
+                    <a class="btn btn-secondary" href="data/kr1_current.zip" download>🔄 Mise à jour saison <span class="size">(127.5 Ko)</span></a>
+                  </td>
+                </tr>
+            
+                <tr>
+                  <td class="cell-name">
+                    <span class="flag">🇩🇰</span>
+                    <span class="league-name">Superligaen</span>
+                    <span class="country-tier">Danemark · D1</span>
+                  </td>
+                  <td class="cell-stats">583 joueurs · 21864 lignes career · 8816 matchs</td>
+                  <td class="cell-update">
+                    <div class="update-date">2026-12-07 09:00 UTC</div>
+                    <span class="badge fresh">3 j</span>
+                    <div class="update-date">Actualisées lors de la dernière tentative</div>
+                    
+                  </td>
+                  <td class="cell-actions">
+                    <a class="btn btn-primary" href="data/dk1_all.zip" download>⬇️ Tout télécharger <span class="size">(372.7 Ko)</span></a>
+                    <a class="btn btn-secondary" href="data/dk1_current.zip" download>🔄 Mise à jour saison <span class="size">(138.2 Ko)</span></a>
+                  </td>
+                </tr>
+            
+                <tr>
+                  <td class="cell-name">
+                    <span class="flag">🇪🇸</span>
+                    <span class="league-name">LaLiga</span>
+                    <span class="country-tier">Espagne · D1</span>
+                  </td>
+                  <td class="cell-stats">1017 joueurs · 35140 lignes career · 16436 matchs</td>
+                  <td class="cell-update">
+                    <div class="update-date">2026-12-07 08:59 UTC</div>
+                    <span class="badge fresh">3 j</span>
+                    <div class="update-date">Actualisées lors de la dernière tentative</div>
+                    
+                  </td>
+                  <td class="cell-actions">
+                    <a class="btn btn-primary" href="data/es1_all.zip" download>⬇️ Tout télécharger <span class="size">(647.0 Ko)</span></a>
+                    <a class="btn btn-secondary" href="data/es1_current.zip" download>🔄 Mise à jour saison <span class="size">(264.3 Ko)</span></a>
+                  </td>
+                </tr>
+            
+                <tr>
+                  <td class="cell-name">
+                    <span class="flag">🇪🇪</span>
+                    <span class="league-name">Meistriliiga</span>
+                    <span class="country-tier">Estonie · D1</span>
+                  </td>
+                  <td class="cell-stats">330 joueurs · 10644 lignes career · 4511 matchs</td>
+                  <td class="cell-update">
+                    <div class="update-date">2026-12-08 11:13 UTC</div>
+                    <span class="badge fresh">2 j</span>
+                    <div class="update-date">Actualisées lors de la dernière tentative</div>
+                    
+                  </td>
+                  <td class="cell-actions">
+                    <a class="btn btn-primary" href="data/est1_all.zip" download>⬇️ Tout télécharger <span class="size">(155.1 Ko)</span></a>
+                    <a class="btn btn-secondary" href="data/est1_current.zip" download>🔄 Mise à jour saison <span class="size">(17.3 Ko)</span></a>
+                  </td>
+                </tr>
+            
+                <tr>
+                  <td class="cell-name">
+                    <span class="flag">🇫🇮</span>
+                    <span class="league-name">Veikkausliiga</span>
+                    <span class="country-tier">Finlande · D1</span>
+                  </td>
+                  <td class="cell-stats">394 joueurs · 12755 lignes career · 4379 matchs</td>
+                  <td class="cell-update">
+                    <div class="update-date">2026-12-07 09:17 UTC</div>
+                    <span class="badge fresh">3 j</span>
+                    <div class="update-date">Actualisées lors de la dernière tentative</div>
+                    
+                  </td>
+                  <td class="cell-actions">
+                    <a class="btn btn-primary" href="data/fi1_all.zip" download>⬇️ Tout télécharger <span class="size">(197.1 Ko)</span></a>
+                    <a class="btn btn-secondary" href="data/fi1_current.zip" download>🔄 Mise à jour saison <span class="size">(18.0 Ko)</span></a>
+                  </td>
+                </tr>
+            
+                <tr>
+                  <td class="cell-name">
+                    <span class="flag">🇫🇷</span>
+                    <span class="league-name">Ligue 1</span>
+                    <span class="country-tier">France · D1</span>
+                  </td>
+                  <td class="cell-stats">921 joueurs · 33760 lignes career · 13011 matchs</td>
+                  <td class="cell-update">
+                    <div class="update-date">2026-12-07 08:59 UTC</div>
+                    <span class="badge fresh">3 j</span>
+                    <div class="update-date">Actualisées lors de la dernière tentative</div>
+                    
+                  </td>
+                  <td class="cell-actions">
+                    <a class="btn btn-primary" href="data/fr1_all.zip" download>⬇️ Tout télécharger <span class="size">(598.4 Ko)</span></a>
+                    <a class="btn btn-secondary" href="data/fr1_current.zip" download>🔄 Mise à jour saison <span class="size">(232.5 Ko)</span></a>
+                  </td>
+                </tr>
+            
+                <tr>
+                  <td class="cell-name">
+                    <span class="flag">🇬🇷</span>
+                    <span class="league-name">Super League 1</span>
+                    <span class="country-tier">Grèce · D1</span>
+                  </td>
+                  <td class="cell-stats">784 joueurs · 33424 lignes career · 11372 matchs</td>
+                  <td class="cell-update">
+                    <div class="update-date">2026-12-07 08:59 UTC</div>
+                    <span class="badge fresh">3 j</span>
+                    <div class="update-date">Actualisées lors de la dernière tentative</div>
+                    
+                  </td>
+                  <td class="cell-actions">
+                    <a class="btn btn-primary" href="data/gr1_all.zip" download>⬇️ Tout télécharger <span class="size">(548.5 Ko)</span></a>
+                    <a class="btn btn-secondary" href="data/gr1_current.zip" download>🔄 Mise à jour saison <span class="size">(179.3 Ko)</span></a>
+                  </td>
+                </tr>
+            
+                <tr>
+                  <td class="cell-name">
+                    <span class="flag">🇬🇪</span>
+                    <span class="league-name">Erovnuli Liga</span>
+                    <span class="country-tier">Géorgie · D1</span>
+                  </td>
+                  <td class="cell-stats">374 joueurs · 9033 lignes career · 4759 matchs</td>
+                  <td class="cell-update">
+                    <div class="update-date">2026-12-08 08:40 UTC</div>
+                    <span class="badge fresh">2 j</span>
+                    <div class="update-date">Actualisées lors de la dernière tentative</div>
+                    
+                  </td>
+                  <td class="cell-actions">
+                    <a class="btn btn-primary" href="data/ge1n_all.zip" download>⬇️ Tout télécharger <span class="size">(159.4 Ko)</span></a>
+                    <a class="btn btn-secondary" href="data/ge1n_current.zip" download>🔄 Mise à jour saison <span class="size">(16.0 Ko)</span></a>
+                  </td>
+                </tr>
+            
+                <tr>
+                  <td class="cell-name">
+                    <span class="flag">🇭🇺</span>
+                    <span class="league-name">Nemzeti Bajnokság I</span>
+                    <span class="country-tier">Hongrie · D1</span>
+                  </td>
+                  <td class="cell-stats">634 joueurs · 18659 lignes career · 7930 matchs</td>
+                  <td class="cell-update">
+                    <div class="update-date">2026-12-07 09:10 UTC</div>
+                    <span class="badge fresh">3 j</span>
+                    <div class="update-date">Actualisées lors de la dernière tentative</div>
+                    
+                  </td>
+                  <td class="cell-actions">
+                    <a class="btn btn-primary" href="data/ung1_all.zip" download>⬇️ Tout télécharger <span class="size">(333.9 Ko)</span></a>
+                    <a class="btn btn-secondary" href="data/ung1_current.zip" download>🔄 Mise à jour saison <span class="size">(130.1 Ko)</span></a>
+                  </td>
+                </tr>
+            
+                <tr>
+                  <td class="cell-name">
+                    <span class="flag">🇮🇪</span>
+                    <span class="league-name">Premier Division</span>
+                    <span class="country-tier">Irlande · D1</span>
+                  </td>
+                  <td class="cell-stats">386 joueurs · 11585 lignes career · 4281 matchs</td>
+                  <td class="cell-update">
+                    <div class="update-date">2026-12-08 08:45 UTC</div>
+                    <span class="badge fresh">2 j</span>
+                    <div class="update-date">Actualisées lors de la dernière tentative</div>
+                    
+                  </td>
+                  <td class="cell-actions">
+                    <a class="btn btn-primary" href="data/ir1_all.zip" download>⬇️ Tout télécharger <span class="size">(176.3 Ko)</span></a>
+                    <a class="btn btn-secondary" href="data/ir1_current.zip" download>🔄 Mise à jour saison <span class="size">(20.1 Ko)</span></a>
+                  </td>
+                </tr>
+            
+                <tr>
+                  <td class="cell-name">
+                    <span class="flag">🏴</span>
+                    <span class="league-name">Premiership</span>
+                    <span class="country-tier">Irlande du Nord · D1</span>
+                  </td>
+                  <td class="cell-stats">522 joueurs · 17879 lignes career · 7784 matchs</td>
+                  <td class="cell-update">
+                    <div class="update-date">2026-12-07 09:58 UTC</div>
+                    <span class="badge fresh">3 j</span>
+                    <div class="update-date">Actualisées lors de la dernière tentative</div>
+                    
+                  </td>
+                  <td class="cell-actions">
+                    <a class="btn btn-primary" href="data/nir1_all.zip" download>⬇️ Tout télécharger <span class="size">(265.0 Ko)</span></a>
+                    <a class="btn btn-secondary" href="data/nir1_current.zip" download>🔄 Mise à jour saison <span class="size">(98.2 Ko)</span></a>
+                  </td>
+                </tr>
+            
+                <tr>
+                  <td class="cell-name">
+                    <span class="flag">🇮🇸</span>
+                    <span class="league-name">Besta deild karla</span>
+                    <span class="country-tier">Islande · D1</span>
+                  </td>
+                  <td class="cell-stats">391 joueurs · 12217 lignes career · 3954 matchs</td>
+                  <td class="cell-update">
+                    <div class="update-date">2026-12-08 08:58 UTC</div>
+                    <span class="badge fresh">2 j</span>
+                    <div class="update-date">Actualisées lors de la dernière tentative</div>
+                    
+                  </td>
+                  <td class="cell-actions">
+                    <a class="btn btn-primary" href="data/is1_all.zip" download>⬇️ Tout télécharger <span class="size">(180.1 Ko)</span></a>
+                    <a class="btn btn-secondary" href="data/is1_current.zip" download>🔄 Mise à jour saison <span class="size">(12.8 Ko)</span></a>
+                  </td>
+                </tr>
+            
+                <tr>
+                  <td class="cell-name">
+                    <span class="flag">🇮🇱</span>
+                    <span class="league-name">Ligat Ha'AL</span>
+                    <span class="country-tier">Israël · D1</span>
+                  </td>
+                  <td class="cell-stats">692 joueurs · 19362 lignes career · 7614 matchs</td>
+                  <td class="cell-update">
+                    <div class="update-date">2026-12-07 09:03 UTC</div>
+                    <span class="badge fresh">3 j</span>
+                    <div class="update-date">Actualisées lors de la dernière tentative</div>
+                    
+                  </td>
+                  <td class="cell-actions">
+                    <a class="btn btn-primary" href="data/isr1_all.zip" download>⬇️ Tout télécharger <span class="size">(332.6 Ko)</span></a>
+                    <a class="btn btn-secondary" href="data/isr1_current.zip" download>🔄 Mise à jour saison <span class="size">(112.1 Ko)</span></a>
+                  </td>
+                </tr>
+            
+                <tr>
+                  <td class="cell-name">
+                    <span class="flag">🇮🇹</span>
+                    <span class="league-name">Serie A</span>
+                    <span class="country-tier">Italie · D1</span>
+                  </td>
+                  <td class="cell-stats">1133 joueurs · 47949 lignes career · 17248 matchs</td>
+                  <td class="cell-update">
+                    <div class="update-date">2026-12-07 08:58 UTC</div>
+                    <span class="badge fresh">3 j</span>
+                    <div class="update-date">Actualisées lors de la dernière tentative</div>
+                    
+                  </td>
+                  <td class="cell-actions">
+                    <a class="btn btn-primary" href="data/it1_all.zip" download>⬇️ Tout télécharger <span class="size">(818.1 Ko)</span></a>
+                    <a class="btn btn-secondary" href="data/it1_current.zip" download>🔄 Mise à jour saison <span class="size">(305.7 Ko)</span></a>
+                  </td>
+                </tr>
+            
+                <tr>
+                  <td class="cell-name">
+                    <span class="flag">🇱🇻</span>
+                    <span class="league-name">Virsliga</span>
+                    <span class="country-tier">Lettonie · D1</span>
+                  </td>
+                  <td class="cell-stats">335 joueurs · 8016 lignes career · 3860 matchs</td>
+                  <td class="cell-update">
+                    <div class="update-date">2026-12-07 10:25 UTC</div>
+                    <span class="badge fresh">3 j</span>
+                    <div class="update-date">Actualisées lors de la dernière tentative</div>
+                    
+                  </td>
+                  <td class="cell-actions">
+                    <a class="btn btn-primary" href="data/let1_all.zip" download>⬇️ Tout télécharger <span class="size">(141.7 Ko)</span></a>
+                    <a class="btn btn-secondary" href="data/let1_current.zip" download>🔄 Mise à jour saison <span class="size">(14.9 Ko)</span></a>
+                  </td>
+                </tr>
+            
+                <tr>
+                  <td class="cell-name">
+                    <span class="flag">🇱🇹</span>
+                    <span class="league-name">A Lyga</span>
+                    <span class="country-tier">Lituanie · D1</span>
+                  </td>
+                  <td class="cell-stats">320 joueurs · 9428 lignes career · 3527 matchs</td>
+                  <td class="cell-update">
+                    <div class="update-date">2026-12-08 09:22 UTC</div>
+                    <span class="badge fresh">2 j</span>
+                    <div class="update-date">Actualisées lors de la dernière tentative</div>
+                    
+                  </td>
+                  <td class="cell-actions">
+                    <a class="btn btn-primary" href="data/li1_all.zip" download>⬇️ Tout télécharger <span class="size">(152.9 Ko)</span></a>
+                    <a class="btn btn-secondary" href="data/li1_current.zip" download>🔄 Mise à jour saison <span class="size">(15.8 Ko)</span></a>
+                  </td>
+                </tr>
+            
+                <tr>
+                  <td class="cell-name">
+                    <span class="flag">🇱🇺</span>
+                    <span class="league-name">National Division</span>
+                    <span class="country-tier">Luxembourg · D1</span>
+                  </td>
+                  <td class="cell-stats">774 joueurs · 14734 lignes career · 8588 matchs</td>
+                  <td class="cell-update">
+                    <div class="update-date">2026-12-07 09:01 UTC</div>
+                    <span class="badge fresh">3 j</span>
+                    <div class="update-date">Actualisées lors de la dernière tentative</div>
+                    
+                  </td>
+                  <td class="cell-actions">
+                    <a class="btn btn-primary" href="data/lux1_all.zip" download>⬇️ Tout télécharger <span class="size">(290.3 Ko)</span></a>
+                    <a class="btn btn-secondary" href="data/lux1_current.zip" download>🔄 Mise à jour saison <span class="size">(108.6 Ko)</span></a>
+                  </td>
+                </tr>
+            
+                <tr>
+                  <td class="cell-name">
+                    <span class="flag">🇲🇹</span>
+                    <span class="league-name">Premier League</span>
+                    <span class="country-tier">Malte · D1</span>
+                  </td>
+                  <td class="cell-stats">516 joueurs · 15884 lignes career · 5829 matchs</td>
+                  <td class="cell-update">
+                    <div class="update-date">2026-12-08 09:32 UTC</div>
+                    <span class="badge fresh">2 j</span>
+                    <div class="update-date">Actualisées lors de la dernière tentative</div>
+                    
+                  </td>
+                  <td class="cell-actions">
+                    <a class="btn btn-primary" href="data/mal1_all.zip" download>⬇️ Tout télécharger <span class="size">(252.2 Ko)</span></a>
+                    <a class="btn btn-secondary" href="data/mal1_current.zip" download>🔄 Mise à jour saison <span class="size">(73.4 Ko)</span></a>
+                  </td>
+                </tr>
+            
+                <tr>
+                  <td class="cell-name">
+                    <span class="flag">🇳🇴</span>
+                    <span class="league-name">Eliteserien</span>
+                    <span class="country-tier">Norvège · D1</span>
+                  </td>
+                  <td class="cell-stats">562 joueurs · 17172 lignes career · 7997 matchs</td>
+                  <td class="cell-update">
+                    <div class="update-date">2026-12-07 09:14 UTC</div>
+                    <span class="badge fresh">3 j</span>
+                    <div class="update-date">Actualisées lors de la dernière tentative</div>
+                    
+                  </td>
+                  <td class="cell-actions">
+                    <a class="btn btn-primary" href="data/no1_all.zip" download>⬇️ Tout télécharger <span class="size">(298.5 Ko)</span></a>
+                    <a class="btn btn-secondary" href="data/no1_current.zip" download>🔄 Mise à jour saison <span class="size">(56.9 Ko)</span></a>
+                  </td>
+                </tr>
+            
+                <tr>
+                  <td class="cell-name">
+                    <span class="flag">🏴󠁧󠁢󠁷󠁬󠁳󠁿</span>
+                    <span class="league-name">Cymru Premier</span>
+                    <span class="country-tier">Pays de Galles · D1</span>
+                  </td>
+                  <td class="cell-stats">680 joueurs · 14692 lignes career · 8276 matchs</td>
+                  <td class="cell-update">
+                    <div class="update-date">2026-12-08 10:47 UTC</div>
+                    <span class="badge fresh">2 j</span>
+                    <div class="update-date">Actualisées lors de la dernière tentative</div>
+                    
+                  </td>
+                  <td class="cell-actions">
+                    <a class="btn btn-primary" href="data/wal1_all.zip" download>⬇️ Tout télécharger <span class="size">(256.9 Ko)</span></a>
+                    <a class="btn btn-secondary" href="data/wal1_current.zip" download>🔄 Mise à jour saison <span class="size">(105.9 Ko)</span></a>
+                  </td>
+                </tr>
+            
+                <tr>
+                  <td class="cell-name">
+                    <span class="flag">🇳🇱</span>
+                    <span class="league-name">Eredivisie</span>
+                    <span class="country-tier">Pays-Bas · D1</span>
+                  </td>
+                  <td class="cell-stats">904 joueurs · 32991 lignes career · 13739 matchs</td>
+                  <td class="cell-update">
+                    <div class="update-date">2026-12-07 08:59 UTC</div>
+                    <span class="badge fresh">3 j</span>
+                    <div class="update-date">Actualisées lors de la dernière tentative</div>
+                    
+                  </td>
+                  <td class="cell-actions">
+                    <a class="btn btn-primary" href="data/nl1_all.zip" download>⬇️ Tout télécharger <span class="size">(579.1 Ko)</span></a>
+                    <a class="btn btn-secondary" href="data/nl1_current.zip" download>🔄 Mise à jour saison <span class="size">(224.9 Ko)</span></a>
+                  </td>
+                </tr>
+            
+                <tr>
+                  <td class="cell-name">
+                    <span class="flag">🇵🇱</span>
+                    <span class="league-name">Ekstraklasa</span>
+                    <span class="country-tier">Pologne · D1</span>
+                  </td>
+                  <td class="cell-stats">910 joueurs · 31359 lignes career · 12504 matchs</td>
+                  <td class="cell-update">
+                    <div class="update-date">2026-12-07 09:01 UTC</div>
+                    <span class="badge fresh">3 j</span>
+                    <div class="update-date">Actualisées lors de la dernière tentative</div>
+                    
+                  </td>
+                  <td class="cell-actions">
+                    <a class="btn btn-primary" href="data/pl1_all.zip" download>⬇️ Tout télécharger <span class="size">(549.5 Ko)</span></a>
+                    <a class="btn btn-secondary" href="data/pl1_current.zip" download>🔄 Mise à jour saison <span class="size">(209.0 Ko)</span></a>
+                  </td>
+                </tr>
+            
+                <tr>
+                  <td class="cell-name">
+                    <span class="flag">🇵🇹</span>
+                    <span class="league-name">Liga Portugal</span>
+                    <span class="country-tier">Portugal · D1</span>
+                  </td>
+                  <td class="cell-stats">963 joueurs · 31692 lignes career · 12537 matchs</td>
+                  <td class="cell-update">
+                    <div class="update-date">2026-12-07 08:59 UTC</div>
+                    <span class="badge fresh">3 j</span>
+                    <div class="update-date">Actualisées lors de la dernière tentative</div>
+                    
+                  </td>
+                  <td class="cell-actions">
+                    <a class="btn btn-primary" href="data/po1_all.zip" download>⬇️ Tout télécharger <span class="size">(563.1 Ko)</span></a>
+                    <a class="btn btn-secondary" href="data/po1_current.zip" download>🔄 Mise à jour saison <span class="size">(216.2 Ko)</span></a>
+                  </td>
+                </tr>
+            
+                <tr>
+                  <td class="cell-name">
+                    <span class="flag">🇷🇴</span>
+                    <span class="league-name">Superliga</span>
+                    <span class="country-tier">Roumanie · D1</span>
+                  </td>
+                  <td class="cell-stats">898 joueurs · 30431 lignes career · 10823 matchs</td>
+                  <td class="cell-update">
+                    <div class="update-date">2026-12-07 10:22 UTC</div>
+                    <span class="badge fresh">3 j</span>
+                    <div class="update-date">Actualisées lors de la dernière tentative</div>
+                    
+                  </td>
+                  <td class="cell-actions">
+                    <a class="btn btn-primary" href="data/ro1_all.zip" download>⬇️ Tout télécharger <span class="size">(506.0 Ko)</span></a>
+                    <a class="btn btn-secondary" href="data/ro1_current.zip" download>🔄 Mise à jour saison <span class="size">(169.5 Ko)</span></a>
+                  </td>
+                </tr>
+            
+                <tr>
+                  <td class="cell-name">
+                    <span class="flag">🇷🇺</span>
+                    <span class="league-name">Premier Liga</span>
+                    <span class="country-tier">Russie · D1</span>
+                  </td>
+                  <td class="cell-stats">706 joueurs · 22566 lignes career · 10019 matchs</td>
+                  <td class="cell-update">
+                    <div class="update-date">2026-12-07 09:43 UTC</div>
+                    <span class="badge fresh">3 j</span>
+                    <div class="update-date">Actualisées lors de la dernière tentative</div>
+                    
+                  </td>
+                  <td class="cell-actions">
+                    <a class="btn btn-primary" href="data/ru1_all.zip" download>⬇️ Tout télécharger <span class="size">(413.2 Ko)</span></a>
+                    <a class="btn btn-secondary" href="data/ru1_current.zip" download>🔄 Mise à jour saison <span class="size">(142.9 Ko)</span></a>
+                  </td>
+                </tr>
+            
+                <tr>
+                  <td class="cell-name">
+                    <span class="flag">🇷🇸</span>
+                    <span class="league-name">Super Liga</span>
+                    <span class="country-tier">Serbie · D1</span>
+                  </td>
+                  <td class="cell-stats">901 joueurs · 26342 lignes career · 12293 matchs</td>
+                  <td class="cell-update">
+                    <div class="update-date">2026-12-07 09:02 UTC</div>
+                    <span class="badge fresh">3 j</span>
+                    <div class="update-date">Actualisées lors de la dernière tentative</div>
+                    
+                  </td>
+                  <td class="cell-actions">
+                    <a class="btn btn-primary" href="data/ser1_all.zip" download>⬇️ Tout télécharger <span class="size">(487.8 Ko)</span></a>
+                    <a class="btn btn-secondary" href="data/ser1_current.zip" download>🔄 Mise à jour saison <span class="size">(183.5 Ko)</span></a>
+                  </td>
+                </tr>
+            
+                <tr>
+                  <td class="cell-name">
+                    <span class="flag">🇸🇰</span>
+                    <span class="league-name">Niké Liga</span>
+                    <span class="country-tier">Slovaquie · D1</span>
+                  </td>
+                  <td class="cell-stats">569 joueurs · 18404 lignes career · 7608 matchs</td>
+                  <td class="cell-update">
+                    <div class="update-date">2026-12-07 09:03 UTC</div>
+                    <span class="badge fresh">3 j</span>
+                    <div class="update-date">Actualisées lors de la dernière tentative</div>
+                    
+                  </td>
+                  <td class="cell-actions">
+                    <a class="btn btn-primary" href="data/slo1_all.zip" download>⬇️ Tout télécharger <span class="size">(321.5 Ko)</span></a>
+                    <a class="btn btn-secondary" href="data/slo1_current.zip" download>🔄 Mise à jour saison <span class="size">(121.5 Ko)</span></a>
+                  </td>
+                </tr>
+            
+                <tr>
+                  <td class="cell-name">
+                    <span class="flag">🇸🇮</span>
+                    <span class="league-name">Prva Liga</span>
+                    <span class="country-tier">Slovénie · D1</span>
+                  </td>
+                  <td class="cell-stats">596 joueurs · 14642 lignes career · 7942 matchs</td>
+                  <td class="cell-update">
+                    <div class="update-date">2026-12-07 09:02 UTC</div>
+                    <span class="badge fresh">3 j</span>
+                    <div class="update-date">Actualisées lors de la dernière tentative</div>
+                    
+                  </td>
+                  <td class="cell-actions">
+                    <a class="btn btn-primary" href="data/sl1_all.zip" download>⬇️ Tout télécharger <span class="size">(291.5 Ko)</span></a>
+                    <a class="btn btn-secondary" href="data/sl1_current.zip" download>🔄 Mise à jour saison <span class="size">(126.9 Ko)</span></a>
+                  </td>
+                </tr>
+            
+                <tr>
+                  <td class="cell-name">
+                    <span class="flag">🇨🇭</span>
+                    <span class="league-name">Super League</span>
+                    <span class="country-tier">Suisse · D1</span>
+                  </td>
+                  <td class="cell-stats">595 joueurs · 20712 lignes career · 8362 matchs</td>
+                  <td class="cell-update">
+                    <div class="update-date">2026-12-07 08:59 UTC</div>
+                    <span class="badge fresh">3 j</span>
+                    <div class="update-date">Actualisées lors de la dernière tentative</div>
+                    
+                  </td>
+                  <td class="cell-actions">
+                    <a class="btn btn-primary" href="data/c1_all.zip" download>⬇️ Tout télécharger <span class="size">(362.3 Ko)</span></a>
+                    <a class="btn btn-secondary" href="data/c1_current.zip" download>🔄 Mise à jour saison <span class="size">(143.1 Ko)</span></a>
+                  </td>
+                </tr>
+            
+                <tr>
+                  <td class="cell-name">
+                    <span class="flag">🇸🇪</span>
+                    <span class="league-name">Allsvenskan</span>
+                    <span class="country-tier">Suède · D1</span>
+                  </td>
+                  <td class="cell-stats">610 joueurs · 15987 lignes career · 7162 matchs</td>
+                  <td class="cell-update">
+                    <div class="update-date">2026-12-07 09:44 UTC</div>
+                    <span class="badge fresh">3 j</span>
+                    <div class="update-date">Actualisées lors de la dernière tentative</div>
+                    
+                  </td>
+                  <td class="cell-actions">
+                    <a class="btn btn-primary" href="data/se1_all.zip" download>⬇️ Tout télécharger <span class="size">(285.5 Ko)</span></a>
+                    <a class="btn btn-secondary" href="data/se1_current.zip" download>🔄 Mise à jour saison <span class="size">(42.5 Ko)</span></a>
+                  </td>
+                </tr>
+            
+                <tr>
+                  <td class="cell-name">
+                    <span class="flag">🇨🇿</span>
+                    <span class="league-name">Chance Liga</span>
+                    <span class="country-tier">Tchéquie · D1</span>
+                  </td>
+                  <td class="cell-stats">763 joueurs · 28393 lignes career · 11345 matchs</td>
+                  <td class="cell-update">
+                    <div class="update-date">2026-12-07 08:59 UTC</div>
+                    <span class="badge fresh">3 j</span>
+                    <div class="update-date">Actualisées lors de la dernière tentative</div>
+                    
+                  </td>
+                  <td class="cell-actions">
+                    <a class="btn btn-primary" href="data/ts1_all.zip" download>⬇️ Tout télécharger <span class="size">(473.2 Ko)</span></a>
+                    <a class="btn btn-secondary" href="data/ts1_current.zip" download>🔄 Mise à jour saison <span class="size">(178.9 Ko)</span></a>
+                  </td>
+                </tr>
+            
+                <tr>
+                  <td class="cell-name">
+                    <span class="flag">🇹🇷</span>
+                    <span class="league-name">Süper Lig</span>
+                    <span class="country-tier">Turquie · D1</span>
+                  </td>
+                  <td class="cell-stats">1051 joueurs · 39031 lignes career · 14624 matchs</td>
+                  <td class="cell-update">
+                    <div class="update-date">2026-12-07 08:59 UTC</div>
+                    <span class="badge fresh">3 j</span>
+                    <div class="update-date">Actualisées lors de la dernière tentative</div>
+                    
+                  </td>
+                  <td class="cell-actions">
+                    <a class="btn btn-primary" href="data/tr1_all.zip" download>⬇️ Tout télécharger <span class="size">(687.6 Ko)</span></a>
+                    <a class="btn btn-secondary" href="data/tr1_current.zip" download>🔄 Mise à jour saison <span class="size">(252.0 Ko)</span></a>
+                  </td>
+                </tr>
+            
+                <tr>
+                  <td class="cell-name">
+                    <span class="flag">🇺🇦</span>
+                    <span class="league-name">Premier Liga</span>
+                    <span class="country-tier">Ukraine · D1</span>
+                  </td>
+                  <td class="cell-stats">770 joueurs · 19167 lignes career · 11043 matchs</td>
+                  <td class="cell-update">
+                    <div class="update-date">2026-12-07 09:12 UTC</div>
+                    <span class="badge fresh">3 j</span>
+                    <div class="update-date">Actualisées lors de la dernière tentative</div>
+                    
+                  </td>
+                  <td class="cell-actions">
+                    <a class="btn btn-primary" href="data/ukr1_all.zip" download>⬇️ Tout télécharger <span class="size">(365.1 Ko)</span></a>
+                    <a class="btn btn-secondary" href="data/ukr1_current.zip" download>🔄 Mise à jour saison <span class="size">(155.0 Ko)</span></a>
+                  </td>
+                </tr>
+            
+                <tr>
+                  <td class="cell-name">
+                    <span class="flag">🏴󠁧󠁢󠁳󠁣󠁴󠁿</span>
+                    <span class="league-name">Scottish Premiership</span>
+                    <span class="country-tier">Écosse · D1</span>
+                  </td>
+                  <td class="cell-stats">615 joueurs · 27122 lignes career · 9207 matchs</td>
+                  <td class="cell-update">
+                    <div class="update-date">2026-12-07 08:59 UTC</div>
+                    <span class="badge fresh">3 j</span>
+                    <div class="update-date">Actualisées lors de la dernière tentative</div>
+                    
+                  </td>
+                  <td class="cell-actions">
+                    <a class="btn btn-primary" href="data/sc1_all.zip" download>⬇️ Tout télécharger <span class="size">(434.0 Ko)</span></a>
+                    <a class="btn btn-secondary" href="data/sc1_current.zip" download>🔄 Mise à jour saison <span class="size">(158.0 Ko)</span></a>
+                  </td>
+                </tr>
+            
+              </tbody>
+            </table>
+          </section>
+        
+          <section>
+            <h2>Europe — D2 <span class="count">(6)</span></h2>
+            <table>
+              <thead>
+                <tr>
+                  <th>Championnat</th>
+                  <th>Contenu</th>
+                  <th>Dernière collecte complète réussie</th>
+                  <th>Téléchargement</th>
+                </tr>
+              </thead>
+              <tbody>
+                
+                <tr>
+                  <td class="cell-name">
+                    <span class="flag">🇩🇪</span>
+                    <span class="league-name">2. Bundesliga</span>
+                    <span class="country-tier">Allemagne · D2</span>
+                  </td>
+                  <td class="cell-stats">982 joueurs · 31891 lignes career · 13725 matchs</td>
+                  <td class="cell-update">
+                    <div class="update-date">2026-12-07 08:58 UTC</div>
+                    <span class="badge fresh">3 j</span>
+                    <div class="update-date">Actualisées lors de la dernière tentative</div>
+                    
+                  </td>
+                  <td class="cell-actions">
+                    <a class="btn btn-primary" href="data/l2_all.zip" download>⬇️ Tout télécharger <span class="size">(594.6 Ko)</span></a>
+                    <a class="btn btn-secondary" href="data/l2_current.zip" download>🔄 Mise à jour saison <span class="size">(235.4 Ko)</span></a>
+                  </td>
+                </tr>
+            
+                <tr>
+                  <td class="cell-name">
+                    <span class="flag">🏴󠁧󠁢󠁥󠁮󠁧󠁿</span>
+                    <span class="league-name">EFL Championship</span>
+                    <span class="country-tier">Angleterre · D2</span>
+                  </td>
+                  <td class="cell-stats">1312 joueurs · 56825 lignes career · 20204 matchs</td>
+                  <td class="cell-update">
+                    <div class="update-date">2026-12-07 08:59 UTC</div>
+                    <span class="badge fresh">3 j</span>
+                    <div class="update-date">Actualisées lors de la dernière tentative</div>
+                    
+                  </td>
+                  <td class="cell-actions">
+                    <a class="btn btn-primary" href="data/gb2_all.zip" download>⬇️ Tout télécharger <span class="size">(923.5 Ko)</span></a>
+                    <a class="btn btn-secondary" href="data/gb2_current.zip" download>🔄 Mise à jour saison <span class="size">(341.2 Ko)</span></a>
+                  </td>
+                </tr>
+            
+                <tr>
+                  <td class="cell-name">
+                    <span class="flag">🇪🇸</span>
+                    <span class="league-name">Segunda División</span>
+                    <span class="country-tier">Espagne · D2</span>
+                  </td>
+                  <td class="cell-stats">1282 joueurs · 29619 lignes career · 18238 matchs</td>
+                  <td class="cell-update">
+                    <div class="update-date">2026-12-07 09:00 UTC</div>
+                    <span class="badge fresh">3 j</span>
+                    <div class="update-date">Actualisées lors de la dernière tentative</div>
+                    
+                  </td>
+                  <td class="cell-actions">
+                    <a class="btn btn-primary" href="data/es2_all.zip" download>⬇️ Tout télécharger <span class="size">(646.1 Ko)</span></a>
+                    <a class="btn btn-secondary" href="data/es2_current.zip" download>🔄 Mise à jour saison <span class="size">(291.3 Ko)</span></a>
+                  </td>
+                </tr>
+            
+                <tr>
+                  <td class="cell-name">
+                    <span class="flag">🇫🇷</span>
+                    <span class="league-name">Ligue 2</span>
+                    <span class="country-tier">France · D2</span>
+                  </td>
+                  <td class="cell-stats">931 joueurs · 24098 lignes career · 11676 matchs</td>
+                  <td class="cell-update">
+                    <div class="update-date">2026-12-07 09:10 UTC</div>
+                    <span class="badge fresh">3 j</span>
+                    <div class="update-date">Actualisées lors de la dernière tentative</div>
+                    
+                  </td>
+                  <td class="cell-actions">
+                    <a class="btn btn-primary" href="data/fr2_all.zip" download>⬇️ Tout télécharger <span class="size">(473.2 Ko)</span></a>
+                    <a class="btn btn-secondary" href="data/fr2_current.zip" download>🔄 Mise à jour saison <span class="size">(205.9 Ko)</span></a>
+                  </td>
+                </tr>
+            
+                <tr>
+                  <td class="cell-name">
+                    <span class="flag">🇮🇹</span>
+                    <span class="league-name">Serie B</span>
+                    <span class="country-tier">Italie · D2</span>
+                  </td>
+                  <td class="cell-stats">1187 joueurs · 39705 lignes career · 16052 matchs</td>
+                  <td class="cell-update">
+                    <div class="update-date">2026-12-07 09:00 UTC</div>
+                    <span class="badge fresh">3 j</span>
+                    <div class="update-date">Actualisées lors de la dernière tentative</div>
+                    
+                  </td>
+                  <td class="cell-actions">
+                    <a class="btn btn-primary" href="data/it2_all.zip" download>⬇️ Tout télécharger <span class="size">(710.0 Ko)</span></a>
+                    <a class="btn btn-secondary" href="data/it2_current.zip" download>🔄 Mise à jour saison <span class="size">(277.2 Ko)</span></a>
+                  </td>
+                </tr>
+            
+                <tr>
+                  <td class="cell-name">
+                    <span class="flag">🇵🇹</span>
+                    <span class="league-name">Liga Portugal 2</span>
+                    <span class="country-tier">Portugal · D2</span>
+                  </td>
+                  <td class="cell-stats">1035 joueurs · 26456 lignes career · 12759 matchs</td>
+                  <td class="cell-update">
+                    <div class="update-date">2026-12-07 09:10 UTC</div>
+                    <span class="badge fresh">3 j</span>
+                    <div class="update-date">Actualisées lors de la dernière tentative</div>
+                    
+                  </td>
+                  <td class="cell-actions">
+                    <a class="btn btn-primary" href="data/po2_all.zip" download>⬇️ Tout télécharger <span class="size">(500.5 Ko)</span></a>
+                    <a class="btn btn-secondary" href="data/po2_current.zip" download>🔄 Mise à jour saison <span class="size">(200.7 Ko)</span></a>
+                  </td>
+                </tr>
+            
+              </tbody>
+            </table>
+          </section>
+        
+          <section>
+            <h2>Europe — D3 <span class="count">(8)</span></h2>
+            <table>
+              <thead>
+                <tr>
+                  <th>Championnat</th>
+                  <th>Contenu</th>
+                  <th>Dernière collecte complète réussie</th>
+                  <th>Téléchargement</th>
+                </tr>
+              </thead>
+              <tbody>
+                
+                <tr>
+                  <td class="cell-name">
+                    <span class="flag">🇩🇪</span>
+                    <span class="league-name">3. Liga</span>
+                    <span class="country-tier">Allemagne · D3</span>
+                  </td>
+                  <td class="cell-stats">1060 joueurs · 28247 lignes career · 14837 matchs</td>
+                  <td class="cell-update">
+                    <div class="update-date">2026-12-07 09:00 UTC</div>
+                    <span class="badge fresh">3 j</span>
+                    <div class="update-date">Actualisées lors de la dernière tentative</div>
+                    
+                  </td>
+                  <td class="cell-actions">
+                    <a class="btn btn-primary" href="data/l3_all.zip" download>⬇️ Tout télécharger <span class="size">(555.7 Ko)</span></a>
+                    <a class="btn btn-secondary" href="data/l3_current.zip" download>🔄 Mise à jour saison <span class="size">(235.0 Ko)</span></a>
+                  </td>
+                </tr>
+            
+                <tr>
+                  <td class="cell-name">
+                    <span class="flag">🏴󠁧󠁢󠁥󠁮󠁧󠁿</span>
+                    <span class="league-name">EFL League One</span>
+                    <span class="country-tier">Angleterre · D3</span>
+                  </td>
+                  <td class="cell-stats">1283 joueurs · 52039 lignes career · 21031 matchs</td>
+                  <td class="cell-update">
+                    <div class="update-date">2026-12-07 09:00 UTC</div>
+                    <span class="badge fresh">3 j</span>
+                    <div class="update-date">Actualisées lors de la dernière tentative</div>
+                    
+                  </td>
+                  <td class="cell-actions">
+                    <a class="btn btn-primary" href="data/gb3_all.zip" download>⬇️ Tout télécharger <span class="size">(848.2 Ko)</span></a>
+                    <a class="btn btn-secondary" href="data/gb3_current.zip" download>🔄 Mise à jour saison <span class="size">(335.2 Ko)</span></a>
+                  </td>
+                </tr>
+            
+                <tr>
+                  <td class="cell-name">
+                    <span class="flag">🇪🇸</span>
+                    <span class="league-name">Primera Federación Grupo I</span>
+                    <span class="country-tier">Espagne · D3</span>
+                  </td>
+                  <td class="cell-stats">1131 joueurs · 17061 lignes career · 14943 matchs</td>
+                  <td class="cell-update">
+                    <div class="update-date">2026-12-07 09:26 UTC</div>
+                    <span class="badge fresh">3 j</span>
+                    <div class="update-date">Actualisées lors de la dernière tentative</div>
+                    
+                  </td>
+                  <td class="cell-actions">
+                    <a class="btn btn-primary" href="data/e3g1_all.zip" download>⬇️ Tout télécharger <span class="size">(457.0 Ko)</span></a>
+                    <a class="btn btn-secondary" href="data/e3g1_current.zip" download>🔄 Mise à jour saison <span class="size">(234.6 Ko)</span></a>
+                  </td>
+                </tr>
+            
+                <tr>
+                  <td class="cell-name">
+                    <span class="flag">🇪🇸</span>
+                    <span class="league-name">Primera Federación Grupo II</span>
+                    <span class="country-tier">Espagne · D3</span>
+                  </td>
+                  <td class="cell-stats">1208 joueurs · 18657 lignes career · 16063 matchs</td>
+                  <td class="cell-update">
+                    <div class="update-date">2026-12-07 09:26 UTC</div>
+                    <span class="badge fresh">3 j</span>
+                    <div class="update-date">Actualisées lors de la dernière tentative</div>
+                    
+                  </td>
+                  <td class="cell-actions">
+                    <a class="btn btn-primary" href="data/e3g2_all.zip" download>⬇️ Tout télécharger <span class="size">(495.8 Ko)</span></a>
+                    <a class="btn btn-secondary" href="data/e3g2_current.zip" download>🔄 Mise à jour saison <span class="size">(244.8 Ko)</span></a>
+                  </td>
+                </tr>
+            
+                <tr>
+                  <td class="cell-name">
+                    <span class="flag">🇫🇷</span>
+                    <span class="league-name">Championnat National</span>
+                    <span class="country-tier">France · D3</span>
+                  </td>
+                  <td class="cell-stats">895 joueurs · 19107 lignes career · 10928 matchs</td>
+                  <td class="cell-update">
+                    <div class="update-date">2026-12-07 09:13 UTC</div>
+                    <span class="badge fresh">3 j</span>
+                    <div class="update-date">Actualisées lors de la dernière tentative</div>
+                    
+                  </td>
+                  <td class="cell-actions">
+                    <a class="btn btn-primary" href="data/fr3_all.zip" download>⬇️ Tout télécharger <span class="size">(402.1 Ko)</span></a>
+                    <a class="btn btn-secondary" href="data/fr3_current.zip" download>🔄 Mise à jour saison <span class="size">(174.5 Ko)</span></a>
+                  </td>
+                </tr>
+            
+                <tr>
+                  <td class="cell-name">
+                    <span class="flag">🇮🇹</span>
+                    <span class="league-name">Serie C Girone A</span>
+                    <span class="country-tier">Italie · D3</span>
+                  </td>
+                  <td class="cell-stats">1175 joueurs · 27656 lignes career · 16607 matchs</td>
+                  <td class="cell-update">
+                    <div class="update-date">2026-12-07 09:45 UTC</div>
+                    <span class="badge fresh">3 j</span>
+                    <div class="update-date">Actualisées lors de la dernière tentative</div>
+                    
+                  </td>
+                  <td class="cell-actions">
+                    <a class="btn btn-primary" href="data/it3a_all.zip" download>⬇️ Tout télécharger <span class="size">(568.6 Ko)</span></a>
+                    <a class="btn btn-secondary" href="data/it3a_current.zip" download>🔄 Mise à jour saison <span class="size">(254.9 Ko)</span></a>
+                  </td>
+                </tr>
+            
+                <tr>
+                  <td class="cell-name">
+                    <span class="flag">🇮🇹</span>
+                    <span class="league-name">Serie C Girone B</span>
+                    <span class="country-tier">Italie · D3</span>
+                  </td>
+                  <td class="cell-stats">1365 joueurs · 34962 lignes career · 18738 matchs</td>
+                  <td class="cell-update">
+                    <div class="update-date">2026-12-07 09:45 UTC</div>
+                    <span class="badge fresh">3 j</span>
+                    <div class="update-date">Actualisées lors de la dernière tentative</div>
+                    
+                  </td>
+                  <td class="cell-actions">
+                    <a class="btn btn-primary" href="data/it3b_all.zip" download>⬇️ Tout télécharger <span class="size">(691.3 Ko)</span></a>
+                    <a class="btn btn-secondary" href="data/it3b_current.zip" download>🔄 Mise à jour saison <span class="size">(292.8 Ko)</span></a>
+                  </td>
+                </tr>
+            
+                <tr>
+                  <td class="cell-name">
+                    <span class="flag">🇮🇹</span>
+                    <span class="league-name">Serie C Girone C</span>
+                    <span class="country-tier">Italie · D3</span>
+                  </td>
+                  <td class="cell-stats">1190 joueurs · 31271 lignes career · 16744 matchs</td>
+                  <td class="cell-update">
+                    <div class="update-date">2026-12-07 10:21 UTC</div>
+                    <span class="badge fresh">3 j</span>
+                    <div class="update-date">Actualisées lors de la dernière tentative</div>
+                    
+                  </td>
+                  <td class="cell-actions">
+                    <a class="btn btn-primary" href="data/it3c_all.zip" download>⬇️ Tout télécharger <span class="size">(615.6 Ko)</span></a>
+                    <a class="btn btn-secondary" href="data/it3c_current.zip" download>🔄 Mise à jour saison <span class="size">(261.6 Ko)</span></a>
+                  </td>
+                </tr>
+            
+              </tbody>
+            </table>
+          </section>
+        
+  </div>
+
+  <footer>
+    Page générée le 2026-12-11 04:11 UTC ·
+    <a href="https://github.com/MaloElPipo/FootballDashboard">Code source</a>
+  </footer>
+  <script id="country-flags" type="application/json">{"Allemagne": "\ud83c\udde9\ud83c\uddea", "Espagne": "\ud83c\uddea\ud83c\uddf8", "Angleterre": "\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f", "Italie": "\ud83c\uddee\ud83c\uddf9", "France": "\ud83c\uddeb\ud83c\uddf7", "Pays-Bas": "\ud83c\uddf3\ud83c\uddf1", "Portugal": "\ud83c\uddf5\ud83c\uddf9", "Belgique": "\ud83c\udde7\ud83c\uddea", "Turquie": "\ud83c\uddf9\ud83c\uddf7", "Gr\u00e8ce": "\ud83c\uddec\ud83c\uddf7", "\u00c9cosse": "\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc73\udb40\udc63\udb40\udc74\udb40\udc7f", "Russie": "\ud83c\uddf7\ud83c\uddfa", "Ukraine": "\ud83c\uddfa\ud83c\udde6", "Danemark": "\ud83c\udde9\ud83c\uddf0", "Autriche": "\ud83c\udde6\ud83c\uddf9", "Suisse": "\ud83c\udde8\ud83c\udded", "Pologne": "\ud83c\uddf5\ud83c\uddf1", "Su\u00e8de": "\ud83c\uddf8\ud83c\uddea", "Norv\u00e8ge": "\ud83c\uddf3\ud83c\uddf4", "Tch\u00e9quie": "\ud83c\udde8\ud83c\uddff", "Croatie": "\ud83c\udded\ud83c\uddf7", "Serbie": "\ud83c\uddf7\ud83c\uddf8", "Roumanie": "\ud83c\uddf7\ud83c\uddf4", "Hongrie": "\ud83c\udded\ud83c\uddfa", "Islande": "\ud83c\uddee\ud83c\uddf8", "Irlande": "\ud83c\uddee\ud83c\uddea", "Bulgarie": "\ud83c\udde7\ud83c\uddec", "Chypre": "\ud83c\udde8\ud83c\uddfe", "Lituanie": "\ud83c\uddf1\ud83c\uddf9", "Lettonie": "\ud83c\uddf1\ud83c\uddfb", "Estonie": "\ud83c\uddea\ud83c\uddea", "Albanie": "\ud83c\udde6\ud83c\uddf1", "Azerba\u00efdjan": "\ud83c\udde6\ud83c\uddff", "Bosnie-Herz\u00e9govine": "\ud83c\udde7\ud83c\udde6", "Malte": "\ud83c\uddf2\ud83c\uddf9", "Finlande": "\ud83c\uddeb\ud83c\uddee", "G\u00e9orgie": "\ud83c\uddec\ud83c\uddea", "Irlande du Nord": "\ud83c\udff4", "Isra\u00ebl": "\ud83c\uddee\ud83c\uddf1", "Luxembourg": "\ud83c\uddf1\ud83c\uddfa", "Pays de Galles": "\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc77\udb40\udc6c\udb40\udc73\udb40\udc7f", "Slovaquie": "\ud83c\uddf8\ud83c\uddf0", "Slov\u00e9nie": "\ud83c\uddf8\ud83c\uddee", "Br\u00e9sil": "\ud83c\udde7\ud83c\uddf7", "Argentine": "\ud83c\udde6\ud83c\uddf7", "\u00c9tats-Unis": "\ud83c\uddfa\ud83c\uddf8", "Mexique": "\ud83c\uddf2\ud83c\uddfd", "Colombie": "\ud83c\udde8\ud83c\uddf4", "Paraguay": "\ud83c\uddf5\ud83c\uddfe", "Chili": "\ud83c\udde8\ud83c\uddf1", "\u00c9quateur": "\ud83c\uddea\ud83c\udde8", "Arabie Saoudite": "\ud83c\uddf8\ud83c\udde6", "Japon": "\ud83c\uddef\ud83c\uddf5", "Cor\u00e9e du Sud": "\ud83c\uddf0\ud83c\uddf7", "Australie": "\ud83c\udde6\ud83c\uddfa", "Chine": "\ud83c\udde8\ud83c\uddf3", "Maroc": "\ud83c\uddf2\ud83c\udde6", "Alg\u00e9rie": "\ud83c\udde9\ud83c\uddff", "Afrique du Sud": "\ud83c\uddff\ud83c\udde6"}</script>
+  <script>/* Translates presentation only. Download URLs and CSV contents never change. */
+(() => {
+  const languages = ["fr", "es", "de", "it", "en"];
+  // French source -> Spanish, German, Italian, English.
+  const phrases = [
+    ["Dernière collecte complète réussie", "Última recopilación completa exitosa", "Letzte erfolgreiche vollständige Erfassung", "Ultima raccolta completa riuscita", "Last successful complete collection"],
+    ["Dernière tentative", "Último intento", "Letzter Versuch", "Ultimo tentativo", "Last attempt"],
+    ["Effectif absent", "Plantilla ausente", "Kader fehlt", "Rosa assente", "Squad missing"],
+    ["Requêtes joueurs échouées", "Consultas de jugadores fallidas", "Spieleranfragen fehlgeschlagen", "Richieste giocatori fallite", "Player requests failed"],
+    ["Budget de collecte épuisé", "Tiempo de recopilación agotado", "Erfassungszeit aufgebraucht", "Tempo di raccolta esaurito", "Collection time budget exhausted"],
+    ["Accès refusé par la source", "Acceso denegado por la fuente", "Zugriff von der Quelle verweigert", "Accesso negato dalla fonte", "Access denied by source"],
+    ["Écriture échouée", "Error de escritura", "Schreiben fehlgeschlagen", "Scrittura fallita", "Write failed"],
+    ["Collecte interrompue", "Recopilación interrumpida", "Erfassung unterbrochen", "Raccolta interrotta", "Collection interrupted"],
+    ["Date inconnue", "Fecha desconocida", "Datum unbekannt", "Data sconosciuta", "Unknown date"],
+    ["Actualisées lors de la dernière tentative", "Actualizados en el último intento", "Beim letzten Versuch aktualisiert", "Aggiornati nell’ultimo tentativo", "Updated on the last attempt"],
+    ["Anciennes données conservées — dernière tentative incomplète", "Datos anteriores conservados — último intento incompleto", "Alte Daten beibehalten — letzter Versuch unvollständig", "Dati precedenti conservati — ultimo tentativo incompleto", "Previous data retained — last attempt incomplete"],
+    ["Données disponibles — collecte non attestée", "Datos disponibles — recopilación no acreditada", "Daten verfügbar — Erfassung nicht belegt", "Dati disponibili — raccolta non attestata", "Data available — collection unverified"],
+    ["Données indisponibles", "Datos no disponibles", "Keine Daten verfügbar", "Dati non disponibili", "Data unavailable"],
+    ["La disponibilité ne garantit pas une actualisation récente. La date de génération de la page ne change pas la date de collecte.", "La disponibilidad no garantiza una actualización reciente. La fecha de generación de la página no cambia la fecha de recopilación.", "Verfügbarkeit garantiert keine aktuelle Erfassung. Das Erstellungsdatum der Seite ändert das Erfassungsdatum nicht.", "La disponibilità non garantisce un aggiornamento recente. La data di generazione della pagina non cambia la data di raccolta.", "Availability does not guarantee a recent update. Rebuilding the page does not change the collection date."],
+    ["Portail CSV", "Portal CSV", "CSV-Portal", "Portale CSV", "CSV portal"],
+    ["Langue", "Idioma", "Sprache", "Lingua", "Language"],
+    ["Données de carrière des joueurs actifs des championnats trackés par", "Datos de carrera de los jugadores activos de las ligas seguidas por", "Karrieredaten aktiver Spieler aus den erfassten Ligen von", "Dati di carriera dei giocatori attivi nei campionati seguiti da", "Career data for active players in leagues tracked by"],
+    ["Source : Transfermarkt (endpoint ceapi). Mise à jour hebdomadaire programmée le", "Fuente: Transfermarkt (endpoint ceapi). Actualización semanal programada para el", "Quelle: Transfermarkt (ceapi-Endpunkt). Wöchentliche Aktualisierung geplant für", "Fonte: Transfermarkt (endpoint ceapi). Aggiornamento settimanale programmato per", "Source: Transfermarkt (ceapi endpoint). Weekly update scheduled for"],
+    ["lundi à 5h15 (Paris)", "lunes a las 5:15 (París)", "Montag um 05:15 Uhr (Paris)", "lunedì alle 5:15 (Parigi)", "Monday at 05:15 (Paris)"],
+    ["Le démarrage peut être retardé par GitHub.", "GitHub puede retrasar el inicio.", "GitHub kann den Start verzögern.", "GitHub potrebbe ritardare l’avvio.", "GitHub may delay the start."],
+    ["Datasets disponibles", "Conjuntos disponibles", "Verfügbare Datensätze", "Dataset disponibili", "Available datasets"],
+    ["Joueurs trackés", "Jugadores registrados", "Erfasste Spieler", "Giocatori monitorati", "Tracked players"],
+    ["Lignes career totales", "Filas de carrera totales", "Karrierezeilen insgesamt", "Righe carriera totali", "Total career rows"],
+    ["Volume total", "Tamaño total", "Gesamtgröße", "Dimensione totale", "Total size"],
+    ["Comment ça marche ?", "¿Cómo funciona?", "Wie funktioniert es?", "Come funziona?", "How does it work?"],
+    ["Pour chaque championnat, deux téléchargements sont proposés :", "Hay dos descargas disponibles para cada liga:", "Für jede Liga stehen zwei Downloads zur Verfügung:", "Per ogni campionato sono disponibili due download:", "Two downloads are available for each league:"],
+    ["Tout télécharger", "Descargar todo", "Alles herunterladen", "Scarica tutto", "Download all"],
+    ["Mise à jour saison", "Actualización de temporada", "Saisonaktualisierung", "Aggiornamento stagione", "Season update"],
+    ["ZIP des 4 CSV complets :", "ZIP con los 4 CSV completos:", "ZIP mit den 4 vollständigen CSV-Dateien:", "ZIP con i 4 CSV completi:", "ZIP containing all 4 complete CSV files:"],
+    ["(1 ligne/joueur, totaux carrière)", "(1 fila/jugador, totales de carrera)", "(1 Zeile/Spieler, Karrieregesamtwerte)", "(1 riga/giocatore, totali carriera)", "(1 row/player, career totals)"],
+    ["(1 ligne par saison × compétition × club)", "(1 fila por temporada × competición × club)", "(1 Zeile pro Saison × Wettbewerb × Verein)", "(1 riga per stagione × competizione × club)", "(1 row per season × competition × club)"],
+    ["(10 derniers matchs ou 3 derniers mois)", "(últimos 10 partidos o últimos 3 meses)", "(letzte 10 Spiele oder letzte 3 Monate)", "(ultime 10 partite o ultimi 3 mesi)", "(last 10 matches or last 3 months)"],
+    ["(référentiel des codes compétitions rencontrés). Idéal pour une analyse complète.", "(lista de códigos de las competiciones encontradas). Ideal para un análisis completo.", "(Verzeichnis der gefundenen Wettbewerbscodes). Ideal für eine vollständige Analyse.", "(elenco dei codici delle competizioni incontrate). Ideale per un’analisi completa.", "(reference list of competition codes encountered). Ideal for a complete analysis."],
+    ["ZIP léger contenant uniquement les lignes de la", "ZIP ligero que contiene solo las filas de la", "Kompaktes ZIP nur mit den Zeilen der", "ZIP leggero contenente solo le righe della", "Compact ZIP containing only rows from the"],
+    ["saison en cours", "temporada actual", "aktuellen Saison", "stagione in corso", "current season"],
+    ["À télécharger chaque semaine pour suivre l'actualité sans tout retéléverser.", "Descárgalo cada semana para seguir las novedades sin volver a cargarlo todo.", "Wöchentlich herunterladen, um aktuell zu bleiben, ohne alles erneut hochzuladen.", "Scaricalo ogni settimana per seguire gli aggiornamenti senza ricaricare tutto.", "Download weekly to stay up to date without uploading everything again."],
+    ["Championnat", "Liga", "Liga", "Campionato", "League"],
+    ["Contenu", "Contenido", "Inhalt", "Contenuto", "Contents"],
+    ["Dernière mise à jour", "Última actualización", "Letzte Aktualisierung", "Ultimo aggiornamento", "Last updated"],
+    ["Téléchargement", "Descarga", "Download", "Download", "Download"],
+    ["Pas encore scrapé", "Aún sin recopilar", "Noch nicht erfasst", "Non ancora raccolto", "Not collected yet"],
+    ["À venir", "Próximamente", "Demnächst", "In arrivo", "Coming soon"],
+    ["Jamais", "Nunca", "Nie", "Mai", "Never"],
+    ["Sélections nationales — Mondial 2026", "Selecciones nacionales — Mundial 2026", "Nationalmannschaften — WM 2026", "Nazionali — Mondiali 2026", "National teams — World Cup 2026"],
+    ["Sélection", "Selección", "Nationalmannschaft", "Nazionale", "National team"],
+    ["Amériques", "Américas", "Amerika", "Americhe", "Americas"],
+    ["Asie/Océanie", "Asia/Oceanía", "Asien/Ozeanien", "Asia/Oceania", "Asia/Oceania"],
+    ["Afrique", "África", "Afrika", "Africa", "Africa"],
+    ["Europe", "Europa", "Europa", "Europa", "Europe"],
+    ["championnats", "ligas", "Ligen", "campionati", "leagues"],
+    ["joueurs", "jugadores", "Spieler", "giocatori", "players"],
+    ["lignes career", "filas de carrera", "Karrierezeilen", "righe carriera", "career rows"],
+    ["matchs", "partidos", "Spiele", "partite", "matches"],
+    ["Page générée le", "Página generada el", "Seite erstellt am", "Pagina generata il", "Page generated on"],
+    ["Code source", "Código fuente", "Quellcode", "Codice sorgente", "Source code"],
+    ["Angleterre", "Inglaterra", "England", "Inghilterra", "England"],
+    ["Écosse", "Escocia", "Schottland", "Scozia", "Scotland"],
+    ["Irlande du Nord", "Irlanda del Norte", "Nordirland", "Irlanda del Nord", "Northern Ireland"],
+    ["Pays de Galles", "Gales", "Wales", "Galles", "Wales"]
+  ];
+  const countryCodes = {
+    "Canada": "CA", "Uruguay": "UY", "Égypte": "EG", "Émirats arabes unis": "AE",
+    "Panama": "PA", "Costa Rica": "CR", "Jamaïque": "JM", "Tunisie": "TN",
+    "Sénégal": "SN", "Côte d'Ivoire": "CI", "Nigeria": "NG", "Ghana": "GH",
+    "Iran": "IR", "Qatar": "QA", "Ouzbékistan": "UZ", "Jordanie": "JO",
+    "Nouvelle-Zélande": "NZ", "Bolivie": "BO", "Irak": "IQ"
+  };
+  const flags = JSON.parse(document.getElementById("country-flags").textContent);
+  for (const [name, flag] of Object.entries(flags)) {
+    const letters = Array.from(flag);
+    if (letters.length === 2 && letters.every(c => c.codePointAt(0) >= 0x1F1E6 && c.codePointAt(0) <= 0x1F1FF)) {
+      countryCodes[name] = letters.map(c => String.fromCharCode(c.codePointAt(0) - 0x1F1E6 + 65)).join("");
+    }
+  }
+  const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+  const originals = [];
+  while (walker.nextNode()) {
+    const node = walker.currentNode;
+    if (node.textContent.trim() && !node.parentElement.closest("script,style,select,code")) {
+      originals.push([node, node.textContent]);
+    }
+  }
+  const originalTitle = document.title;
+  const selector = document.getElementById("language");
+  function setLanguage(lang) {
+    if (!languages.includes(lang)) lang = "fr";
+    const index = languages.indexOf(lang);
+    const table = new Map(phrases.map(row => [row[0], row[index]]));
+    const regions = new Intl.DisplayNames([lang], {type: "region"});
+    for (const [name, code] of Object.entries(countryCodes)) table.set(name, lang === "fr" ? name : regions.of(code));
+    const keys = [...table.keys()].sort((a, b) => b.length - a.length);
+    const escape = text => text.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+    const pattern = new RegExp(keys.map(escape).join("|"), "g");
+    function translate(text) {
+      let result = text.replace(pattern, match => table.get(match));
+      if (lang !== "fr") {
+        result = result.replace(/(\d+) j\b/g, (_, n) => `${n} ${["j", "d", "T", "g", "d"][index]}`)
+          .replace(/\bKo\b/g, "KB").replace(/\bMo\b/g, "MB").replace(/(\d+) o\b/g, "$1 B");
+      }
+      return result.replace(/\d{4}-\d{2}-\d{2} \d{2}:\d{2} UTC/g, stamp => {
+        const date = new Date(stamp.replace(" ", "T").replace(" UTC", ":00Z"));
+        return new Intl.DateTimeFormat(lang, {dateStyle: "short", timeStyle: "short", timeZone: "UTC"}).format(date) + " UTC";
+      });
+    }
+    for (const [node, text] of originals) {
+      // Keep official league names and the requested English bundle labels.
+      if (node.parentElement.closest(".league-name") && !table.has(text.trim())) continue;
+      node.textContent = translate(text);
+    }
+    document.title = translate(originalTitle);
+    document.documentElement.lang = lang;
+    selector.value = lang;
+    try { localStorage.setItem("football-portal-language", lang); } catch (_) { /* storage may be disabled */ }
+  }
+  selector.addEventListener("change", () => setLanguage(selector.value));
+  let saved = "fr";
+  try { saved = localStorage.getItem("football-portal-language") || "fr"; } catch (_) {}
+  setLanguage(saved);
+})();
+</script>
+</body>
+</html>

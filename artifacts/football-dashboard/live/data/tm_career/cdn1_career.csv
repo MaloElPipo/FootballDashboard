@@ -1,6 +1,6 @@
 player_id,player_name,season,competition_id,club_id,is_national_team,matches_total,matches_played,matches_injured_absent,minutes,goals,assists,shots_total,shots_on_goal,yellow_cards
 806684,Justin Araujo-Wilson,2026,TSP,5225,False,3,0,0,0,0,0,0,0,0
-806684,Justin Araujo-Wilson,2026,TS1,5225,False,17,0,0,0,0,0,0,0,0
+806684,Justin Araujo-Wilson,2026,TS1,5225,False,18,0,0,0,0,0,0,0,0
 806684,Justin Araujo-Wilson,2025,TSP,5225,False,2,2,0,148,1,1,0,0,0
 806684,Justin Araujo-Wilson,2025,TS2,5225,False,7,2,0,7,0,0,0,0,0
 806684,Justin Araujo-Wilson,2025,TS2,3795,False,22,7,1,284,0,0,0,0,1
@@ -20,7 +20,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 806684,Justin Araujo-Wilson,2020,TS2,7975,False,26,8,0,144,0,0,0,0,1
 806684,Justin Araujo-Wilson,2020,CZ3M,8788,False,7,4,0,245,1,0,0,0,0
 806684,Justin Araujo-Wilson,2018,CO17,27273,True,4,3,0,270,3,0,12,4,0
-1017421,Tyler Crawford,2026,VIE1,13950,False,10,9,0,715,1,3,0,0,2
+1017421,Tyler Crawford,2026,VIE1,13950,False,12,9,0,715,1,3,0,0,2
 1017421,Tyler Crawford,2025,CDN1,94560,False,14,2,0,81,0,0,0,0,0
 1017421,Tyler Crawford,2025,CCL,94560,False,2,2,0,102,0,0,0,0,0
 1017421,Tyler Crawford,2025,CAN,94560,False,3,0,0,0,0,0,0,0,0
@@ -79,7 +79,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 798768,Bakary Kaboré,2019,F19A,12278,False,19,0,0,0,0,0,0,0,0
 798768,Bakary Kaboré,2018,FRYC,12278,False,2,0,0,0,0,0,0,0,0
 798768,Bakary Kaboré,2018,F19A,12278,False,26,0,0,0,0,0,0,0,0
-990800,Jay Herdman,2026,IN1L,49425,False,13,9,0,194,0,2,0,0,3
+990800,Jay Herdman,2026,IN1L,49425,False,14,9,0,194,0,2,0,0,3
 990800,Jay Herdman,2026,ILC3,49425,False,2,2,0,173,0,4,0,0,0
 990800,Jay Herdman,2025,CDN1,67000,False,17,9,0,273,0,2,9,3,0
 990800,Jay Herdman,2025,CAN,67000,False,3,2,0,41,0,0,1,1,0
@@ -108,7 +108,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1250604,Matheus de Souza,2024,CDN1,94560,False,3,0,0,0,0,0,0,0,0
 1250604,Matheus de Souza,2023,MNP3,46721,False,15,0,0,0,0,0,0,0,0
 1162090,Cyprian Kachwele,2026,UKRP,3592,False,2,1,0,8,0,0,0,0,0
-1162090,Cyprian Kachwele,2026,UKR1,3592,False,10,5,0,124,0,0,0,0,1
+1162090,Cyprian Kachwele,2026,UKR1,3592,False,12,6,0,197,0,0,0,0,1
 1162090,Cyprian Kachwele,2026,UA2P,12516,False,1,1,0,45,0,0,0,0,0
 1162090,Cyprian Kachwele,2026,AFCQ,14666,True,4,3,0,180,1,0,5,1,0
 1162090,Cyprian Kachwele,2025,MNP3,46721,False,3,0,0,0,0,0,0,0,0
@@ -369,6 +369,11 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 436294,Shaan Hundal,2016,TDV,29487,False,3,3,0,245,2,0,0,0,0
 436294,Shaan Hundal,2016,C220,27261,True,3,3,0,132,1,0,0,0,0
 436294,Shaan Hundal,2015,USL,46823,False,28,27,0,1709,6,0,0,0,2
+1516567,Roberto Paguaga-Frankovic,2025,CDN1,79097,False,14,0,0,0,0,0,0,0,0
+1516567,Roberto Paguaga-Frankovic,2025,CCL,79097,False,2,0,0,0,0,0,0,0,0
+1516567,Roberto Paguaga-Frankovic,2025,CAN,79097,False,2,0,0,0,0,0,0,0,0
+1519860,Luca Levillain,2025,CDN1,79097,False,1,0,0,0,0,0,0,0,0
+1519860,Luca Levillain,2025,CCL,79097,False,1,0,0,0,0,0,0,0,0
 418368,Nathan Ingham,2025,CDN1,67000,False,28,27,0,2430,0,1,0,0,3
 418368,Nathan Ingham,2025,CAPL,67000,False,3,3,0,270,0,0,0,0,0
 418368,Nathan Ingham,2025,CAN,67000,False,3,3,0,270,0,0,0,0,0
@@ -419,8 +424,6 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 903081,Joseph Holliday,2021,CAN,28170,False,1,0,0,0,0,0,0,0,0
 903081,Joseph Holliday,2020,CDN1,28170,False,28,0,0,0,0,0,0,0,0
 903081,Joseph Holliday,2020,CAN,28170,False,1,0,0,0,0,0,0,0,0
-1588497,Cristiano de Sousa,2025,CDN1,67000,False,15,0,0,0,0,0,0,0,0
-1588497,Cristiano de Sousa,2025,CAPL,67000,False,3,0,0,0,0,0,0,0,0
 1001941,Adam Pearlman,2025,MLS1,11141,False,5,0,0,0,0,0,0,0,0
 1001941,Adam Pearlman,2025,CDN1,67000,False,28,27,0,2234,1,3,8,2,8
 1001941,Adam Pearlman,2025,CAPL,67000,False,3,1,0,86,0,0,0,0,0
@@ -443,6 +446,8 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1001941,Adam Pearlman,2021,MLS1,11141,False,28,0,0,0,0,0,0,0,0
 1001941,Adam Pearlman,2021,CAN,11141,False,3,0,0,0,0,0,0,0,0
 1001941,Adam Pearlman,2019,CAN,11141,False,1,0,0,0,0,0,0,0,0
+1588497,Cristiano de Sousa,2025,CDN1,67000,False,15,0,0,0,0,0,0,0,0
+1588497,Cristiano de Sousa,2025,CAPL,67000,False,3,0,0,0,0,0,0,0,0
 400671,Daan Klomp,2025,CDN1,67000,False,28,27,0,2414,6,1,28,9,3
 400671,Daan Klomp,2025,CAPL,67000,False,3,3,0,270,0,0,2,0,0
 400671,Daan Klomp,2025,CAN,67000,False,3,3,0,270,2,0,5,2,0
@@ -1361,6 +1366,17 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 364640,Mo Babouli,2015,CAN,11141,False,4,4,0,308,0,2,0,0,0
 364640,Mo Babouli,2014,USL,46823,False,28,20,0,1624,4,4,0,0,4
 364640,Mo Babouli,2014,OLCC,29112,True,5,3,0,50,1,0,0,0,0
+1017735,Woodensky Pierre,2026,CCC1,14182,False,2,0,0,0,0,0,0,0,0
+1017735,Woodensky Pierre,2025,FS,14161,True,4,1,0,53,0,0,0,0,0
+1017735,Woodensky Pierre,2025,FIWC,14161,True,3,0,0,0,0,0,0,0,0
+1017735,Woodensky Pierre,2025,CDN1,68029,False,10,0,0,0,0,0,0,0,0
+1017735,Woodensky Pierre,2025,CAPL,68029,False,2,0,0,0,0,0,0,0,0
+1017735,Woodensky Pierre,2025,CAN,68029,False,3,0,0,0,0,0,0,0,0
+1017735,Woodensky Pierre,2024,CCL,55480,False,2,2,0,154,0,0,1,0,0
+1017735,Woodensky Pierre,2024,CCC1,55480,False,8,3,0,202,0,0,0,0,0
+1017735,Woodensky Pierre,2022,CCL,14182,False,4,3,0,88,0,0,1,0,0
+1017735,Woodensky Pierre,2021,CCC1,14182,False,1,0,0,0,0,0,0,0,0
+1017735,Woodensky Pierre,2021,C220,39487,True,4,4,0,360,0,1,4,0,1
 1234107,Zayne Bruno,2025,FS,48635,True,2,2,0,45,1,0,0,0,1
 1234107,Zayne Bruno,2025,FS,27261,True,4,0,0,0,0,0,0,0,0
 1234107,Zayne Bruno,2025,CDN1,68029,False,28,3,0,3,0,0,0,0,0
@@ -1655,10 +1671,6 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1385262,Tristan Crampton,2024,CDN1,79097,False,28,0,0,0,0,0,0,0,0
 1385262,Tristan Crampton,2024,CAPL,79097,False,2,0,0,0,0,0,0,0,0
 1385262,Tristan Crampton,2024,CAN,79097,False,5,0,0,0,0,0,0,0,0
-1516567,Roberto Paguaga-Frankovic,2025,CDN1,79097,False,28,0,0,0,0,0,0,0,0
-1516567,Roberto Paguaga-Frankovic,2025,CCL,79097,False,2,0,0,0,0,0,0,0,0
-1516567,Roberto Paguaga-Frankovic,2025,CAPL,79097,False,3,0,0,0,0,0,0,0,0
-1516567,Roberto Paguaga-Frankovic,2025,CAN,79097,False,3,0,0,0,0,0,0,0,0
 1067255,Joaquim Coulanges,2025,CDN1,79097,False,28,28,0,1504,1,2,5,3,1
 1067255,Joaquim Coulanges,2025,CCL,79097,False,2,1,0,57,0,0,0,0,0
 1067255,Joaquim Coulanges,2025,CAPL,79097,False,3,3,0,242,0,1,0,0,1
@@ -1794,9 +1806,6 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1031810,Marko Stojadinovic,2023,MNP3,46823,False,28,25,0,1725,1,1,0,0,1
 1031810,Marko Stojadinovic,2022,MNP3,46823,False,28,16,0,963,0,2,0,0,4
 1031810,Marko Stojadinovic,2022,AJ2,9445,False,10,3,0,70,0,0,0,0,0
-1519860,Luca Levillain,2025,CDN1,79097,False,12,0,0,0,0,0,0,0,0
-1519860,Luca Levillain,2025,CCL,79097,False,1,0,0,0,0,0,0,0,0
-1519860,Luca Levillain,2025,CAPL,79097,False,3,0,0,0,0,0,0,0,0
 670183,Daniel Aguilar,2025,CDN1,79097,False,28,21,0,1222,0,1,14,4,4
 670183,Daniel Aguilar,2025,CCL,79097,False,2,2,0,60,0,0,1,1,0
 670183,Daniel Aguilar,2025,CAPL,79097,False,3,0,0,0,0,0,0,0,0
@@ -2553,14 +2562,15 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 270035,Raúl López,2013,M20A,14700,False,17,12,0,766,0,0,0,0,1
 270035,Raúl López,2013,CACG,45997,True,5,5,0,380,3,0,0,0,1
 270035,Raúl López,2012,MEX1,6711,False,10,4,0,110,0,0,0,0,0
-270035,Raúl López,2012,M20C,14700,False,4,4,0,315,0,0,0,0,0
-270035,Raúl López,2012,M20A,14700,False,2,2,0,159,0,0,0,0,0
+270035,Raúl López,2012,M20C,14700,False,15,4,0,315,0,0,0,0,0
+270035,Raúl López,2012,M20A,14700,False,15,2,0,159,0,0,0,0,0
 270035,Raúl López,2012,FS,26092,True,3,2,0,72,0,0,0,0,0
 270035,Raúl López,2012,20WC,26092,True,4,4,0,192,0,1,0,0,0
 270035,Raúl López,2011,M20C,14700,False,17,10,0,607,1,0,0,0,1
 270035,Raúl López,2011,M20A,14700,False,17,8,0,401,0,0,0,0,1
 270035,Raúl López,2010,M20C,14700,False,1,0,0,0,0,0,0,0,0
-270035,Raúl López,2009,M20H,14700,False,3,0,0,0,0,0,0,0,0
+270035,Raúl López,2009,TDV,14700,False,3,0,0,0,0,0,0,0,0
+270035,Raúl López,2009,M20H,14700,False,23,0,0,0,0,0,0,0,0
 512808,Juan Córdova,2025,CDN1,67002,False,28,24,0,1556,1,1,20,4,4
 512808,Juan Córdova,2025,CAN,67002,False,1,1,0,72,0,0,5,3,0
 512808,Juan Córdova,2024,CL2B,15952,False,30,26,0,1450,1,0,0,0,3
@@ -2780,6 +2790,23 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 398224,Ollie Bassett,2015,GB4,972,False,46,2,0,144,0,0,0,0,0
 398224,Ollie Bassett,2015,FAC,972,False,4,0,0,0,0,0,0,0,0
 398224,Ollie Bassett,2015,CGB,972,False,1,0,0,0,0,0,0,0,0
+760589,Max Ferrari,2025,CDN1,67002,False,28,23,0,1601,1,1,13,1,3
+760589,Max Ferrari,2025,CAN,67002,False,1,1,0,90,0,0,3,1,0
+760589,Max Ferrari,2024,CDN1,67002,False,28,27,0,1950,1,5,18,9,6
+760589,Max Ferrari,2024,CAPL,67002,False,2,2,0,187,0,0,0,0,1
+760589,Max Ferrari,2024,CAN,67002,False,3,3,0,89,1,1,1,1,0
+760589,Max Ferrari,2023,CDN1,67002,False,28,26,0,2203,0,3,10,1,7
+760589,Max Ferrari,2023,CAPL,67002,False,2,1,0,50,0,0,0,0,0
+760589,Max Ferrari,2023,CAN,67002,False,1,1,0,60,0,0,0,0,1
+760589,Max Ferrari,2022,CDN1,67002,False,28,26,0,1864,0,0,4,1,3
+760589,Max Ferrari,2022,CAPL,67002,False,1,1,0,90,0,0,1,0,1
+760589,Max Ferrari,2022,CAN,67002,False,2,2,0,159,0,0,0,0,0
+760589,Max Ferrari,2021,CDN1,67002,False,28,13,0,703,0,0,10,3,2
+760589,Max Ferrari,2021,CAN,67002,False,3,1,0,76,0,0,1,0,0
+760589,Max Ferrari,2020,CDN1,67002,False,28,27,0,2163,2,4,31,6,4
+760589,Max Ferrari,2020,CAPL,67002,False,1,1,0,90,0,0,0,0,1
+760589,Max Ferrari,2020,CAN,67002,False,2,2,0,122,1,0,3,2,0
+760589,Max Ferrari,2019,CDN1,67002,False,7,7,0,159,0,1,4,1,0
 670120,Gabriel Bitar,2025,FS,3586,True,1,1,0,24,0,0,0,0,0
 670120,Gabriel Bitar,2025,CDN1,67002,False,28,6,0,247,1,0,3,2,2
 670120,Gabriel Bitar,2025,CAN,67002,False,1,1,0,29,0,0,1,0,0
@@ -2805,23 +2832,6 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 670120,Gabriel Bitar,2018,CAN1,67000,False,10,1,0,90,0,0,5,4,0
 670120,Gabriel Bitar,2018,CAN,67000,False,8,2,0,119,0,0,0,0,0
 670120,Gabriel Bitar,2018,CA1F,67000,False,18,0,0,0,0,0,0,0,0
-760589,Max Ferrari,2025,CDN1,67002,False,28,23,0,1601,1,1,13,1,3
-760589,Max Ferrari,2025,CAN,67002,False,1,1,0,90,0,0,3,1,0
-760589,Max Ferrari,2024,CDN1,67002,False,28,27,0,1950,1,5,18,9,6
-760589,Max Ferrari,2024,CAPL,67002,False,2,2,0,187,0,0,0,0,1
-760589,Max Ferrari,2024,CAN,67002,False,3,3,0,89,1,1,1,1,0
-760589,Max Ferrari,2023,CDN1,67002,False,28,26,0,2203,0,3,10,1,7
-760589,Max Ferrari,2023,CAPL,67002,False,2,1,0,50,0,0,0,0,0
-760589,Max Ferrari,2023,CAN,67002,False,1,1,0,60,0,0,0,0,1
-760589,Max Ferrari,2022,CDN1,67002,False,28,26,0,1864,0,0,4,1,3
-760589,Max Ferrari,2022,CAPL,67002,False,1,1,0,90,0,0,1,0,1
-760589,Max Ferrari,2022,CAN,67002,False,2,2,0,159,0,0,0,0,0
-760589,Max Ferrari,2021,CDN1,67002,False,28,13,0,703,0,0,10,3,2
-760589,Max Ferrari,2021,CAN,67002,False,3,1,0,76,0,0,1,0,0
-760589,Max Ferrari,2020,CDN1,67002,False,28,27,0,2163,2,4,31,6,4
-760589,Max Ferrari,2020,CAPL,67002,False,1,1,0,90,0,0,0,0,1
-760589,Max Ferrari,2020,CAN,67002,False,2,2,0,122,1,0,3,2,0
-760589,Max Ferrari,2019,CDN1,67002,False,7,7,0,159,0,1,4,1,0
 1001939,Luca Accettola,2025,CDN1,67002,False,28,26,0,1169,3,3,34,6,1
 1001939,Luca Accettola,2025,CAN,67002,False,1,1,0,45,0,0,6,2,0
 1001939,Luca Accettola,2024,CDN1,67002,False,28,13,0,531,2,0,6,2,0
@@ -3646,7 +3656,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 362344,Lorenzo Callegari,2017,FR1,583,False,11,0,0,0,0,0,0,0,0
 362344,Lorenzo Callegari,2017,CL,583,False,1,0,0,0,0,0,0,0,0
 362344,Lorenzo Callegari,2017,19YL,41587,False,8,5,0,342,0,0,0,0,1
-362344,Lorenzo Callegari,2016,U19Q,23101,True,6,2,0,171,0,0,0,0,0
+362344,Lorenzo Callegari,2016,U19Q,23101,True,3,2,0,171,0,0,0,0,0
 362344,Lorenzo Callegari,2016,FS,23658,True,1,1,0,61,0,0,0,0,0
 362344,Lorenzo Callegari,2016,FS,23101,True,4,2,0,98,0,0,0,0,0
 362344,Lorenzo Callegari,2016,FRYC,6326,False,2,2,0,159,0,0,0,0,0
@@ -3700,16 +3710,16 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 591879,Sven Zitman,2021,211S,24366,False,7,5,0,96,0,0,0,0,0
 591879,Sven Zitman,2021,211F,24366,False,14,9,0,318,0,0,0,0,0
 591879,Sven Zitman,2020,211F,24366,False,14,2,0,135,0,1,0,0,0
-591879,Sven Zitman,2019,PLIC,24366,False,2,2,0,155,0,0,0,0,1
+591879,Sven Zitman,2019,PLIC,24366,False,3,2,0,155,0,0,0,0,1
 591879,Sven Zitman,2019,NLJV,2862,False,13,12,0,757,1,1,0,0,0
 591879,Sven Zitman,2019,NLJB,2862,False,1,0,0,0,0,0,0,0,0
-591879,Sven Zitman,2019,NLBV,24366,False,4,2,0,119,0,0,0,0,0
-591879,Sven Zitman,2019,NLBE,24366,False,3,3,0,234,0,0,0,0,0
+591879,Sven Zitman,2019,NLBV,24366,False,6,2,0,119,0,0,0,0,0
+591879,Sven Zitman,2019,NLBE,24366,False,8,3,0,234,0,0,0,0,0
 591879,Sven Zitman,2019,NLAJ,2862,False,14,3,0,182,0,0,0,0,0
 591879,Sven Zitman,2018,NLVB,51654,False,13,13,0,834,0,1,0,0,0
 591879,Sven Zitman,2018,NLBJ,51654,False,14,12,0,877,2,0,0,0,0
 591879,Sven Zitman,2017,NLVB,51654,False,9,9,0,561,0,1,0,0,0
-591879,Sven Zitman,2017,NLBJ,51654,False,5,5,0,247,0,0,0,0,0
+591879,Sven Zitman,2017,NLBJ,51654,False,10,5,0,247,0,0,0,0,0
 834761,Miguel Arilla,2025,CDN1,67001,False,28,26,0,1552,3,6,24,7,1
 834761,Miguel Arilla,2025,CAN,67001,False,1,1,0,35,0,0,0,0,0
 834761,Miguel Arilla,2022,E3PL,67509,False,6,0,0,0,0,0,0,0,0
@@ -3939,13 +3949,13 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 814858,Victor Akinwale,2022,GBFL,6945,False,3,3,0,195,0,0,1,1,0
 814858,Victor Akinwale,2022,GB21,6945,False,26,25,0,1496,6,2,22,11,4
 814858,Victor Akinwale,2022,21PL,6945,False,6,0,0,0,0,0,0,0,0
-814858,Victor Akinwale,2021,GBFL,6945,False,1,0,0,0,0,0,0,0,0
-814858,Victor Akinwale,2021,GB21,6945,False,4,4,0,44,0,0,1,0,1
+814858,Victor Akinwale,2021,GBFL,6945,False,3,0,0,0,0,0,0,0,0
+814858,Victor Akinwale,2021,GB21,6945,False,23,4,0,44,0,0,1,0,1
 814858,Victor Akinwale,2021,GB18,6950,False,26,25,0,2061,24,1,59,40,4
 814858,Victor Akinwale,2021,FS,31269,True,3,2,0,64,0,0,0,0,0
 814858,Victor Akinwale,2021,FS,23260,True,2,2,0,115,2,0,0,0,0
 814858,Victor Akinwale,2021,FAYC,6950,False,2,2,0,210,1,0,0,0,0
-814858,Victor Akinwale,2020,GB21,6945,False,4,4,0,86,0,0,3,1,0
+814858,Victor Akinwale,2020,GB21,6945,False,10,4,0,86,0,0,3,1,0
 814858,Victor Akinwale,2020,GB18,6950,False,24,24,0,1707,8,3,31,14,2
 814858,Victor Akinwale,2020,FAYC,6950,False,1,1,0,90,0,0,0,0,0
 256582,Callum Irving,2025,CDN1,94560,False,28,24,0,2160,0,1,1,0,0
@@ -4006,13 +4016,12 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 886913,Matteo Campagna,2023,CAN,94560,False,1,0,0,0,0,0,0,0,0
 886913,Matteo Campagna,2022,USMX,6321,False,3,0,0,0,0,0,0,0,0
 886913,Matteo Campagna,2022,POUS,6321,False,2,0,0,0,0,0,0,0,0
-886913,Matteo Campagna,2022,MNP3,46721,False,15,13,0,1145,1,0,0,0,2
+886913,Matteo Campagna,2022,MNP3,46721,False,27,13,0,1145,1,0,0,0,2
 886913,Matteo Campagna,2022,MLS1,6321,False,34,0,0,0,0,0,0,0,0
 886913,Matteo Campagna,2022,CCL,6321,False,4,1,0,3,0,0,0,0,0
 886913,Matteo Campagna,2022,CAN,6321,False,3,0,0,0,0,0,0,0,0
 886913,Matteo Campagna,2021,MNP3,46721,False,24,16,0,1181,0,0,0,0,5
 886913,Matteo Campagna,2021,MLS1,6321,False,30,0,0,0,0,0,0,0,0
-886913,Matteo Campagna,2021,FS,27261,True,1,0,0,0,0,0,0,0,0
 886913,Matteo Campagna,2021,CAN,6321,False,4,0,0,0,0,0,0,0,0
 886913,Matteo Campagna,2021,C220,27261,True,4,4,0,390,0,0,0,0,0
 886913,Matteo Campagna,2020,MLS1,6321,False,19,0,0,0,0,0,0,0,0
@@ -4315,7 +4324,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 99993,Nicolás Mezquida,2010,URU1,861,False,15,0,0,0,0,0,0,0,0
 99993,Nicolás Mezquida,2010,NOPO,1100,False,4,1,0,77,2,0,0,0,0
 99993,Nicolás Mezquida,2010,NO1,353,False,11,1,0,10,0,0,0,0,0
-99993,Nicolás Mezquida,2010,NO1,1100,False,16,3,0,59,0,0,0,0,0
+99993,Nicolás Mezquida,2010,NO1,1100,False,17,3,0,59,0,0,0,0,0
 99993,Nicolás Mezquida,2010,CLI,861,False,3,0,0,0,0,0,0,0,0
 99993,Nicolás Mezquida,2009,URUP,861,False,3,0,0,0,0,0,0,0,0
 99993,Nicolás Mezquida,2009,URUC,861,False,15,0,0,0,0,0,0,0,0
@@ -4375,7 +4384,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 385645,Terran Campbell,2015,USLP,46721,False,3,0,0,0,0,0,0,0,0
 385645,Terran Campbell,2015,USL,46721,False,30,8,0,39,0,0,0,0,0
 385645,Terran Campbell,2014,USL,46721,False,4,1,0,1,0,0,0,0,0
-385645,Terran Campbell,2014,CO17,32645,True,6,3,0,16,0,0,0,0,0
+385645,Terran Campbell,2014,CO17,32645,True,5,3,0,16,0,0,0,0,0
 291422,Lys Mousset,2025,CDN1,94560,False,28,20,0,950,5,2,25,8,2
 291422,Lys Mousset,2025,CAN,94560,False,3,2,0,31,0,0,2,0,0
 291422,Lys Mousset,2024,IRLC,9211,False,1,0,0,0,0,0,0,0,0
@@ -4476,6 +4485,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1497085,Aboubacar Traore,2024,UL2P,90973,False,2,2,0,148,0,0,0,0,1
 1497085,Aboubacar Traore,2024,NCD1,2572,False,1,0,0,0,0,0,0,0,0
 1497085,Aboubacar Traore,2022,NCD1,9768,False,2,0,0,0,0,0,0,0,0
+1074383,Marsel Bibishkov,2025,FS,68813,True,1,0,0,0,0,0,0,0,0
 1074383,Marsel Bibishkov,2025,FS,48635,True,2,2,0,86,0,0,0,0,0
 1074383,Marsel Bibishkov,2025,FS,27261,True,4,0,0,0,0,0,0,0,0
 1074383,Marsel Bibishkov,2025,CDN1,94560,False,28,1,0,1,0,0,0,0,0
@@ -4485,15 +4495,18 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1074383,Marsel Bibishkov,2025,BULP,40416,False,2,0,0,0,0,0,0,0,0
 1074383,Marsel Bibishkov,2025,BU1,40416,False,21,4,0,17,0,0,0,0,0
 1074383,Marsel Bibishkov,2024,ITJ4,49567,False,14,0,0,0,0,0,0,0,0
+1074383,Marsel Bibishkov,2024,FS,68813,True,3,0,0,0,0,0,0,0,0
 1074383,Marsel Bibishkov,2024,CDN1,67002,False,16,0,0,0,0,0,0,0,0
 1074383,Marsel Bibishkov,2024,CAN,67002,False,3,0,0,0,0,0,0,0,0
 1074383,Marsel Bibishkov,2023,ITJF,49567,False,3,3,0,104,0,0,0,0,0
 1074383,Marsel Bibishkov,2023,ITJ4,49567,False,24,14,0,610,6,1,0,0,0
+1074383,Marsel Bibishkov,2023,FS,68813,True,2,0,0,0,0,0,0,0,0
+1074383,Marsel Bibishkov,2022,FS,68813,True,7,0,0,0,0,0,0,0,0
 1074383,Marsel Bibishkov,2022,FS,35746,True,3,2,0,104,0,0,0,0,0
 1074383,Marsel Bibishkov,2022,FS,34413,True,5,4,0,262,1,0,0,0,0
 1074383,Marsel Bibishkov,2022,BULP,521,False,1,1,0,8,0,0,0,0,0
 1074383,Marsel Bibishkov,2022,BU1,521,False,20,2,0,14,0,0,0,0,0
-1074383,Marsel Bibishkov,2021,FS,68813,True,1,1,0,50,0,0,0,0,0
+1074383,Marsel Bibishkov,2021,FS,68813,True,3,1,0,50,0,0,0,0,0
 1261897,Kian Proctor,2025,CDN1,94560,False,28,26,0,1904,2,1,14,3,1
 1261897,Kian Proctor,2025,CCL,94560,False,2,2,0,78,0,0,0,0,0
 1261897,Kian Proctor,2025,CAN,94560,False,3,3,0,227,0,1,2,0,0
@@ -4505,8 +4518,8 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1225181,Vitor Lucas,2025,CAN,94560,False,3,0,0,0,0,0,0,0,0
 1225181,Vitor Lucas,2024,SPjr,19325,False,1,0,0,0,0,0,0,0,0
 1225181,Vitor Lucas,2024,CB20,19325,False,11,0,0,0,0,0,0,0,0
-1225181,Vitor Lucas,2023,SPjr,19325,False,1,1,0,22,1,0,0,0,0
-1225181,Vitor Lucas,2023,CB20,19325,False,5,3,0,42,0,0,0,0,0
+1225181,Vitor Lucas,2023,SPjr,19325,False,2,1,0,22,1,0,0,0,0
+1225181,Vitor Lucas,2023,CB20,19325,False,19,3,0,42,0,0,0,0,0
 707069,Eleias Himaras,2025,CDN1,68221,False,28,15,0,1350,0,0,0,0,0
 707069,Eleias Himaras,2025,CAN,68221,False,1,1,0,90,0,0,0,0,0
 707069,Eleias Himaras,2024,CDN1,67215,False,28,9,0,810,0,0,0,0,0
@@ -4543,14 +4556,17 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 256584,Sean Melvin,2017,USL,61553,False,4,0,0,0,0,0,0,0,0
 256584,Sean Melvin,2017,MLS1,6321,False,29,0,0,0,0,0,0,0,0
 256584,Sean Melvin,2017,CAN,6321,False,4,0,0,0,0,0,0,0,0
+256584,Sean Melvin,2016,WMQ3,3510,True,10,0,0,0,0,0,0,0,0
 256584,Sean Melvin,2016,USL,46721,False,32,13,0,1170,0,0,0,0,0
 256584,Sean Melvin,2016,POUS,6321,False,3,0,0,0,0,0,0,0,0
 256584,Sean Melvin,2016,MLS1,6321,False,23,0,0,0,0,0,0,0,0
-256584,Sean Melvin,2016,FS,3510,True,1,1,0,9,0,0,0,0,0
+256584,Sean Melvin,2016,FS,3510,True,4,1,0,9,0,0,0,0,0
 256584,Sean Melvin,2016,CAN,6321,False,2,0,0,0,0,0,0,0,0
 256584,Sean Melvin,2015,USLP,46721,False,3,0,0,0,0,0,0,0,0
 256584,Sean Melvin,2015,USL,46721,False,30,8,0,720,0,0,0,0,0
-256584,Sean Melvin,2014,FS,3510,True,1,0,0,0,0,0,0,0,0
+256584,Sean Melvin,2015,FS,3510,True,4,0,0,0,0,0,0,0,0
+256584,Sean Melvin,2014,GOCU,3510,True,3,0,0,0,0,0,0,0,0
+256584,Sean Melvin,2014,FS,3510,True,4,0,0,0,0,0,0,0,0
 256584,Sean Melvin,2013,NCD1,39623,False,2,0,0,0,0,0,0,0,0
 1261268,Daniel Zadravec,2025,CDN1,68221,False,1,0,0,0,0,0,0,0,0
 1261268,Daniel Zadravec,2024,CDN1,68221,False,28,0,0,0,0,0,0,0,0
@@ -4608,7 +4624,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 407650,Kadin Chung,2015,USL,46721,False,30,19,0,1574,0,0,0,0,2
 407650,Kadin Chung,2015,FS,27261,True,1,1,0,90,1,0,0,0,0
 407650,Kadin Chung,2014,USL,46721,False,3,2,0,41,0,0,0,0,0
-407650,Kadin Chung,2014,CO17,32645,True,6,4,0,360,0,0,0,0,0
+407650,Kadin Chung,2014,CO17,32645,True,5,4,0,360,0,0,0,0,0
 659345,Tristan Marshall,2026,CNLB,17762,True,6,6,0,540,0,0,0,0,2
 659345,Tristan Marshall,2025,S2PO,21600,False,5,3,0,15,0,0,0,0,0
 659345,Tristan Marshall,2025,GRS2,21600,False,2,0,0,0,0,0,0,0,0
@@ -4770,7 +4786,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 994505,Matteo Schiavoni,2025,CAN,68221,False,1,0,0,0,0,0,0,0,0
 994505,Matteo Schiavoni,2024,CDN1,68221,False,28,7,0,124,0,0,1,0,3
 994505,Matteo Schiavoni,2024,CAN,68221,False,1,1,0,45,0,0,0,0,0
-994505,Matteo Schiavoni,2023,IJ1,14848,False,11,1,0,5,0,0,0,0,0
+994505,Matteo Schiavoni,2023,IJ1,14848,False,14,1,0,5,0,0,0,0,0
 994505,Matteo Schiavoni,2023,CITP,14848,False,1,1,0,90,0,0,0,0,0
 994505,Matteo Schiavoni,2023,CDN1,68029,False,28,14,0,163,1,0,1,1,0
 994505,Matteo Schiavoni,2023,CAPL,68029,False,3,0,0,0,0,0,0,0,0
@@ -4843,6 +4859,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 295390,Alejandro Díaz,2024,CDN1,94560,False,15,10,0,710,1,1,14,5,3
 295390,Alejandro Díaz,2024,CDN1,68221,False,13,13,0,1138,6,0,15,11,0
 295390,Alejandro Díaz,2024,CAN,94560,False,3,2,0,163,1,0,6,3,2
+295390,Alejandro Díaz,2023,FS,92717,True,1,0,0,0,0,0,0,0,0
 295390,Alejandro Díaz,2023,CDN1,94560,False,28,28,0,2177,10,2,42,21,1
 295390,Alejandro Díaz,2023,CAN,94560,False,1,1,0,78,0,0,0,0,0
 295390,Alejandro Díaz,2022,NOPO,2038,False,4,3,0,300,2,0,0,0,0
@@ -4852,6 +4869,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 295390,Alejandro Díaz,2022,CDN1,94560,False,15,14,0,1213,2,0,17,6,0
 295390,Alejandro Díaz,2021,NOPO,2038,False,1,1,0,13,0,0,0,0,1
 295390,Alejandro Díaz,2021,NO2,2038,False,11,11,0,806,6,3,0,0,0
+295390,Alejandro Díaz,2021,FS,92717,True,4,0,0,0,0,0,0,0,0
 295390,Alejandro Díaz,2021,CDN1,68221,False,18,18,0,1445,13,3,39,21,0
 295390,Alejandro Díaz,2021,CAN,68221,False,1,1,0,90,0,0,3,0,0
 295390,Alejandro Díaz,2020,CDN1,68221,False,28,27,0,1896,10,4,48,20,1
@@ -4862,6 +4880,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 295390,Alejandro Díaz,2019,MEXA,3631,False,3,0,0,0,0,0,0,0,0
 295390,Alejandro Díaz,2019,MEX2,9980,False,2,0,0,0,0,0,0,0,0
 295390,Alejandro Díaz,2019,MEX1,3631,False,1,0,0,0,0,0,0,0,0
+295390,Alejandro Díaz,2019,FS,92717,True,1,0,0,0,0,0,0,0,0
 295390,Alejandro Díaz,2019,CPMX,9980,False,4,3,0,124,0,0,0,0,0
 295390,Alejandro Díaz,2019,CDN1,68221,False,7,7,0,356,2,1,12,5,0
 295390,Alejandro Díaz,2019,CAPL,68221,False,3,3,0,255,1,1,0,0,0
@@ -4877,7 +4896,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 295390,Alejandro Díaz,2017,MXCA,3631,False,7,5,0,271,0,0,0,0,0
 295390,Alejandro Díaz,2017,MEXA,3631,False,17,14,0,318,1,0,0,0,0
 295390,Alejandro Díaz,2017,MEX1,3631,False,17,5,0,85,0,0,0,0,0
-295390,Alejandro Díaz,2017,M20C,25014,False,5,5,0,401,5,0,0,0,0
+295390,Alejandro Díaz,2017,M20C,25014,False,11,5,0,401,5,0,0,0,0
 295390,Alejandro Díaz,2017,CCL,3631,False,6,2,0,71,1,0,5,2,1
 295390,Alejandro Díaz,2016,SC14,3631,False,1,1,0,69,0,0,0,0,0
 295390,Alejandro Díaz,2016,POMX,1146,False,4,1,0,6,0,0,0,0,0
@@ -4970,7 +4989,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 888509,Bul Juach,2025,FFAC,6981,False,5,3,0,288,2,0,11,4,0
 888509,Bul Juach,2025,CDN1,68221,False,11,8,0,67,1,0,2,1,1
 888509,Bul Juach,2025,CAN,68221,False,1,1,0,58,0,0,0,0,0
-888509,Bul Juach,2025,AU3C,6981,False,8,6,0,225,0,0,0,0,0
+888509,Bul Juach,2025,AU3C,6981,False,9,7,0,253,0,0,0,0,0
 888509,Bul Juach,2025,A2VI,6981,False,8,7,0,395,2,0,0,0,0
 888509,Bul Juach,2024,NPVF,3080,False,2,2,0,176,2,0,0,0,0
 888509,Bul Juach,2024,FFAC,3080,False,5,5,0,414,3,1,6,3,1

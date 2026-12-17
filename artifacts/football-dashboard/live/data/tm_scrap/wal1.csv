@@ -2161,6 +2161,7 @@ player_id,player_name,team_id,team_name,season,competition,shirt_number,position
 98285,Mark Connolly,45417,Holywell Town,2025,WAL1,3,Right Winger,40,England,0,0,0,0
 1095147,Will McKinley,22546,Colwyn Bay,2026,WAL1,0,Central Midfield,20,Wales,0,0,0,0
 1284663,Theo Benbow,37610,Trefelin Boys & Girls Club,2026,WAL1,0,Central Midfield,19,Wales,0,0,0,0
+1459162,Caiden Lewis,25232,Haverfordwest County,2026,WAL1,0,Right-Back,17,England,1,0,0,0
 505040,Nathan Shepperd,10734,The New Saints,2026,WAL1,1,Goalkeeper,26,Wales,19,19,0,1710
 1002363,Jack Edwards,10734,The New Saints,2026,WAL1,30,Goalkeeper,21,England,1,0,0,0
 1564966,George Jenkins,10734,The New Saints,2026,WAL1,44,Goalkeeper,18,Wales,15,0,0,0
@@ -2178,18 +2179,19 @@ player_id,player_name,team_id,team_name,season,competition,shirt_number,position
 516936,Ben Clark,10734,The New Saints,2026,WAL1,19,Central Midfield,26,England,9,8,1,75
 427922,Leo Smith,10734,The New Saints,2026,WAL1,21,Central Midfield,28,Wales,7,5,0,290
 798864,Eoin Farrell,10734,The New Saints,2026,WAL1,15,Central Midfield,24,Ireland,10,10,0,592
-993228,Josh Lock,10734,The New Saints,2026,WAL1,34,Attacking Midfield,22,Wales,19,18,8,1381
 654173,Brad Young,10734,The New Saints,2026,WAL1,9,Centre-Forward,23,England,14,14,9,772
 431643,Rory Holden,10734,The New Saints,2026,WAL1,18,Right Winger,29,Northern Ireland,16,14,6,581
 162823,Ryan Brobbel,10734,The New Saints,2026,WAL1,8,Left Winger,33,Northern Ireland,6,5,0,83
 339861,Adam Wilson,10734,The New Saints,2026,WAL1,11,Right Winger,26,Kenya,9,8,1,111
-407392,Jordan Williams,10734,The New Saints,2026,WAL1,17,Left Winger,33,England,18,18,4,886
+407392,Jordan Williams,10734,The New Saints,2026,WAL1,17,Left Winger,34,England,18,18,4,886
 549572,Ben Wilson,10734,The New Saints,2026,WAL1,28,Centre-Forward,25,Northern Ireland,11,8,4,357
+993228,Josh Lock,10734,The New Saints,2026,WAL1,34,Right Winger,22,Wales,19,18,8,1381
 975190,Isaac Jefferies,10734,The New Saints,2026,WAL1,37,Left Winger,21,Wales,19,18,3,828
 1204409,Lewis Wynne,10734,The New Saints,2026,WAL1,0,Left Winger,18,Wales,2,0,0,0
 1243180,Daniel Higgs,62026,Penybont FC,2026,WAL1,1,Goalkeeper,19,Wales,18,11,0,990
 719305,Alex Pennock,62026,Penybont FC,2026,WAL1,25,Goalkeeper,25,Wales,19,8,0,720
 1373372,Jay Price,62026,Penybont FC,2026,WAL1,0,Goalkeeper,18,Wales,3,0,0,0
+504898,Mael Davies,62026,Penybont FC,2026,WAL1,6,Right-Back,28,Wales,19,19,1,1665
 197910,Liam Shephard,62026,Penybont FC,2026,WAL1,32,Right-Back,32,Wales,17,17,0,1387
 460255,Max Melbourne,62026,Penybont FC,2026,WAL1,3,Left-Back,28,England,16,16,1,1338
 972879,Eduino Vaz,62026,Penybont FC,2026,WAL1,12,Left-Back,24,Guinea-Bissau,8,7,0,603
@@ -2201,7 +2203,6 @@ player_id,player_name,team_id,team_name,season,competition,shirt_number,position
 1073067,Alyas Debono,62026,Penybont FC,2026,WAL1,5,Centre-Back,20,Malta,7,3,0,67
 921411,Morgan Weaver,62026,Penybont FC,2026,WAL1,18,Centre-Back,24,Wales,4,3,0,82
 809178,Tom Mehew,62026,Penybont FC,2026,WAL1,4,Central Midfield,25,England,18,18,11,1573
-504898,Mael Davies,62026,Penybont FC,2026,WAL1,6,Right Midfield,28,Wales,19,19,1,1665
 747291,Owen Pritchard,62026,Penybont FC,2026,WAL1,8,Attacking Midfield,24,Wales,10,10,1,668
 1069727,Marinho Manga,62026,Penybont FC,2026,WAL1,20,Defensive Midfield,26,Guinea-Bissau,18,18,0,1297
 527493,Ash Baker,62026,Penybont FC,2026,WAL1,21,Central Midfield,30,Wales,14,11,0,447
@@ -2256,7 +2257,6 @@ player_id,player_name,team_id,team_name,season,competition,shirt_number,position
 195204,Kyle McCarthy,25232,Haverfordwest County,2026,WAL1,17,Centre-Back,33,Wales,12,12,0,1015
 670852,Jordan Hackett,25232,Haverfordwest County,2026,WAL1,19,Left-Back,22,England,9,6,0,473
 939319,Iori Humphreys,25232,Haverfordwest County,2026,WAL1,24,Right-Back,23,Wales,0,0,0,0
-1459162,Caiden Lewis,25232,Haverfordwest County,2026,WAL1,0,Right-Back,17,England,1,0,0,0
 383383,Corey Shephard,25232,Haverfordwest County,2026,WAL1,8,Central Midfield,28,Wales,15,15,2,1320
 1006406,Cody Twose,25232,Haverfordwest County,2026,WAL1,16,Central Midfield,20,Wales,13,11,0,724
 391522,Greg Walters,25232,Haverfordwest County,2026,WAL1,18,Central Midfield,31,Wales,17,17,0,1343
@@ -2266,7 +2266,7 @@ player_id,player_name,team_id,team_name,season,competition,shirt_number,position
 172216,Ricky Watts,25232,Haverfordwest County,2026,WAL1,7,Central Midfield,35,Wales,9,8,0,415
 1054124,Panashe Makwiramiti,25232,Haverfordwest County,2026,WAL1,11,Central Midfield,24,Zimbabwe,8,3,0,65
 1370868,Will Hughes,25232,Haverfordwest County,2026,WAL1,23,Right Midfield,19,Wales,12,5,0,99
-1550930,Cai Lewis,25232,Haverfordwest County,2026,WAL1,36,Midfield,0,Wales,2,0,0,0
+1550930,Cai Lewis,25232,Haverfordwest County,2026,WAL1,36,Midfield,0,Wales,3,0,0,0
 823075,Lewis Rees,25232,Haverfordwest County,2026,WAL1,9,Centre-Forward,24,Wales,15,15,0,645
 746625,Dan Hawkins,25232,Haverfordwest County,2026,WAL1,10,Centre-Forward,25,Wales,18,18,2,1436
 250741,Owain Jones,25232,Haverfordwest County,2026,WAL1,20,Centre-Forward,30,Wales,7,6,0,104
@@ -2279,7 +2279,7 @@ player_id,player_name,team_id,team_name,season,competition,shirt_number,position
 1511695,Danielius Liepa,22499,Connah's Quay Nomads,2026,WAL1,68,Goalkeeper,17,Lithuania,10,0,0,0
 352729,James Jones,22499,Connah's Quay Nomads,2026,WAL1,4,Centre-Back,29,Wales,14,14,0,1140
 1469211,Alex Hughes,22499,Connah's Quay Nomads,2026,WAL1,5,Right-Back,20,Wales,19,19,0,1482
-671814,Joseph Ferguson,22499,Connah's Quay Nomads,2026,WAL1,22,Right-Back,23,England,18,18,4,1569
+671814,Joseph Ferguson,22499,Connah's Quay Nomads,2026,WAL1,22,Right-Back,24,England,18,18,4,1569
 583258,Shane Flynn,22499,Connah's Quay Nomads,2026,WAL1,3,Left-Back,25,Ireland,5,4,1,150
 293162,Dan Cowan,22499,Connah's Quay Nomads,2026,WAL1,6,Centre-Back,30,England,13,12,0,951
 1212258,Rhys Watson,22499,Connah's Quay Nomads,2026,WAL1,21,Centre-Back,19,Wales,19,14,0,623
@@ -2305,7 +2305,7 @@ player_id,player_name,team_id,team_name,season,competition,shirt_number,position
 1630046,Cameron Campbell,1115,Barry Town United,2026,WAL1,0,Goalkeeper,0,Wales,3,0,0,0
 531236,Callum Sainty,1115,Barry Town United,2026,WAL1,4,Centre-Back,30,Wales,16,15,2,1261
 250730,Keston Davies,1115,Barry Town United,2026,WAL1,6,Centre-Back,30,Wales,8,8,1,638
-1159662,Ellis Williams,1115,Barry Town United,2026,WAL1,3,Left-Back,23,Wales,19,17,1,1426
+1159662,Ellis Williams,1115,Barry Town United,2026,WAL1,3,Left-Back,24,Wales,19,17,1,1426
 1324150,James Lester,1115,Barry Town United,2026,WAL1,16,Centre-Back,20,Trinidad and Tobago,19,17,2,1400
 134192,Will Richards,1115,Barry Town United,2026,WAL1,24,Centre-Back,34,Wales,11,11,0,830
 1479874,Keegan Saunders,1115,Barry Town United,2026,WAL1,0,Centre-Back,18,Wales,4,0,0,0
@@ -2313,7 +2313,7 @@ player_id,player_name,team_id,team_name,season,competition,shirt_number,position
 951331,Owen Brain,1115,Barry Town United,2026,WAL1,10,Attacking Midfield,22,England,8,8,7,533
 543617,Michael George,1115,Barry Town United,2026,WAL1,2,Right Midfield,27,Wales,18,18,1,1578
 1069532,Owen Cuddihy,1115,Barry Town United,2026,WAL1,17,Left Midfield,21,Wales,13,13,1,1091
-1099350,Dan Barton,1115,Barry Town United,2026,WAL1,8,Central Midfield,20,Wales,17,17,2,1146
+1099350,Dan Barton,1115,Barry Town United,2026,WAL1,8,Central Midfield,21,Wales,17,17,2,1146
 212783,Theo Wharton,1115,Barry Town United,2026,WAL1,15,Central Midfield,32,St. Kitts & Nevis,10,10,0,900
 1211278,Josh Bernard,1115,Barry Town United,2026,WAL1,19,Right Midfield,20,Wales,18,12,0,754
 1008447,Jack Shaw,1115,Barry Town United,2026,WAL1,21,Attacking Midfield,21,England,19,18,2,1079
@@ -2381,33 +2381,34 @@ player_id,player_name,team_id,team_name,season,competition,shirt_number,position
 279473,Louis Robles,22546,Colwyn Bay,2026,WAL1,10,Centre-Forward,30,England,16,16,0,940
 340691,Jack Kenny,22546,Colwyn Bay,2026,WAL1,7,Centre-Forward,35,England,16,16,3,744
 1287300,Max McGoona,22546,Colwyn Bay,2026,WAL1,0,Left Winger,18,Wales,2,0,0,0
-727585,Joel Torrance,45574,Llandudno FC,2026,WAL1,1,Goalkeeper,24,England,15,14,0,1214
+727585,Joel Torrance,45574,Llandudno FC,2026,WAL1,1,Goalkeeper,24,England,16,15,0,1304
 176322,Shaun Pearson,45574,Llandudno FC,2026,WAL1,13,Goalkeeper,36,Wales,4,4,0,360
-1519842,Jack Fisher,45574,Llandudno FC,2026,WAL1,51,Goalkeeper,0,England,17,2,0,46
+1519842,Jack Fisher,45574,Llandudno FC,2026,WAL1,51,Goalkeeper,0,England,18,2,0,46
 933749,Nicholas Grogan,45574,Llandudno FC,2026,WAL1,15,Centre-Back,23,England,10,7,1,535
 238646,Anthony Stephens,45574,Llandudno FC,2026,WAL1,3,Centre-Back,32,England,10,9,0,700
-333250,Ross Weaver,45574,Llandudno FC,2026,WAL1,6,Centre-Back,30,Wales,17,10,1,807
-618496,Kieran Lloyd,45574,Llandudno FC,2026,WAL1,7,Right-Back,24,England,17,17,1,1435
-104688,Kai Edwards,45574,Llandudno FC,2026,WAL1,21,Centre-Back,35,Wales,15,13,0,1038
+333250,Ross Weaver,45574,Llandudno FC,2026,WAL1,6,Centre-Back,30,Wales,18,11,1,897
+618496,Kieran Lloyd,45574,Llandudno FC,2026,WAL1,7,Right-Back,24,England,18,17,1,1435
+104688,Kai Edwards,45574,Llandudno FC,2026,WAL1,21,Centre-Back,35,Wales,16,14,0,1128
 730542,Tom Stephens,45574,Llandudno FC,2026,WAL1,5,Right-Back,29,England,8,8,0,707
-1594016,Jayden Lloyd,45574,Llandudno FC,2026,WAL1,26,Centre-Back,18,England,8,8,0,535
+1594016,Jayden Lloyd,45574,Llandudno FC,2026,WAL1,26,Centre-Back,18,England,9,9,0,610
 1604268,Tom Monks,45574,Llandudno FC,2026,WAL1,0,Left-Back,0,Wales,1,0,0,0
+1173268,Rowan Davies,45574,Llandudno FC,2026,WAL1,0,Centre-Back,22,Wales,0,0,0,0
 1305108,Cai Roberts,45574,Llandudno FC,2026,WAL1,23,Centre-Back,19,Wales,3,1,0,1
-1060959,Callum Stephens,45574,Llandudno FC,2026,WAL1,2,Right Midfield,27,England,15,14,3,1237
-369871,Iwan Cartwright,45574,Llandudno FC,2026,WAL1,4,Defensive Midfield,30,Wales,14,14,0,1187
-287430,Ben Maher,45574,Llandudno FC,2026,WAL1,16,Central Midfield,31,Wales,15,14,3,941
-720482,Joe Faux,45574,Llandudno FC,2026,WAL1,17,Left Midfield,30,Australia,15,9,0,286
+1060959,Callum Stephens,45574,Llandudno FC,2026,WAL1,2,Right Midfield,27,England,16,15,4,1327
+369871,Iwan Cartwright,45574,Llandudno FC,2026,WAL1,4,Defensive Midfield,30,Wales,15,15,0,1277
+287430,Ben Maher,45574,Llandudno FC,2026,WAL1,16,Central Midfield,31,Wales,16,15,3,1031
+720482,Joe Faux,45574,Llandudno FC,2026,WAL1,17,Left Midfield,30,Australia,16,10,0,376
 286552,Kieran Smith,45574,Llandudno FC,2026,WAL1,18,Central Midfield,34,England,13,12,2,914
 921350,Jordan Pownall,45574,Llandudno FC,2026,WAL1,20,Central Midfield,23,Wales,11,5,0,330
 1574449,Leon Hughes,45574,Llandudno FC,2026,WAL1,28,Central Midfield,18,England,18,17,0,766
-67418,Marc Williams,45574,Llandudno FC,2026,WAL1,22,Attacking Midfield,38,Wales,18,18,3,1159
+67418,Marc Williams,45574,Llandudno FC,2026,WAL1,22,Attacking Midfield,38,Wales,19,19,3,1249
 1011671,Aidan Higgins,45574,Llandudno FC,2026,WAL1,11,Attacking Midfield,19,Wales,1,1,0,90
-1151076,Harvey Bennett,45574,Llandudno FC,2026,WAL1,10,Centre-Forward,20,Wales,9,9,2,636
-198166,Mark Cadwallader,45574,Llandudno FC,2026,WAL1,8,Centre-Forward,38,England,16,16,3,628
-1045045,Adam Stephens,45574,Llandudno FC,2026,WAL1,9,Centre-Forward,29,England,6,6,3,480
-1203729,Cammron Morris,45574,Llandudno FC,2026,WAL1,12,Centre-Forward,21,England,12,12,1,476
-693125,Liam Higgins,45574,Llandudno FC,2026,WAL1,29,Right Winger,23,Wales,12,11,1,735
-319437,Niall Flint,45574,Llandudno FC,2026,WAL1,52,Centre-Forward,29,England,9,8,0,456
+1151076,Harvey Bennett,45574,Llandudno FC,2026,WAL1,10,Centre-Forward,20,Wales,10,9,2,636
+198166,Mark Cadwallader,45574,Llandudno FC,2026,WAL1,8,Centre-Forward,38,England,17,17,3,718
+1045045,Adam Stephens,45574,Llandudno FC,2026,WAL1,9,Centre-Forward,29,England,7,7,3,568
+1203729,Cammron Morris,45574,Llandudno FC,2026,WAL1,12,Centre-Forward,21,England,13,13,1,491
+693125,Liam Higgins,45574,Llandudno FC,2026,WAL1,29,Right Winger,23,Wales,13,12,1,737
+319437,Niall Flint,45574,Llandudno FC,2026,WAL1,52,Centre-Forward,29,England,10,8,0,456
 453386,Cody Ruberto,45574,Llandudno FC,2026,WAL1,27,Centre-Forward,36,Italy,6,6,0,63
 456333,Alex Boss,45574,Llandudno FC,2026,WAL1,0,Right Winger,28,Wales,1,0,0,0
 1606830,Kobi Pritchard,45574,Llandudno FC,2026,WAL1,0,Attack,0,Wales,3,0,0,0
@@ -2415,7 +2416,7 @@ player_id,player_name,team_id,team_name,season,competition,shirt_number,position
 1360862,Will Howard,53152,Cardiff Metropolitan University,2026,WAL1,13,Goalkeeper,20,England,19,1,0,7
 821519,Jack Veale,53152,Cardiff Metropolitan University,2026,WAL1,4,Centre-Back,24,England,19,19,5,1710
 67215,James Clarke,53152,Cardiff Metropolitan University,2026,WAL1,5,Centre-Back,37,England,15,15,3,1182
-1561424,Spencer Dymond-Hall,53152,Cardiff Metropolitan University,2026,WAL1,14,Left-Back,21,England,19,19,1,1686
+1561424,Spencer Dymond-Hall,53152,Cardiff Metropolitan University,2026,WAL1,14,Left-Back,22,England,19,19,1,1686
 972432,Toby Raison,53152,Cardiff Metropolitan University,2026,WAL1,33,Centre-Back,24,England,19,16,0,1314
 1450301,Tom English,53152,Cardiff Metropolitan University,2026,WAL1,2,Right-Back,19,England,7,6,0,112
 122842,Joel Edwards,53152,Cardiff Metropolitan University,2026,WAL1,3,Centre-Back,35,England,13,12,1,810
@@ -2437,6 +2438,31 @@ player_id,player_name,team_id,team_name,season,competition,shirt_number,position
 1331063,Harrison Matthews,53152,Cardiff Metropolitan University,2026,WAL1,29,Centre-Forward,19,Wales,12,9,0,193
 1601669,Caleb Finlayson,53152,Cardiff Metropolitan University,2026,WAL1,0,Centre-Forward,18,Wales,1,0,0,0
 1437266,Jack Block,53152,Cardiff Metropolitan University,2026,WAL1,25,Right Winger,19,Wales,6,0,0,0
+1298329,Louie Fallon,23088,Airbus UK Broughton,2026,WAL1,1,Goalkeeper,20,England,19,19,0,1671
+342371,Keighan Jones,23088,Airbus UK Broughton,2026,WAL1,13,Goalkeeper,29,England,2,0,0,0
+1443192,Jacob Clement,23088,Airbus UK Broughton,2026,WAL1,0,Goalkeeper,17,Wales,5,1,0,39
+1573016,Jake Carroll,23088,Airbus UK Broughton,2026,WAL1,21,Goalkeeper,0,England,13,0,0,0
+1285091,Josh Stevenson,23088,Airbus UK Broughton,2026,WAL1,4,Centre-Back,19,England,19,19,2,1710
+870162,Sam Rickett,23088,Airbus UK Broughton,2026,WAL1,6,Centre-Back,24,England,17,16,0,1309
+1045010,Tyler McManus,23088,Airbus UK Broughton,2026,WAL1,2,Right-Back,23,England,10,10,1,793
+473547,Kieran Evans,23088,Airbus UK Broughton,2026,WAL1,3,Left-Back,28,Wales,17,11,0,786
+93589,Brandon Diau,23088,Airbus UK Broughton,2026,WAL1,12,Centre-Back,33,Congo,19,10,0,800
+728650,Nathan Williams,23088,Airbus UK Broughton,2026,WAL1,23,Left-Back,28,Wales,18,15,0,1261
+1436881,Evan Smith,23088,Airbus UK Broughton,2026,WAL1,0,Centre-Back,22,England,4,2,0,6
+748845,George Peers,23088,Airbus UK Broughton,2026,WAL1,11,Attacking Midfield,26,Wales,19,19,18,1619
+686587,Joe Palmer,23088,Airbus UK Broughton,2026,WAL1,5,Central Midfield,27,Wales,13,13,1,792
+1558306,Sean Moscrop,23088,Airbus UK Broughton,2026,WAL1,22,Central Midfield,27,England,19,19,1,1507
+1580895,Oli Calland,23088,Airbus UK Broughton,2026,WAL1,18,Central Midfield,19,England,17,16,2,881
+232513,Jordan Evans,23088,Airbus UK Broughton,2026,WAL1,8,Left Winger,31,Wales,19,19,4,1619
+1078849,Kaiden Cooke,23088,Airbus UK Broughton,2026,WAL1,10,Right Winger,20,Wales,17,17,5,1407
+824046,Mason Blackwell-Jones,23088,Airbus UK Broughton,2026,WAL1,7,Left Winger,24,Wales,19,18,2,1063
+1211230,Jack Parry,23088,Airbus UK Broughton,2026,WAL1,9,Centre-Forward,20,England,13,12,0,408
+1300885,James Hughes,23088,Airbus UK Broughton,2026,WAL1,14,Centre-Forward,18,Wales,18,13,0,122
+911614,Jake Roberts,23088,Airbus UK Broughton,2026,WAL1,17,Centre-Forward,30,Wales,17,14,0,489
+725416,Ollie Lancely,23088,Airbus UK Broughton,2026,WAL1,19,Centre-Forward,25,England,15,12,1,435
+1114087,Ieuan Jones-Wellstead,23088,Airbus UK Broughton,2026,WAL1,0,Right Winger,20,Wales,5,2,0,70
+1630052,Will Hewitt,23088,Airbus UK Broughton,2026,WAL1,0,Attack,0,England,1,0,0,0
+1633991,Alex Allcock,23088,Airbus UK Broughton,2026,WAL1,0,Attack,0,Wales,1,0,0,0
 344001,Kelland Absalom,50598,Cambrian United,2026,WAL1,1,Goalkeeper,28,Wales,19,18,0,1575
 927716,Morgan Davies,50598,Cambrian United,2026,WAL1,0,Goalkeeper,28,Wales,1,1,0,90
 1352845,Sam Jones,50598,Cambrian United,2026,WAL1,0,Goalkeeper,19,Wales,2,0,0,0
@@ -2456,8 +2482,8 @@ player_id,player_name,team_id,team_name,season,competition,shirt_number,position
 854855,Frazer Thomas,50598,Cambrian United,2026,WAL1,7,Attacking Midfield,23,Wales,19,18,2,1429
 1428185,Dylan Edwards,50598,Cambrian United,2026,WAL1,11,Right Midfield,24,Wales,14,14,4,1184
 667501,Jack Karadoğan,50598,Cambrian United,2026,WAL1,20,Central Midfield,22,Wales,11,10,0,274
+1144503,Danny Hillman,50598,Cambrian United,2026,WAL1,0,Central Midfield,26,Wales,6,6,1,149
 173155,Ashley Evans,50598,Cambrian United,2026,WAL1,4,Central Midfield,37,Wales,15,15,1,1263
-1144503,Danny Hillman,50598,Cambrian United,2026,WAL1,16,Central Midfield,26,Wales,6,6,1,149
 342194,Kieran Lewis,50598,Cambrian United,2026,WAL1,18,Central Midfield,33,Wales,14,13,0,708
 1246072,Brodie Gill,50598,Cambrian United,2026,WAL1,21,Central Midfield,18,Wales,10,3,0,15
 1069755,Josh Allen,50598,Cambrian United,2026,WAL1,36,Central Midfield,32,Wales,17,16,0,766
@@ -2468,31 +2494,6 @@ player_id,player_name,team_id,team_name,season,competition,shirt_number,position
 1069907,Alex Bonthron,50598,Cambrian United,2026,WAL1,9,Centre-Forward,33,Wales,18,15,3,844
 1305198,Jac Joseph,50598,Cambrian United,2026,WAL1,23,Centre-Forward,18,Wales,18,10,1,80
 1633990,Gwern Teifi,50598,Cambrian United,2026,WAL1,0,Left Winger,0,Wales,1,1,0,1
-1298329,Louie Fallon,23088,Airbus UK Broughton,2026,WAL1,1,Goalkeeper,20,England,19,19,0,1671
-342371,Keighan Jones,23088,Airbus UK Broughton,2026,WAL1,13,Goalkeeper,29,England,2,0,0,0
-1443192,Jacob Clement,23088,Airbus UK Broughton,2026,WAL1,0,Goalkeeper,17,Wales,5,1,0,39
-1573016,Jake Carroll,23088,Airbus UK Broughton,2026,WAL1,21,Goalkeeper,0,England,13,0,0,0
-1285091,Josh Stevenson,23088,Airbus UK Broughton,2026,WAL1,4,Centre-Back,19,England,19,19,2,1710
-870162,Sam Rickett,23088,Airbus UK Broughton,2026,WAL1,6,Centre-Back,23,England,17,16,0,1309
-1045010,Tyler McManus,23088,Airbus UK Broughton,2026,WAL1,2,Right-Back,22,England,10,10,1,793
-473547,Kieran Evans,23088,Airbus UK Broughton,2026,WAL1,3,Left-Back,28,Wales,17,11,0,786
-93589,Brandon Diau,23088,Airbus UK Broughton,2026,WAL1,12,Centre-Back,33,Congo,19,10,0,800
-728650,Nathan Williams,23088,Airbus UK Broughton,2026,WAL1,23,Left-Back,28,Wales,18,15,0,1261
-1436881,Evan Smith,23088,Airbus UK Broughton,2026,WAL1,0,Centre-Back,22,England,4,2,0,6
-748845,George Peers,23088,Airbus UK Broughton,2026,WAL1,11,Attacking Midfield,26,Wales,19,19,18,1619
-686587,Joe Palmer,23088,Airbus UK Broughton,2026,WAL1,5,Central Midfield,27,Wales,13,13,1,792
-1558306,Sean Moscrop,23088,Airbus UK Broughton,2026,WAL1,22,Central Midfield,27,England,19,19,1,1507
-1580895,Oli Calland,23088,Airbus UK Broughton,2026,WAL1,18,Central Midfield,19,England,17,16,2,881
-232513,Jordan Evans,23088,Airbus UK Broughton,2026,WAL1,8,Right Winger,31,Wales,19,19,4,1619
-1078849,Kaiden Cooke,23088,Airbus UK Broughton,2026,WAL1,10,Centre-Forward,20,Wales,17,17,5,1407
-824046,Mason Blackwell-Jones,23088,Airbus UK Broughton,2026,WAL1,7,Left Winger,24,Wales,19,18,2,1063
-1211230,Jack Parry,23088,Airbus UK Broughton,2026,WAL1,9,Centre-Forward,20,England,13,12,0,408
-1300885,James Hughes,23088,Airbus UK Broughton,2026,WAL1,14,Centre-Forward,18,Wales,18,13,0,122
-911614,Jake Roberts,23088,Airbus UK Broughton,2026,WAL1,17,Centre-Forward,30,Wales,17,14,0,489
-725416,Ollie Lancely,23088,Airbus UK Broughton,2026,WAL1,19,Centre-Forward,25,England,15,12,1,435
-1114087,Ieuan Jones-Wellstead,23088,Airbus UK Broughton,2026,WAL1,0,Right Winger,20,Wales,5,2,0,70
-1630052,Will Hewitt,23088,Airbus UK Broughton,2026,WAL1,0,Attack,0,England,1,0,0,0
-1633991,Alex Allcock,23088,Airbus UK Broughton,2026,WAL1,0,Attack,0,Wales,1,0,0,0
 965736,Jack Flint,31188,Flint Town United,2026,WAL1,1,Goalkeeper,21,England,19,19,0,1710
 1574953,Jack Williams,31188,Flint Town United,2026,WAL1,0,Goalkeeper,0,England,1,0,0,0
 1477967,Zack Dempsey,31188,Flint Town United,2026,WAL1,13,Goalkeeper,17,England,18,0,0,0
@@ -2512,8 +2513,8 @@ player_id,player_name,team_id,team_name,season,competition,shirt_number,position
 977175,Ben Hughes,31188,Flint Town United,2026,WAL1,8,Attacking Midfield,22,Wales,16,16,1,1305
 1049936,Mikey Burke,31188,Flint Town United,2026,WAL1,3,Left Midfield,24,England,16,15,0,1066
 1396405,Lucian Morris,31188,Flint Town United,2026,WAL1,0,Midfield,17,Wales,1,0,0,0
-1578182,Jack Coll,31188,Flint Town United,2026,WAL1,0,Midfield,20,Wales,5,2,0,20
 1633993,George Harris,31188,Flint Town United,2026,WAL1,0,Midfield,0,England,1,1,0,1
+1578182,Jack Coll,31188,Flint Town United,2026,WAL1,0,Midfield,20,Wales,5,2,0,20
 952653,Isaac Modi,31188,Flint Town United,2026,WAL1,23,Right Winger,22,England,19,19,3,1649
 797358,Tunde Owolabi,31188,Flint Town United,2026,WAL1,9,Centre-Forward,31,Belgium,18,18,6,1305
 725228,Joe Malkin,31188,Flint Town United,2026,WAL1,10,Centre-Forward,28,England,8,8,3,504
@@ -2545,7 +2546,7 @@ player_id,player_name,team_id,team_name,season,competition,shirt_number,position
 931507,Josef Hopkins,50597,Ammanford AFC,2026,WAL1,13,Central Midfield,35,Wales,19,18,0,1106
 889481,Matthew Fisher,50597,Ammanford AFC,2026,WAL1,14,Attacking Midfield,37,Wales,6,6,1,233
 1159146,Luc Owen,50597,Ammanford AFC,2026,WAL1,23,Central Midfield,20,Wales,16,13,0,297
-931027,Adam John,50597,Ammanford AFC,2026,WAL1,7,Right Winger,28,Wales,18,16,0,839
+931027,Adam John,50597,Ammanford AFC,2026,WAL1,7,Right Winger,29,Wales,18,16,0,839
 197121,Jonathan Evans,50597,Ammanford AFC,2026,WAL1,24,Centre-Forward,33,Wales,18,18,2,1407
 1433797,Joseph Case,50597,Ammanford AFC,2026,WAL1,30,Centre-Forward,18,Wales,12,11,3,592
 1305189,Rhys Davies,50597,Ammanford AFC,2026,WAL1,11,Left Winger,27,Wales,3,2,0,20
@@ -2580,29 +2581,29 @@ player_id,player_name,team_id,team_name,season,competition,shirt_number,position
 1574957,Declan De-Vulgt,37610,Trefelin Boys & Girls Club,2026,WAL1,0,Attack,16,Wales,2,1,0,1
 1580927,Luca Pockett,37610,Trefelin Boys & Girls Club,2026,WAL1,0,Centre-Forward,16,Wales,6,2,0,9
 1608814,Lucas Parkhouse,37610,Trefelin Boys & Girls Club,2026,WAL1,0,Centre-Forward,16,Wales,3,1,0,3
-1157268,Alex Swindell,45417,Holywell Town,2026,WAL1,1,Goalkeeper,25,Wales,18,18,0,1620
-1308281,Elliot Collins,45417,Holywell Town,2026,WAL1,31,Goalkeeper,19,England,18,0,0,0
+1157268,Alex Swindell,45417,Holywell Town,2026,WAL1,1,Goalkeeper,25,Wales,19,19,0,1710
+1308281,Elliot Collins,45417,Holywell Town,2026,WAL1,31,Goalkeeper,19,England,19,0,0,0
 531054,Alec Mudimu,45417,Holywell Town,2026,WAL1,0,Centre-Back,31,Zimbabwe,5,5,0,447
 1363345,Casey Bedford,45417,Holywell Town,2026,WAL1,2,Centre-Back,18,England,16,11,0,543
-1176434,Mikey Davies,45417,Holywell Town,2026,WAL1,3,Left-Back,22,England,12,9,0,426
+1176434,Mikey Davies,45417,Holywell Town,2026,WAL1,3,Left-Back,22,England,13,10,1,516
 622919,Ieuan Hewitt,45417,Holywell Town,2026,WAL1,5,Centre-Back,33,Wales,4,4,0,295
 893011,Danny Sullivan,45417,Holywell Town,2026,WAL1,6,Centre-Back,35,Ireland,11,11,1,931
-342276,Tom Bibby,45417,Holywell Town,2026,WAL1,7,Centre-Back,28,Wales,15,15,0,1123
-866657,Jack Tierney,45417,Holywell Town,2026,WAL1,12,Centre-Back,21,England,12,12,0,1027
-1030448,Harvey Morris,45417,Holywell Town,2026,WAL1,28,Left-Back,21,Wales,13,13,1,1116
-1094942,Caio Hughes,45417,Holywell Town,2026,WAL1,18,Left Midfield,25,Wales,18,18,2,1399
-240920,Ryan Edwards,45417,Holywell Town,2026,WAL1,34,Central Midfield,32,Wales,16,15,0,1340
-427046,Dominic McGiveron,45417,Holywell Town,2026,WAL1,16,Attacking Midfield,30,England,15,15,0,1107
-1185383,Jack Sconce,45417,Holywell Town,2026,WAL1,19,Attacking Midfield,25,England,16,16,1,1211
+342276,Tom Bibby,45417,Holywell Town,2026,WAL1,7,Centre-Back,28,Wales,16,16,0,1193
+866657,Jack Tierney,45417,Holywell Town,2026,WAL1,12,Centre-Back,21,England,13,13,0,1117
+1030448,Harvey Morris,45417,Holywell Town,2026,WAL1,28,Left-Back,21,Wales,14,14,1,1206
+1094942,Caio Hughes,45417,Holywell Town,2026,WAL1,18,Left Midfield,25,Wales,19,19,2,1419
+240920,Ryan Edwards,45417,Holywell Town,2026,WAL1,34,Central Midfield,32,Wales,17,16,0,1430
+427046,Dominic McGiveron,45417,Holywell Town,2026,WAL1,16,Attacking Midfield,30,England,16,16,0,1197
+1185383,Jack Sconce,45417,Holywell Town,2026,WAL1,19,Attacking Midfield,25,England,17,17,1,1301
 720935,Taner Dogan,45417,Holywell Town,2026,WAL1,8,Central Midfield,28,United States,13,12,0,854
-1503369,Alfie Edwards,45417,Holywell Town,2026,WAL1,22,Central Midfield,17,Wales,7,5,0,167
+1503369,Alfie Edwards,45417,Holywell Town,2026,WAL1,22,Central Midfield,17,Wales,8,5,0,167
 1572307,Thuso Nyoni,45417,Holywell Town,2026,WAL1,0,Defensive Midfield,24,Zimbabwe,6,2,0,15
-1517754,Lewys Williams,45417,Holywell Town,2026,WAL1,21,Central Midfield,17,Wales,8,5,0,11
+1517754,Lewys Williams,45417,Holywell Town,2026,WAL1,21,Central Midfield,17,Wales,9,5,0,11
 1517755,Jacob Byron,45417,Holywell Town,2026,WAL1,24,Attacking Midfield,17,Wales,3,0,0,0
-925034,Owen Davies,45417,Holywell Town,2026,WAL1,9,Centre-Forward,21,Wales,18,17,1,987
-920787,Fabrizio Murtas,45417,Holywell Town,2026,WAL1,14,Centre-Forward,21,Wales,16,15,1,469
-624901,Florian Yonsian,45417,Holywell Town,2026,WAL1,27,Centre-Forward,26,Cote d'Ivoire,18,18,8,1557
-456706,Mark Winslade,45417,Holywell Town,2026,WAL1,10,Centre-Forward,33,England,14,10,1,569
-1062477,Sam Baker,45417,Holywell Town,2026,WAL1,20,Left Winger,22,England,14,10,0,284
+925034,Owen Davies,45417,Holywell Town,2026,WAL1,9,Centre-Forward,21,Wales,19,18,1,1062
+920787,Fabrizio Murtas,45417,Holywell Town,2026,WAL1,14,Centre-Forward,21,Wales,17,16,1,470
+624901,Florian Yonsian,45417,Holywell Town,2026,WAL1,27,Centre-Forward,26,Cote d'Ivoire,19,19,8,1647
+456706,Mark Winslade,45417,Holywell Town,2026,WAL1,10,Centre-Forward,33,England,15,11,1,584
+1062477,Sam Baker,45417,Holywell Town,2026,WAL1,20,Left Winger,22,England,15,10,0,284
 98298,Jamie Reed,45417,Holywell Town,2026,WAL1,0,Centre-Forward,39,Wales,12,10,0,190
-912168,Jake Cooke,45417,Holywell Town,2026,WAL1,11,Right Winger,26,Wales,1,1,0,82
+912168,Jake Cooke,45417,Holywell Town,2026,WAL1,11,Right Winger,26,Wales,2,2,0,172

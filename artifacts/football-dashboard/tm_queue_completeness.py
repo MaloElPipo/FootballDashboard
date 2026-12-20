@@ -15,7 +15,10 @@ from zoneinfo import ZoneInfo
 
 PARIS = ZoneInfo("Europe/Paris")
 WEEK_OPENS_HOUR = 5          # Monday 05:00 Paris: the hour the weekly cron aims at
-OVERDUE_AFTER = 72 * 3600    # an active campaign this old is late for its week
+# An active campaign this old is late for its week. Campaigns took 2.1 to 4.5 days in
+# Nov-Dec 2026 (sparse GitHub cron ticks, Transfermarkt pauses): at 72 h the alert turned
+# runs red for campaigns that were progressing normally, so it only fires at 5 days.
+OVERDUE_AFTER = 120 * 3600
 STALLED_AFTER = 12 * 3600    # a suspended/held campaign left this long undecided
 UNSTARTED_AFTER = 24 * 3600  # an opened week this long without any campaign
 LISTED = 12                  # leagues named in one alert

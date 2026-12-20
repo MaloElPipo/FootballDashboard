@@ -108,13 +108,15 @@ class AlertTests(unittest.TestCase):
     def alerts(self, states, now, codes=CODES):
         return c.assess(queues(*states), codes, now)
 
-    def test_a_campaign_is_quiet_for_72_hours_then_names_the_missing_leagues(self):
+    def test_a_campaign_is_quiet_for_5_days_then_names_the_missing_leagues(self):
         state = campaign()
         finish(state, ["fr1"])
         state["leagues"]["l1"].update(state="retry")
-        self.assertEqual(self.alerts([state], MON + 71 * HOUR), [])
-        (alert,) = self.alerts([state], MON + 72 * HOUR)
-        self.assertIn("run-1 (2026-W46) non terminée après 3 j 0 h", alert)
+        self.assertEqual(self.alerts([state], MON + 72 * HOUR), [])        # the old threshold
+        self.assertEqual(self.alerts([state], MON + 108 * HOUR), [])       # 4.5 days: week 50
+        self.assertEqual(self.alerts([state], MON + 119 * HOUR), [])
+        (alert,) = self.alerts([state], MON + 120 * HOUR)
+        self.assertIn("run-1 (2026-W46) non terminée après 5 j 0 h", alert)
         self.assertIn("1/3 ligues à jour", alert)
         self.assertIn("l1 (à reprendre)", alert)
         self.assertIn("es1 (en attente)", alert)
@@ -123,12 +125,12 @@ class AlertTests(unittest.TestCase):
     def test_a_long_list_is_cut_but_counted(self):
         codes = [f"l{i:02d}" for i in range(20)]
         state = campaign(leagues=codes)
-        (alert,) = self.alerts([state], MON + 80 * HOUR, codes)
+        (alert,) = self.alerts([state], MON + 121 * HOUR, codes)
         self.assertIn("l00 (en attente)", alert)
         self.assertIn(f"… (+{20 - c.LISTED})", alert)
         self.assertNotIn("l19", alert)
 
-    def test_a_suspended_campaign_is_a_reminder_after_12_hours_not_72(self):
+    def test_a_suspended_campaign_is_a_reminder_after_12_hours_not_5_days(self):
         state = campaign(status="suspended")
         state["reason"] = "checkpoint_storage"
         state["leagues"]["fr1"].update(state="suspended", started=MON + HOUR)
@@ -154,7 +156,7 @@ class AlertTests(unittest.TestCase):
 
     def test_nothing_left_to_do_is_never_reported_as_late(self):
         state = finish(campaign())                     # every league done, status not yet updated
-        self.assertEqual(self.alerts([state], MON + 100 * HOUR), [])
+        self.assertEqual(self.alerts([state], MON + 130 * HOUR), [])
 
     def test_finished_and_closed_campaigns_raise_nothing(self):
         done = finish(campaign(status="complete"))
@@ -325,7 +327,7 @@ class WatchTests(unittest.TestCase):
     def test_late_campaign_is_annotated_as_an_error_with_its_leagues(self):
         self.store.states = [campaign()]
         with patch("builtins.print") as printed:
-            alerts = runner.watch(self.store, str(self.summary), now=MON + 80 * HOUR,
+            alerts = runner.watch(self.store, str(self.summary), now=MON + 121 * HOUR,
                                   codes=CODES)
         self.assertEqual(len(alerts), 1)
         message = printed.call_args.args[0]
@@ -337,7 +339,8 @@ class WatchTests(unittest.TestCase):
         env = {"GITHUB_RUN_ID": "5", "GITHUB_STEP_SUMMARY": str(self.summary)}
         for states, now, expect_failure in (
                 ([finish(campaign(status="complete"))], MON + 10 * HOUR, False),
-                ([campaign()], MON + 80 * HOUR, True)):
+                ([campaign()], MON + 100 * HOUR, False),        # 4 days: still on time
+                ([campaign()], MON + 121 * HOUR, True)):
             self.store.states = states
             with patch.dict(os.environ, env), \
                  patch.object(sys, "argv", ["collection_queue.py", "watch"]), \
@@ -355,7 +358,7 @@ class WatchTests(unittest.TestCase):
         self.store.states = [campaign()]
         before = copy.deepcopy(self.store.states)
         with patch("builtins.print"):
-            runner.watch(self.store, None, now=MON + 80 * HOUR, codes=CODES)
+            runner.watch(self.store, None, now=MON + 121 * HOUR, codes=CODES)
         self.assertEqual(self.store.states, before)
         self.assertEqual((self.store.created, self.store.saved), ([], 0))
 

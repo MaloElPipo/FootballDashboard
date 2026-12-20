@@ -129,8 +129,11 @@ des garde-fous (`tm_queue_completeness.py`) garantissent la semaine.
 - **Alertes.** Dernière étape du workflow, en lecture seule : elle échoue le run et
   annote les ligues concernées, sans jamais sauter une étape de collecte ou de
   publication. Trois situations :
-  - campagne **active depuis plus de 72 h** et non terminée, avec les ligues restantes
-    et leur état ;
+  - campagne **active depuis plus de 5 jours (120 h)** et non terminée, avec les ligues
+    restantes et leur état. Le seuil suit les durées observées de novembre à décembre
+    2026 (de 2,1 à 4,5 jours : passages du cron espacés, pauses de Transfermarkt) ; à
+    72 h, l'alerte faisait échouer des runs de campagnes qui progressaient normalement
+    (7 runs rouges en deux semaines) ;
   - campagne **suspendue ou en `access_hold`** sans décision depuis plus de **12 h**
     (dernière activité enregistrée) ;
   - **semaine sans campagne 24 h après son ouverture**, avec la campagne qui la bloque

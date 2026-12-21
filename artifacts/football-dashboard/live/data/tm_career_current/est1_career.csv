@@ -11,7 +11,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 488189,Aleksander Iljin,2026,ECLQ,22783,False,4,0,0,0,0,0,0,0,0
 1450428,Moussa Sambe,2026,ESTP,43214,False,1,1,0,90,2,0,0,0,0
 1450428,Moussa Sambe,2026,ECLQ,5771,False,4,1,0,8,0,0,0,0,0
-199000,Rauno Sappinen,2026,ZYP1,1402,False,14,8,0,397,0,0,0,0,0
+199000,Rauno Sappinen,2026,ZYP1,1402,False,15,9,0,416,0,0,0,0,0
 199000,Rauno Sappinen,2026,ECLQ,1002,False,4,4,0,375,0,0,0,0,0
 199000,Rauno Sappinen,2026,CPO1,1402,False,1,0,0,0,0,0,0,0,0
 199000,Rauno Sappinen,2026,CLQ,1002,False,2,2,0,180,1,0,0,0,0
@@ -46,6 +46,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 899388,Gregor Roivassepp,2026,ESTP,23368,False,3,2,0,176,0,0,0,0,0
 1195971,Alexander Medvedev,2026,ESTP,23368,False,1,0,0,0,0,0,0,0,0
 656599,Kaspar Roomussaar,2026,ESTP,48277,False,3,3,0,225,0,0,0,0,1
+488295,Joonas Vahermägi,2026,ESTP,23368,False,2,2,0,161,0,0,0,0,0
 117401,Karl Andre Vallner,2026,UNLC,6133,True,6,0,0,0,0,0,0,0,0
 117401,Karl Andre Vallner,2026,ESTP,5771,False,2,0,0,0,0,0,0,0,0
 117401,Karl Andre Vallner,2026,ECLQ,5771,False,4,4,0,390,0,0,0,0,0
@@ -298,8 +299,8 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 570900,Nikita Ivanov,2026,ECLQ,22783,False,4,3,0,103,0,2,0,0,1
 1169335,Oleksandr Musolitin,2026,ESTP,22783,False,2,2,0,117,0,0,0,0,1
 1169335,Oleksandr Musolitin,2026,ECLQ,22783,False,4,4,0,279,1,1,0,0,1
-356916,Kristjan Kask,2026,ESTP,22783,False,2,0,0,0,0,0,0,0,0
-356916,Kristjan Kask,2026,ECLQ,22783,False,4,0,0,0,0,0,0,0,0
+356916,Kristjan Kask,2026,ESTP,22783,False,2,0,2,0,0,0,0,0,0
+356916,Kristjan Kask,2026,ECLQ,22783,False,4,0,4,0,0,0,0,0,0
 166743,Bogdan Vastsuk,2026,ESTP,22783,False,2,1,0,45,0,0,0,0,0
 166743,Bogdan Vastsuk,2026,ECLQ,22783,False,4,4,0,331,0,0,0,0,0
 1012730,Tiago Baptista,2026,ESTP,22783,False,2,2,0,116,2,0,0,0,0
@@ -340,8 +341,8 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 133770,Nikita Baranov,2026,ECLQ,23371,False,6,6,0,530,0,0,0,0,1
 707986,Kristofer Käit,2026,ESTP,23371,False,1,1,0,90,0,0,0,0,0
 707986,Kristofer Käit,2026,ECLQ,23371,False,2,0,0,0,0,0,0,0,0
-192285,Gerdo Juhkam,2026,ESTP,23371,False,1,0,0,0,0,0,0,0,0
-192285,Gerdo Juhkam,2026,ECLQ,23371,False,6,0,0,0,0,0,0,0,0
+192285,Gerdo Juhkam,2026,ESTP,23371,False,1,0,1,0,0,0,0,0,0
+192285,Gerdo Juhkam,2026,ECLQ,23371,False,6,0,6,0,0,0,0,0,0
 149534,Hindrek Ojamaa,2026,ESTP,23371,False,1,0,0,0,0,0,0,0,0
 149534,Hindrek Ojamaa,2026,ECLQ,23371,False,6,1,0,68,0,0,0,0,0
 779023,Oskar Hoim,2026,ESTP,23371,False,1,1,0,90,0,0,0,0,0
@@ -391,7 +392,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 321915,Marko Lipp,2026,ESTP,33579,False,3,1,0,90,0,0,0,0,0
 363568,Markkus Seppik,2026,ESTP,33579,False,3,2,0,180,1,0,0,0,1
 422795,Joonas Sild,2026,ESTP,33579,False,3,1,0,90,0,0,0,0,1
-293767,Magnus Villota,2026,ESTP,33579,False,3,0,0,0,0,0,0,0,0
+293767,Magnus Villota,2026,ESTP,33579,False,3,0,2,0,0,0,0,0,0
 520822,Siim Aer,2026,ESTP,33579,False,3,3,0,264,0,0,0,0,0
 1188552,Johann Gregor Allas,2026,U19Q,25907,True,3,3,0,270,0,0,0,0,1
 1188552,Johann Gregor Allas,2026,ESTP,33579,False,3,1,0,90,0,0,0,0,0
@@ -428,7 +429,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 998681,Cristian Campagna,2026,ESTP,7130,False,4,2,0,196,0,0,0,0,1
 863502,Tomás Berardozzi,2026,ESTP,7130,False,3,2,0,120,1,0,0,0,0
 550027,Eriks Santos,2026,ESTP,7130,False,4,3,0,165,0,0,0,0,0
-238526,Aleksandr Ivanyushin,2026,ESTP,7130,False,4,3,0,255,0,0,0,0,0
+238526,Aleksandr Ivanjusin,2026,ESTP,7130,False,4,3,0,255,0,0,0,0,0
 579036,Aleksander Filatov,2026,FS,28243,True,5,0,0,0,0,0,0,0,0
 579036,Aleksander Filatov,2026,ESTP,7130,False,4,4,0,336,0,0,0,0,0
 490992,Sergei Kondrattsev,2026,ESTP,7130,False,4,4,0,294,0,0,0,0,1
@@ -487,7 +488,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 180806,Pavel Marin,2026,U19Q,25907,True,3,0,0,0,0,0,0,0,0
 180806,Pavel Marin,2026,FS,25907,True,2,0,0,0,0,0,0,0,0
 180806,Pavel Marin,2026,ESTP,43214,False,3,1,0,86,0,0,0,0,0
-1396132,Chilem Williams Ignatius,2026,GRS2,7185,False,15,12,0,826,0,0,0,0,2
+1396132,Chilem Williams Ignatius,2026,GRS2,7185,False,16,12,0,826,0,0,0,0,2
 1396132,Chilem Williams Ignatius,2026,GRP,7185,False,1,1,0,21,0,0,0,0,0
 1396132,Chilem Williams Ignatius,2026,ESTP,43214,False,2,0,0,0,0,0,0,0,0
 898531,Robin Müür,2026,ESTP,43214,False,3,2,0,70,1,0,0,0,0
@@ -590,7 +591,6 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 898488,Johann Vahermägi,2026,ESTP,23368,False,3,3,0,197,0,0,0,0,0
 1188551,Mikhail Dzemesjuk,2026,U19Q,25907,True,3,0,0,0,0,0,0,0,0
 1188551,Mikhail Dzemesjuk,2026,ESTP,23368,False,3,1,0,90,0,0,0,0,0
-488295,Joonas Vahermägi,2026,ESTP,23368,False,3,2,0,161,0,0,0,0,0
 1114837,Joosep Kobin,2026,ESTP,23368,False,3,0,0,0,0,0,0,0,0
 1114839,Joosep Lonks,2026,ESTP,23368,False,3,3,0,42,1,0,0,0,0
 1114838,Kristofer Leedo,2026,ESTP,23368,False,2,1,0,34,0,0,0,0,0

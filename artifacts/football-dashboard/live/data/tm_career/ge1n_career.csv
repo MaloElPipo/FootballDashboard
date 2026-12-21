@@ -78,7 +78,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 669305,Viktor Bliznichenko,2025,UKR1,39097,False,4,1,0,18,0,0,0,0,0
 669305,Viktor Bliznichenko,2025,GESC,253,False,2,0,0,0,0,0,0,0,0
 669305,Viktor Bliznichenko,2025,GEP1,22842,False,5,5,0,341,1,0,0,0,0
-669305,Viktor Bliznichenko,2025,GE2P,22842,False,1,1,0,90,0,3,0,0,0
+669305,Viktor Bliznichenko,2025,GE2P,22842,False,2,2,0,178,0,3,0,0,0
 669305,Viktor Bliznichenko,2025,GE1N,253,False,19,5,0,182,0,1,0,0,0
 669305,Viktor Bliznichenko,2025,GE1N,22842,False,17,14,1,1025,2,2,0,0,4
 669305,Viktor Bliznichenko,2024,UKRP,39097,False,2,2,0,199,0,0,0,0,1
@@ -140,7 +140,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 923513,Dmytro Dobranskyi,2021,UA3L,61914,False,19,7,0,166,0,0,0,0,0
 923513,Dmytro Dobranskyi,2021,SK2,34775,False,1,1,0,16,0,0,0,0,0
 688309,Wellissol,2026,UAEP,51771,False,4,1,0,26,0,0,0,0,0
-688309,Wellissol,2026,UAE2,51771,False,12,7,0,365,5,0,0,0,1
+688309,Wellissol,2026,UAE2,51771,False,13,8,0,435,5,0,0,0,1
 688309,Wellissol,2025,GE1N,29675,False,19,19,0,1247,9,0,0,0,3
 688309,Wellissol,2024,GEP1,29675,False,2,2,0,202,0,0,0,0,1
 688309,Wellissol,2024,GE1N,29675,False,18,17,0,1227,3,1,0,0,1
@@ -227,7 +227,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1383711,Goga Pipia,2024,GEO2,31555,False,36,7,0,240,0,0,0,0,2
 1390107,Ilia Katsiashvili,2025,GEP1,98682,False,1,1,0,6,0,0,0,0,1
 1390107,Ilia Katsiashvili,2025,GEO2,98682,False,17,10,0,212,1,0,0,0,0
-1390107,Ilia Katsiashvili,2025,GE2P,98682,False,1,1,0,12,0,0,0,0,0
+1390107,Ilia Katsiashvili,2025,GE2P,98682,False,2,2,0,24,0,0,0,0,0
 1390107,Ilia Katsiashvili,2025,GE1N,22842,False,19,7,0,36,0,0,0,0,0
 1390107,Ilia Katsiashvili,2024,GEP1,32910,False,1,1,0,50,0,0,0,0,0
 1390107,Ilia Katsiashvili,2024,GEP1,22842,False,1,0,0,0,0,0,0,0,0
@@ -259,7 +259,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 926174,Givi Khachidze,2025,GESC,41133,False,2,1,0,5,0,0,0,0,0
 926174,Givi Khachidze,2025,GEP1,41133,False,1,0,0,0,0,0,0,0,0
 926174,Givi Khachidze,2025,GEP1,22842,False,4,3,0,103,0,0,0,0,0
-926174,Givi Khachidze,2025,GE2P,22842,False,1,0,0,0,0,0,0,0,0
+926174,Givi Khachidze,2025,GE2P,22842,False,2,0,0,0,0,0,0,0,0
 926174,Givi Khachidze,2025,GE1N,41133,False,19,7,0,71,0,0,0,0,1
 926174,Givi Khachidze,2025,GE1N,22842,False,17,12,0,401,0,0,0,0,0
 926174,Givi Khachidze,2025,ECLQ,41133,False,2,0,0,0,0,0,0,0,0
@@ -303,7 +303,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1077427,Tsotne Berelidze,2022,GEO2,31555,False,3,2,0,118,0,0,0,0,0
 1077427,Tsotne Berelidze,2022,FS,48174,True,3,3,0,75,0,0,0,0,1
 1077427,Tsotne Berelidze,2022,FS,25740,True,1,1,0,11,0,0,0,0,0
-461941,Manuel Pami,2026,PT3A,74155,False,12,5,0,136,0,0,0,0,2
+461941,Manuel Pami,2026,PT3A,74155,False,13,5,0,136,0,0,0,0,2
 461941,Manuel Pami,2026,POPO,74155,False,2,1,0,24,0,0,0,0,1
 461941,Manuel Pami,2025,GEP1,1799,False,1,0,0,0,0,0,0,0,0
 461941,Manuel Pami,2025,GE1N,1799,False,19,12,0,507,0,0,0,0,3
@@ -350,36 +350,6 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1434779,Nana-Kofi Donkor,2024,GEP1,31555,False,1,0,0,0,0,0,0,0,0
 1434779,Nana-Kofi Donkor,2024,GEO2,31555,False,20,8,0,155,2,0,0,0,3
 1434779,Nana-Kofi Donkor,2024,GE1N,663,False,9,2,0,53,1,0,0,0,0
-430592,Nikoloz Kutateladze,2026,ESTP,5771,False,2,1,0,75,2,0,0,0,0
-430592,Nikoloz Kutateladze,2025,RUP,49702,False,1,0,1,0,0,0,0,0,0
-430592,Nikoloz Kutateladze,2025,RU1,49702,False,2,0,2,0,0,0,0,0,0
-430592,Nikoloz Kutateladze,2025,GEP1,1799,False,2,0,0,0,0,0,0,0,0
-430592,Nikoloz Kutateladze,2025,GE1N,1799,False,20,14,0,444,1,0,0,0,1
-430592,Nikoloz Kutateladze,2025,EST1,5771,False,15,13,0,668,4,4,0,0,1
-430592,Nikoloz Kutateladze,2024,RUP,49702,False,6,2,0,138,0,1,0,0,1
-430592,Nikoloz Kutateladze,2024,RU1,49702,False,18,3,0,29,0,0,2,0,0
-430592,Nikoloz Kutateladze,2024,GEP1,28971,False,1,0,0,0,0,0,0,0,0
-430592,Nikoloz Kutateladze,2024,GE1N,663,False,18,7,0,91,0,0,0,0,0
-430592,Nikoloz Kutateladze,2024,GE1N,28971,False,18,12,0,458,1,0,0,0,1
-430592,Nikoloz Kutateladze,2023,RUSR,49702,False,2,2,0,45,0,0,3,1,0
-430592,Nikoloz Kutateladze,2023,RUP,49702,False,3,3,0,169,0,0,0,0,0
-430592,Nikoloz Kutateladze,2023,RU1,49702,False,23,18,0,614,2,4,8,3,1
-430592,Nikoloz Kutateladze,2023,FR2,11273,False,5,0,0,0,0,0,0,0,0
-430592,Nikoloz Kutateladze,2023,2DVB,116735,False,3,3,0,186,0,0,0,0,0
-430592,Nikoloz Kutateladze,2022,FRC,11273,False,6,0,0,0,0,0,0,0,0
-430592,Nikoloz Kutateladze,2022,FR5L,60456,False,7,7,0,392,1,0,0,0,0
-430592,Nikoloz Kutateladze,2022,FR2,11273,False,38,0,0,0,0,0,0,0,0
-430592,Nikoloz Kutateladze,2021,RUJL,6189,False,4,3,0,168,2,0,0,0,1
-430592,Nikoloz Kutateladze,2021,RU2,40280,False,38,18,0,413,0,1,0,0,1
-430592,Nikoloz Kutateladze,2020,RUJL,6189,False,28,26,0,1606,11,5,0,0,4
-430592,Nikoloz Kutateladze,2020,RU2,40280,False,42,2,0,7,0,0,0,0,1
-430592,Nikoloz Kutateladze,2019,RUJL,6189,False,17,15,0,1156,4,2,0,0,0
-430592,Nikoloz Kutateladze,2019,RU2,40280,False,15,2,0,22,0,0,0,0,0
-430592,Nikoloz Kutateladze,2018,RU1,2700,False,2,0,2,0,0,0,0,0,0
-430592,Nikoloz Kutateladze,2017,FS,25787,True,6,2,0,41,0,0,0,0,0
-430592,Nikoloz Kutateladze,2017,F17M,54295,False,2,0,0,0,0,0,0,0,0
-430592,Nikoloz Kutateladze,2016,FS,25787,True,3,3,0,152,0,0,0,0,1
-430592,Nikoloz Kutateladze,2016,F17M,54295,False,3,0,0,0,0,0,0,0,0
 681627,Warley,2026,ECLQ,253,False,2,0,2,0,0,0,0,0,0
 681627,Warley,2025,GESC,253,False,2,2,0,166,0,0,0,0,0
 681627,Warley,2025,GEP1,253,False,2,0,2,0,0,0,0,0,0
@@ -422,6 +392,36 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 681627,Warley,2018,BRC,1785,False,4,0,0,0,0,0,0,0,0
 681627,Warley,2018,BRA3,1785,False,18,8,0,279,0,0,0,0,0
 681627,Warley,2018,BRA1,18545,False,19,13,0,675,0,0,5,1,2
+430592,Nikoloz Kutateladze,2026,ESTP,5771,False,2,1,0,75,2,0,0,0,0
+430592,Nikoloz Kutateladze,2025,RUP,49702,False,1,0,1,0,0,0,0,0,0
+430592,Nikoloz Kutateladze,2025,RU1,49702,False,2,0,2,0,0,0,0,0,0
+430592,Nikoloz Kutateladze,2025,GEP1,1799,False,2,0,0,0,0,0,0,0,0
+430592,Nikoloz Kutateladze,2025,GE1N,1799,False,20,14,0,444,1,0,0,0,1
+430592,Nikoloz Kutateladze,2025,EST1,5771,False,15,13,0,668,4,4,0,0,1
+430592,Nikoloz Kutateladze,2024,RUP,49702,False,6,2,0,138,0,1,0,0,1
+430592,Nikoloz Kutateladze,2024,RU1,49702,False,18,3,0,29,0,0,2,0,0
+430592,Nikoloz Kutateladze,2024,GEP1,28971,False,1,0,0,0,0,0,0,0,0
+430592,Nikoloz Kutateladze,2024,GE1N,663,False,18,7,0,91,0,0,0,0,0
+430592,Nikoloz Kutateladze,2024,GE1N,28971,False,18,12,0,458,1,0,0,0,1
+430592,Nikoloz Kutateladze,2023,RUSR,49702,False,2,2,0,45,0,0,3,1,0
+430592,Nikoloz Kutateladze,2023,RUP,49702,False,3,3,0,169,0,0,0,0,0
+430592,Nikoloz Kutateladze,2023,RU1,49702,False,23,18,0,614,2,4,8,3,1
+430592,Nikoloz Kutateladze,2023,FR2,11273,False,5,0,0,0,0,0,0,0,0
+430592,Nikoloz Kutateladze,2023,2DVB,116735,False,3,3,0,186,0,0,0,0,0
+430592,Nikoloz Kutateladze,2022,FRC,11273,False,6,0,0,0,0,0,0,0,0
+430592,Nikoloz Kutateladze,2022,FR5L,60456,False,7,7,0,392,1,0,0,0,0
+430592,Nikoloz Kutateladze,2022,FR2,11273,False,38,0,0,0,0,0,0,0,0
+430592,Nikoloz Kutateladze,2021,RUJL,6189,False,4,3,0,168,2,0,0,0,1
+430592,Nikoloz Kutateladze,2021,RU2,40280,False,38,18,0,413,0,1,0,0,1
+430592,Nikoloz Kutateladze,2020,RUJL,6189,False,28,26,0,1606,11,5,0,0,4
+430592,Nikoloz Kutateladze,2020,RU2,40280,False,42,2,0,7,0,0,0,0,1
+430592,Nikoloz Kutateladze,2019,RUJL,6189,False,17,15,0,1156,4,2,0,0,0
+430592,Nikoloz Kutateladze,2019,RU2,40280,False,15,2,0,22,0,0,0,0,0
+430592,Nikoloz Kutateladze,2018,RU1,2700,False,2,0,2,0,0,0,0,0,0
+430592,Nikoloz Kutateladze,2017,FS,25787,True,6,2,0,41,0,0,0,0,0
+430592,Nikoloz Kutateladze,2017,F17M,54295,False,2,0,0,0,0,0,0,0,0
+430592,Nikoloz Kutateladze,2016,FS,25787,True,3,3,0,152,0,0,0,0,1
+430592,Nikoloz Kutateladze,2016,F17M,54295,False,3,0,0,0,0,0,0,0,0
 1565531,Gabriel Gogua,2026,U17Q,25787,True,2,2,0,180,0,0,0,0,0
 1565531,Gabriel Gogua,2026,FS,25787,True,3,2,0,150,0,0,0,0,0
 1565531,Gabriel Gogua,2026,ECLQ,663,False,4,0,0,0,0,0,0,0,0
@@ -430,7 +430,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1565531,Gabriel Gogua,2025,GEP1,31555,False,1,0,0,0,0,0,0,0,0
 1565531,Gabriel Gogua,2025,GE1N,663,False,17,1,0,15,0,0,0,0,0
 1565531,Gabriel Gogua,2025,FS,25787,True,2,2,0,82,0,0,0,0,0
-1142097,Alexandre Kutateladze,2026,ZYP1,42109,False,12,2,0,37,0,0,0,0,0
+1142097,Alexandre Kutateladze,2026,ZYP1,42109,False,13,2,0,37,0,0,0,0,0
 1142097,Alexandre Kutateladze,2026,CPO1,42109,False,1,1,0,45,0,0,0,0,1
 1142097,Alexandre Kutateladze,2025,GE1N,1799,False,18,5,0,45,0,1,0,0,0
 1142097,Alexandre Kutateladze,2024,FS,25740,True,3,3,0,66,0,0,0,0,1
@@ -533,7 +533,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 464494,Franklin Nyenetue,2019,NO1,195,False,9,0,0,0,0,0,0,0,0
 464494,Franklin Nyenetue,2018,NO45,35024,False,26,25,0,1747,15,0,0,0,3
 464494,Franklin Nyenetue,2017,NO45,35024,False,26,14,0,361,3,0,0,0,1
-1196163,Daniel Kvartskhava,2026,UCOL,41133,False,5,0,0,0,0,0,0,0,0
+1196163,Daniel Kvartskhava,2026,UCOL,41133,False,6,1,0,1,0,0,0,0,0
 1196163,Daniel Kvartskhava,2026,ELQ,41133,False,1,0,0,0,0,0,0,0,0
 1196163,Daniel Kvartskhava,2026,ECLQ,663,False,4,2,0,64,0,0,0,0,0
 1196163,Daniel Kvartskhava,2025,GESC,663,False,2,2,0,101,0,0,0,0,0
@@ -607,7 +607,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 659745,Otar Aptsiauri,2022,GE1N,663,False,19,0,0,0,0,0,0,0,0
 659745,Otar Aptsiauri,2021,GEP1,31555,False,2,0,0,0,0,0,0,0,0
 659745,Otar Aptsiauri,2020,GEP1,49315,False,1,1,0,45,0,0,0,0,0
-1184106,Giorgi Gogsadze,2026,UCOL,41133,False,5,1,0,5,0,0,0,0,0
+1184106,Giorgi Gogsadze,2026,UCOL,41133,False,6,2,0,10,0,0,0,0,0
 1184106,Giorgi Gogsadze,2026,ELQ,41133,False,4,0,0,0,0,0,0,0,0
 1184106,Giorgi Gogsadze,2026,CLQ,41133,False,4,0,0,0,0,0,0,0,0
 1184106,Giorgi Gogsadze,2025,GESC,41133,False,2,0,0,0,0,0,0,0,0
@@ -1903,7 +1903,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 55976,Giorgi Loria,2004,UEFA,663,False,6,0,0,0,0,0,0,0,0
 1193794,Saba Kharebashvili,2026,UNLB,3669,True,6,1,2,45,0,0,0,0,0
 1193794,Saba Kharebashvili,2026,U19Q,25740,True,2,1,0,90,1,0,0,0,0
-1193794,Saba Kharebashvili,2026,TR1,6890,False,12,10,1,765,0,3,5,1,3
+1193794,Saba Kharebashvili,2026,TR1,6890,False,13,11,1,822,0,3,5,1,3
 1193794,Saba Kharebashvili,2026,FS,40458,True,2,0,0,0,0,0,0,0,0
 1193794,Saba Kharebashvili,2026,ECLQ,663,False,4,0,0,0,0,0,0,0,0
 1193794,Saba Kharebashvili,2025,U21Q,12148,True,7,7,0,578,1,0,0,0,2
@@ -2224,7 +2224,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1332185,Yussif Musah,2024,FS,22978,True,2,0,0,0,0,0,0,0,0
 1460268,Albert Gomez,2026,TR1,6890,False,4,0,0,0,0,0,0,0,0
 1460268,Albert Gomez,2026,ECLQ,6890,False,2,0,2,0,0,0,0,0,0
-1460268,Albert Gomez,2026,AZ1,8031,False,11,0,0,0,0,0,0,0,0
+1460268,Albert Gomez,2026,AZ1,8031,False,12,0,0,0,0,0,0,0,0
 1460268,Albert Gomez,2026,ASPK,8031,False,1,0,0,0,0,0,0,0,0
 1460268,Albert Gomez,2025,T191,73900,False,22,16,0,1440,0,0,0,0,1
 1460268,Albert Gomez,2025,GESC,663,False,1,0,0,0,0,0,0,0,0
@@ -2308,7 +2308,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 435236,Giorgi Zaria,2015,FS,25740,True,2,1,0,45,0,0,0,0,0
 435236,Giorgi Zaria,2013,GE2H,31990,False,5,4,0,303,4,0,0,0,0
 1367128,Abdoulaye Yoro,2026,SCP,1519,False,1,1,0,27,0,0,2,0,1
-1367128,Abdoulaye Yoro,2026,SC1,1519,False,15,15,0,446,0,1,9,5,2
+1367128,Abdoulaye Yoro,2026,SC1,1519,False,16,16,0,520,0,1,13,6,2
 1367128,Abdoulaye Yoro,2026,ECLQ,6890,False,2,0,2,0,0,0,0,0,0
 1367128,Abdoulaye Yoro,2025,GESC,663,False,1,0,0,0,0,0,0,0,0
 1367128,Abdoulaye Yoro,2025,GE1N,663,False,19,16,0,1152,5,0,0,0,1
@@ -2837,8 +2837,8 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 25758,Jaba Kankava,2004,RU1,2703,False,30,12,0,565,0,0,0,0,1
 25758,Jaba Kankava,2003,U19Q,25740,True,2,2,0,138,0,0,0,0,1
 25758,Jaba Kankava,2003,CLQ,663,False,2,0,0,0,0,0,0,0,0
-825834,Rodrigo Ramos,2026,PT3A,5227,False,5,4,0,256,1,0,0,0,0
-825834,Rodrigo Ramos,2026,POPO,5227,False,1,1,0,83,0,0,0,0,0
+825834,Rodrigo Ramos,2026,PT3A,5227,False,6,5,0,346,1,0,0,0,1
+825834,Rodrigo Ramos,2026,POPO,5227,False,2,2,0,173,0,0,0,0,0
 825834,Rodrigo Ramos,2025,GESC,663,False,1,0,0,0,0,0,0,0,0
 825834,Rodrigo Ramos,2025,GE1N,663,False,19,15,0,726,2,2,0,0,1
 825834,Rodrigo Ramos,2025,ARM1,53453,False,14,9,0,219,0,0,0,0,2
@@ -2862,7 +2862,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 825834,Rodrigo Ramos,2020,PTPR,67969,False,2,2,0,180,0,0,0,0,0
 825834,Rodrigo Ramos,2020,PT23,67969,False,12,5,0,320,1,0,0,0,0
 825834,Rodrigo Ramos,2020,P232,67969,False,10,9,0,697,2,0,0,0,0
-1488390,Abdoulie Njie,2026,T191,73900,False,15,11,1,953,6,0,0,0,3
+1488390,Abdoulie Njie,2026,T191,73900,False,16,13,1,1133,7,0,0,0,4
 1488390,Abdoulie Njie,2025,T191,73900,False,12,4,0,197,1,0,0,0,1
 1488390,Abdoulie Njie,2025,GESC,663,False,1,0,0,0,0,0,0,0,0
 1488390,Abdoulie Njie,2025,GE1N,663,False,16,1,0,21,0,0,0,0,0
@@ -3140,7 +3140,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1382068,Rati Aleksidze,2024,GEO2,31555,False,36,3,0,51,0,0,0,0,0
 1382068,Rati Aleksidze,2024,GE1N,663,False,36,0,0,0,0,0,0,0,0
 1382068,Rati Aleksidze,2024,FS,48174,True,2,2,0,73,0,0,0,0,0
-539985,Tornike Megrelishvili,2026,UCOL,41133,False,5,0,0,0,0,0,0,0,0
+539985,Tornike Megrelishvili,2026,UCOL,41133,False,6,0,0,0,0,0,0,0,0
 539985,Tornike Megrelishvili,2026,ELQ,41133,False,4,1,0,12,0,0,0,0,0
 539985,Tornike Megrelishvili,2026,CLQ,41133,False,4,0,0,0,0,0,0,0,0
 539985,Tornike Megrelishvili,2025,GESC,41133,False,2,0,0,0,0,0,0,0,0
@@ -3175,7 +3175,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 539985,Tornike Megrelishvili,2018,GE1N,41133,False,36,1,0,90,0,0,0,0,0
 539985,Tornike Megrelishvili,2017,19YL,50936,False,4,0,0,0,0,0,0,0,0
 539985,Tornike Megrelishvili,2015,FS,25787,True,1,0,0,0,0,0,0,0,0
-55977,Giorgi Makaridze,2026,UCOL,41133,False,5,5,0,450,0,0,0,0,1
+55977,Giorgi Makaridze,2026,UCOL,41133,False,6,6,0,540,0,0,0,0,2
 55977,Giorgi Makaridze,2026,ELQ,41133,False,4,4,0,378,0,0,0,0,0
 55977,Giorgi Makaridze,2026,CLQ,41133,False,4,4,0,360,0,0,0,0,1
 55977,Giorgi Makaridze,2025,GESC,41133,False,2,2,0,180,0,0,0,0,0
@@ -3275,7 +3275,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 55977,Giorgi Makaridze,2007,EMQ,3669,True,3,2,0,180,0,0,0,0,0
 55977,Giorgi Makaridze,2006,U19Q,25740,True,3,1,0,90,0,0,0,0,0
 55977,Giorgi Makaridze,2006,U17Q,25787,True,2,2,0,160,0,0,0,0,0
-888024,Revaz Kurtanidze,2026,UCOL,41133,False,5,0,0,0,0,0,0,0,0
+888024,Revaz Kurtanidze,2026,UCOL,41133,False,6,0,0,0,0,0,0,0,0
 888024,Revaz Kurtanidze,2026,ELQ,41133,False,4,0,0,0,0,0,0,0,0
 888024,Revaz Kurtanidze,2026,CLQ,41133,False,4,0,0,0,0,0,0,0,0
 888024,Revaz Kurtanidze,2025,GESC,41133,False,2,0,0,0,0,0,0,0,0
@@ -3305,7 +3305,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 888024,Revaz Kurtanidze,2021,FS,25787,True,13,2,0,170,0,0,0,0,0
 888024,Revaz Kurtanidze,2020,GEP1,49315,False,1,1,0,90,0,0,0,0,0
 888024,Revaz Kurtanidze,2020,FS,25787,True,2,1,0,90,0,0,0,0,0
-1077440,Aleksandre Amisulashvili,2026,UCOL,41133,False,5,5,0,450,0,0,0,0,0
+1077440,Aleksandre Amisulashvili,2026,UCOL,41133,False,6,6,0,540,0,0,0,0,0
 1077440,Aleksandre Amisulashvili,2026,FS,40458,True,2,0,0,0,0,0,0,0,0
 1077440,Aleksandre Amisulashvili,2026,ELQ,41133,False,4,4,0,380,0,0,0,0,0
 1077440,Aleksandre Amisulashvili,2026,CLQ,41133,False,4,4,0,360,0,0,0,0,1
@@ -3334,7 +3334,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1077440,Aleksandre Amisulashvili,2022,FS,40458,True,3,2,0,180,0,0,0,0,0
 1077440,Aleksandre Amisulashvili,2022,FS,25787,True,2,1,0,90,0,0,0,0,0
 1077440,Aleksandre Amisulashvili,2021,FS,25787,True,1,1,0,90,0,0,0,0,1
-502665,Jemali-Giorgi Jinjolava,2026,UCOL,41133,False,5,5,0,450,1,0,8,2,2
+502665,Jemali-Giorgi Jinjolava,2026,UCOL,41133,False,6,6,0,490,1,0,8,2,3
 502665,Jemali-Giorgi Jinjolava,2026,ELQ,41133,False,4,4,0,390,0,0,0,0,3
 502665,Jemali-Giorgi Jinjolava,2026,CLQ,41133,False,4,4,0,360,1,0,0,0,1
 502665,Jemali-Giorgi Jinjolava,2025,GESC,41133,False,2,1,0,22,0,0,0,0,0
@@ -3383,7 +3383,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 502665,Jemali-Giorgi Jinjolava,2016,U17Q,25787,True,2,2,0,160,0,0,0,0,0
 502665,Jemali-Giorgi Jinjolava,2014,FS,25740,True,2,0,0,0,0,0,0,0,0
 351072,Vahid Selimovic,2026,UNLC,3580,True,6,4,0,360,0,0,3,0,1
-351072,Vahid Selimovic,2026,UCOL,41133,False,5,5,0,450,0,0,3,1,1
+351072,Vahid Selimovic,2026,UCOL,41133,False,6,6,0,524,0,0,3,1,1
 351072,Vahid Selimovic,2026,ELQ,41133,False,4,4,0,390,0,0,2,0,1
 351072,Vahid Selimovic,2026,CLQ,41133,False,4,4,0,345,0,0,0,0,0
 351072,Vahid Selimovic,2025,UNPO,3580,True,2,0,0,0,0,0,0,0,0
@@ -3445,7 +3445,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 351072,Vahid Selimovic,2013,F17M,46608,False,1,0,0,0,0,0,0,0,0
 351072,Vahid Selimovic,2012,F17M,46608,False,3,0,0,0,0,0,0,0,0
 351072,Vahid Selimovic,2011,FS,21646,True,2,2,0,150,0,0,0,0,0
-819419,Armel Zohouri,2026,FRC,1421,False,2,2,0,180,0,0,0,0,0
+819419,Armel Zohouri,2026,FRC,1421,False,3,3,0,261,0,0,0,0,0
 819419,Armel Zohouri,2026,FR2,1421,False,15,7,3,349,0,3,2,0,1
 819419,Armel Zohouri,2026,CLQ,41133,False,2,2,0,176,0,0,0,0,0
 819419,Armel Zohouri,2025,MO1N,2481,False,2,0,0,0,0,0,0,0,0
@@ -3528,7 +3528,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 540658,Jean-Marc Tiboué,2017,FRYC,10873,False,1,0,0,0,0,0,0,0,0
 540658,Jean-Marc Tiboué,2017,FR5A,10872,False,1,1,0,90,0,0,0,0,0
 540658,Jean-Marc Tiboué,2017,19YL,62105,False,1,0,0,0,0,0,0,0,0
-716810,Phillip Cancar,2026,UCOL,41133,False,5,1,0,84,0,0,0,0,0
+716810,Phillip Cancar,2026,UCOL,41133,False,6,1,0,84,0,0,0,0,0
 716810,Phillip Cancar,2026,ELQ,41133,False,1,0,0,0,0,0,0,0,0
 716810,Phillip Cancar,2025,GEP1,41133,False,1,1,0,90,0,0,0,0,1
 716810,Phillip Cancar,2025,GE1N,41133,False,16,8,0,559,1,0,0,0,2
@@ -3547,7 +3547,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 716810,Phillip Cancar,2020,FFAC,36100,False,2,0,0,0,0,0,0,0,0
 716810,Phillip Cancar,2020,AUS1,36100,False,26,0,0,0,0,0,0,0,0
 716810,Phillip Cancar,2019,KR2,485,False,10,4,0,138,0,0,0,0,1
-319447,Giorgi Kobuladze,2026,UCOL,41133,False,4,4,0,259,1,0,3,3,2
+319447,Giorgi Kobuladze,2026,UCOL,41133,False,6,5,0,349,1,0,3,3,2
 319447,Giorgi Kobuladze,2026,ELQ,41133,False,4,4,0,331,0,0,1,0,1
 319447,Giorgi Kobuladze,2026,CLQ,41133,False,4,4,0,166,0,0,0,0,0
 319447,Giorgi Kobuladze,2025,GESC,41133,False,2,2,0,25,0,0,0,0,0
@@ -3674,7 +3674,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 152651,Terence Kongolo,2010,17EU,10933,True,5,4,0,340,1,0,0,0,0
 152651,Terence Kongolo,2009,FS,39118,True,6,4,0,320,1,0,0,0,1
 152651,Terence Kongolo,2008,FS,34684,True,2,2,0,101,0,0,0,0,0
-1392025,Nikoloz Bochorishvili,2026,UCOL,41133,False,5,2,0,18,0,0,0,0,0
+1392025,Nikoloz Bochorishvili,2026,UCOL,41133,False,6,2,0,18,0,0,0,0,0
 1392025,Nikoloz Bochorishvili,2026,FS,48174,True,2,0,0,0,0,0,0,0,0
 1392025,Nikoloz Bochorishvili,2026,ELQ,41133,False,4,2,0,40,0,0,0,0,0
 1392025,Nikoloz Bochorishvili,2026,CLQ,41133,False,4,2,0,29,0,0,0,0,0
@@ -3690,7 +3690,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1560880,Luka Mamulashvili,2026,19YL,122621,False,1,1,0,45,0,0,0,0,0
 1560880,Luka Mamulashvili,2025,GESC,41133,False,1,0,0,0,0,0,0,0,0
 1560880,Luka Mamulashvili,2025,GE1N,41133,False,1,0,0,0,0,0,0,0,0
-1383692,Giorgi Chanturia,2026,UCOL,41133,False,5,0,0,0,0,0,0,0,0
+1383692,Giorgi Chanturia,2026,UCOL,41133,False,6,0,0,0,0,0,0,0,0
 1383692,Giorgi Chanturia,2026,ELQ,41133,False,4,0,0,0,0,0,0,0,0
 1383692,Giorgi Chanturia,2026,CLQ,41133,False,2,0,0,0,0,0,0,0,0
 1383692,Giorgi Chanturia,2025,GEP1,41133,False,2,2,0,180,0,0,0,0,1
@@ -3727,7 +3727,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1329836,Andria Bartishvili,2024,FS,40458,True,2,2,0,135,0,0,0,0,0
 1329836,Andria Bartishvili,2024,FS,25787,True,7,4,0,302,0,0,0,0,0
 1329836,Andria Bartishvili,2023,FS,25787,True,2,2,0,124,0,0,0,0,0
-412615,Giorgi Kutsia,2026,UCOL,41133,False,5,4,0,185,0,0,2,0,0
+412615,Giorgi Kutsia,2026,UCOL,41133,False,6,5,0,270,0,0,2,0,0
 412615,Giorgi Kutsia,2026,ELQ,41133,False,4,4,0,186,0,0,0,0,0
 412615,Giorgi Kutsia,2026,CLQ,41133,False,4,4,0,172,0,2,0,0,0
 412615,Giorgi Kutsia,2025,UKRP,26459,False,2,2,0,172,0,1,0,0,0
@@ -3776,7 +3776,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 412615,Giorgi Kutsia,2015,FS,48174,True,1,1,0,62,0,0,0,0,0
 412615,Giorgi Kutsia,2015,FS,40458,True,1,1,0,80,0,0,0,0,0
 412615,Giorgi Kutsia,2015,FS,25787,True,2,2,0,160,0,1,0,0,0
-1240709,Nikoloz Dadiani,2026,UCOL,41133,False,5,5,0,426,0,0,3,1,2
+1240709,Nikoloz Dadiani,2026,UCOL,41133,False,6,6,0,516,0,0,4,1,3
 1240709,Nikoloz Dadiani,2026,ELQ,41133,False,4,4,0,361,0,1,1,0,2
 1240709,Nikoloz Dadiani,2026,CLQ,41133,False,4,4,0,360,0,0,0,0,1
 1240709,Nikoloz Dadiani,2025,U21Q,12148,True,10,10,0,812,1,0,0,0,2
@@ -3793,7 +3793,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1240709,Nikoloz Dadiani,2023,GESC,41133,False,2,0,0,0,0,0,0,0,0
 1240709,Nikoloz Dadiani,2023,GEP1,41133,False,1,1,0,82,0,1,0,0,0
 1240709,Nikoloz Dadiani,2023,GE1N,41133,False,36,11,0,259,0,0,0,0,1
-819493,Eldar Kuliyev,2026,UCOL,41133,False,5,2,0,12,0,0,0,0,1
+819493,Eldar Kuliyev,2026,UCOL,41133,False,6,3,0,17,0,0,0,0,1
 819493,Eldar Kuliyev,2026,ELQ,41133,False,4,2,0,15,0,0,0,0,1
 819493,Eldar Kuliyev,2026,CLQ,41133,False,4,2,0,25,0,0,0,0,1
 819493,Eldar Kuliyev,2025,GESC,41133,False,2,1,0,6,0,0,0,0,0
@@ -3818,7 +3818,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 819493,Eldar Kuliyev,2020,UKRP,6993,False,2,0,0,0,0,0,0,0,0
 819493,Eldar Kuliyev,2020,UKR1,6993,False,23,7,0,325,0,0,0,0,1
 819493,Eldar Kuliyev,2017,FS,43038,True,1,1,0,80,0,0,0,0,0
-1093929,Lucas Café,2026,UCOL,41133,False,5,5,0,276,0,0,4,1,3
+1093929,Lucas Café,2026,UCOL,41133,False,6,6,0,292,0,0,5,1,4
 1093929,Lucas Café,2026,ELQ,41133,False,4,1,3,19,0,0,2,0,0
 1093929,Lucas Café,2026,CLQ,41133,False,4,3,1,84,0,0,0,0,1
 1093929,Lucas Café,2025,GESC,41133,False,2,0,2,0,0,0,0,0,0
@@ -3838,7 +3838,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1093929,Lucas Café,2022,SPjr,67024,False,6,6,0,391,2,0,0,0,0
 1093929,Lucas Café,2022,BRA2,37474,False,26,0,0,0,0,0,0,0,0
 1093929,Lucas Café,2021,SPjr,67024,False,6,6,0,143,1,1,0,0,0
-234341,Bakar Kardava,2026,UCOL,41133,False,5,5,0,445,0,0,2,0,1
+234341,Bakar Kardava,2026,UCOL,41133,False,6,6,0,534,0,0,3,0,1
 234341,Bakar Kardava,2026,ELQ,41133,False,4,4,0,347,0,0,1,1,0
 234341,Bakar Kardava,2026,CLQ,41133,False,4,4,0,325,1,0,0,0,0
 234341,Bakar Kardava,2025,GESC,41133,False,2,2,0,180,0,0,0,0,0
@@ -3889,7 +3889,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 234341,Bakar Kardava,2013,GEPO,22842,False,2,1,0,90,0,0,0,0,0
 234341,Bakar Kardava,2013,GE2H,22842,False,24,15,0,1038,2,0,0,0,0
 234341,Bakar Kardava,2012,GE2H,31990,False,29,21,0,1452,1,0,0,0,1
-364295,Ibrahim Alhassan,2026,UCOL,41133,False,5,4,0,57,0,0,0,0,1
+364295,Ibrahim Alhassan,2026,UCOL,41133,False,6,5,0,73,0,0,0,0,1
 364295,Ibrahim Alhassan,2026,ELQ,41133,False,4,4,0,211,0,0,0,0,2
 364295,Ibrahim Alhassan,2026,CLQ,41133,False,4,2,0,40,0,0,0,0,0
 364295,Ibrahim Alhassan,2025,POPO,8189,False,3,2,0,66,0,0,0,0,1
@@ -4041,7 +4041,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1237751,Tsotne Khechikashvili,2024,GEP1,49315,False,2,1,0,1,0,0,0,0,0
 1237751,Tsotne Khechikashvili,2024,GEO2,49315,False,36,16,0,182,0,0,0,0,2
 1237751,Tsotne Khechikashvili,2023,SK19,18752,False,12,5,0,60,0,0,0,0,0
-945467,Amiran Dzagania,2026,UCOL,41133,False,5,5,0,429,1,0,3,2,0
+945467,Amiran Dzagania,2026,UCOL,41133,False,6,6,0,519,1,0,6,3,1
 945467,Amiran Dzagania,2026,ELQ,41133,False,4,4,0,120,0,0,2,0,1
 945467,Amiran Dzagania,2026,CLQ,41133,False,4,2,0,27,0,0,0,0,1
 945467,Amiran Dzagania,2025,GESC,41133,False,2,2,0,119,0,0,0,0,0
@@ -4063,33 +4063,9 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 945467,Amiran Dzagania,2020,GEP1,751,False,1,0,0,0,0,0,0,0,0
 945467,Amiran Dzagania,2020,GEP1,31868,False,1,1,0,73,0,0,0,0,0
 945467,Amiran Dzagania,2020,GEO2,751,False,36,11,0,363,0,1,0,0,0
-916242,Nika Sikharulashvili,2026,UCOL,41133,False,5,5,0,427,0,2,2,0,0
-916242,Nika Sikharulashvili,2026,ELQ,41133,False,4,4,0,366,1,2,2,1,1
-916242,Nika Sikharulashvili,2026,CLQ,41133,False,4,4,0,331,3,1,0,0,0
-916242,Nika Sikharulashvili,2025,GESC,41133,False,2,1,0,31,0,0,0,0,0
-916242,Nika Sikharulashvili,2025,GEP1,41133,False,2,1,0,19,0,0,0,0,0
-916242,Nika Sikharulashvili,2025,GE1N,41133,False,36,19,0,1420,2,3,0,0,1
-916242,Nika Sikharulashvili,2024,S2PA,21600,False,8,0,0,0,0,0,0,0,0
-916242,Nika Sikharulashvili,2024,GRS2,21600,False,18,16,2,705,1,0,0,0,1
-916242,Nika Sikharulashvili,2024,GRP,21600,False,2,2,0,182,0,0,0,0,0
-916242,Nika Sikharulashvili,2024,GEP1,31555,False,1,0,0,0,0,0,0,0,0
-916242,Nika Sikharulashvili,2024,GEO2,31555,False,20,12,0,257,2,0,0,0,1
-916242,Nika Sikharulashvili,2024,ECLQ,663,False,2,0,0,0,0,0,0,0,0
-916242,Nika Sikharulashvili,2023,U21Q,12148,True,1,1,0,29,0,0,0,0,0
-916242,Nika Sikharulashvili,2023,GESC,663,False,2,1,0,45,0,0,0,0,0
-916242,Nika Sikharulashvili,2023,GEP1,663,False,1,0,0,0,0,0,0,0,0
-916242,Nika Sikharulashvili,2023,GEO2,31555,False,1,1,0,59,0,0,0,0,0
-916242,Nika Sikharulashvili,2023,GE1N,663,False,19,11,0,569,1,0,0,0,2
-916242,Nika Sikharulashvili,2023,FS,12148,True,1,1,0,17,0,0,0,0,0
-916242,Nika Sikharulashvili,2022,GEO2,31555,False,36,30,0,1981,4,6,0,0,2
-916242,Nika Sikharulashvili,2022,GE1N,663,False,1,1,0,4,0,1,0,0,0
-916242,Nika Sikharulashvili,2021,U19Q,25740,True,6,3,0,95,0,0,0,0,1
-916242,Nika Sikharulashvili,2021,GEP1,31555,False,2,2,0,98,0,1,0,0,0
-916242,Nika Sikharulashvili,2021,FS,25740,True,8,6,0,105,1,1,0,0,0
-916242,Nika Sikharulashvili,2020,GEP1,31555,False,2,1,0,25,0,0,0,0,0
 264137,Giorgi Beridze,2026,UNGP,708,False,1,0,0,0,0,0,0,0,0
 264137,Giorgi Beridze,2026,UNG1,708,False,7,0,0,0,0,0,0,0,0
-264137,Giorgi Beridze,2026,UCOL,41133,False,4,0,4,0,0,0,0,0,0
+264137,Giorgi Beridze,2026,UCOL,41133,False,5,0,5,0,0,0,0,0,0
 264137,Giorgi Beridze,2025,UNGP,708,False,1,1,0,74,0,0,0,0,0
 264137,Giorgi Beridze,2025,UNG1,708,False,33,24,0,1256,2,3,27,10,1
 264137,Giorgi Beridze,2025,GE1N,41133,False,11,10,0,371,1,0,0,0,0
@@ -4169,7 +4145,31 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 264137,Giorgi Beridze,2013,ELQ,32017,False,6,0,0,0,0,0,0,0,0
 264137,Giorgi Beridze,2012,U17Q,25787,True,6,3,0,72,0,0,0,0,0
 264137,Giorgi Beridze,2012,FS,25787,True,9,4,0,124,0,0,0,0,0
-682856,Zviad Natchkebia,2026,UCOL,41133,False,5,5,0,324,0,0,2,0,1
+916242,Nika Sikharulashvili,2026,UCOL,41133,False,6,6,0,501,0,2,2,0,0
+916242,Nika Sikharulashvili,2026,ELQ,41133,False,4,4,0,366,1,2,2,1,1
+916242,Nika Sikharulashvili,2026,CLQ,41133,False,4,4,0,331,3,1,0,0,0
+916242,Nika Sikharulashvili,2025,GESC,41133,False,2,1,0,31,0,0,0,0,0
+916242,Nika Sikharulashvili,2025,GEP1,41133,False,2,1,0,19,0,0,0,0,0
+916242,Nika Sikharulashvili,2025,GE1N,41133,False,36,19,0,1420,2,3,0,0,1
+916242,Nika Sikharulashvili,2024,S2PA,21600,False,8,0,0,0,0,0,0,0,0
+916242,Nika Sikharulashvili,2024,GRS2,21600,False,18,16,2,705,1,0,0,0,1
+916242,Nika Sikharulashvili,2024,GRP,21600,False,2,2,0,182,0,0,0,0,0
+916242,Nika Sikharulashvili,2024,GEP1,31555,False,1,0,0,0,0,0,0,0,0
+916242,Nika Sikharulashvili,2024,GEO2,31555,False,20,12,0,257,2,0,0,0,1
+916242,Nika Sikharulashvili,2024,ECLQ,663,False,2,0,0,0,0,0,0,0,0
+916242,Nika Sikharulashvili,2023,U21Q,12148,True,1,1,0,29,0,0,0,0,0
+916242,Nika Sikharulashvili,2023,GESC,663,False,2,1,0,45,0,0,0,0,0
+916242,Nika Sikharulashvili,2023,GEP1,663,False,1,0,0,0,0,0,0,0,0
+916242,Nika Sikharulashvili,2023,GEO2,31555,False,1,1,0,59,0,0,0,0,0
+916242,Nika Sikharulashvili,2023,GE1N,663,False,19,11,0,569,1,0,0,0,2
+916242,Nika Sikharulashvili,2023,FS,12148,True,1,1,0,17,0,0,0,0,0
+916242,Nika Sikharulashvili,2022,GEO2,31555,False,36,30,0,1981,4,6,0,0,2
+916242,Nika Sikharulashvili,2022,GE1N,663,False,1,1,0,4,0,1,0,0,0
+916242,Nika Sikharulashvili,2021,U19Q,25740,True,6,3,0,95,0,0,0,0,1
+916242,Nika Sikharulashvili,2021,GEP1,31555,False,2,2,0,98,0,1,0,0,0
+916242,Nika Sikharulashvili,2021,FS,25740,True,8,6,0,105,1,1,0,0,0
+916242,Nika Sikharulashvili,2020,GEP1,31555,False,2,1,0,25,0,0,0,0,0
+682856,Zviad Natchkebia,2026,UCOL,41133,False,6,6,0,409,0,0,4,0,1
 682856,Zviad Natchkebia,2026,ELQ,41133,False,4,4,0,385,1,0,6,2,1
 682856,Zviad Natchkebia,2026,CLQ,41133,False,4,4,0,360,1,1,0,0,1
 682856,Zviad Natchkebia,2025,TSP,5545,False,3,3,0,175,0,1,0,0,1
@@ -4212,7 +4212,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1335779,Stephen Ende,2024,19YL,122621,False,2,2,0,180,0,0,0,0,0
 1335779,Stephen Ende,2023,TDV,79219,False,1,1,0,90,0,0,0,0,0
 733022,Tornike Akhvlediani,2026,CLQ,41133,False,2,0,0,0,0,0,0,0,0
-733022,Tornike Akhvlediani,2026,AZ1,8956,False,15,15,0,588,1,1,0,0,2
+733022,Tornike Akhvlediani,2026,AZ1,8956,False,16,16,0,613,1,2,0,0,3
 733022,Tornike Akhvlediani,2026,ASPK,8956,False,2,2,0,134,1,0,0,0,1
 733022,Tornike Akhvlediani,2025,GESC,41133,False,2,0,0,0,0,0,0,0,0
 733022,Tornike Akhvlediani,2025,GE1N,41133,False,19,10,0,140,0,0,0,0,1
@@ -4291,7 +4291,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 319440,Guram Goshteliani,2026,CLQ,41133,False,3,0,0,0,0,0,0,0,0
 319440,Guram Goshteliani,2025,GESC,41133,False,2,0,0,0,0,0,0,0,0
 319440,Guram Goshteliani,2025,GEP1,22842,False,5,5,0,303,1,0,0,0,0
-319440,Guram Goshteliani,2025,GE2P,22842,False,1,1,0,85,0,0,0,0,0
+319440,Guram Goshteliani,2025,GE2P,22842,False,2,2,0,165,0,1,0,0,0
 319440,Guram Goshteliani,2025,GE1N,41133,False,19,17,0,730,1,0,0,0,2
 319440,Guram Goshteliani,2025,GE1N,22842,False,17,16,1,971,4,0,0,0,2
 319440,Guram Goshteliani,2025,ECLQ,41133,False,2,2,0,92,1,0,0,0,0
@@ -4345,7 +4345,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 319440,Guram Goshteliani,2014,FS,25740,True,4,4,0,360,2,0,0,0,0
 319440,Guram Goshteliani,2013,U17Q,25787,True,3,3,0,160,0,0,0,0,1
 319440,Guram Goshteliani,2013,GE2H,41133,False,26,6,0,428,2,0,0,0,0
-566671,Lado Chikhradze,2026,UCOL,41133,False,5,2,0,2,0,0,0,0,0
+566671,Lado Chikhradze,2026,UCOL,41133,False,6,2,0,2,0,0,0,0,0
 566671,Lado Chikhradze,2026,ELQ,41133,False,4,0,0,0,0,0,0,0,0
 566671,Lado Chikhradze,2026,CLQ,41133,False,4,1,0,10,0,0,0,0,0
 566671,Lado Chikhradze,2025,GEP1,41133,False,2,2,0,95,0,1,0,0,0
@@ -4705,7 +4705,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 410212,Sori Mané,2014,ITJE,12001,False,1,0,0,0,0,0,0,0,0
 410212,Sori Mané,2014,ITJ1,12001,False,26,0,0,0,0,0,0,0,0
 410212,Sori Mané,2014,CITP,12001,False,2,0,0,0,0,0,0,0,0
-462248,Jorginho,2026,UCOL,6251,False,5,3,0,103,0,0,1,0,0
+462248,Jorginho,2026,UCOL,6251,False,6,4,0,171,0,0,2,0,0
 462248,Jorginho,2026,ELQ,6251,False,2,0,0,0,0,0,0,0,0
 462248,Jorginho,2026,ECLQ,6251,False,2,0,0,0,0,0,0,0,0
 462248,Jorginho,2026,ECLQ,253,False,2,0,0,0,0,0,0,0,0
@@ -5277,7 +5277,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 292717,Giorgi Arabidze,2016,19EU,25740,True,3,3,0,270,0,0,0,0,0
 292717,Giorgi Arabidze,2015,UKRP,660,False,6,1,0,90,0,0,0,0,0
 292717,Giorgi Arabidze,2015,UKR1,660,False,15,2,0,44,0,0,0,0,0
-292717,Giorgi Arabidze,2015,UA2P,8963,False,16,3,0,151,0,0,0,0,1
+292717,Giorgi Arabidze,2015,UA2P,8963,False,16,8,0,474,2,0,0,0,1
 292717,Giorgi Arabidze,2015,U19Q,25740,True,6,4,0,255,0,0,0,0,2
 292717,Giorgi Arabidze,2015,GEPO,6365,False,2,0,0,0,0,0,0,0,0
 292717,Giorgi Arabidze,2015,GEO1,6365,False,7,0,0,0,0,0,0,0,0
@@ -5295,47 +5295,6 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 292717,Giorgi Arabidze,2013,GE2H,6365,False,26,14,0,1140,8,0,0,0,1
 292717,Giorgi Arabidze,2013,FS,40458,True,1,1,0,80,1,0,0,0,0
 292717,Giorgi Arabidze,2013,FS,25787,True,1,0,0,0,0,0,0,0,0
-900488,Aleko Basiladze,2026,TSP,697,False,3,2,0,156,0,0,0,0,0
-900488,Aleko Basiladze,2026,TS1,697,False,18,2,0,105,0,0,1,0,0
-900488,Aleko Basiladze,2026,CZ3C,7133,False,2,2,0,171,1,0,0,0,0
-900488,Aleko Basiladze,2025,U21Q,12148,True,10,8,0,543,1,0,0,0,0
-900488,Aleko Basiladze,2025,GESC,253,False,2,0,0,0,0,0,0,0,0
-900488,Aleko Basiladze,2025,GE1N,253,False,19,11,0,697,2,0,0,0,2
-900488,Aleko Basiladze,2025,FS,12148,True,2,0,0,0,0,0,0,0,0
-900488,Aleko Basiladze,2025,ECLQ,253,False,4,3,0,89,0,0,0,0,0
-900488,Aleko Basiladze,2024,GESC,253,False,2,2,0,166,0,0,0,0,0
-900488,Aleko Basiladze,2024,GEP1,253,False,1,1,0,76,0,0,0,0,0
-900488,Aleko Basiladze,2024,GE1N,253,False,36,29,0,1670,6,7,0,0,4
-900488,Aleko Basiladze,2024,FS,25740,True,2,2,0,71,0,0,0,0,0
-900488,Aleko Basiladze,2024,FS,12148,True,3,0,0,0,0,0,0,0,0
-900488,Aleko Basiladze,2024,ECLQ,253,False,4,0,0,0,0,0,0,0,0
-900488,Aleko Basiladze,2024,21EU,12148,True,3,0,0,0,0,0,0,0,0
-900488,Aleko Basiladze,2023,U21Q,12148,True,6,0,0,0,0,0,0,0,0
-900488,Aleko Basiladze,2023,U19Q,25740,True,6,6,0,278,1,0,0,0,0
-900488,Aleko Basiladze,2023,GESC,253,False,2,0,0,0,0,0,0,0,0
-900488,Aleko Basiladze,2023,GEP1,253,False,1,1,0,90,0,0,0,0,0
-900488,Aleko Basiladze,2023,GE1N,253,False,36,14,0,209,1,1,0,0,1
-900488,Aleko Basiladze,2023,FS,25740,True,5,3,0,154,1,0,0,0,0
-900488,Aleko Basiladze,2023,FS,12148,True,1,1,0,45,0,0,0,0,0
-900488,Aleko Basiladze,2023,ECLQ,253,False,4,0,0,0,0,0,0,0,0
-900488,Aleko Basiladze,2022,GESC,253,False,2,0,0,0,0,0,0,0,0
-900488,Aleko Basiladze,2022,GEP1,253,False,2,0,0,0,0,0,0,0,0
-900488,Aleko Basiladze,2022,GE1N,253,False,36,1,0,29,0,0,0,0,1
-900488,Aleko Basiladze,2022,FS,25740,True,1,0,0,0,0,0,0,0,0
-900488,Aleko Basiladze,2021,U17Q,25787,True,6,4,0,41,0,0,0,0,1
-900488,Aleko Basiladze,2021,FS,25787,True,13,10,0,407,1,0,0,0,2
-900488,Aleko Basiladze,2020,FS,25787,True,1,1,0,38,0,0,0,0,0
-1250341,Diego Deisadze,2026,ECLQ,253,False,2,2,0,56,0,0,0,0,0
-1250341,Diego Deisadze,2025,U21Q,12148,True,10,10,0,558,0,0,0,0,1
-1250341,Diego Deisadze,2025,POPU,15906,False,1,0,0,0,0,0,0,0,0
-1250341,Diego Deisadze,2025,PL1,15906,False,22,3,0,20,0,0,1,1,0
-1250341,Diego Deisadze,2025,GESC,253,False,2,2,0,76,0,1,0,0,0
-1250341,Diego Deisadze,2025,GEP1,253,False,3,3,0,175,2,0,0,0,0
-1250341,Diego Deisadze,2025,GE1N,253,False,36,35,1,2410,6,6,0,0,7
-1250341,Diego Deisadze,2025,FS,12148,True,2,2,0,107,0,0,0,0,0
-1250341,Diego Deisadze,2024,POPU,15906,False,1,0,0,0,0,0,0,0,0
-1250341,Diego Deisadze,2024,PL2,15906,False,34,3,0,47,0,0,0,0,0
-1250341,Diego Deisadze,2023,PL2,15906,False,10,2,0,17,0,0,0,0,0
 260316,Komnen Andric,2026,FS,21137,True,2,0,0,0,0,0,0,0,0
 260316,Komnen Andric,2026,ECLQ,253,False,2,2,0,147,0,0,0,0,0
 260316,Komnen Andric,2025,GESC,253,False,2,2,0,139,1,0,0,0,0
@@ -5411,6 +5370,47 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 260316,Komnen Andric,2013,FS,17383,True,1,1,0,45,0,0,0,0,0
 260316,Komnen Andric,2012,SER1,4645,False,15,5,0,75,0,0,0,0,0
 260316,Komnen Andric,2012,FS,21137,True,2,2,0,90,0,0,0,0,0
+900488,Aleko Basiladze,2026,TSP,697,False,3,2,0,156,0,0,0,0,0
+900488,Aleko Basiladze,2026,TS1,697,False,18,2,0,105,0,0,1,0,0
+900488,Aleko Basiladze,2026,CZ3C,7133,False,2,2,0,171,1,0,0,0,0
+900488,Aleko Basiladze,2025,U21Q,12148,True,10,8,0,543,1,0,0,0,0
+900488,Aleko Basiladze,2025,GESC,253,False,2,0,0,0,0,0,0,0,0
+900488,Aleko Basiladze,2025,GE1N,253,False,19,11,0,697,2,0,0,0,2
+900488,Aleko Basiladze,2025,FS,12148,True,2,0,0,0,0,0,0,0,0
+900488,Aleko Basiladze,2025,ECLQ,253,False,4,3,0,89,0,0,0,0,0
+900488,Aleko Basiladze,2024,GESC,253,False,2,2,0,166,0,0,0,0,0
+900488,Aleko Basiladze,2024,GEP1,253,False,1,1,0,76,0,0,0,0,0
+900488,Aleko Basiladze,2024,GE1N,253,False,36,29,0,1670,6,7,0,0,4
+900488,Aleko Basiladze,2024,FS,25740,True,2,2,0,71,0,0,0,0,0
+900488,Aleko Basiladze,2024,FS,12148,True,3,0,0,0,0,0,0,0,0
+900488,Aleko Basiladze,2024,ECLQ,253,False,4,0,0,0,0,0,0,0,0
+900488,Aleko Basiladze,2024,21EU,12148,True,3,0,0,0,0,0,0,0,0
+900488,Aleko Basiladze,2023,U21Q,12148,True,6,0,0,0,0,0,0,0,0
+900488,Aleko Basiladze,2023,U19Q,25740,True,6,6,0,278,1,0,0,0,0
+900488,Aleko Basiladze,2023,GESC,253,False,2,0,0,0,0,0,0,0,0
+900488,Aleko Basiladze,2023,GEP1,253,False,1,1,0,90,0,0,0,0,0
+900488,Aleko Basiladze,2023,GE1N,253,False,36,14,0,209,1,1,0,0,1
+900488,Aleko Basiladze,2023,FS,25740,True,5,3,0,154,1,0,0,0,0
+900488,Aleko Basiladze,2023,FS,12148,True,1,1,0,45,0,0,0,0,0
+900488,Aleko Basiladze,2023,ECLQ,253,False,4,0,0,0,0,0,0,0,0
+900488,Aleko Basiladze,2022,GESC,253,False,2,0,0,0,0,0,0,0,0
+900488,Aleko Basiladze,2022,GEP1,253,False,2,0,0,0,0,0,0,0,0
+900488,Aleko Basiladze,2022,GE1N,253,False,36,1,0,29,0,0,0,0,1
+900488,Aleko Basiladze,2022,FS,25740,True,1,0,0,0,0,0,0,0,0
+900488,Aleko Basiladze,2021,U17Q,25787,True,6,4,0,41,0,0,0,0,1
+900488,Aleko Basiladze,2021,FS,25787,True,13,10,0,407,1,0,0,0,2
+900488,Aleko Basiladze,2020,FS,25787,True,1,1,0,38,0,0,0,0,0
+1250341,Diego Deisadze,2026,ECLQ,253,False,2,2,0,56,0,0,0,0,0
+1250341,Diego Deisadze,2025,U21Q,12148,True,10,10,0,558,0,0,0,0,1
+1250341,Diego Deisadze,2025,POPU,15906,False,1,0,0,0,0,0,0,0,0
+1250341,Diego Deisadze,2025,PL1,15906,False,22,3,0,20,0,0,1,1,0
+1250341,Diego Deisadze,2025,GESC,253,False,2,2,0,76,0,1,0,0,0
+1250341,Diego Deisadze,2025,GEP1,253,False,3,3,0,175,2,0,0,0,0
+1250341,Diego Deisadze,2025,GE1N,253,False,36,35,1,2410,6,6,0,0,7
+1250341,Diego Deisadze,2025,FS,12148,True,2,2,0,107,0,0,0,0,0
+1250341,Diego Deisadze,2024,POPU,15906,False,1,0,0,0,0,0,0,0,0
+1250341,Diego Deisadze,2024,PL2,15906,False,34,3,0,47,0,0,0,0,0
+1250341,Diego Deisadze,2023,PL2,15906,False,10,2,0,17,0,0,0,0,0
 389441,Virgile Pinson,2026,ECLQ,253,False,2,2,0,135,0,0,0,0,0
 389441,Virgile Pinson,2025,UCOL,60368,False,6,0,0,0,0,0,0,0,0
 389441,Virgile Pinson,2025,ISRA,70178,False,7,6,0,329,0,0,7,3,2
@@ -6596,7 +6596,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1016332,Mohamed Kanté,2022,DK1,173,False,17,0,0,0,0,0,0,0,0
 1016332,Mohamed Kanté,2022,ARBC,581,False,3,0,0,0,0,0,0,0,0
 572425,Tray Fuller,2026,ECLQ,32017,False,2,0,0,0,0,0,0,0,0
-572425,Tray Fuller,2026,AZ1,37246,False,15,7,0,316,0,0,0,0,1
+572425,Tray Fuller,2026,AZ1,37246,False,16,7,0,316,0,0,0,0,1
 572425,Tray Fuller,2026,ASPK,37246,False,2,1,0,61,2,1,0,0,0
 572425,Tray Fuller,2025,PT3A,74155,False,6,2,0,34,0,0,0,0,0
 572425,Tray Fuller,2025,POPO,7179,False,1,0,0,0,0,0,0,0,0
@@ -6687,7 +6687,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 931187,Davit Gotsiridze,2021,FS,48174,True,9,9,0,474,2,0,0,0,0
 931187,Davit Gotsiridze,2021,FS,25740,True,6,2,0,27,0,0,0,0,0
 494264,Oleksandr Vorobey,2025,GEP1,22842,False,5,4,0,390,0,0,0,0,0
-494264,Oleksandr Vorobey,2025,GE2P,22842,False,1,1,0,90,0,0,0,0,0
+494264,Oleksandr Vorobey,2025,GE2P,22842,False,2,2,0,180,0,0,0,0,0
 494264,Oleksandr Vorobey,2025,GE1N,22842,False,36,35,0,3150,0,0,0,0,0
 494264,Oleksandr Vorobey,2025,ACLE,20591,False,6,1,0,90,0,0,0,0,0
 494264,Oleksandr Vorobey,2024,UZSC,20591,False,1,0,0,0,0,0,0,0,0
@@ -6715,9 +6715,9 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 494264,Oleksandr Vorobey,2017,UKR2,48726,False,6,2,0,180,0,0,0,0,0
 494264,Oleksandr Vorobey,2017,UKR2,4482,False,12,0,0,0,0,0,0,0,0
 494264,Oleksandr Vorobey,2016,UKR2,36625,False,22,20,0,1800,0,0,0,0,2
-494264,Oleksandr Vorobey,2015,UA2P,19742,False,26,5,0,419,0,0,0,0,0
+494264,Oleksandr Vorobey,2015,UA2P,19742,False,26,7,0,599,0,0,0,0,0
 708304,Aleksandr Timchenko,2025,GEP1,22842,False,5,1,0,90,0,0,0,0,0
-708304,Aleksandr Timchenko,2025,GE2P,22842,False,1,0,0,0,0,0,0,0,0
+708304,Aleksandr Timchenko,2025,GE2P,22842,False,2,0,0,0,0,0,0,0,0
 708304,Aleksandr Timchenko,2025,GE1N,22842,False,36,1,0,90,0,0,0,0,0
 708304,Aleksandr Timchenko,2023,KRSC,101333,False,1,1,0,90,0,0,0,0,0
 708304,Aleksandr Timchenko,2023,KGPO,101333,False,4,1,0,120,0,0,0,0,0
@@ -6732,7 +6732,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1544847,Gela Barbakadze,2025,GE1N,22842,False,9,0,0,0,0,0,0,0,0
 1544847,Gela Barbakadze,2024,GEP1,32910,False,1,0,0,0,0,0,0,0,0
 1099946,Augusto,2025,GEP1,22842,False,5,4,0,390,0,0,0,0,3
-1099946,Augusto,2025,GE2P,22842,False,1,1,0,90,0,0,0,0,0
+1099946,Augusto,2025,GE2P,22842,False,2,2,0,180,0,0,0,0,1
 1099946,Augusto,2025,GE1N,22842,False,36,32,3,2691,0,0,0,0,10
 1099946,Augusto,2024,GEP1,22842,False,1,1,0,13,0,0,0,0,0
 1099946,Augusto,2024,GE1N,22842,False,36,32,0,2583,0,1,0,0,6
@@ -6742,7 +6742,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1099946,Augusto,2022,SPjr,67024,False,6,1,0,45,0,0,0,0,1
 1099946,Augusto,2021,SPjr,96868,False,3,3,0,270,0,0,0,0,1
 591619,Vladimir Arsic,2025,GEP1,22842,False,5,2,0,145,0,0,0,0,0
-591619,Vladimir Arsic,2025,GE2P,22842,False,1,1,0,5,0,0,0,0,0
+591619,Vladimir Arsic,2025,GE2P,22842,False,2,2,0,7,0,0,0,0,0
 591619,Vladimir Arsic,2025,GE1N,22842,False,36,27,0,2031,1,1,0,0,2
 591619,Vladimir Arsic,2025,BOS1,7569,False,7,2,0,31,0,0,0,0,0
 591619,Vladimir Arsic,2024,UKRP,6992,False,1,0,0,0,0,0,0,0,0
@@ -6778,7 +6778,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1241218,Otar Chochia,2025,U21Q,12148,True,1,0,0,0,0,0,0,0,0
 1241218,Otar Chochia,2025,U19Q,25740,True,3,0,0,0,0,0,0,0,0
 1241218,Otar Chochia,2025,GEP1,22842,False,5,3,0,186,0,0,0,0,0
-1241218,Otar Chochia,2025,GE2P,22842,False,1,1,0,90,1,0,0,0,0
+1241218,Otar Chochia,2025,GE2P,22842,False,2,2,0,180,1,0,0,0,1
 1241218,Otar Chochia,2025,GE1N,22842,False,36,13,0,712,0,0,0,0,1
 1241218,Otar Chochia,2025,FS,25740,True,8,0,0,0,0,0,0,0,0
 1241218,Otar Chochia,2024,U19Q,25740,True,6,0,0,0,0,0,0,0,0
@@ -6789,7 +6789,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1241218,Otar Chochia,2023,GE2P,22842,False,2,0,0,0,0,0,0,0,0
 1241218,Otar Chochia,2023,GE1N,22842,False,36,5,0,326,0,0,0,0,1
 530671,Zurab Tchavtchanidze,2025,GEP1,22842,False,5,4,0,390,0,0,0,0,0
-530671,Zurab Tchavtchanidze,2025,GE2P,22842,False,1,1,0,90,0,0,0,0,0
+530671,Zurab Tchavtchanidze,2025,GE2P,22842,False,2,2,0,180,0,0,0,0,1
 530671,Zurab Tchavtchanidze,2025,GE1N,22842,False,36,31,1,2475,3,2,0,0,5
 530671,Zurab Tchavtchanidze,2024,GEP1,22842,False,1,1,0,120,0,0,0,0,0
 530671,Zurab Tchavtchanidze,2024,GE1N,22842,False,36,35,0,2966,1,1,0,0,4
@@ -6810,7 +6810,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 530671,Zurab Tchavtchanidze,2017,U17Q,25787,True,3,0,0,0,0,0,0,0,0
 530671,Zurab Tchavtchanidze,2017,FS,25787,True,10,4,0,154,0,0,0,0,0
 900479,Gela Sadghobelashvili,2025,GEP1,22842,False,5,2,0,63,0,0,0,0,0
-900479,Gela Sadghobelashvili,2025,GE2P,22842,False,1,0,0,0,0,0,0,0,0
+900479,Gela Sadghobelashvili,2025,GE2P,22842,False,2,0,0,0,0,0,0,0,0
 900479,Gela Sadghobelashvili,2025,GE1N,22842,False,36,16,0,621,0,0,0,0,3
 900479,Gela Sadghobelashvili,2024,GEP1,663,False,1,1,0,90,0,0,0,0,0
 900479,Gela Sadghobelashvili,2024,GEP1,31555,False,1,0,0,0,0,0,0,0,0
@@ -6830,7 +6830,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 900479,Gela Sadghobelashvili,2021,FS,25787,True,5,5,0,450,0,0,0,0,2
 900479,Gela Sadghobelashvili,2020,FS,25787,True,2,2,0,115,0,0,0,0,0
 985397,Claudinei,2025,GEP1,22842,False,5,5,0,418,0,0,0,0,1
-985397,Claudinei,2025,GE2P,22842,False,1,1,0,90,0,0,0,0,0
+985397,Claudinei,2025,GE2P,22842,False,2,2,0,180,0,0,0,0,0
 985397,Claudinei,2025,GE1N,22842,False,36,35,0,2922,1,1,0,0,2
 985397,Claudinei,2024,GEP1,22842,False,1,1,0,120,0,0,0,0,0
 985397,Claudinei,2024,GEO2,2950,False,16,14,0,1030,0,1,0,0,3
@@ -6852,13 +6852,13 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 985397,Claudinei,2019,C20P,14807,False,1,0,0,0,0,0,0,0,0
 985397,Claudinei,2019,BCP2,37474,False,1,0,0,0,0,0,0,0,0
 1299215,Yazly Nazarov,2025,GEP1,22842,False,3,1,0,80,1,0,0,0,1
-1299215,Yazly Nazarov,2025,GE2P,22842,False,1,0,0,0,0,0,0,0,0
+1299215,Yazly Nazarov,2025,GE2P,22842,False,2,0,0,0,0,0,0,0,0
 1299215,Yazly Nazarov,2025,GE1N,22842,False,17,7,0,561,0,0,0,0,1
 1299215,Yazly Nazarov,2025,CZ3C,6488,False,32,29,0,2456,1,0,0,0,2
 1299215,Yazly Nazarov,2024,CZ3C,6488,False,15,1,0,6,0,0,0,0,0
 1299215,Yazly Nazarov,2024,CZ19,15773,False,30,12,0,1067,0,0,0,0,1
 420858,Wanderson,2025,GEP1,22842,False,5,5,0,472,1,1,0,0,0
-420858,Wanderson,2025,GE2P,22842,False,1,1,0,85,0,0,0,0,0
+420858,Wanderson,2025,GE2P,22842,False,2,2,0,173,0,0,0,0,0
 420858,Wanderson,2025,GE1N,22842,False,36,35,1,3035,3,6,0,0,4
 420858,Wanderson,2024,GEP1,22842,False,1,1,0,120,0,0,0,0,0
 420858,Wanderson,2024,GE1N,22842,False,36,36,0,3115,4,3,0,0,1
@@ -6899,7 +6899,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 420858,Wanderson,2011,BRGO,5677,False,20,2,0,52,0,0,0,0,0
 420858,Wanderson,2011,BRA3,5677,False,18,1,0,45,0,0,0,0,0
 1261285,Giorgi Tchekhani,2025,GEP1,22842,False,5,0,0,0,0,0,0,0,0
-1261285,Giorgi Tchekhani,2025,GE2P,22842,False,1,0,0,0,0,0,0,0,0
+1261285,Giorgi Tchekhani,2025,GE2P,22842,False,2,0,0,0,0,0,0,0,0
 1261285,Giorgi Tchekhani,2025,GE1N,22842,False,36,0,0,0,0,0,0,0,0
 1261285,Giorgi Tchekhani,2024,U17Q,25787,True,5,1,0,90,0,0,0,0,0
 1261285,Giorgi Tchekhani,2024,GEP1,32910,False,1,1,0,90,0,0,0,0,1
@@ -6910,13 +6910,13 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1261285,Giorgi Tchekhani,2023,GE1N,22842,False,22,1,0,1,0,0,0,0,0
 1261285,Giorgi Tchekhani,2023,FS,25787,True,2,1,0,45,0,0,0,0,0
 1523409,Milheil Kobalia,2025,GEP1,22842,False,5,0,0,0,0,0,0,0,0
-1523409,Milheil Kobalia,2025,GE2P,22842,False,1,0,0,0,0,0,0,0,0
+1523409,Milheil Kobalia,2025,GE2P,22842,False,2,0,0,0,0,0,0,0,0
 1523409,Milheil Kobalia,2025,GE1N,22842,False,36,0,0,0,0,0,0,0,0
 1523409,Milheil Kobalia,2024,GEP1,32910,False,1,1,0,90,0,0,0,0,0
 1077435,Aleksandre Peikrishvili,2025,UKR1,338,False,1,0,0,0,0,0,0,0,0
 1077435,Aleksandre Peikrishvili,2025,U21Q,12148,True,3,1,0,17,0,0,0,0,0
 1077435,Aleksandre Peikrishvili,2025,GEP1,22842,False,5,5,0,271,3,0,0,0,0
-1077435,Aleksandre Peikrishvili,2025,GE2P,22842,False,1,1,0,1,0,0,0,0,0
+1077435,Aleksandre Peikrishvili,2025,GE2P,22842,False,2,1,0,1,0,0,0,0,0
 1077435,Aleksandre Peikrishvili,2025,GE1N,22842,False,36,33,1,1492,2,3,0,0,5
 1077435,Aleksandre Peikrishvili,2024,UA19,36949,False,30,24,0,1254,6,1,0,0,3
 1077435,Aleksandre Peikrishvili,2024,U19Q,25740,True,6,3,0,270,0,0,0,0,0
@@ -6936,7 +6936,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1077435,Aleksandre Peikrishvili,2022,GEO2,31555,False,31,21,0,1655,5,3,0,0,4
 1077435,Aleksandre Peikrishvili,2022,FS,48174,True,3,3,0,195,0,0,0,0,0
 935108,Ilya Skrypnyk,2025,GEP1,22842,False,5,4,0,202,0,1,0,0,1
-935108,Ilya Skrypnyk,2025,GE2P,22842,False,1,1,0,5,0,0,0,0,0
+935108,Ilya Skrypnyk,2025,GE2P,22842,False,2,2,0,15,0,0,0,0,0
 935108,Ilya Skrypnyk,2025,GE1N,22842,False,36,33,0,2136,3,0,0,0,4
 935108,Ilya Skrypnyk,2024,GEP1,22842,False,1,0,0,0,0,0,0,0,0
 935108,Ilya Skrypnyk,2024,GE1N,22842,False,18,16,0,797,0,2,0,0,2
@@ -6945,7 +6945,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 935108,Ilya Skrypnyk,2022,UKR2,21903,False,22,18,4,1101,4,5,0,0,6
 935108,Ilya Skrypnyk,2021,19YL,50631,False,8,5,0,85,1,0,1,1,0
 916228,Luka Kekelidze,2025,GEP1,22842,False,5,2,0,77,0,0,0,0,0
-916228,Luka Kekelidze,2025,GE2P,22842,False,1,0,0,0,0,0,0,0,0
+916228,Luka Kekelidze,2025,GE2P,22842,False,2,1,0,2,0,0,0,0,0
 916228,Luka Kekelidze,2025,GE1N,22842,False,36,17,0,973,3,0,0,0,0
 916228,Luka Kekelidze,2024,GEP1,6365,False,3,3,0,256,0,0,0,0,0
 916228,Luka Kekelidze,2024,GEO2,6365,False,36,33,0,2619,8,2,0,0,7
@@ -6961,7 +6961,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 916228,Luka Kekelidze,2020,GEP1,6365,False,1,0,0,0,0,0,0,0,0
 916228,Luka Kekelidze,2020,GE1N,6365,False,15,3,0,53,0,0,0,0,0
 1005576,Vinicius César,2025,GEP1,22842,False,4,2,0,55,0,0,0,0,0
-1005576,Vinicius César,2025,GE2P,22842,False,1,0,0,0,0,0,0,0,0
+1005576,Vinicius César,2025,GE2P,22842,False,2,0,0,0,0,0,0,0,0
 1005576,Vinicius César,2025,GE1N,22842,False,17,6,0,129,0,0,0,0,1
 1005576,Vinicius César,2025,ALBP,45456,False,3,2,0,180,0,0,0,0,0
 1005576,Vinicius César,2025,ALB1,45456,False,36,19,0,510,0,0,0,0,2
@@ -6971,7 +6971,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1005576,Vinicius César,2023,CB20,14876,False,3,0,0,0,0,0,0,0,0
 1005576,Vinicius César,2021,FS,65623,True,3,1,0,73,0,0,0,0,0
 214267,Mate Tsintsadze,2025,GEP1,22842,False,5,4,0,340,0,0,0,0,0
-214267,Mate Tsintsadze,2025,GE2P,22842,False,1,1,0,90,0,0,0,0,0
+214267,Mate Tsintsadze,2025,GE2P,22842,False,2,2,0,178,0,0,0,0,0
 214267,Mate Tsintsadze,2025,GE1N,22842,False,36,31,2,2468,1,2,0,0,6
 214267,Mate Tsintsadze,2024,GEP1,22842,False,1,1,0,120,0,0,0,0,1
 214267,Mate Tsintsadze,2024,GE1N,22842,False,36,36,0,3184,2,3,0,0,3
@@ -7041,7 +7041,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 214267,Mate Tsintsadze,2011,FS,25787,True,6,3,0,153,0,0,0,0,0
 214267,Mate Tsintsadze,2011,17EU,25787,True,4,2,0,52,0,0,0,0,0
 1521814,Luka Gobedzhivili,2025,GEP1,22842,False,5,0,0,0,0,0,0,0,0
-1521814,Luka Gobedzhivili,2025,GE2P,22842,False,1,0,0,0,0,0,0,0,0
+1521814,Luka Gobedzhivili,2025,GE2P,22842,False,2,0,0,0,0,0,0,0,0
 1521814,Luka Gobedzhivili,2025,GE1N,22842,False,36,3,0,6,0,0,0,0,0
 1521814,Luka Gobedzhivili,2024,GEP1,32910,False,1,1,0,45,0,0,0,0,0
 1604272,Temur Tsetskhladze,2025,GE1N,22842,False,1,0,0,0,0,0,0,0,0
@@ -7050,7 +7050,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 871863,Andriy Andreychuk,2025,UKR2,21903,False,18,14,0,241,2,0,0,0,1
 871863,Andriy Andreychuk,2025,UA3L,131701,False,5,2,0,149,2,0,0,0,1
 871863,Andriy Andreychuk,2025,GEP1,22842,False,5,5,0,313,1,0,0,0,1
-871863,Andriy Andreychuk,2025,GE2P,22842,False,1,1,0,29,0,0,0,0,0
+871863,Andriy Andreychuk,2025,GE2P,22842,False,2,2,0,46,0,0,0,0,0
 871863,Andriy Andreychuk,2025,GE1N,22842,False,36,32,0,1788,4,3,0,0,0
 871863,Andriy Andreychuk,2024,UKRP,21903,False,6,6,0,186,0,0,0,0,1
 871863,Andriy Andreychuk,2024,UKR2,21903,False,22,18,1,735,1,1,0,0,2
@@ -7062,7 +7062,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 871863,Andriy Andreychuk,2021,UKR1,18303,False,10,0,0,0,0,0,0,0,0
 871863,Andriy Andreychuk,2020,UKR2,53645,False,17,6,0,222,0,0,0,0,0
 1127047,Pedro Borges,2025,GEP1,22842,False,5,4,0,336,0,0,0,0,1
-1127047,Pedro Borges,2025,GE2P,22842,False,1,1,0,90,0,0,0,0,0
+1127047,Pedro Borges,2025,GE2P,22842,False,2,2,0,180,2,0,0,0,1
 1127047,Pedro Borges,2025,GE1N,22842,False,36,19,1,1155,1,2,0,0,4
 1127047,Pedro Borges,2024,GEP1,22842,False,1,1,0,75,0,0,0,0,0
 1127047,Pedro Borges,2024,GE1N,22842,False,36,27,0,1708,5,0,0,0,3
@@ -7070,7 +7070,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1127047,Pedro Borges,2022,CB20,16653,False,9,1,0,10,0,0,0,0,0
 1127047,Pedro Borges,2022,C20P,16653,False,2,0,0,0,0,0,0,0,0
 621119,Davit Mujiri,2025,GEP1,22842,False,5,3,0,147,1,0,0,0,2
-621119,Davit Mujiri,2025,GE2P,22842,False,1,1,0,61,2,0,0,0,0
+621119,Davit Mujiri,2025,GE2P,22842,False,2,2,0,134,2,0,0,0,0
 621119,Davit Mujiri,2025,GE1N,22842,False,36,29,0,1569,6,1,0,0,3
 621119,Davit Mujiri,2024,GEP1,22842,False,1,1,0,46,0,0,0,0,0
 621119,Davit Mujiri,2024,GE1N,29675,False,18,18,0,641,2,3,0,0,3
@@ -7097,7 +7097,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 621119,Davit Mujiri,2018,FS,12148,True,1,0,0,0,0,0,0,0,0
 621119,Davit Mujiri,2017,FS,74909,True,1,1,0,19,1,0,0,0,0
 1196234,Saba Zoidze,2025,GEP1,22842,False,5,3,0,104,0,0,0,0,1
-1196234,Saba Zoidze,2025,GE2P,22842,False,1,1,0,1,0,0,0,0,0
+1196234,Saba Zoidze,2025,GE2P,22842,False,2,1,0,1,0,0,0,0,0
 1196234,Saba Zoidze,2025,GE1N,22842,False,36,27,0,1846,1,4,0,0,3
 1196234,Saba Zoidze,2025,FS,12148,True,2,1,0,1,0,0,0,0,0
 1196234,Saba Zoidze,2024,GEP1,22842,False,1,1,0,74,0,0,0,0,0
@@ -7108,19 +7108,20 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1196234,Saba Zoidze,2023,GE1N,28971,False,36,15,0,301,0,0,0,0,2
 1196234,Saba Zoidze,2022,GEP1,22842,False,1,0,0,0,0,0,0,0,0
 1196234,Saba Zoidze,2022,GE1N,22842,False,17,8,0,245,1,0,0,0,1
-1434763,Richmond Adeyeye,2025,GEP1,22842,False,4,1,0,1,0,0,0,0,0
+1434763,Richmond Adeyeye,2025,GEP1,22842,False,5,1,0,1,0,0,0,0,0
+1434763,Richmond Adeyeye,2025,GE2P,22842,False,2,0,0,0,0,0,0,0,0
 1434763,Richmond Adeyeye,2025,GE1N,22842,False,36,14,0,342,0,1,0,0,2
 1434763,Richmond Adeyeye,2024,GEP1,32910,False,1,1,0,67,0,0,0,0,0
 1434763,Richmond Adeyeye,2024,GE1N,22842,False,18,18,0,859,1,2,0,0,0
 1561143,Luka Gurchiani,2026,U19Q,25740,True,3,2,0,81,0,0,0,0,1
 1561143,Luka Gurchiani,2026,FS,25740,True,2,1,0,56,0,0,0,0,0
 1561143,Luka Gurchiani,2025,GEP1,22842,False,5,2,0,49,0,0,0,0,1
-1561143,Luka Gurchiani,2025,GE2P,22842,False,1,0,0,0,0,0,0,0,0
+1561143,Luka Gurchiani,2025,GE2P,22842,False,2,1,0,2,0,0,0,0,0
 1561143,Luka Gurchiani,2025,GE1N,22842,False,20,14,1,646,1,0,0,0,4
 1142212,Nikita Slavytskyi,2025,GEP1,98682,False,1,0,0,0,0,0,0,0,0
 1142212,Nikita Slavytskyi,2025,GEP1,22842,False,2,0,0,0,0,0,0,0,0
 1142212,Nikita Slavytskyi,2025,GEO2,98682,False,24,5,0,148,0,0,0,0,0
-1142212,Nikita Slavytskyi,2025,GE2P,22842,False,1,0,0,0,0,0,0,0,0
+1142212,Nikita Slavytskyi,2025,GE2P,22842,False,2,0,0,0,0,0,0,0,0
 1142212,Nikita Slavytskyi,2025,GE1N,22842,False,11,3,0,48,0,0,0,0,0
 1142212,Nikita Slavytskyi,2024,19LB,2758,False,12,9,0,624,1,0,0,0,1
 1142212,Nikita Slavytskyi,2024,19D3,2758,False,14,12,0,478,1,0,0,0,0
@@ -7648,6 +7649,22 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 201573,Jefinho,2009,BRCR,21618,False,8,6,0,228,0,0,0,0,0
 201573,Jefinho,2009,BRCG,21618,False,1,1,0,29,0,0,0,0,0
 201573,Jefinho,2009,BRC,21618,False,2,1,0,28,1,0,0,0,0
+1083861,Cláudio Cebolinha,2025,GEP1,29675,False,3,3,0,249,1,0,0,0,1
+1083861,Cláudio Cebolinha,2025,GE1N,29675,False,36,35,1,2299,10,3,0,0,6
+1083861,Cláudio Cebolinha,2024,GE1N,29675,False,13,9,0,301,1,2,0,0,2
+1083861,Cláudio Cebolinha,2024,BRPI,35388,False,7,1,0,22,0,0,0,0,0
+1083861,Cláudio Cebolinha,2024,BRNE,3319,False,1,0,0,0,0,0,0,0,0
+1083861,Cláudio Cebolinha,2024,BRMA,3319,False,5,0,0,0,0,0,0,0,0
+1083861,Cláudio Cebolinha,2024,BRA4,3319,False,16,0,0,0,0,0,0,0,0
+1083861,Cláudio Cebolinha,2023,BRNP,3319,False,1,1,0,76,1,0,0,0,0
+1083861,Cláudio Cebolinha,2023,BRMA,3319,False,18,15,0,690,0,0,0,0,3
+1083861,Cláudio Cebolinha,2023,BRC,3319,False,4,3,0,100,0,0,1,0,0
+1083861,Cláudio Cebolinha,2023,BRA3,3319,False,19,4,0,121,0,0,0,0,1
+1083861,Cláudio Cebolinha,2022,SPjr,104240,False,4,4,0,346,0,0,0,0,0
+1083861,Cláudio Cebolinha,2022,BRNE,3319,False,8,3,0,37,0,0,0,0,0
+1083861,Cláudio Cebolinha,2022,BRMA,3319,False,8,2,0,77,1,0,0,0,0
+1083861,Cláudio Cebolinha,2022,BRC,3319,False,1,1,0,16,0,0,0,0,0
+1083861,Cláudio Cebolinha,2022,BRA2,3319,False,37,5,0,123,0,0,4,0,2
 319723,Tornike Gaprindashvili,2025,POPU,6107,False,2,1,0,73,0,1,0,0,0
 319723,Tornike Gaprindashvili,2025,PL1,6107,False,34,17,1,764,0,1,12,1,4
 319723,Tornike Gaprindashvili,2025,GEP1,29675,False,3,3,0,174,0,0,0,0,0
@@ -7683,22 +7700,6 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 319723,Tornike Gaprindashvili,2015,GE2H,22842,False,17,3,0,196,1,0,0,0,1
 319723,Tornike Gaprindashvili,2013,U17Q,25787,True,3,1,0,16,0,0,0,0,1
 319723,Tornike Gaprindashvili,2013,GE2H,31990,False,5,4,0,250,0,0,0,0,1
-1083861,Cláudio Cebolinha,2025,GEP1,29675,False,3,3,0,249,1,0,0,0,1
-1083861,Cláudio Cebolinha,2025,GE1N,29675,False,36,35,1,2299,10,3,0,0,6
-1083861,Cláudio Cebolinha,2024,GE1N,29675,False,13,9,0,301,1,2,0,0,2
-1083861,Cláudio Cebolinha,2024,BRPI,35388,False,7,1,0,22,0,0,0,0,0
-1083861,Cláudio Cebolinha,2024,BRNE,3319,False,1,0,0,0,0,0,0,0,0
-1083861,Cláudio Cebolinha,2024,BRMA,3319,False,5,0,0,0,0,0,0,0,0
-1083861,Cláudio Cebolinha,2024,BRA4,3319,False,16,0,0,0,0,0,0,0,0
-1083861,Cláudio Cebolinha,2023,BRNP,3319,False,1,1,0,76,1,0,0,0,0
-1083861,Cláudio Cebolinha,2023,BRMA,3319,False,18,15,0,690,0,0,0,0,3
-1083861,Cláudio Cebolinha,2023,BRC,3319,False,4,3,0,100,0,0,1,0,0
-1083861,Cláudio Cebolinha,2023,BRA3,3319,False,19,4,0,121,0,0,0,0,1
-1083861,Cláudio Cebolinha,2022,SPjr,104240,False,4,4,0,346,0,0,0,0,0
-1083861,Cláudio Cebolinha,2022,BRNE,3319,False,8,3,0,37,0,0,0,0,0
-1083861,Cláudio Cebolinha,2022,BRMA,3319,False,8,2,0,77,1,0,0,0,0
-1083861,Cláudio Cebolinha,2022,BRC,3319,False,1,1,0,16,0,0,0,0,0
-1083861,Cláudio Cebolinha,2022,BRA2,3319,False,37,5,0,123,0,0,4,0,2
 1092569,Gean Rodrigues,2025,GEP1,29675,False,3,3,0,286,0,0,0,0,1
 1092569,Gean Rodrigues,2025,GE1N,29675,False,36,33,1,2463,0,4,0,0,8
 1092569,Gean Rodrigues,2024,GEP1,29675,False,2,2,0,168,0,0,0,0,0
@@ -7736,7 +7737,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1341466,Tamaz Goletiani,2023,GEP1,253,False,1,0,0,0,0,0,0,0,0
 503899,Levan Papava,2025,GEP1,98682,False,1,1,0,90,1,0,0,0,0
 503899,Levan Papava,2025,GEO2,98682,False,17,16,0,1382,8,0,0,0,1
-503899,Levan Papava,2025,GE2P,98682,False,1,1,0,90,0,0,0,0,0
+503899,Levan Papava,2025,GE2P,98682,False,2,2,0,180,1,0,0,0,0
 503899,Levan Papava,2025,GE1N,29675,False,19,17,0,622,1,1,0,0,0
 503899,Levan Papava,2024,GEP1,61358,False,1,1,0,103,0,0,0,0,0
 503899,Levan Papava,2024,GE2P,61358,False,2,2,0,180,2,0,0,0,0

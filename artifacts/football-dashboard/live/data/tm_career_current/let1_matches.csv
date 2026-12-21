@@ -1,4 +1,5 @@
 player_id,player_name,game_date_utc,season,competition_id,competition_type_id,is_national_team,game_id,game_day,club_id,venue,opponent_club_id,club_goals,opponent_goals,participation_state,shirt_number,position_id,is_captain,played_minutes,goals,assists,shots_total,shots_on_goal,shots_off_goal,shots_blocked,yellow_card_minute,substituted_in_minute,substituted_out_minute,injury_id,absence_id
+631589,Matheus Clemente,2026-12-19T12:30:00+00:00,2026,CYP2,2,False,5148288,12,31010,home,31804,2,2,played,7,0,False,41,0,0,0,0,0,0,,,,0,0
 631589,Matheus Clemente,2026-12-12T13:30:00+00:00,2026,CYP2,2,False,5148281,11,31010,away,6043,3,2,played,7,6,False,90,1,0,0,0,0,0,,,,0,0
 631589,Matheus Clemente,2026-12-05T12:30:00+00:00,2026,CYP2,2,False,5148273,10,31010,home,4582,1,1,played,7,7,False,90,0,0,0,0,0,0,,,,0,0
 631589,Matheus Clemente,2026-11-28T12:30:00+00:00,2026,CYP2,2,False,5144337,9,31010,away,78776,2,0,played,7,7,False,90,0,0,0,0,0,0,,,,0,0
@@ -9,7 +10,6 @@ player_id,player_name,game_date_utc,season,competition_id,competition_type_id,is
 631589,Matheus Clemente,2026-10-21T14:00:00+00:00,2026,CPO1,8,False,5065604,1,31010,away,2156,2,3,played,7,7,False,46,0,0,0,0,0,0,20,,46,0,0
 631589,Matheus Clemente,2026-10-17T12:30:00+00:00,2026,CYP2,2,False,4976010,4,31010,home,79109,0,0,in squad,7,,False,0,0,0,0,0,0,0,,,,0,0
 631589,Matheus Clemente,2026-10-10T16:00:00+00:00,2026,CYP2,2,False,4975995,3,31010,away,21958,1,2,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
-631589,Matheus Clemente,2026-09-19T16:00:00+00:00,2026,CYP2,2,False,4975994,2,31010,home,19191,1,1,played,7,7,False,90,0,0,0,0,0,0,,,,0,0
 1097103,Fellipe Vieira,2026-12-14T16:00:00+00:00,2026,UKR1,1,False,4974438,16,85465,home,3592,2,2,played,7,10,False,45,1,1,0,0,0,0,,46,,0,0
 1097103,Fellipe Vieira,2026-12-09T11:00:00+00:00,2026,UKR1,1,False,4974378,12,85465,away,55686,2,1,in squad,7,,False,0,0,0,0,0,0,0,,,,0,0
 1097103,Fellipe Vieira,2026-12-05T11:00:00+00:00,2026,UKR1,1,False,4974359,15,85465,home,39097,1,0,played,7,10,False,58,0,0,0,0,0,0,53,,58,0,0
@@ -20,7 +20,6 @@ player_id,player_name,game_date_utc,season,competition_id,competition_type_id,is
 1097103,Fellipe Vieira,2026-10-25T11:00:00+00:00,2026,UKR1,1,False,4974473,10,85465,away,6992,0,0,played,7,10,False,45,0,0,0,0,0,0,,,46,0,0
 1097103,Fellipe Vieira,2026-10-18T15:00:00+00:00,2026,UKR1,1,False,4974410,9,85465,home,84122,2,2,played,7,10,False,78,0,0,0,0,0,0,,,78,0,0
 1097103,Fellipe Vieira,2026-10-11T10:00:00+00:00,2026,UKR1,1,False,4974451,8,85465,away,338,0,1,played,7,10,False,6,0,0,0,0,0,0,,84,,0,0
-1097103,Fellipe Vieira,2026-09-20T12:30:00+00:00,2026,UKR1,1,False,4974325,7,85465,home,26459,1,1,played,7,10,False,55,1,0,0,0,0,0,39,,55,0,0
 413120,Amílcar Silva,2026-07-23T15:00:00+00:00,2026,ECLQ,10,False,4897964,3,43162,home,14,0,2,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
 413120,Amílcar Silva,2026-07-15T18:30:00+00:00,2026,ECLQ,10,False,4897270,2,43162,away,11065,2,1,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
 413120,Amílcar Silva,2026-07-09T16:00:00+00:00,2026,ECLQ,10,False,4897244,1,43162,home,11065,1,0,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
@@ -73,7 +72,7 @@ player_id,player_name,game_date_utc,season,competition_id,competition_type_id,is
 996871,Mor Talla,2026-10-18T09:00:00+00:00,2026,UA2P,7,False,5078410,9,143045,away,143052,5,0,played,70,0,False,90,0,0,0,0,0,0,,,,0,0
 996871,Mor Talla,2026-10-17T12:30:00+00:00,2026,UKR1,1,False,4974411,9,21903,away,87883,1,4,played,70,5,False,32,0,0,0,0,0,0,,58,,0,0
 996871,Mor Talla,2026-10-11T15:00:00+00:00,2026,UKR1,1,False,4974446,8,21903,home,53646,2,2,played,70,11,False,17,0,0,0,0,0,0,,73,,0,0
-996871,Mor Talla,2026-09-19T10:00:00+00:00,2026,UKR1,1,False,4974331,7,21903,away,55686,0,2,played,70,12,False,68,0,0,0,0,0,0,,,68,0,0
+1133790,Ousmane Camara,2026-12-19T15:00:00+00:00,2026,BE2,2,False,4912180,15,3159,away,43562,0,3,played,24,0,False,45,0,0,2,0,1,1,,46,,0,0
 1133790,Ousmane Camara,2026-12-11T19:00:00+00:00,2026,BE2,2,False,4912193,14,3159,away,1199,3,0,in squad,24,,False,0,0,0,0,0,0,0,,,,0,0
 1133790,Ousmane Camara,2026-12-04T19:00:00+00:00,2026,BE2,2,False,4912175,13,3159,home,7773,2,1,in squad,24,,False,0,0,0,0,0,0,0,,,,0,0
 1133790,Ousmane Camara,2026-11-29T18:15:00+00:00,2026,BE2,2,False,4912167,12,3159,away,3789,1,5,played,24,0,False,24,0,0,1,0,0,1,,66,,0,0
@@ -86,7 +85,7 @@ player_id,player_name,game_date_utc,season,competition_id,competition_type_id,is
 1133790,Ousmane Camara,2026-09-28T16:00:00+00:00,2026,AFCQ,19,True,5047014,4,5872,away,12933,1,0,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
 1133790,Ousmane Camara,2026-09-27T14:00:00+00:00,2026,CCB,8,False,5028386,2,3159,home,13334,4,1,played,24,0,False,90,0,0,0,0,0,0,,,,0,0
 1133790,Ousmane Camara,2026-09-25T19:00:00+00:00,2026,AFCQ,19,True,5046883,3,5872,home,3955,1,1,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
-1133790,Ousmane Camara,2026-09-19T18:00:00+00:00,2026,BE2,2,False,4912143,6,3159,away,1245,1,3,played,24,0,False,45,0,0,1,1,0,0,,46,,0,0
+1528360,Sabaly Ndiaye,2026-12-16T13:30:00+00:00,2026,FRYC,15,False,5154038,2,12278,home,123594,2,0,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
 1528360,Sabaly Ndiaye,2026-12-13T13:30:00+00:00,2026,FRYC,15,False,5150826,1,12278,away,138252,2,1,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
 1528360,Sabaly Ndiaye,2026-12-06T13:30:00+00:00,2026,F19A,7,False,4978747,14,12278,home,10824,2,1,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
 1528360,Sabaly Ndiaye,2026-11-29T11:00:00+00:00,2026,F19A,7,False,4978355,13,12278,home,23391,2,1,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
@@ -97,7 +96,6 @@ player_id,player_name,game_date_utc,season,competition_id,competition_type_id,is
 1528360,Sabaly Ndiaye,2026-10-17T13:00:00+00:00,2026,F19A,7,False,4978323,8,12278,away,12744,0,2,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
 1528360,Sabaly Ndiaye,2026-10-11T13:00:00+00:00,2026,F19A,7,False,4978315,7,12278,home,12767,2,1,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
 1528360,Sabaly Ndiaye,2026-10-04T13:00:00+00:00,2026,F19A,7,False,4978309,6,12278,away,100688,0,1,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
-1528360,Sabaly Ndiaye,2026-09-20T13:00:00+00:00,2026,F19A,7,False,4978305,5,12278,home,112638,3,0,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
 1416815,Koyo Shigema,2026-12-12T06:00:00+00:00,2026,JAP3,3,False,4903660,22,23569,home,34997,3,2,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
 1416815,Koyo Shigema,2026-12-06T05:00:00+00:00,2026,JAP3,3,False,4903689,21,23569,away,20682,0,0,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
 372115,Rihards Matrevics,2026-11-15T14:00:00+00:00,2026,UNLC,11,True,4825212,6,3555,home,6219,0,0,played,23,1,False,90,0,0,0,0,0,0,,,,0,0
@@ -127,6 +125,8 @@ player_id,player_name,game_date_utc,season,competition_id,competition_type_id,is
 462887,Dmitrijs Zelenkovs,2026-10-02T18:45:00+00:00,2026,UNLC,11,True,4825175,3,3555,home,11953,1,2,played,15,7,False,78,0,0,1,0,0,1,,,78,0,0
 462887,Dmitrijs Zelenkovs,2026-09-28T16:00:00+00:00,2026,UNLC,11,True,4824873,2,3555,home,3668,0,0,played,15,6,False,90,0,0,0,0,0,0,,,,0,0
 462887,Dmitrijs Zelenkovs,2026-09-25T16:00:00+00:00,2026,UNLC,11,True,4824870,1,3555,away,6219,0,2,played,15,7,False,90,0,0,1,1,0,0,,,,0,0
+231712,Kenan Piric,2026-12-17T20:00:00+00:00,2026,UCOL,10,False,5037565,6,48325,away,3900,6,0,played,12,1,False,90,0,0,0,0,0,0,,,,0,0
+231712,Kenan Piric,2026-12-10T17:45:00+00:00,2026,UCOL,10,False,5037584,5,48325,home,800,1,6,absent,,,False,0,0,0,0,0,0,0,,,,0,3
 231712,Kenan Piric,2026-11-26T17:45:00+00:00,2026,UCOL,10,False,5037610,4,48325,away,40090,0,2,played,12,1,False,45,0,0,0,0,0,0,,,,0,0
 231712,Kenan Piric,2026-11-05T20:00:00+00:00,2026,UCOL,10,False,5037586,3,48325,home,1322,1,1,played,12,1,False,90,0,0,0,0,0,0,,,,0,0
 231712,Kenan Piric,2026-10-22T16:45:00+00:00,2026,UCOL,10,False,5037544,2,48325,away,45457,1,1,played,12,1,False,90,0,0,0,0,0,0,,,,0,0
@@ -134,9 +134,7 @@ player_id,player_name,game_date_utc,season,competition_id,competition_type_id,is
 444605,Krisjanis Zviedris,2026-11-05T20:00:00+00:00,2026,UCOL,10,False,5037586,3,48325,home,1322,1,1,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
 444605,Krisjanis Zviedris,2026-10-22T16:45:00+00:00,2026,UCOL,10,False,5037544,2,48325,away,45457,1,1,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
 444605,Krisjanis Zviedris,2026-10-15T16:45:00+00:00,2026,UCOL,10,False,5037585,1,48325,home,10482,1,1,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
-669477,Athanasios Papadoudis,2026-11-05T20:00:00+00:00,2026,UCOL,10,False,5037586,3,48325,home,1322,1,1,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
-669477,Athanasios Papadoudis,2026-10-22T16:45:00+00:00,2026,UCOL,10,False,5037544,2,48325,away,45457,1,1,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
-669477,Athanasios Papadoudis,2026-10-15T16:45:00+00:00,2026,UCOL,10,False,5037585,1,48325,home,10482,1,1,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
+589588,Frenks Orols,2026-12-17T20:00:00+00:00,2026,UCOL,10,False,5037565,6,48325,away,3900,6,0,in squad,91,,False,0,0,0,0,0,0,0,,,,0,0
 589588,Frenks Orols,2026-12-10T17:45:00+00:00,2026,UCOL,10,False,5037584,5,48325,home,800,1,6,played,91,1,False,90,0,0,0,0,0,0,90,,,0,0
 589588,Frenks Orols,2026-11-26T17:45:00+00:00,2026,UCOL,10,False,5037610,4,48325,away,40090,0,2,played,91,1,False,45,0,0,0,0,0,0,,45,,0,0
 589588,Frenks Orols,2026-11-15T14:00:00+00:00,2026,UNLC,11,True,4825212,6,3555,home,6219,0,0,in squad,12,,False,0,0,0,0,0,0,0,,,,0,0
@@ -148,6 +146,10 @@ player_id,player_name,game_date_utc,season,competition_id,competition_type_id,is
 589588,Frenks Orols,2026-10-02T18:45:00+00:00,2026,UNLC,11,True,4825175,3,3555,home,11953,1,2,in squad,12,,False,0,0,0,0,0,0,0,,,,0,0
 589588,Frenks Orols,2026-09-28T16:00:00+00:00,2026,UNLC,11,True,4824873,2,3555,home,3668,0,0,in squad,12,,False,0,0,0,0,0,0,0,,,,0,0
 589588,Frenks Orols,2026-09-25T16:00:00+00:00,2026,UNLC,11,True,4824870,1,3555,away,6219,0,2,in squad,12,,False,0,0,0,0,0,0,0,,,,0,0
+669477,Athanasios Papadoudis,2026-11-05T20:00:00+00:00,2026,UCOL,10,False,5037586,3,48325,home,1322,1,1,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
+669477,Athanasios Papadoudis,2026-10-22T16:45:00+00:00,2026,UCOL,10,False,5037544,2,48325,away,45457,1,1,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
+669477,Athanasios Papadoudis,2026-10-15T16:45:00+00:00,2026,UCOL,10,False,5037585,1,48325,home,10482,1,1,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
+1290246,Marcis Kazainis,2026-12-17T20:00:00+00:00,2026,UCOL,10,False,5037565,6,48325,away,3900,6,0,in squad,44,,False,0,0,0,0,0,0,0,,,,0,0
 1290246,Marcis Kazainis,2026-12-10T17:45:00+00:00,2026,UCOL,10,False,5037584,5,48325,home,800,1,6,in squad,44,,False,0,0,0,0,0,0,0,,,,0,0
 1290246,Marcis Kazainis,2026-11-26T17:45:00+00:00,2026,UCOL,10,False,5037610,4,48325,away,40090,0,2,in squad,44,,False,0,0,0,0,0,0,0,,,,0,0
 1290246,Marcis Kazainis,2026-11-05T20:00:00+00:00,2026,UCOL,10,False,5037586,3,48325,home,1322,1,1,in squad,44,,False,0,0,0,0,0,0,0,,,,0,0
@@ -156,6 +158,7 @@ player_id,player_name,game_date_utc,season,competition_id,competition_type_id,is
 1086632,Abner,2026-11-05T20:00:00+00:00,2026,UCOL,10,False,5037586,3,48325,home,1322,1,1,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
 1086632,Abner,2026-10-22T16:45:00+00:00,2026,UCOL,10,False,5037544,2,48325,away,45457,1,1,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
 1086632,Abner,2026-10-15T16:45:00+00:00,2026,UCOL,10,False,5037585,1,48325,home,10482,1,1,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
+230631,Raivis Jurkovskis,2026-12-17T20:00:00+00:00,2026,UCOL,10,False,5037565,6,48325,away,3900,6,0,played,13,4,False,13,0,0,0,0,0,0,,77,,0,0
 230631,Raivis Jurkovskis,2026-12-10T17:45:00+00:00,2026,UCOL,10,False,5037584,5,48325,home,800,1,6,played,13,0,False,10,1,0,1,1,0,0,,80,,0,0
 230631,Raivis Jurkovskis,2026-11-26T17:45:00+00:00,2026,UCOL,10,False,5037610,4,48325,away,40090,0,2,played,13,4,False,73,0,0,0,0,0,0,,,73,0,0
 230631,Raivis Jurkovskis,2026-11-15T14:00:00+00:00,2026,UNLC,11,True,4825212,6,3555,home,6219,0,0,in squad,13,,False,0,0,0,0,0,0,0,,,,0,0
@@ -167,11 +170,13 @@ player_id,player_name,game_date_utc,season,competition_id,competition_type_id,is
 230631,Raivis Jurkovskis,2026-10-02T18:45:00+00:00,2026,UNLC,11,True,4825175,3,3555,home,11953,1,2,played,13,5,False,62,0,0,0,0,0,0,,28,,0,0
 230631,Raivis Jurkovskis,2026-09-28T16:00:00+00:00,2026,UNLC,11,True,4824873,2,3555,home,3668,0,0,in squad,13,,False,0,0,0,0,0,0,0,,,,0,0
 230631,Raivis Jurkovskis,2026-09-25T16:00:00+00:00,2026,UNLC,11,True,4824870,1,3555,away,6219,0,2,played,13,8,False,58,0,0,0,0,0,0,,,58,0,0
+892010,Baba Musah,2026-12-17T20:00:00+00:00,2026,UCOL,10,False,5037565,6,48325,away,3900,6,0,played,21,3,False,45,0,0,0,0,0,0,,46,,0,0
 892010,Baba Musah,2026-12-10T17:45:00+00:00,2026,UCOL,10,False,5037584,5,48325,home,800,1,6,played,21,0,False,25,0,0,0,0,0,0,,65,,0,0
 892010,Baba Musah,2026-11-26T17:45:00+00:00,2026,UCOL,10,False,5037610,4,48325,away,40090,0,2,played,21,3,False,90,0,0,0,0,0,0,,,,0,0
 892010,Baba Musah,2026-11-05T20:00:00+00:00,2026,UCOL,10,False,5037586,3,48325,home,1322,1,1,played,21,3,False,90,0,0,0,0,0,0,,,,0,0
 892010,Baba Musah,2026-10-22T16:45:00+00:00,2026,UCOL,10,False,5037544,2,48325,away,45457,1,1,played,21,3,False,90,0,0,1,0,1,0,,,,0,0
 892010,Baba Musah,2026-10-15T16:45:00+00:00,2026,UCOL,10,False,5037585,1,48325,home,10482,1,1,played,21,3,False,90,0,0,0,0,0,0,,,,0,0
+464591,Maksims Tonisevs,2026-12-17T20:00:00+00:00,2026,UCOL,10,False,5037565,6,48325,away,3900,6,0,played,23,5,False,90,0,0,0,0,0,0,,,,0,0
 464591,Maksims Tonisevs,2026-12-10T17:45:00+00:00,2026,UCOL,10,False,5037584,5,48325,home,800,1,6,played,23,5,False,57,0,0,0,0,0,0,,,57,0,0
 464591,Maksims Tonisevs,2026-11-26T17:45:00+00:00,2026,UCOL,10,False,5037610,4,48325,away,40090,0,2,played,23,5,False,90,0,0,1,0,1,0,,,,0,0
 464591,Maksims Tonisevs,2026-11-15T14:00:00+00:00,2026,UNLC,11,True,4825212,6,3555,home,6219,0,0,played,19,5,False,1,0,0,0,0,0,0,,90,,0,0
@@ -194,6 +199,7 @@ player_id,player_name,game_date_utc,season,competition_id,competition_type_id,is
 271099,Antonijs Cernomordijs,2026-10-02T18:45:00+00:00,2026,UNLC,11,True,4825175,3,3555,home,11953,1,2,played,5,3,True,65,0,0,0,0,0,0,39,,65,0,0
 271099,Antonijs Cernomordijs,2026-09-28T16:00:00+00:00,2026,UNLC,11,True,4824873,2,3555,home,3668,0,0,played,5,3,True,90,0,0,0,0,0,0,88,,,0,0
 271099,Antonijs Cernomordijs,2026-09-25T16:00:00+00:00,2026,UNLC,11,True,4824870,1,3555,away,6219,0,2,played,5,3,True,87,0,0,0,0,0,0,,,87,0,0
+911065,Andrés Salazar,2026-12-17T20:00:00+00:00,2026,UCOL,10,False,5037565,6,48325,away,3900,6,0,played,17,4,False,77,0,0,1,0,1,0,4,,77,0,0
 911065,Andrés Salazar,2026-12-10T17:45:00+00:00,2026,UCOL,10,False,5037584,5,48325,home,800,1,6,played,17,4,False,90,0,0,2,0,2,0,,,,0,0
 911065,Andrés Salazar,2026-11-26T17:45:00+00:00,2026,UCOL,10,False,5037610,4,48325,away,40090,0,2,in squad,17,,False,0,0,0,0,0,0,0,,,,0,0
 911065,Andrés Salazar,2026-11-05T20:00:00+00:00,2026,UCOL,10,False,5037586,3,48325,home,1322,1,1,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
@@ -202,6 +208,7 @@ player_id,player_name,game_date_utc,season,competition_id,competition_type_id,is
 700789,Nor Maviram,2026-11-05T20:00:00+00:00,2026,UCOL,10,False,5037586,3,48325,home,1322,1,1,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
 700789,Nor Maviram,2026-10-22T16:45:00+00:00,2026,UCOL,10,False,5037544,2,48325,away,45457,1,1,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
 700789,Nor Maviram,2026-10-15T16:45:00+00:00,2026,UCOL,10,False,5037585,1,48325,home,10482,1,1,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
+627229,Paulo Eduardo,2026-12-17T20:00:00+00:00,2026,UCOL,10,False,5037565,6,48325,away,3900,6,0,played,33,3,False,45,0,0,0,0,0,0,,,46,0,0
 627229,Paulo Eduardo,2026-12-10T17:45:00+00:00,2026,UCOL,10,False,5037584,5,48325,home,800,1,6,played,33,3,False,90,0,0,0,0,0,0,,,,0,0
 627229,Paulo Eduardo,2026-11-26T17:45:00+00:00,2026,UCOL,10,False,5037610,4,48325,away,40090,0,2,played,33,3,False,17,0,0,0,0,0,0,,73,,0,0
 627229,Paulo Eduardo,2026-11-05T20:00:00+00:00,2026,UCOL,10,False,5037586,3,48325,home,1322,1,1,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
@@ -213,6 +220,7 @@ player_id,player_name,game_date_utc,season,competition_id,competition_type_id,is
 1003588,Eriks Maurs-Boks,2026-11-05T20:00:00+00:00,2026,UCOL,10,False,5037586,3,48325,home,1322,1,1,played for a different team,,,False,0,0,0,0,0,0,0,,,,0,0
 1003588,Eriks Maurs-Boks,2026-10-22T16:45:00+00:00,2026,UCOL,10,False,5037544,2,48325,away,45457,1,1,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
 1003588,Eriks Maurs-Boks,2026-10-15T16:45:00+00:00,2026,UCOL,10,False,5037585,1,48325,home,10482,1,1,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
+549756,Orlando Galo,2026-12-17T20:00:00+00:00,2026,UCOL,10,False,5037565,6,48325,away,3900,6,0,played,4,6,True,45,1,0,2,1,1,0,,,46,0,0
 549756,Orlando Galo,2026-12-10T17:45:00+00:00,2026,UCOL,10,False,5037584,5,48325,home,800,1,6,played,4,6,True,80,0,0,4,1,3,0,,,80,0,0
 549756,Orlando Galo,2026-11-26T17:45:00+00:00,2026,UCOL,10,False,5037610,4,48325,away,40090,0,2,played,4,6,False,90,0,0,0,0,0,0,,,,0,0
 549756,Orlando Galo,2026-11-05T20:00:00+00:00,2026,UCOL,10,False,5037586,3,48325,home,1322,1,1,injured,,,False,0,0,0,0,0,0,0,,,,195,0
@@ -220,15 +228,19 @@ player_id,player_name,game_date_utc,season,competition_id,competition_type_id,is
 549756,Orlando Galo,2026-10-15T16:45:00+00:00,2026,UCOL,10,False,5037585,1,48325,home,10482,1,1,injured,,,False,0,0,0,0,0,0,0,,,,195,0
 549756,Orlando Galo,2026-09-27T23:00:00+00:00,2026,CNLA,11,True,5016267,2,8497,away,14161,0,2,played,14,7,False,90,0,0,0,0,0,0,,,90,0,0
 549756,Orlando Galo,2026-09-25T02:00:00+00:00,2026,CNLA,11,True,5016261,1,8497,home,32364,3,4,played,14,7,False,77,0,1,0,0,0,0,,,77,0,0
+831697,Iago Siqueira,2026-12-17T20:00:00+00:00,2026,UCOL,10,False,5037565,6,48325,away,3900,6,0,played,8,10,False,77,0,1,0,0,0,0,,,77,0,0
+831697,Iago Siqueira,2026-12-10T17:45:00+00:00,2026,UCOL,10,False,5037584,5,48325,home,800,1,6,absent,,,False,0,0,0,0,0,0,0,,,,0,2
 831697,Iago Siqueira,2026-11-26T17:45:00+00:00,2026,UCOL,10,False,5037610,4,48325,away,40090,0,2,played,8,10,True,40,0,0,0,0,0,0,19,,,0,0
 831697,Iago Siqueira,2026-11-05T20:00:00+00:00,2026,UCOL,10,False,5037586,3,48325,home,1322,1,1,played,8,6,False,90,0,0,3,0,2,1,,,,0,0
 831697,Iago Siqueira,2026-10-22T16:45:00+00:00,2026,UCOL,10,False,5037544,2,48325,away,45457,1,1,played,8,10,False,90,0,0,3,0,0,3,,,,0,0
 831697,Iago Siqueira,2026-10-15T16:45:00+00:00,2026,UCOL,10,False,5037585,1,48325,home,10482,1,1,played,8,10,False,90,0,0,1,1,0,0,,,,0,0
+559330,Salah Oulad,2026-12-17T20:00:00+00:00,2026,UCOL,10,False,5037565,6,48325,away,3900,6,0,in squad,18,,False,0,0,0,0,0,0,0,,,,0,0
 559330,Salah Oulad,2026-12-10T17:45:00+00:00,2026,UCOL,10,False,5037584,5,48325,home,800,1,6,played,18,10,False,90,0,0,0,0,0,0,,,,0,0
 559330,Salah Oulad,2026-11-26T17:45:00+00:00,2026,UCOL,10,False,5037610,4,48325,away,40090,0,2,played,18,7,False,73,0,0,1,0,1,0,,,73,0,0
 559330,Salah Oulad,2026-11-05T20:00:00+00:00,2026,UCOL,10,False,5037586,3,48325,home,1322,1,1,played,18,10,False,87,0,0,0,0,0,0,,,87,0,0
 559330,Salah Oulad,2026-10-22T16:45:00+00:00,2026,UCOL,10,False,5037544,2,48325,away,45457,1,1,played,18,14,False,88,0,1,1,1,0,0,,,88,0,0
 559330,Salah Oulad,2026-10-15T16:45:00+00:00,2026,UCOL,10,False,5037585,1,48325,home,10482,1,1,played,18,10,False,90,1,0,4,3,0,1,,,,0,0
+669921,Ahmed Ankrah,2026-12-17T20:00:00+00:00,2026,UCOL,10,False,5037565,6,48325,away,3900,6,0,played,40,6,False,90,1,1,1,1,0,0,,,,0,0
 669921,Ahmed Ankrah,2026-12-10T17:45:00+00:00,2026,UCOL,10,False,5037584,5,48325,home,800,1,6,played,40,6,False,57,0,0,0,0,0,0,,,57,0,0
 669921,Ahmed Ankrah,2026-11-26T17:45:00+00:00,2026,UCOL,10,False,5037610,4,48325,away,40090,0,2,played,40,6,False,32,0,0,0,0,0,0,,58,,0,0
 669921,Ahmed Ankrah,2026-11-05T20:00:00+00:00,2026,UCOL,10,False,5037586,3,48325,home,1322,1,1,played,40,6,False,90,0,0,1,0,1,0,,,,0,0
@@ -237,11 +249,13 @@ player_id,player_name,game_date_utc,season,competition_id,competition_type_id,is
 487756,Renars Varslavans,2026-11-05T20:00:00+00:00,2026,UCOL,10,False,5037586,3,48325,home,1322,1,1,injured,,,False,0,0,0,0,0,0,0,,,,311,0
 487756,Renars Varslavans,2026-10-22T16:45:00+00:00,2026,UCOL,10,False,5037544,2,48325,away,45457,1,1,injured,,,False,0,0,0,0,0,0,0,,,,311,0
 487756,Renars Varslavans,2026-10-15T16:45:00+00:00,2026,UCOL,10,False,5037585,1,48325,home,10482,1,1,injured,,,False,0,0,0,0,0,0,0,,,,311,0
+820633,Coli Saco,2026-12-17T20:00:00+00:00,2026,UCOL,10,False,5037565,6,48325,away,3900,6,0,played,6,7,False,13,0,0,0,0,0,0,,77,,0,0
 820633,Coli Saco,2026-12-10T17:45:00+00:00,2026,UCOL,10,False,5037584,5,48325,home,800,1,6,played,6,0,False,10,0,0,1,0,0,1,,80,,0,0
 820633,Coli Saco,2026-11-26T17:45:00+00:00,2026,UCOL,10,False,5037610,4,48325,away,40090,0,2,in squad,6,,False,0,0,0,0,0,0,0,,,,0,0
 820633,Coli Saco,2026-11-05T20:00:00+00:00,2026,UCOL,10,False,5037586,3,48325,home,1322,1,1,played,6,0,False,12,0,0,1,0,0,1,,78,,0,0
 820633,Coli Saco,2026-10-22T16:45:00+00:00,2026,UCOL,10,False,5037544,2,48325,away,45457,1,1,played,6,0,False,2,0,0,0,0,0,0,,88,,0,0
 820633,Coli Saco,2026-10-15T16:45:00+00:00,2026,UCOL,10,False,5037585,1,48325,home,10482,1,1,played,6,8,False,4,0,0,0,0,0,0,,86,,0,0
+1242053,Karl Gameni Wassom,2026-12-17T20:00:00+00:00,2026,UCOL,10,False,5037565,6,48325,away,3900,6,0,played,5,3,False,90,0,0,0,0,0,0,,,,0,0
 1242053,Karl Gameni Wassom,2026-12-10T17:45:00+00:00,2026,UCOL,10,False,5037584,5,48325,home,800,1,6,played,5,3,False,90,0,0,1,0,1,0,,,,0,0
 1242053,Karl Gameni Wassom,2026-11-26T17:45:00+00:00,2026,UCOL,10,False,5037610,4,48325,away,40090,0,2,played,5,3,False,90,0,0,0,0,0,0,,,,0,0
 1242053,Karl Gameni Wassom,2026-11-16T13:00:00+00:00,2026,AFCQ,19,True,5074880,6,3434,away,3573,3,0,played,2,7,False,66,0,0,3,0,1,2,,,66,0,0
@@ -253,11 +267,13 @@ player_id,player_name,game_date_utc,season,competition_id,competition_type_id,is
 1403415,Abdu Omari Mandeke,2026-11-05T20:00:00+00:00,2026,UCOL,10,False,5037586,3,48325,home,1322,1,1,played for a different team,,,False,0,0,0,0,0,0,0,,,,0,0
 1403415,Abdu Omari Mandeke,2026-10-22T16:45:00+00:00,2026,UCOL,10,False,5037544,2,48325,away,45457,1,1,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
 1403415,Abdu Omari Mandeke,2026-10-15T16:45:00+00:00,2026,UCOL,10,False,5037585,1,48325,home,10482,1,1,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
+1010647,Raki Aouani,2026-12-17T20:00:00+00:00,2026,UCOL,10,False,5037565,6,48325,away,3900,6,0,in squad,7,,False,0,0,0,0,0,0,0,,,,0,0
 1010647,Raki Aouani,2026-12-10T17:45:00+00:00,2026,UCOL,10,False,5037584,5,48325,home,800,1,6,in squad,7,,False,0,0,0,0,0,0,0,,,,0,0
 1010647,Raki Aouani,2026-11-26T17:45:00+00:00,2026,UCOL,10,False,5037610,4,48325,away,40090,0,2,played,7,11,False,58,0,0,2,1,0,1,,,58,0,0
 1010647,Raki Aouani,2026-11-05T20:00:00+00:00,2026,UCOL,10,False,5037586,3,48325,home,1322,1,1,played,7,9,False,78,0,0,1,0,1,0,,,78,0,0
 1010647,Raki Aouani,2026-10-22T16:45:00+00:00,2026,UCOL,10,False,5037544,2,48325,away,45457,1,1,played,7,7,False,78,0,0,2,0,1,1,,,78,0,0
 1010647,Raki Aouani,2026-10-15T16:45:00+00:00,2026,UCOL,10,False,5037585,1,48325,home,10482,1,1,played,7,11,False,86,0,0,2,0,1,1,,,86,0,0
+369384,Mohamed Badamosi,2026-12-17T20:00:00+00:00,2026,UCOL,10,False,5037565,6,48325,away,3900,6,0,played,19,14,False,72,1,1,5,3,1,1,,,72,0,0
 369384,Mohamed Badamosi,2026-12-10T17:45:00+00:00,2026,UCOL,10,False,5037584,5,48325,home,800,1,6,played,19,14,False,90,0,0,1,1,0,0,,,,0,0
 369384,Mohamed Badamosi,2026-11-26T17:45:00+00:00,2026,UCOL,10,False,5037610,4,48325,away,40090,0,2,played,19,14,False,32,0,0,3,1,2,0,87,58,,0,0
 369384,Mohamed Badamosi,2026-11-17T16:00:00+00:00,2026,AFCQ,19,True,5074871,6,6186,home,3591,2,2,played,23,0,False,28,0,0,0,0,0,0,,62,,0,0
@@ -267,11 +283,13 @@ player_id,player_name,game_date_utc,season,competition_id,competition_type_id,is
 369384,Mohamed Badamosi,2026-10-15T16:45:00+00:00,2026,UCOL,10,False,5037585,1,48325,home,10482,1,1,played,19,14,False,61,0,0,3,1,1,1,,,61,0,0
 369384,Mohamed Badamosi,2026-09-29T16:00:00+00:00,2026,AFCQ,19,True,5047007,4,6186,away,3441,4,2,played,10,14,False,80,1,0,1,1,0,0,,,80,0,0
 369384,Mohamed Badamosi,2026-09-25T16:00:00+00:00,2026,AFCQ,19,True,5046878,3,6186,home,13974,2,1,played,10,0,False,45,1,0,2,2,0,0,,46,,0,0
+1122898,Caio,2026-12-17T20:00:00+00:00,2026,UCOL,10,False,5037565,6,48325,away,3900,6,0,played,11,14,False,45,1,0,2,1,1,0,,46,,0,0
 1122898,Caio,2026-12-10T17:45:00+00:00,2026,UCOL,10,False,5037584,5,48325,home,800,1,6,in squad,11,,False,0,0,0,0,0,0,0,,,,0,0
 1122898,Caio,2026-11-26T17:45:00+00:00,2026,UCOL,10,False,5037610,4,48325,away,40090,0,2,played,11,12,False,45,0,0,3,2,1,0,,,45,0,0
 1122898,Caio,2026-11-05T20:00:00+00:00,2026,UCOL,10,False,5037586,3,48325,home,1322,1,1,played,11,0,False,20,0,0,1,0,1,0,,70,,0,0
 1122898,Caio,2026-10-22T16:45:00+00:00,2026,UCOL,10,False,5037544,2,48325,away,45457,1,1,played,11,0,False,24,1,0,1,1,0,0,,66,,0,0
 1122898,Caio,2026-10-15T16:45:00+00:00,2026,UCOL,10,False,5037585,1,48325,home,10482,1,1,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
+901037,Reginaldo Ramires,2026-12-17T20:00:00+00:00,2026,UCOL,10,False,5037565,6,48325,away,3900,6,0,played,10,14,False,18,0,0,2,0,1,1,,72,,0,0
 901037,Reginaldo Ramires,2026-12-10T17:45:00+00:00,2026,UCOL,10,False,5037584,5,48325,home,800,1,6,played,10,0,False,33,0,1,2,1,1,0,,57,,0,0
 901037,Reginaldo Ramires,2026-11-26T17:45:00+00:00,2026,UCOL,10,False,5037610,4,48325,away,40090,0,2,played,10,14,False,58,0,0,1,0,1,0,,,58,0,0
 901037,Reginaldo Ramires,2026-11-05T20:00:00+00:00,2026,UCOL,10,False,5037586,3,48325,home,1322,1,1,played,10,14,False,78,1,0,2,1,0,1,,,78,0,0
@@ -280,6 +298,7 @@ player_id,player_name,game_date_utc,season,competition_id,competition_type_id,is
 483362,Anthony Contreras,2026-11-05T20:00:00+00:00,2026,UCOL,10,False,5037586,3,48325,home,1322,1,1,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
 483362,Anthony Contreras,2026-10-22T16:45:00+00:00,2026,UCOL,10,False,5037544,2,48325,away,45457,1,1,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
 483362,Anthony Contreras,2026-10-15T16:45:00+00:00,2026,UCOL,10,False,5037585,1,48325,home,10482,1,1,injured,,,False,0,0,0,0,0,0,0,,,,195,0
+880102,Meïssa Diop,2026-12-17T20:00:00+00:00,2026,UCOL,10,False,5037565,6,48325,away,3900,6,0,played,22,12,False,90,1,1,3,2,0,1,,,,0,0
 880102,Meïssa Diop,2026-12-10T17:45:00+00:00,2026,UCOL,10,False,5037584,5,48325,home,800,1,6,played,22,8,False,80,0,0,2,0,2,0,,,80,0,0
 880102,Meïssa Diop,2026-11-26T17:45:00+00:00,2026,UCOL,10,False,5037610,4,48325,away,40090,0,2,in squad,22,,False,0,0,0,0,0,0,0,,,,0,0
 880102,Meïssa Diop,2026-11-05T20:00:00+00:00,2026,UCOL,10,False,5037586,3,48325,home,1322,1,1,played,22,8,False,70,0,0,1,0,0,1,,,70,0,0
@@ -289,6 +308,7 @@ player_id,player_name,game_date_utc,season,competition_id,competition_type_id,is
 350398,Abdulrahman Taiwo,2026-11-05T20:00:00+00:00,2026,UCOL,10,False,5037586,3,48325,home,1322,1,1,in squad,25,,False,0,0,0,0,0,0,0,,,,0,0
 350398,Abdulrahman Taiwo,2026-10-22T16:45:00+00:00,2026,UCOL,10,False,5037544,2,48325,away,45457,1,1,in squad,25,,False,0,0,0,0,0,0,0,,,,0,0
 350398,Abdulrahman Taiwo,2026-10-15T16:45:00+00:00,2026,UCOL,10,False,5037585,1,48325,home,10482,1,1,in squad,25,,False,0,0,0,0,0,0,0,,,,0,0
+685806,Samuel Pedro,2026-12-17T20:00:00+00:00,2026,UCOL,10,False,5037565,6,48325,away,3900,6,0,played,15,11,False,90,1,0,2,1,1,0,38,,,0,0
 685806,Samuel Pedro,2026-12-10T17:45:00+00:00,2026,UCOL,10,False,5037584,5,48325,home,800,1,6,played,15,9,False,90,0,0,4,2,1,1,,,,0,0
 685806,Samuel Pedro,2026-11-26T17:45:00+00:00,2026,UCOL,10,False,5037610,4,48325,away,40090,0,2,in squad,15,,False,0,0,0,0,0,0,0,,,,0,0
 685806,Samuel Pedro,2026-11-05T20:00:00+00:00,2026,UCOL,10,False,5037586,3,48325,home,1322,1,1,played,15,0,False,3,0,0,2,1,1,0,,87,,0,0
@@ -315,6 +335,7 @@ player_id,player_name,game_date_utc,season,competition_id,competition_type_id,is
 1099334,Ariel Arroyo,2026-10-05T06:30:00+00:00,2026,FS,11,True,5072320,2,3577,neutral,5750,7,6,injured,,,False,0,0,0,0,0,0,0,,,,303,0
 1099334,Ariel Arroyo,2026-10-01T06:10:00+00:00,2026,FS,11,True,5009516,3,3577,away,9171,3,5,injured,,,False,0,0,0,0,0,0,0,,,,303,0
 1099334,Ariel Arroyo,2026-09-25T13:30:00+00:00,2026,FS,11,True,5034436,1,3577,away,13957,1,1,injured,,,False,0,0,0,0,0,0,0,,,,303,0
+574117,Deniss Melniks,2026-12-19T15:00:00+00:00,2026,SC1,1,False,4910472,19,1191,away,465,2,2,played,21,3,False,90,0,0,0,0,0,0,,,,0,0
 574117,Deniss Melniks,2026-12-12T15:00:00+00:00,2026,SC1,1,False,4910463,18,1191,home,370,0,0,played,21,3,False,90,0,0,0,0,0,0,,,,0,0
 574117,Deniss Melniks,2026-12-05T15:00:00+00:00,2026,SC1,1,False,4910457,17,1191,away,511,0,1,played,21,3,False,90,0,0,0,0,0,0,,,,0,0
 574117,Deniss Melniks,2026-12-02T19:45:00+00:00,2026,SC1,1,False,4910564,16,1191,home,987,1,1,played,21,3,False,90,0,0,1,0,1,0,,,,0,0
@@ -332,7 +353,8 @@ player_id,player_name,game_date_utc,season,competition_id,competition_type_id,is
 574117,Deniss Melniks,2026-10-02T18:45:00+00:00,2026,UNLC,11,True,4825175,3,3555,home,11953,1,2,played,21,3,False,90,0,0,0,0,0,0,,,,0,0
 574117,Deniss Melniks,2026-09-28T16:00:00+00:00,2026,UNLC,11,True,4824873,2,3555,home,3668,0,0,played,21,3,False,90,0,0,1,0,1,0,,,,0,0
 574117,Deniss Melniks,2026-09-25T16:00:00+00:00,2026,UNLC,11,True,4824870,1,3555,away,6219,0,2,played,21,3,False,90,0,0,0,0,0,0,,,,0,0
-574117,Deniss Melniks,2026-09-19T14:00:00+00:00,2026,SC1,1,False,4910347,7,1191,away,2578,1,1,played,21,3,False,90,0,0,0,0,0,0,,,,0,0
+1291709,Josué Vergara,2026-12-20T18:15:00+00:00,2026,BE1,1,False,4911911,15,157,away,968,2,3,played,47,0,False,45,2,0,5,3,2,0,,46,,0,0
+1291709,Josué Vergara,2026-12-17T20:00:00+00:00,2026,UCOL,10,False,5037537,6,157,home,1100,2,0,played,47,0,False,30,0,0,2,1,1,0,,60,,0,0
 1291709,Josué Vergara,2026-12-13T18:15:00+00:00,2026,BE1,1,False,4911919,14,157,home,475,2,2,played,47,14,False,68,0,0,1,1,0,0,,,68,0,0
 1291709,Josué Vergara,2026-12-10T20:00:00+00:00,2026,UCOL,10,False,5037602,5,157,away,938,3,2,played,47,0,False,29,0,0,0,0,0,0,,61,,0,0
 1291709,Josué Vergara,2026-11-29T18:15:00+00:00,2026,BE1,1,False,4911902,13,157,away,3948,1,3,played,47,0,False,31,1,0,1,1,0,0,,59,,0,0
@@ -349,7 +371,6 @@ player_id,player_name,game_date_utc,season,competition_id,competition_type_id,is
 1291709,Josué Vergara,2026-10-15T16:45:00+00:00,2026,UCOL,10,False,5037538,1,157,home,678,1,0,injured,,,False,0,0,0,0,0,0,0,,,,244,0
 1291709,Josué Vergara,2026-10-10T18:45:00+00:00,2026,BE1,1,False,4911853,8,157,away,3508,2,0,injured,,,False,0,0,0,0,0,0,0,,,,244,0
 1291709,Josué Vergara,2026-10-05T06:30:00+00:00,2026,FS,11,True,5072320,2,3577,neutral,5750,7,6,played,18,14,False,49,1,0,0,0,0,0,,,49,0,0
-1291709,Josué Vergara,2026-09-18T18:45:00+00:00,2026,BE1,1,False,4911861,7,157,home,3057,2,1,played,47,14,False,90,1,0,3,2,1,0,,,90,0,0
 517632,Eduards Daskevics,2026-11-15T14:00:00+00:00,2026,UNLC,11,True,4825212,6,3555,home,6219,0,0,played,7,12,False,90,0,0,2,1,1,0,90,,90,0,0
 517632,Eduards Daskevics,2026-11-12T19:45:00+00:00,2026,UNLC,11,True,4825211,5,3555,away,11953,1,2,played,7,12,False,62,0,0,3,1,1,1,,,62,0,0
 517632,Eduards Daskevics,2026-10-05T16:00:00+00:00,2026,UNLC,11,True,4825172,4,3555,away,3668,1,2,played,7,11,False,74,1,0,2,1,1,0,,,74,0,0
@@ -407,8 +428,6 @@ player_id,player_name,game_date_utc,season,competition_id,competition_type_id,is
 1242272,Artem Garzha,2026-10-10T14:00:00+00:00,2026,CZ3C,3,False,4905856,10,12864,away,67537,0,2,played,20,10,False,90,0,0,0,0,0,0,,,,0,0
 1242272,Artem Garzha,2026-10-04T09:00:00+00:00,2026,CZ3C,3,False,4905845,9,12864,home,6383,0,2,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
 1242272,Artem Garzha,2026-09-26T08:15:00+00:00,2026,CZ3C,3,False,4905829,8,12864,away,83937,1,4,played,20,10,False,74,1,0,0,0,0,0,,,74,0,0
-1242272,Artem Garzha,2026-09-20T11:00:00+00:00,2026,TS1,1,False,4902032,9,814,away,1897,2,0,played for a different team,,,False,0,0,0,0,0,0,0,,,,0,0
-1242272,Artem Garzha,2026-09-20T09:00:00+00:00,2026,CZ3C,3,False,4905811,7,12864,home,7805,4,1,played,20,10,False,90,1,0,0,0,0,0,,,,0,0
 1384765,Toms Petrovics,2026-12-09T10:00:00+00:00,2026,19YL,16,False,5124874,8,145616,home,50938,1,6,played,1,1,False,90,0,0,0,0,0,0,,,,0,0
 1384765,Toms Petrovics,2026-11-25T11:00:00+00:00,2026,19YL,16,False,5124854,7,145616,away,50938,0,1,played,1,1,False,90,0,0,0,0,0,0,,,,0,0
 1384765,Toms Petrovics,2026-11-04T16:00:00+00:00,2026,19YL,16,False,5047699,6,145616,home,62109,2,0,played,1,1,False,90,0,0,0,0,0,0,,,,0,0
@@ -424,6 +443,7 @@ player_id,player_name,game_date_utc,season,competition_id,competition_type_id,is
 1455368,Kristaps Secis,2026-11-04T16:00:00+00:00,2026,19YL,16,False,5047699,6,145616,home,62109,2,0,in squad,12,,False,0,0,0,0,0,0,0,,,,0,0
 1455368,Kristaps Secis,2026-10-28T18:00:00+00:00,2026,19YL,16,False,5047667,5,145616,away,62109,0,1,in squad,12,,False,0,0,0,0,0,0,0,,,,0,0
 1455368,Kristaps Secis,2026-10-14T15:00:00+00:00,2026,19YL,16,False,5047606,3,145616,home,122627,1,0,in squad,12,,False,0,0,0,0,0,0,0,,,,0,0
+571079,Facundo García,2026-12-19T15:00:00+00:00,2026,ZYP1,1,False,5150897,15,91288,away,42109,0,2,injured,,,False,0,0,0,0,0,0,0,,,,311,0
 571079,Facundo García,2026-12-12T14:00:00+00:00,2026,ZYP1,1,False,5150884,14,91288,home,57870,0,1,injured,,,False,0,0,0,0,0,0,0,,,,311,0
 571079,Facundo García,2026-12-07T18:00:00+00:00,2026,ZYP1,1,False,4971171,13,91288,home,829,1,6,injured,,,False,0,0,0,0,0,0,0,,,,311,0
 571079,Facundo García,2026-12-03T16:00:00+00:00,2026,ZYP1,1,False,4971159,12,91288,away,10586,0,1,injured,,,False,0,0,0,0,0,0,0,,,,311,0
@@ -435,7 +455,6 @@ player_id,player_name,game_date_utc,season,competition_id,competition_type_id,is
 571079,Facundo García,2026-10-25T16:00:00+00:00,2026,ZYP1,1,False,4970318,7,91288,away,2784,1,4,injured,,,False,0,0,0,0,0,0,0,,,,311,0
 571079,Facundo García,2026-10-18T16:00:00+00:00,2026,ZYP1,1,False,4970306,6,91288,home,3899,1,0,injured,,,False,0,0,0,0,0,0,0,,,,311,0
 571079,Facundo García,2026-10-11T16:00:00+00:00,2026,ZYP1,1,False,4970299,5,91288,away,786,1,2,injured,,,False,0,0,0,0,0,0,0,,,,311,0
-571079,Facundo García,2026-09-18T17:00:00+00:00,2026,ZYP1,1,False,4970288,4,91288,home,2156,1,2,injured,,,False,0,0,0,0,0,0,0,,,,311,0
 270651,Eduards Emsis,2026-11-15T14:00:00+00:00,2026,UNLC,11,True,4825212,6,3555,home,6219,0,0,in squad,8,,False,0,0,0,0,0,0,0,,,,0,0
 270651,Eduards Emsis,2026-11-12T19:45:00+00:00,2026,UNLC,11,True,4825211,5,3555,away,11953,1,2,in squad,8,,False,0,0,0,0,0,0,0,,,,0,0
 270651,Eduards Emsis,2026-10-05T16:00:00+00:00,2026,UNLC,11,True,4825172,4,3555,away,3668,1,2,in squad,8,,False,0,0,0,0,0,0,0,,,,0,0
@@ -457,8 +476,6 @@ player_id,player_name,game_date_utc,season,competition_id,competition_type_id,is
 1544985,Ismael Sylla,2026-10-10T13:00:00+00:00,2026,TS1,1,False,4902041,10,24325,away,1897,4,2,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
 1544985,Ismael Sylla,2026-10-02T16:00:00+00:00,2026,CZ3M,3,False,4918188,10,88889,away,13749,1,1,played,9,7,False,90,0,0,0,0,0,0,,,,0,0
 1544985,Ismael Sylla,2026-09-25T13:30:00+00:00,2026,CZ3M,3,False,4918182,9,88889,away,56737,2,2,played,8,10,False,90,0,0,0,0,0,0,,,,0,0
-1544985,Ismael Sylla,2026-09-20T13:30:00+00:00,2026,CZ3M,3,False,4918176,8,88889,away,8685,0,0,played,8,7,False,90,0,0,0,0,0,0,,,,0,0
-1544985,Ismael Sylla,2026-09-19T13:00:00+00:00,2026,TS1,1,False,4902031,9,24325,home,697,0,0,played for a different team,,,False,0,0,0,0,0,0,0,,,,0,0
 1251172,Alens Grikovs,2026-12-09T10:00:00+00:00,2026,19YL,16,False,5124874,8,145616,home,50938,1,6,played,22,11,False,90,0,0,0,0,0,0,66,,,0,0
 1251172,Alens Grikovs,2026-11-25T11:00:00+00:00,2026,19YL,16,False,5124854,7,145616,away,50938,0,1,played,15,11,False,90,0,0,0,0,0,0,,,,0,0
 1251172,Alens Grikovs,2026-11-04T16:00:00+00:00,2026,19YL,16,False,5047699,6,145616,home,62109,2,0,played,22,4,False,90,0,0,0,0,0,0,,,,0,0
@@ -504,8 +521,6 @@ player_id,player_name,game_date_utc,season,competition_id,competition_type_id,is
 1120141,Leos Prior,2026-10-11T08:15:00+00:00,2026,CZ3M,3,False,4918205,11,8943,home,70013,5,2,played for a different team,,,False,0,0,0,0,0,0,0,,,,0,0
 1120141,Leos Prior,2026-10-03T12:00:00+00:00,2026,CZ3M,3,False,4918195,10,8943,away,19030,0,1,played,3,3,False,90,0,0,0,0,0,0,,,,0,0
 1120141,Leos Prior,2026-09-25T13:30:00+00:00,2026,CZ3M,3,False,4918187,9,8943,home,8890,0,1,played,25,3,False,90,0,0,0,0,0,0,,,,0,0
-1120141,Leos Prior,2026-09-19T16:00:00+00:00,2026,TS1,1,False,4902028,9,5544,home,377,2,2,in squad,28,,False,0,0,0,0,0,0,0,,,,0,0
-1120141,Leos Prior,2026-09-18T16:00:00+00:00,2026,CZ3M,3,False,4918170,8,8943,away,13749,1,1,played for a different team,,,False,0,0,0,0,0,0,0,,,,0,0
 806953,Glebs Zaleiko,2026-10-05T16:00:00+00:00,2026,UNLC,11,True,4825172,4,3555,away,3668,1,2,in squad,3,,False,0,0,0,0,0,0,0,,,,0,0
 806953,Glebs Zaleiko,2026-10-02T18:45:00+00:00,2026,UNLC,11,True,4825175,3,3555,home,11953,1,2,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
 806953,Glebs Zaleiko,2026-09-28T16:00:00+00:00,2026,UNLC,11,True,4824873,2,3555,home,3668,0,0,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
@@ -546,4 +561,3 @@ player_id,player_name,game_date_utc,season,competition_id,competition_type_id,is
 800691,Yushin Koki,2026-10-10T05:00:00+00:00,2026,JAP3,3,False,4903553,10,23569,away,22178,1,2,played,55,0,False,29,0,0,0,0,0,0,,61,,0,0
 800691,Yushin Koki,2026-10-03T08:00:00+00:00,2026,JAP3,3,False,4903580,9,23569,home,24321,0,2,played,55,0,False,15,0,0,0,0,0,0,,75,,0,0
 800691,Yushin Koki,2026-09-26T08:00:00+00:00,2026,JAP3,3,False,4903540,8,23569,home,20682,1,1,played,55,0,False,4,1,0,0,0,0,0,,86,,0,0
-800691,Yushin Koki,2026-09-20T08:00:00+00:00,2026,JAP3,3,False,4903495,7,23569,away,23573,0,3,played,55,0,False,7,0,0,0,0,0,0,,83,,0,0

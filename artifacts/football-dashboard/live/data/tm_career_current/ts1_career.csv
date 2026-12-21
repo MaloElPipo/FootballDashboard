@@ -1,9 +1,9 @@
 player_id,player_name,season,competition_id,club_id,is_national_team,matches_total,matches_played,matches_injured_absent,minutes,goals,assists,shots_total,shots_on_goal,yellow_cards
+621670,Jakub Lapes,2026,TSP,13726,False,2,0,0,0,0,0,0,0,0
+621670,Jakub Lapes,2026,TS2,13726,False,15,14,0,1260,0,0,0,0,1
 668311,Vladimir Neuman,2026,TSP,1496,False,3,0,0,0,0,0,0,0,0
 668311,Vladimir Neuman,2026,TS2,13726,False,2,1,0,90,0,0,0,0,0
 668311,Vladimir Neuman,2026,TS1,1496,False,16,16,0,1440,0,0,0,0,0
-621670,Jakub Lapes,2026,TSP,13726,False,2,0,0,0,0,0,0,0,0
-621670,Jakub Lapes,2026,TS2,13726,False,15,14,0,1260,0,0,0,0,1
 790889,Ondrej Mrozek,2026,TSP,804,False,3,1,0,90,0,0,0,0,0
 790889,Ondrej Mrozek,2026,TS2,804,False,16,0,0,0,0,0,0,0,0
 1047313,Ondrej Schovanec,2026,TSP,13726,False,2,0,0,0,0,0,0,0,0
@@ -55,7 +55,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1050404,Rok Storman,2026,TSP,13726,False,2,0,0,0,0,0,0,0,0
 1050404,Rok Storman,2026,TS2,13726,False,6,1,0,90,0,0,0,0,0
 1050404,Rok Storman,2026,CCB,601,False,1,0,1,0,0,0,0,0,0
-1050404,Rok Storman,2026,BE1,601,False,11,7,2,193,0,0,3,1,1
+1050404,Rok Storman,2026,BE1,601,False,12,7,2,193,0,0,3,1,1
 928023,Alexandr Buzek,2026,U19Q,21102,True,6,0,3,0,0,0,0,0,0
 928023,Alexandr Buzek,2026,TSP,697,False,3,2,0,118,0,2,0,0,0
 928023,Alexandr Buzek,2026,TS1,697,False,18,13,0,558,0,1,9,4,3
@@ -93,7 +93,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 995525,Pavel Kacor,2026,CL,62,False,6,3,1,52,1,0,2,1,0
 968445,Abdallah Gning,2026,TSP,377,False,3,0,2,0,0,0,0,0,0
 968445,Abdallah Gning,2026,TS1,377,False,18,5,13,300,0,0,4,1,0
-652051,Filip Vecheta,2026,UCOL,1322,False,5,0,5,0,0,0,0,0,0
+652051,Filip Vecheta,2026,UCOL,1322,False,6,0,6,0,0,0,0,0,0
 652051,Filip Vecheta,2026,TSP,1322,False,2,0,0,0,0,0,0,0,0
 652051,Filip Vecheta,2026,TS1,1322,False,17,5,1,65,0,0,2,2,0
 652051,Filip Vecheta,2026,ECLQ,1322,False,6,2,0,18,0,0,0,0,1
@@ -140,7 +140,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 658873,Filip Matousek,2026,TS1,5546,False,18,12,1,919,0,2,7,1,4
 619276,Bruno Unusic,2026,TS2,450,False,2,0,0,0,0,0,0,0,0
 619276,Bruno Unusic,2026,KRC,11083,False,2,2,0,133,0,0,0,0,0
-619276,Bruno Unusic,2026,KR1,11083,False,16,15,0,1276,0,0,4,2,1
+619276,Bruno Unusic,2026,KR1,11083,False,17,16,0,1319,0,0,4,2,1
 267503,Jaroslav Svozil,2026,TSP,450,False,3,0,0,0,0,0,0,0,0
 267503,Jaroslav Svozil,2026,TS2,450,False,16,14,0,1100,0,0,0,0,2
 469271,Dominik Hasek,2026,TSP,892,False,1,1,0,90,0,0,0,0,0
@@ -191,7 +191,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1295493,Lukas Kostka,2026,TSP,450,False,3,1,0,22,0,0,0,0,0
 1295493,Lukas Kostka,2026,TS2,450,False,16,0,0,0,0,0,0,0,0
 1295493,Lukas Kostka,2026,CZ3C,37464,False,15,15,0,883,1,1,0,0,0
-863911,Kevin-Prince Milla,2026,UCOL,1322,False,5,0,5,0,0,0,0,0,0
+863911,Kevin-Prince Milla,2026,UCOL,1322,False,6,0,6,0,0,0,0,0,0
 863911,Kevin-Prince Milla,2026,TSP,1322,False,2,0,2,0,0,0,0,0,0
 863911,Kevin-Prince Milla,2026,TS1,1322,False,17,0,17,0,0,0,0,0,0
 863911,Kevin-Prince Milla,2026,ECLQ,1322,False,6,0,6,0,0,0,0,0,0
@@ -236,10 +236,10 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 610608,Dominik Javorcek,2026,TS1,715,False,17,11,1,848,0,0,4,1,2
 1034738,Tomas Jelinek,2026,TSP,1496,False,3,3,0,147,0,1,0,0,0
 1034738,Tomas Jelinek,2026,TS1,1496,False,18,14,2,823,1,0,18,7,2
+825994,Jakub Jezierski,2026,NOPO,3837,False,3,3,0,253,0,1,0,0,1
 728649,Tadeas Stoppen,2026,TSP,24325,False,3,1,0,90,0,0,0,0,0
 728649,Tadeas Stoppen,2026,TS1,24325,False,18,6,0,540,0,0,0,0,0
 728649,Tadeas Stoppen,2026,CZ3M,88889,False,13,4,0,360,0,0,0,0,0
-825994,Jakub Jezierski,2026,NOPO,3837,False,3,3,0,253,0,1,0,0,1
 339510,Tihomir Kostadinov,2026,UNLB,5148,True,4,2,0,65,0,0,0,0,0
 339510,Tihomir Kostadinov,2026,TSP,5544,False,3,3,0,213,2,0,0,0,1
 339510,Tihomir Kostadinov,2026,TS1,5544,False,18,14,3,1107,1,1,12,3,4
@@ -256,7 +256,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 228999,Alexis Alégué,2026,TS1,24325,False,18,18,0,1417,3,1,24,11,2
 820050,Matej Simunek,2026,CZ3C,40315,False,15,9,0,810,0,0,0,0,1
 828356,André Leipold,2026,WFPO,93,False,3,2,0,64,1,0,0,0,0
-828356,André Leipold,2026,L3,93,False,17,17,0,1216,2,3,0,0,3
+828356,André Leipold,2026,L3,93,False,18,18,0,1300,2,5,0,0,3
 828356,André Leipold,2026,DFB,93,False,1,1,0,90,0,0,2,1,0
 817502,Daniel Pandula,2026,CZ3C,6488,False,14,13,0,780,8,1,0,0,3
 817502,Daniel Pandula,2026,CZ3C,40315,False,1,0,0,0,0,0,0,0,0
@@ -270,7 +270,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 897297,Lukas Fila,2026,TSP,2598,False,3,3,0,105,0,0,0,0,0
 897297,Lukas Fila,2026,TS2,2598,False,15,15,0,1059,5,1,0,0,0
 387191,Daiki Hashioka,2026,TS1,62,False,1,0,0,0,0,0,0,0,0
-387191,Daiki Hashioka,2026,L1,18,False,13,6,7,380,0,0,2,0,1
+387191,Daiki Hashioka,2026,L1,18,False,14,6,8,380,0,0,2,0,1
 387191,Daiki Hashioka,2026,DFB,18,False,3,1,2,90,1,0,2,1,0
 945556,Matous Krulich,2026,TSP,2598,False,3,1,0,45,0,0,0,0,0
 945556,Matous Krulich,2026,TS2,2598,False,15,9,1,540,3,0,0,0,6
@@ -311,11 +311,11 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 427827,Marek Mach,2026,TSP,3795,False,2,2,0,92,0,0,0,0,0
 427827,Marek Mach,2026,TS2,3795,False,15,4,0,265,0,0,0,0,0
 952979,Timothy Ouma,2026,TS1,62,False,3,0,0,0,0,0,0,0,0
-952979,Timothy Ouma,2026,GB2,358,False,21,3,0,120,0,0,0,0,0
+952979,Timothy Ouma,2026,GB2,358,False,22,3,0,120,0,0,0,0,0
 952979,Timothy Ouma,2026,CGB,358,False,1,1,0,66,0,0,0,0,0
 952979,Timothy Ouma,2026,AFCQ,8987,True,2,2,0,110,0,0,0,0,0
 395421,Peter Vindahl,2026,TS1,197,False,3,0,0,0,0,0,0,0,0
-395421,Peter Vindahl,2026,IT2,1038,False,17,7,3,630,0,0,0,0,0
+395421,Peter Vindahl,2026,IT2,1038,False,18,7,3,630,0,0,0,0,0
 395421,Peter Vindahl,2026,CLQ,197,False,1,0,0,0,0,0,0,0,0
 395421,Peter Vindahl,2026,CIT,1038,False,1,1,0,90,0,0,0,0,0
 723498,Daniel Hais,2026,TSP,3795,False,2,2,0,159,1,0,0,0,0
@@ -340,7 +340,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1136352,Dan Kohout,2026,SU20,22987,True,3,3,0,89,0,0,0,0,0
 1136352,Dan Kohout,2026,CZ3C,131709,False,11,7,0,529,3,3,0,0,0
 401475,Oscar,2026,TS1,62,False,4,0,0,0,0,0,0,0,0
-401475,Oscar,2026,SA1,28844,False,14,6,4,421,0,0,5,0,0
+401475,Oscar,2026,SA1,28844,False,15,6,4,421,0,0,5,0,0
 401475,Oscar,2026,AFCQ,9172,True,2,2,0,180,0,0,3,1,0
 401475,Oscar,2026,ACL2,28844,False,6,3,3,197,0,2,1,0,0
 1078659,Lukas Franc,2026,U19Q,21102,True,3,2,0,180,0,0,0,0,0
@@ -384,7 +384,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 584286,Marek Beranek,2026,SK2,24526,False,13,12,0,1057,4,2,0,0,3
 584286,Marek Beranek,2026,CZ3C,12864,False,2,2,0,180,0,1,0,0,0
 419648,Veljko Birmancevic,2026,UNGP,279,False,2,2,0,79,0,0,0,0,0
-419648,Veljko Birmancevic,2026,UNG1,279,False,14,9,0,425,0,2,13,4,0
+419648,Veljko Birmancevic,2026,UNG1,279,False,15,9,0,425,0,2,13,4,0
 419648,Veljko Birmancevic,2026,TS1,197,False,5,0,0,0,0,0,0,0,0
 419648,Veljko Birmancevic,2026,EL,279,False,6,3,0,257,0,3,4,3,0
 419648,Veljko Birmancevic,2026,CLQ,197,False,2,0,2,0,0,0,0,0,0
@@ -392,7 +392,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 803049,Ermin Mahmic,2026,TSP,697,False,1,0,0,0,0,0,0,0,0
 803049,Ermin Mahmic,2026,TS1,697,False,5,0,0,0,0,0,0,0,0
 803049,Ermin Mahmic,2026,TRP,37951,False,1,0,0,0,0,0,0,0,0
-803049,Ermin Mahmic,2026,TR1,37951,False,13,12,0,446,3,1,24,13,2
+803049,Ermin Mahmic,2026,TR1,37951,False,14,13,0,491,3,1,26,14,2
 198395,Jean-David Beauguel,2026,TS1,24325,False,4,0,0,0,0,0,0,0,0
 198395,Jean-David Beauguel,2026,CZ3M,88889,False,1,1,0,45,2,0,0,0,0
 198395,Jean-David Beauguel,2026,CZ3C,8751,False,9,0,0,0,0,0,0,0,0
@@ -404,7 +404,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 765077,Marek Havran,2026,CZ3C,22729,False,1,1,0,90,0,0,0,0,0
 339069,Christian Frydek,2026,TSP,377,False,1,0,0,0,0,0,0,0,0
 339069,Christian Frydek,2026,TS1,377,False,8,0,0,0,0,0,0,0,0
-339069,Christian Frydek,2026,IN1L,72750,False,12,10,0,625,0,2,0,0,0
+339069,Christian Frydek,2026,IN1L,72750,False,13,10,0,625,0,2,0,0,0
 339069,Christian Frydek,2026,ILC3,72750,False,2,0,0,0,0,0,0,0,0
 493758,David Doudera,2026,TS1,62,False,6,0,0,0,0,0,0,0,0
 975321,Mohamed Yasser,2026,TSP,715,False,2,0,0,0,0,0,0,0,0
@@ -495,6 +495,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 261913,Milan Havel,2026,TSP,715,False,3,3,0,179,0,0,0,0,0
 261913,Milan Havel,2026,TS1,715,False,17,16,0,1371,0,3,3,1,2
 500053,Pavel Sulc,2026,UNLA,3445,True,4,3,1,198,0,0,3,1,0
+500053,Pavel Sulc,2026,FRC,1041,False,1,0,1,0,0,0,0,0,0
 500053,Pavel Sulc,2026,FR1,1041,False,14,7,7,417,1,3,6,4,1
 500053,Pavel Sulc,2026,EL,1041,False,6,2,4,45,1,0,1,1,0
 500053,Pavel Sulc,2026,CLQ,1041,False,4,1,0,14,0,0,0,0,0
@@ -524,7 +525,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 826103,Alexandr Sojka,2026,EL,941,False,6,5,0,260,0,0,2,1,0
 660545,Adrian Zeljkovic,2026,UNLB,3588,True,6,0,0,0,0,0,0,0,0
 660545,Adrian Zeljkovic,2026,UNGP,634,False,2,2,0,57,0,0,0,0,0
-660545,Adrian Zeljkovic,2026,UNG1,634,False,17,16,0,1226,0,0,11,3,3
+660545,Adrian Zeljkovic,2026,UNG1,634,False,18,16,0,1226,0,0,11,3,3
 1013804,Jiri Panos,2026,U19Q,21102,True,3,0,0,0,0,0,0,0,0
 1013804,Jiri Panos,2026,TSP,941,False,2,0,0,0,0,0,0,0,0
 1013804,Jiri Panos,2026,TS1,941,False,17,4,0,142,0,0,3,0,0
@@ -550,7 +551,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 572240,Matej Valenta,2026,ELQ,1897,False,2,1,0,31,0,0,0,0,0
 572240,Matej Valenta,2026,ECLQ,1897,False,2,2,0,61,0,0,0,0,0
 935760,Rafiu Durosinmi,2026,CCB,1184,False,2,2,0,153,3,0,0,0,0
-935760,Rafiu Durosinmi,2026,BE1,1184,False,14,14,0,1117,9,0,33,13,2
+935760,Rafiu Durosinmi,2026,BE1,1184,False,15,15,0,1140,9,0,34,14,2
 119103,Jan Kopic,2026,CZ3C,8751,False,15,14,0,1082,8,4,0,0,2
 734799,Prince Adu,2026,TSP,941,False,2,2,0,154,2,1,0,0,0
 734799,Prince Adu,2026,TS1,941,False,17,12,2,712,3,2,40,17,3
@@ -602,13 +603,20 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 544149,David Zima,2026,TSP,62,False,2,1,1,90,0,1,0,0,0
 544149,David Zima,2026,TS1,62,False,18,14,2,1171,1,0,8,1,0
 544149,David Zima,2026,CL,62,False,6,6,0,495,0,0,4,1,0
-567738,Igoh Ogbu,2026,TSP,62,False,2,0,2,0,0,0,0,0,0
-567738,Igoh Ogbu,2026,TS1,62,False,18,0,18,0,0,0,0,0,0
-567738,Igoh Ogbu,2026,CL,62,False,6,0,6,0,0,0,0,0,0
 500054,David Jurásek,2026,UNLA,3445,True,6,1,4,90,0,0,0,0,0
 500054,David Jurásek,2026,TSP,62,False,2,1,0,77,1,0,0,0,0
 500054,David Jurásek,2026,TS1,62,False,18,9,7,636,3,1,20,6,0
 500054,David Jurásek,2026,CL,62,False,6,4,2,209,2,3,5,2,0
+567738,Igoh Ogbu,2026,TSP,62,False,2,0,2,0,0,0,0,0,0
+567738,Igoh Ogbu,2026,TS1,62,False,18,0,18,0,0,0,0,0,0
+567738,Igoh Ogbu,2026,CL,62,False,6,0,6,0,0,0,0,0,0
+534568,Tomas Vlcek,2026,UNLA,3445,True,6,2,3,104,0,0,0,0,0
+534568,Tomas Vlcek,2026,TSP,62,False,2,1,0,90,0,0,0,0,0
+534568,Tomas Vlcek,2026,TS1,62,False,18,13,0,811,0,0,2,0,1
+534568,Tomas Vlcek,2026,CL,62,False,6,6,0,419,0,0,0,0,0
+1422277,Youssoupha Mbodji,2026,TS1,62,False,4,0,0,0,0,0,0,0,0
+1422277,Youssoupha Mbodji,2026,CCB,3508,False,2,2,0,180,1,0,0,0,0
+1422277,Youssoupha Mbodji,2026,BE1,3508,False,13,9,0,418,0,0,6,2,0
 343558,Ondrej Zmrzly,2026,UNLA,3445,True,4,2,0,29,0,0,0,0,0
 343558,Ondrej Zmrzly,2026,U19Q,21102,True,6,0,0,0,0,0,0,0,0
 343558,Ondrej Zmrzly,2026,POPU,428,False,2,1,0,120,0,0,0,0,1
@@ -618,13 +626,6 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 343558,Ondrej Zmrzly,2026,ELQ,428,False,2,1,0,1,0,0,0,0,0
 343558,Ondrej Zmrzly,2026,ECLQ,428,False,2,1,0,90,0,0,0,0,0
 343558,Ondrej Zmrzly,2026,CLQ,428,False,2,1,0,18,0,0,0,0,0
-1422277,Youssoupha Mbodji,2026,TS1,62,False,4,0,0,0,0,0,0,0,0
-1422277,Youssoupha Mbodji,2026,CCB,3508,False,2,2,0,180,1,0,0,0,0
-1422277,Youssoupha Mbodji,2026,BE1,3508,False,12,8,0,328,0,0,5,1,0
-534568,Tomas Vlcek,2026,UNLA,3445,True,6,2,3,104,0,0,0,0,0
-534568,Tomas Vlcek,2026,TSP,62,False,2,1,0,90,0,0,0,0,0
-534568,Tomas Vlcek,2026,TS1,62,False,18,13,0,811,0,0,2,0,1
-534568,Tomas Vlcek,2026,CL,62,False,6,6,0,419,0,0,0,0,0
 991036,Elias Pitak,2026,TSP,62,False,2,1,1,45,0,0,0,0,0
 991036,Elias Pitak,2026,TS2,6541,False,1,1,0,90,0,1,0,0,0
 991036,Elias Pitak,2026,TS1,62,False,18,3,7,196,0,0,5,2,0
@@ -647,14 +648,14 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 129655,Jan Boril,2026,TS1,697,False,18,4,1,305,0,0,2,0,0
 580978,Christos Zafeiris,2026,UNLA,3378,True,6,5,1,346,0,0,1,0,3
 580978,Christos Zafeiris,2026,GRP,1091,False,4,3,0,143,0,0,0,0,0
-580978,Christos Zafeiris,2026,GR1,1091,False,14,13,0,1064,0,2,17,5,3
+580978,Christos Zafeiris,2026,GR1,1091,False,15,13,1,1064,0,2,17,5,3
 580978,Christos Zafeiris,2026,ELQ,1091,False,4,4,0,327,1,0,6,2,1
 580978,Christos Zafeiris,2026,ECLQ,1091,False,2,2,0,180,1,0,3,0,2
 1470490,Chinedu Isaiah,2026,CZ3C,131709,False,15,9,0,628,1,0,0,0,2
 1001305,David Moses,2026,TSP,62,False,2,1,1,77,0,0,0,0,0
 1001305,David Moses,2026,TS1,62,False,18,11,6,464,0,1,8,1,1
 1001305,David Moses,2026,CL,62,False,6,3,3,261,0,0,0,0,1
-422281,Muhammed Cham,2026,UCOL,159,False,5,3,0,71,0,1,1,1,0
+422281,Muhammed Cham,2026,UCOL,159,False,6,3,0,71,0,1,1,1,0
 422281,Muhammed Cham,2026,SERP,159,False,2,2,0,118,1,1,0,0,0
 422281,Muhammed Cham,2026,SER1,159,False,18,11,0,515,0,1,11,5,1
 422281,Muhammed Cham,2026,ELQ,159,False,2,2,0,185,0,0,1,0,0
@@ -669,7 +670,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1457962,Mubarak Suleiman,2026,AFCQ,3444,True,1,0,0,0,0,0,0,0,0
 486054,Simion Michez,2026,TS1,62,False,5,0,0,0,0,0,0,0,0
 486054,Simion Michez,2026,CCB,354,False,2,1,0,90,0,0,0,0,0
-486054,Simion Michez,2026,BE1,354,False,11,10,0,766,2,0,16,8,3
+486054,Simion Michez,2026,BE1,354,False,12,11,0,856,3,0,20,11,3
 486057,Giannis-Fivos Botos,2026,TSP,1496,False,3,3,0,119,0,2,0,0,0
 486057,Giannis-Fivos Botos,2026,TS1,1496,False,18,14,0,634,0,1,21,8,3
 941649,Divine Teah,2026,TS2,6541,False,16,7,0,377,0,0,0,0,0
@@ -717,16 +718,16 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 839535,Daniel Toula,2026,TSP,24325,False,3,2,0,87,0,0,0,0,0
 839535,Daniel Toula,2026,TS1,24325,False,18,0,0,0,0,0,0,0,0
 839535,Daniel Toula,2026,CZ3M,88889,False,10,9,0,695,2,0,0,0,0
+923667,Joeri Heerkens,2026,UCOL,610,False,6,0,0,0,0,0,0,0,0
+923667,Joeri Heerkens,2026,NLP,610,False,1,0,0,0,0,0,0,0,0
+923667,Joeri Heerkens,2026,NL2,8817,False,20,15,0,1350,0,0,0,0,0
+923667,Joeri Heerkens,2026,NL1,610,False,17,0,0,0,0,0,0,0,0
+923667,Joeri Heerkens,2026,ECLQ,610,False,6,0,0,0,0,0,0,0,0
 610607,Jakub Surovcik,2026,UNLC,3503,True,6,0,0,0,0,0,0,0,0
 610607,Jakub Surovcik,2026,TSP,197,False,2,0,0,0,0,0,0,0,0
 610607,Jakub Surovcik,2026,TS1,197,False,18,17,1,1530,0,0,0,0,0
 610607,Jakub Surovcik,2026,EL,197,False,6,5,1,450,0,1,0,0,0
 610607,Jakub Surovcik,2026,CLQ,197,False,2,2,0,180,0,0,0,0,0
-923667,Joeri Heerkens,2026,UCOL,610,False,5,0,0,0,0,0,0,0,0
-923667,Joeri Heerkens,2026,NLP,610,False,1,0,0,0,0,0,0,0,0
-923667,Joeri Heerkens,2026,NL2,8817,False,17,14,0,1260,0,0,0,0,0
-923667,Joeri Heerkens,2026,NL1,610,False,16,0,0,0,0,0,0,0,0
-923667,Joeri Heerkens,2026,ECLQ,610,False,6,0,0,0,0,0,0,0,0
 1080006,Sebastian Zajac,2026,U19Q,25960,True,3,0,0,0,0,0,0,0,0
 1080006,Sebastian Zajac,2026,TSP,197,False,2,0,0,0,0,0,0,0,0
 1080006,Sebastian Zajac,2026,TS1,197,False,18,0,0,0,0,0,0,0,0
@@ -739,7 +740,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 929887,Adam Sevinsky,2026,TS1,197,False,18,5,5,293,0,0,2,2,0
 929887,Adam Sevinsky,2026,EL,197,False,6,1,2,90,0,0,1,0,0
 929887,Adam Sevinsky,2026,CLQ,197,False,2,2,0,124,0,0,1,0,0
-541628,Oliver Sonne,2026,GB2,1132,False,21,14,0,765,0,0,5,1,3
+541628,Oliver Sonne,2026,GB2,1132,False,22,14,0,765,0,0,5,1,3
 541628,Oliver Sonne,2026,FS,3584,True,3,3,0,159,0,0,1,1,0
 541628,Oliver Sonne,2026,CGB,1132,False,2,1,0,67,0,0,1,0,0
 1118150,Emmanuel Uchenna,2026,TSP,197,False,2,0,2,0,0,0,0,0,0
@@ -747,9 +748,10 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1118150,Emmanuel Uchenna,2026,EL,197,False,6,0,6,0,0,0,0,0,0
 1118150,Emmanuel Uchenna,2026,CLQ,197,False,2,0,2,0,0,0,0,0,0
 713787,Jhoanner Chávez,2026,FRCH,826,False,1,0,1,0,0,0,0,0,0
-713787,Jhoanner Chávez,2026,FR1,826,False,14,3,5,252,0,0,1,0,0
+713787,Jhoanner Chávez,2026,FRC,826,False,1,1,0,90,0,0,0,0,0
+713787,Jhoanner Chávez,2026,FR1,826,False,14,3,5,252,0,0,0,0,0
 713787,Jhoanner Chávez,2026,CL,826,False,6,0,6,0,0,0,0,0,0
-260846,Asger Sørensen,2026,UCOL,190,False,5,2,2,135,0,0,1,1,0
+260846,Asger Sørensen,2026,UCOL,190,False,6,2,3,135,0,0,1,1,0
 260846,Asger Sørensen,2026,TS1,197,False,4,2,0,180,0,0,1,1,0
 260846,Asger Sørensen,2026,ECLQ,190,False,1,0,1,0,0,0,0,0,0
 260846,Asger Sørensen,2026,DKP,190,False,4,1,2,15,0,0,0,0,0
@@ -757,7 +759,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 260846,Asger Sørensen,2026,CLQ,197,False,2,2,0,180,0,0,1,1,0
 606893,Ermal Krasniqi,2026,UNLB,53982,True,6,4,2,161,0,0,6,0,0
 606893,Ermal Krasniqi,2026,TRP,12382,False,1,0,1,0,0,0,0,0,0
-606893,Ermal Krasniqi,2026,TR1,12382,False,15,12,3,974,1,2,19,2,3
+606893,Ermal Krasniqi,2026,TR1,12382,False,16,13,3,1019,1,2,19,2,3
 450241,Angelo Preciado,2026,FS,5750,True,5,4,0,334,0,0,4,0,1
 293360,Jakub Martinec,2026,TSP,197,False,2,0,1,0,0,0,0,0,0
 293360,Jakub Martinec,2026,TS1,197,False,18,1,9,15,0,0,0,0,0
@@ -785,7 +787,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 322989,Kaan Kairinen,2026,UNLC,3443,True,6,3,2,225,0,0,0,0,2
 322989,Kaan Kairinen,2026,GRSC,2441,False,1,1,0,81,0,0,0,0,0
 322989,Kaan Kairinen,2026,GRP,2441,False,4,3,0,197,0,0,0,0,0
-322989,Kaan Kairinen,2026,GR1,2441,False,12,6,2,250,0,0,2,1,1
+322989,Kaan Kairinen,2026,GR1,2441,False,14,8,2,336,0,0,3,1,1
 322989,Kaan Kairinen,2026,CLQ,2441,False,2,2,0,180,0,0,1,0,0
 322989,Kaan Kairinen,2026,CL,2441,False,6,3,0,83,0,0,0,0,0
 430310,Andrew Irving,2026,TSP,197,False,2,2,0,156,0,0,0,0,0
@@ -809,7 +811,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1206877,Hugo Sochurek,2026,TS1,197,False,18,13,4,717,0,0,7,1,1
 1206877,Hugo Sochurek,2026,EL,197,False,6,4,2,207,0,0,3,1,0
 1206877,Hugo Sochurek,2026,CLQ,197,False,2,2,0,22,0,0,0,0,0
-418567,Markus Solbakken,2026,UCOL,678,False,5,5,0,268,0,0,0,0,1
+418567,Markus Solbakken,2026,UCOL,678,False,6,6,0,313,0,0,0,0,1
 418567,Markus Solbakken,2026,ELQ,678,False,2,0,0,0,0,0,0,0,0
 418567,Markus Solbakken,2026,DKP,678,False,4,4,0,300,1,0,2,1,0
 418567,Markus Solbakken,2026,DK1,678,False,17,9,0,468,0,1,6,2,1
@@ -833,7 +835,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 707327,Martin Suchomel,2026,TS1,197,False,18,11,0,690,0,1,6,1,3
 707327,Martin Suchomel,2026,EL,197,False,6,4,0,331,0,0,3,2,2
 707327,Martin Suchomel,2026,CLQ,197,False,2,2,0,180,0,0,0,0,0
-802836,Dominik Hollý,2026,UCOL,1322,False,5,4,0,166,0,1,5,1,1
+802836,Dominik Hollý,2026,UCOL,1322,False,6,5,0,178,0,1,5,1,1
 802836,Dominik Hollý,2026,TSP,1322,False,2,2,0,31,0,0,0,0,0
 802836,Dominik Hollý,2026,TS1,197,False,6,3,0,70,0,0,1,0,2
 802836,Dominik Hollý,2026,TS1,1322,False,13,11,1,448,0,1,14,3,1
@@ -843,7 +845,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 143798,Pavel Kaderabek,2026,EL,197,False,6,2,0,28,0,0,1,0,0
 143798,Pavel Kaderabek,2026,CLQ,197,False,2,0,0,0,0,0,0,0,0
 903706,Albion Rrahmani,2026,UNLB,53982,True,6,2,0,70,0,0,0,0,0
-903706,Albion Rrahmani,2026,IT1,607,False,15,10,0,153,0,0,7,2,1
+903706,Albion Rrahmani,2026,IT1,607,False,16,11,0,161,0,0,7,2,1
 903706,Albion Rrahmani,2026,CIT,607,False,2,2,0,90,0,0,2,0,0
 659804,John Mercado,2026,TSP,197,False,2,0,1,0,0,0,0,0,0
 659804,John Mercado,2026,TS1,197,False,18,16,2,1223,6,4,35,18,2
@@ -855,19 +857,19 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 334802,Jan Kuchta,2026,PL2L,6628,False,1,1,0,61,0,0,0,0,0
 334802,Jan Kuchta,2026,PL1,255,False,15,6,0,322,0,2,10,0,0
 334802,Jan Kuchta,2026,CLQ,197,False,1,0,0,0,0,0,0,0,0
-239941,Lukas Haraslin,2026,UNLC,3503,True,6,6,0,472,2,1,20,7,0
-239941,Lukas Haraslin,2026,TS1,197,False,3,2,1,145,0,0,5,2,0
-239941,Lukas Haraslin,2026,SAKC,27221,False,1,1,0,90,0,0,4,2,0
-239941,Lukas Haraslin,2026,SA1,27221,False,15,15,0,1222,4,0,33,15,2
+239941,Lukas Haraslin,2026,UNLC,3503,True,6,6,0,472,2,1,0,0,0
+239941,Lukas Haraslin,2026,TS1,197,False,3,2,1,145,0,0,0,0,0
+239941,Lukas Haraslin,2026,SAKC,27221,False,1,1,0,90,0,0,0,0,0
+239941,Lukas Haraslin,2026,SA1,27221,False,16,16,0,1301,5,0,0,0,2
 239941,Lukas Haraslin,2026,FS,25723,True,2,0,0,0,0,0,0,0,0
 239941,Lukas Haraslin,2026,CLQ,197,False,2,1,1,6,0,0,0,0,0
 565045,Victor Olatunji,2026,CCB,28643,False,2,2,0,57,1,0,0,0,0
-565045,Victor Olatunji,2026,BE1,28643,False,10,6,3,272,2,0,9,4,1
+565045,Victor Olatunji,2026,BE1,28643,False,11,6,3,272,2,0,9,4,1
 836196,Matyas Vojta,2026,TSP,197,False,2,2,0,100,3,0,0,0,1
 836196,Matyas Vojta,2026,TS1,197,False,18,12,0,223,0,0,4,0,1
 836196,Matyas Vojta,2026,EL,197,False,6,5,0,103,0,0,2,0,0
 836196,Matyas Vojta,2026,CLQ,197,False,2,0,0,0,0,0,0,0,0
-967948,Garang Kuol,2026,UCOL,1322,False,5,4,0,187,1,0,4,2,1
+967948,Garang Kuol,2026,UCOL,1322,False,6,5,0,227,1,0,5,2,1
 967948,Garang Kuol,2026,TSP,1322,False,2,2,0,147,0,0,0,0,1
 967948,Garang Kuol,2026,TS1,197,False,5,3,0,104,0,0,3,1,0
 967948,Garang Kuol,2026,TS1,1322,False,14,9,1,570,1,1,17,7,1
@@ -896,7 +898,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 652050,Matej Hadas,2026,TSP,2311,False,1,1,0,76,0,0,0,0,0
 652050,Matej Hadas,2026,TS1,2311,False,18,13,0,550,2,1,8,5,1
 503963,Jiri Slama,2026,UNLA,3445,True,6,5,0,421,1,0,1,1,0
-503963,Jiri Slama,2026,UCOL,1322,False,5,5,0,444,0,1,3,1,2
+503963,Jiri Slama,2026,UCOL,1322,False,6,6,0,534,0,1,3,1,2
 503963,Jiri Slama,2026,TSP,1322,False,2,0,0,0,0,0,0,0,0
 503963,Jiri Slama,2026,TS1,1322,False,17,11,0,833,0,0,10,0,2
 503963,Jiri Slama,2026,ECLQ,1322,False,6,6,0,410,0,1,0,0,0
@@ -906,7 +908,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 495829,Matus Maly,2026,TSP,2311,False,1,1,0,120,0,0,0,0,0
 495829,Matus Maly,2026,TS1,2311,False,18,16,0,1402,0,1,5,0,1
 547812,Andres Dumitrescu,2026,ROMP,9465,False,4,0,0,0,0,0,0,0,0
-547812,Andres Dumitrescu,2026,RO1,9465,False,19,19,0,1668,0,1,5,1,3
+547812,Andres Dumitrescu,2026,RO1,9465,False,20,20,0,1758,1,1,8,3,3
 181612,Tomas Huk,2026,TSP,2311,False,1,0,0,0,0,0,0,0,0
 181612,Tomas Huk,2026,TS1,2311,False,18,4,0,53,0,0,1,0,0
 181612,Tomas Huk,2026,CZ3M,6038,False,5,2,0,180,1,0,0,0,0
@@ -956,11 +958,11 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 421758,Danijel Šturm,2026,TS1,62,False,18,13,4,748,2,4,21,9,3
 421758,Danijel Šturm,2026,CL,62,False,6,4,2,287,2,0,8,2,0
 665546,Muhamed Tijani,2026,UNGP,708,False,2,1,0,62,0,1,0,0,0
-665546,Muhamed Tijani,2026,UNG1,708,False,17,10,0,306,2,1,12,3,1
+665546,Muhamed Tijani,2026,UNG1,708,False,18,11,0,396,2,1,16,3,2
 622254,Jachym Sip,2026,TSP,2311,False,1,1,0,44,0,0,0,0,0
 622254,Jachym Sip,2026,TS1,2311,False,18,12,0,315,0,1,9,2,2
 622254,Jachym Sip,2026,CZ3M,6038,False,1,1,0,45,0,1,0,0,0
-318112,Antonin Rusek,2026,UCOL,1322,False,5,5,0,269,1,0,5,2,1
+318112,Antonin Rusek,2026,UCOL,1322,False,6,6,0,328,1,0,6,2,1
 318112,Antonin Rusek,2026,TSP,1322,False,2,2,0,149,0,0,0,0,0
 318112,Antonin Rusek,2026,TS1,1322,False,17,14,0,697,2,1,13,4,1
 318112,Antonin Rusek,2026,ECLQ,1322,False,6,6,0,194,0,0,2,1,2
@@ -1025,7 +1027,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1381483,Toumani Diakité,2026,TS1,62,False,18,4,4,117,0,0,0,0,0
 1381483,Toumani Diakité,2026,CL,62,False,6,2,2,23,0,0,0,0,0
 779244,Ivan Varfolomeev,2026,UNLB,3699,True,4,1,0,4,0,0,0,0,0
-779244,Ivan Varfolomeev,2026,GB2,1198,False,21,16,0,946,0,1,8,1,3
+779244,Ivan Varfolomeev,2026,GB2,1198,False,22,17,0,1027,0,1,9,1,4
 779244,Ivan Varfolomeev,2026,CGB,1198,False,3,2,0,108,0,1,3,2,0
 728609,Vojtech Stransky,2026,TSP,697,False,3,3,0,181,0,0,0,0,0
 728609,Vojtech Stransky,2026,TS1,697,False,18,15,0,569,1,0,13,4,6
@@ -1155,7 +1157,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 641676,Adam Griger,2026,CLQ,540,False,6,0,0,0,0,0,0,0,0
 641676,Adam Griger,2026,CL,540,False,6,2,4,75,0,0,1,0,0
 405804,Marko Regza,2026,UNGP,6058,False,2,2,0,62,2,1,0,0,0
-405804,Marko Regza,2026,UNG1,6058,False,12,10,0,385,0,1,11,3,2
+405804,Marko Regza,2026,UNG1,6058,False,13,10,0,385,0,1,11,3,2
 405804,Marko Regza,2026,TS1,1897,False,3,1,0,1,0,0,0,0,0
 405804,Marko Regza,2026,ELQ,1897,False,4,1,0,21,0,0,0,0,0
 405804,Marko Regza,2026,ECLQ,1897,False,2,0,0,0,0,0,0,0,0
@@ -1173,7 +1175,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 293366,Ondrej Sasinka,2026,TSP,13726,False,2,2,0,138,2,0,0,0,0
 293366,Ondrej Sasinka,2026,TS2,13726,False,15,5,0,71,1,0,0,0,0
 293366,Ondrej Sasinka,2026,CZ3M,56737,False,1,1,0,64,0,1,0,0,0
-181611,Dominik Holec,2026,IN1L,72750,False,14,12,0,1035,0,0,0,0,3
+181611,Dominik Holec,2026,IN1L,72750,False,15,12,0,1035,0,0,0,0,3
 181611,Dominik Holec,2026,ILC3,72750,False,2,0,0,0,0,0,0,0,0
 751727,Martin Hruby,2026,TSP,377,False,3,0,0,0,0,0,0,0,0
 751727,Martin Hruby,2026,TS2,6201,False,16,15,0,1350,0,0,0,0,2
@@ -1199,7 +1201,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 334822,David Lischka,2026,TSP,715,False,3,1,0,90,0,0,0,0,0
 334822,David Lischka,2026,TS1,715,False,17,15,1,1350,1,0,19,5,4
 462141,Georgios Kornezos,2026,GRP,2672,False,1,0,0,0,0,0,0,0,0
-462141,Georgios Kornezos,2026,GR1,2672,False,14,10,2,900,0,0,5,1,0
+462141,Georgios Kornezos,2026,GR1,2672,False,15,11,2,990,0,0,5,1,1
 321178,Matej Chalus,2026,TSP,377,False,3,3,0,300,0,1,0,0,1
 321178,Matej Chalus,2026,TS1,377,False,18,8,1,428,1,0,3,1,3
 536548,Eldar Sehic,2026,TSP,804,False,2,2,0,90,0,1,0,0,0
@@ -1209,7 +1211,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 839551,Ondrej Kricfalusi,2026,CLQ,3948,False,2,0,2,0,0,0,0,0,0
 839551,Ondrej Kricfalusi,2026,CCB,3948,False,2,1,1,73,0,0,0,0,0
 839551,Ondrej Kricfalusi,2026,BESC,3948,False,1,0,0,0,0,0,0,0,0
-839551,Ondrej Kricfalusi,2026,BE1,3948,False,14,8,5,551,1,0,8,3,1
+839551,Ondrej Kricfalusi,2026,BE1,3948,False,15,9,5,641,1,0,10,3,1
 119862,Michal Frydrych,2026,TSP,377,False,3,1,0,120,0,0,0,0,0
 119862,Michal Frydrych,2026,TS1,377,False,18,12,0,846,1,2,14,6,1
 724025,Matej Sin,2026,NLSC,1090,False,1,0,1,0,0,0,0,0,0
@@ -1218,7 +1220,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 724025,Matej Sin,2026,NL1,1268,False,12,7,1,366,1,0,9,3,0
 724025,Matej Sin,2026,NL1,1090,False,4,0,3,0,0,0,0,0,0
 728679,Tomas Rigo,2026,UNLC,3503,True,6,5,0,140,0,0,2,0,0
-728679,Tomas Rigo,2026,GB2,512,False,21,5,0,99,0,1,1,0,0
+728679,Tomas Rigo,2026,GB2,512,False,22,5,0,99,0,1,1,0,0
 728679,Tomas Rigo,2026,CGB,512,False,2,1,0,90,0,0,3,1,0
 1118054,Abdullahi Bewene,2026,TSP,377,False,3,3,0,180,0,0,0,0,0
 1118054,Abdullahi Bewene,2026,TS1,377,False,18,18,0,1471,1,0,19,5,1
@@ -1234,7 +1236,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1153662,Artur Musak,2026,TS1,377,False,18,15,0,688,4,1,23,8,1
 427829,Michal Kohút,2026,TSP,377,False,3,2,0,77,0,2,0,0,1
 427829,Michal Kohút,2026,TS1,377,False,18,12,0,722,2,2,27,8,1
-571821,Christ Tiéhi,2026,ISR1,43119,False,14,14,0,1222,2,3,7,3,1
+571821,Christ Tiéhi,2026,ISR1,43119,False,15,15,0,1312,2,3,7,3,1
 1177685,Tadeas Frydl,2026,U19Q,21102,True,3,0,0,0,0,0,0,0,0
 1177685,Tadeas Frydl,2026,TSP,377,False,1,1,0,27,0,0,0,0,0
 1177685,Tadeas Frydl,2026,TS2,6201,False,16,14,1,1252,0,1,0,0,6
@@ -1248,7 +1250,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 456893,Ewerton,2026,EGYP,44664,False,1,0,0,0,0,0,0,0,0
 456893,Ewerton,2026,EGY1,44664,False,11,1,0,14,0,0,0,0,0
 456893,Ewerton,2026,EGLC,44664,False,3,1,0,70,0,0,0,0,0
-456893,Ewerton,2026,ACL,44664,False,6,1,0,15,0,0,0,0,0
+456893,Ewerton,2026,ACL,44664,False,7,2,0,34,0,0,1,0,0
 1167425,Jakub Pira,2026,TSP,13726,False,2,0,0,0,0,0,0,0,0
 1167425,Jakub Pira,2026,TS2,13726,False,15,12,0,543,3,0,0,0,1
 1167425,Jakub Pira,2026,CZ3M,56737,False,4,2,0,180,3,0,0,0,0
@@ -1329,7 +1331,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 488870,Tomas Solil,2026,TSP,1496,False,3,0,0,0,0,0,0,0,0
 488870,Tomas Solil,2026,TS1,1496,False,18,3,0,121,1,0,1,1,1
 488870,Tomas Solil,2026,CZ3C,40315,False,8,3,0,151,0,0,0,0,0
-988188,Dominique Simon,2026,UALC,17195,False,1,0,0,0,0,0,0,0,0
+988188,Dominique Simon,2026,UALC,17195,False,3,1,0,20,1,0,0,0,0
 988188,Dominique Simon,2026,UAEP,17195,False,1,1,0,90,0,0,0,0,0
 988188,Dominique Simon,2026,UAE1,17195,False,5,4,0,269,1,0,4,3,0
 988188,Dominique Simon,2026,TSP,1496,False,2,2,0,123,0,0,0,0,1
@@ -1412,50 +1414,50 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1120796,Martin Taus,2026,TSP,24325,False,3,0,0,0,0,0,0,0,0
 1120796,Martin Taus,2026,TS1,24325,False,18,0,0,0,0,0,0,0,0
 502345,Klemen Mihelak,2026,UNLB,3588,True,6,0,0,0,0,0,0,0,0
-502345,Klemen Mihelak,2026,UCOL,1322,False,5,3,0,270,0,0,0,0,0
+502345,Klemen Mihelak,2026,UCOL,1322,False,6,4,0,360,0,0,0,0,0
 502345,Klemen Mihelak,2026,TSP,1322,False,2,0,0,0,0,0,0,0,0
 502345,Klemen Mihelak,2026,TS1,1322,False,17,12,0,980,0,0,0,0,0
 502345,Klemen Mihelak,2026,ECLQ,1322,False,6,0,0,0,0,0,0,0,0
 502345,Klemen Mihelak,2026,CZ3C,6488,False,1,1,0,90,0,0,0,0,0
-120030,Jan Hanus,2026,UCOL,1322,False,5,2,2,180,0,0,0,0,0
+120030,Jan Hanus,2026,UCOL,1322,False,6,2,2,180,0,0,0,0,0
 120030,Jan Hanus,2026,TSP,1322,False,2,0,1,0,0,0,0,0,0
 120030,Jan Hanus,2026,TS1,1322,False,17,7,4,550,0,0,0,0,0
 120030,Jan Hanus,2026,ECLQ,1322,False,6,6,0,570,0,0,0,0,0
-633447,Martin Cedidla,2026,UCOL,1322,False,5,4,1,357,1,0,6,1,1
+633447,Martin Cedidla,2026,UCOL,1322,False,6,5,1,402,1,0,6,1,1
 633447,Martin Cedidla,2026,TSP,1322,False,2,2,0,180,0,0,0,0,0
 633447,Martin Cedidla,2026,TS1,1322,False,17,14,2,1154,3,0,20,5,1
 633447,Martin Cedidla,2026,ECLQ,1322,False,6,6,0,570,1,1,2,2,1
-562284,Nemanja Tekijaski,2026,UCOL,1322,False,5,4,0,360,0,0,1,0,1
+562284,Nemanja Tekijaski,2026,UCOL,1322,False,6,5,0,450,0,0,2,0,1
 562284,Nemanja Tekijaski,2026,TSP,1322,False,2,1,0,90,0,0,0,0,0
 562284,Nemanja Tekijaski,2026,TS1,1322,False,17,13,0,1170,0,0,9,2,1
 562284,Nemanja Tekijaski,2026,ECLQ,1322,False,6,6,0,536,1,0,0,0,0
-206717,Eduard Sobol,2026,UCOL,1322,False,5,0,5,0,0,0,0,0,0
+206717,Eduard Sobol,2026,UCOL,1322,False,6,0,6,0,0,0,0,0,0
 206717,Eduard Sobol,2026,TSP,1322,False,2,1,0,90,0,0,0,0,0
 206717,Eduard Sobol,2026,TS1,1322,False,17,4,0,234,0,0,1,0,1
 206717,Eduard Sobol,2026,ECLQ,1322,False,6,2,0,124,0,0,0,0,0
 410281,Renato Pantalon,2026,ROMP,7769,False,3,3,0,225,0,0,0,0,0
-410281,Renato Pantalon,2026,RO1,7769,False,19,13,0,980,0,0,5,0,3
+410281,Renato Pantalon,2026,RO1,7769,False,20,14,0,1070,0,0,5,0,3
 410281,Renato Pantalon,2026,ECLQ,7769,False,4,4,0,360,0,0,0,0,1
-321209,Daniel Soucek,2026,UCOL,1322,False,5,4,0,40,0,0,1,0,0
+321209,Daniel Soucek,2026,UCOL,1322,False,6,5,0,41,0,0,1,0,0
 321209,Daniel Soucek,2026,TSP,1322,False,2,2,0,154,0,0,0,0,0
 321209,Daniel Soucek,2026,TS1,1322,False,17,8,0,197,0,0,1,0,1
 321209,Daniel Soucek,2026,ECLQ,1322,False,6,3,0,10,0,0,0,0,0
 256103,David Stepanek,2026,TSP,5544,False,3,0,0,0,0,0,0,0,0
 256103,David Stepanek,2026,TS1,5544,False,18,1,0,81,0,0,0,0,0
 256103,David Stepanek,2026,CZ3M,8943,False,2,2,0,135,0,0,0,0,0
-569361,Nassim Innocenti,2026,UCOL,1322,False,5,0,5,0,0,0,0,0,0
+569361,Nassim Innocenti,2026,UCOL,1322,False,6,0,6,0,0,0,0,0,0
 569361,Nassim Innocenti,2026,TSP,1322,False,2,0,0,0,0,0,0,0,0
 569361,Nassim Innocenti,2026,TS1,1322,False,17,0,0,0,0,0,0,0,0
 569361,Nassim Innocenti,2026,ECLQ,1322,False,6,0,6,0,0,0,0,0,0
 569361,Nassim Innocenti,2026,CZ3C,6488,False,9,7,0,464,2,0,0,0,1
-107665,Filip Novak,2026,UCOL,1322,False,5,3,0,10,0,0,0,0,0
+107665,Filip Novak,2026,UCOL,1322,False,6,3,0,10,0,0,0,0,0
 107665,Filip Novak,2026,U19Q,21102,True,6,0,0,0,0,0,0,0,0
 107665,Filip Novak,2026,TSP,1322,False,2,2,0,95,1,0,0,0,0
 107665,Filip Novak,2026,TS1,1322,False,17,11,0,674,1,0,5,2,1
 107665,Filip Novak,2026,FS,21102,True,3,0,0,0,0,0,0,0,0
 107665,Filip Novak,2026,ECLQ,1322,False,6,2,0,100,0,1,1,1,0
 1115820,Krystof Karban,2026,CZ3C,6488,False,15,0,15,0,0,0,0,0,0
-940793,David Nykrin,2026,UCOL,1322,False,5,0,0,0,0,0,0,0,0
+940793,David Nykrin,2026,UCOL,1322,False,6,0,0,0,0,0,0,0,0
 940793,David Nykrin,2026,TSP,1322,False,1,0,0,0,0,0,0,0,0
 940793,David Nykrin,2026,TS1,1322,False,7,0,0,0,0,0,0,0,0
 940793,David Nykrin,2026,CZ3C,6488,False,15,11,0,861,4,5,0,0,0
@@ -1464,39 +1466,39 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1042143,Evzen Maly,2026,TS1,1322,False,4,0,0,0,0,0,0,0,0
 1042143,Evzen Maly,2026,CZ3C,6488,False,15,15,0,1350,4,2,0,0,4
 546825,Sebastian Nebyla,2026,UNLC,3503,True,1,1,0,45,0,0,0,0,0
-546825,Sebastian Nebyla,2026,UCOL,1322,False,5,5,0,195,1,0,5,2,1
+546825,Sebastian Nebyla,2026,UCOL,1322,False,6,6,0,273,1,0,6,3,1
 546825,Sebastian Nebyla,2026,TSP,1322,False,2,1,0,29,0,0,0,0,0
 546825,Sebastian Nebyla,2026,TS1,1322,False,17,15,0,1153,3,1,16,7,1
 546825,Sebastian Nebyla,2026,ECLQ,1322,False,6,6,0,335,1,0,2,0,0
-339080,Richard Sedlacek,2026,UCOL,1322,False,5,5,0,424,0,0,3,0,0
+339080,Richard Sedlacek,2026,UCOL,1322,False,6,6,0,514,1,0,5,2,0
 339080,Richard Sedlacek,2026,TSP,1322,False,2,2,0,119,0,0,0,0,0
 339080,Richard Sedlacek,2026,TS1,1322,False,17,17,0,1413,0,3,15,1,1
 339080,Richard Sedlacek,2026,ECLQ,1322,False,6,6,0,566,1,0,1,0,2
-853197,Nelson Okeke,2026,UCOL,1322,False,5,5,0,319,0,0,2,0,2
+853197,Nelson Okeke,2026,UCOL,1322,False,6,6,0,364,0,0,2,0,3
 853197,Nelson Okeke,2026,TSP,1322,False,2,1,0,61,0,0,0,0,1
 853197,Nelson Okeke,2026,TS1,1322,False,17,14,0,597,0,0,9,2,2
 853197,Nelson Okeke,2026,ECLQ,1322,False,6,5,0,305,0,0,2,0,0
-639928,Matej Polidar,2026,UCOL,1322,False,5,5,0,270,0,0,2,1,0
+639928,Matej Polidar,2026,UCOL,1322,False,6,5,0,270,0,0,0,0,0
 639928,Matej Polidar,2026,TSP,1322,False,2,2,0,168,0,0,0,0,0
-639928,Matej Polidar,2026,TS1,1322,False,17,9,2,382,1,1,8,1,0
-639928,Matej Polidar,2026,ECLQ,1322,False,6,5,0,363,1,1,1,1,0
-297680,Filip Zorvan,2026,UCOL,1322,False,5,1,0,12,0,0,0,0,0
+639928,Matej Polidar,2026,TS1,1322,False,17,9,2,382,1,1,0,0,0
+639928,Matej Polidar,2026,ECLQ,1322,False,6,5,0,363,1,1,0,0,0
+297680,Filip Zorvan,2026,UCOL,1322,False,6,1,0,12,0,0,0,0,0
 297680,Filip Zorvan,2026,TSP,1322,False,2,2,0,144,0,0,0,0,0
 297680,Filip Zorvan,2026,TS1,1322,False,17,11,0,417,1,1,3,1,0
 297680,Filip Zorvan,2026,ECLQ,1322,False,6,6,0,341,0,1,0,0,0
 233235,Jan Fortelny,2026,TSP,814,False,3,2,0,110,2,0,0,0,0
 233235,Jan Fortelny,2026,TS1,814,False,18,16,1,1258,1,1,21,7,5
-270791,Jan Suchan,2026,UCOL,1322,False,5,1,0,67,0,0,2,0,0
+270791,Jan Suchan,2026,UCOL,1322,False,6,2,0,79,0,0,2,0,0
 270791,Jan Suchan,2026,TSP,1322,False,2,1,0,7,0,0,0,0,0
 270791,Jan Suchan,2026,TS1,1322,False,17,9,0,490,2,2,12,5,0
 270791,Jan Suchan,2026,FS,25565,True,5,0,0,0,0,0,0,0,0
 270791,Jan Suchan,2026,ECLQ,1322,False,6,4,2,181,0,0,2,1,0
 270791,Jan Suchan,2026,CZ3C,6488,False,1,1,0,45,1,0,0,0,0
-187115,Vakhtang Chanturishvili,2026,UCOL,1322,False,5,5,0,450,0,0,4,1,1
+187115,Vakhtang Chanturishvili,2026,UCOL,1322,False,6,6,0,540,0,0,5,1,1
 187115,Vakhtang Chanturishvili,2026,TSP,1322,False,2,2,0,108,0,1,0,0,0
 187115,Vakhtang Chanturishvili,2026,TS1,1322,False,17,17,0,1441,0,1,20,6,0
 187115,Vakhtang Chanturishvili,2026,ECLQ,1322,False,6,6,0,558,2,0,2,1,1
-444387,Lamin Jawo,2026,UCOL,1322,False,5,3,0,181,1,0,6,1,0
+444387,Lamin Jawo,2026,UCOL,1322,False,6,4,0,212,1,0,7,2,0
 444387,Lamin Jawo,2026,TSP,1322,False,2,2,0,116,1,0,0,0,0
 444387,Lamin Jawo,2026,TS1,1322,False,17,14,0,739,1,0,26,5,3
 444387,Lamin Jawo,2026,ECLQ,1322,False,6,6,0,444,0,0,5,2,0
@@ -1511,7 +1513,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1013087,Matej Malensek,2026,CZ3C,6488,False,2,2,0,164,2,3,0,0,0
 194562,David Puskac,2026,TSP,5544,False,3,1,0,59,0,0,0,0,0
 194562,David Puskac,2026,TS1,5544,False,18,10,2,620,3,2,21,9,1
-95792,Jan Chramosta,2026,UCOL,1322,False,5,2,0,7,0,1,1,0,0
+95792,Jan Chramosta,2026,UCOL,1322,False,6,2,0,7,0,1,1,0,0
 95792,Jan Chramosta,2026,TSP,1322,False,2,1,0,7,0,0,0,0,0
 95792,Jan Chramosta,2026,TS1,1322,False,17,9,0,369,1,1,9,3,0
 95792,Jan Chramosta,2026,ECLQ,1322,False,6,4,0,86,0,0,1,0,0
@@ -1602,15 +1604,15 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1136480,Adam Zouhar,2026,TSP,19077,False,1,1,0,90,0,0,0,0,1
 1136480,Adam Zouhar,2026,TS2,19077,False,16,8,0,356,0,1,0,0,3
 1136480,Adam Zouhar,2026,SU20,22987,True,2,1,0,1,0,0,0,0,0
+651731,Michal Sevcik,2026,POPU,255,False,1,1,0,23,0,0,0,0,0
+651731,Michal Sevcik,2026,PL2L,6628,False,3,2,0,90,0,0,0,0,0
+651731,Michal Sevcik,2026,PL1,255,False,18,15,0,853,4,1,26,10,0
 256085,Roman Macek,2026,UNLA,3445,True,4,3,0,89,0,0,1,0,0
 256085,Roman Macek,2026,TSP,197,False,2,2,0,53,1,0,0,0,0
 256085,Roman Macek,2026,TS1,5546,False,1,1,0,90,0,0,0,0,1
 256085,Roman Macek,2026,TS1,197,False,16,13,1,866,0,1,5,2,4
 256085,Roman Macek,2026,EL,197,False,6,5,0,292,0,0,2,0,2
 256085,Roman Macek,2026,CLQ,197,False,2,2,0,153,0,0,1,0,0
-651731,Michal Sevcik,2026,POPU,255,False,1,1,0,23,0,0,0,0,0
-651731,Michal Sevcik,2026,PL2L,6628,False,3,2,0,90,0,0,0,0,0
-651731,Michal Sevcik,2026,PL1,255,False,18,15,0,853,4,1,26,10,0
 710409,Daniel Langhamer,2026,TSP,5546,False,3,3,0,220,0,0,0,0,0
 710409,Daniel Langhamer,2026,TS1,5546,False,18,18,0,1294,2,2,23,11,2
 1058742,Jan Zíka,2026,TSP,5546,False,3,2,0,114,0,0,0,0,0
@@ -1750,7 +1752,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 649568,Pavel Juroska,2026,TSP,5544,False,3,3,0,117,0,0,0,0,0
 649568,Pavel Juroska,2026,TS1,5544,False,18,15,3,604,2,1,20,8,0
 649568,Pavel Juroska,2026,CZ3M,8943,False,1,1,0,45,2,0,0,0,0
-740558,Roman Horak,2026,UCOL,1322,False,5,0,5,0,0,0,0,0,0
+740558,Roman Horak,2026,UCOL,1322,False,6,0,6,0,0,0,0,0,0
 740558,Roman Horak,2026,TSP,1322,False,2,0,0,0,0,0,0,0,0
 740558,Roman Horak,2026,TS1,1322,False,17,1,0,1,0,0,0,0,0
 740558,Roman Horak,2026,ECLQ,1322,False,6,0,6,0,0,0,0,0,0
@@ -1765,7 +1767,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1157676,Adonija Ouanda,2026,TS1,62,False,18,3,15,181,1,1,3,2,0
 1157676,Adonija Ouanda,2026,CL,62,False,6,0,6,0,0,0,0,0,0
 240778,Marko Kvasina,2026,UNGP,6058,False,2,0,0,0,0,0,0,0,0
-240778,Marko Kvasina,2026,UNG1,6058,False,17,16,0,1367,5,1,40,19,5
+240778,Marko Kvasina,2026,UNG1,6058,False,18,17,0,1430,5,1,42,20,5
 669677,Alan Marinelli,2026,TSP,5544,False,3,3,0,141,1,0,0,0,0
 669677,Alan Marinelli,2026,TS1,5544,False,18,6,0,143,0,0,3,3,0
 658874,Seung-bin Kim,2026,RKPO,35759,False,2,2,0,131,1,0,0,0,0
@@ -1835,8 +1837,8 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 428746,Eric Ramírez,2026,ELQ,338,False,4,0,0,0,0,0,0,0,0
 428746,Eric Ramírez,2026,ECLQ,338,False,2,0,0,0,0,0,0,0,0
 421984,Vaclav Drchal,2026,TSP,1496,False,3,2,0,74,0,1,0,0,0
-421984,Vaclav Drchal,2026,TS1,1496,False,18,17,0,1079,3,3,32,15,2
-344968,Milan Ristovski,2026,IN1L,53944,False,14,14,0,1078,3,1,0,0,1
+421984,Vaclav Drchal,2026,TS1,1496,False,18,17,0,1079,3,3,0,0,2
+344968,Milan Ristovski,2026,IN1L,53944,False,15,15,0,1168,3,1,0,0,1
 344968,Milan Ristovski,2026,ILC3,53944,False,2,2,0,180,1,0,0,0,0
 344968,Milan Ristovski,2026,FS,43877,True,3,0,0,0,0,0,0,0,0
 344968,Milan Ristovski,2026,FS,43210,True,2,0,0,0,0,0,0,0,0
@@ -1860,18 +1862,18 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 668323,Jakub Kolar,2026,TS1,5545,False,17,5,0,364,0,0,1,1,0
 668323,Jakub Kolar,2026,CZ3M,13905,False,1,1,0,90,0,0,0,0,1
 817523,André Lopes,2026,POPO,3349,False,1,1,0,27,0,0,0,0,0
-817523,André Lopes,2026,PO2,3349,False,14,6,0,379,0,0,0,0,2
+817523,André Lopes,2026,PO2,3349,False,15,6,0,379,0,0,0,0,2
 832898,Simon Polasek,2026,TSP,13718,False,4,4,0,321,0,0,0,0,1
 832898,Simon Polasek,2026,TS2,13718,False,16,13,0,694,0,2,0,0,1
 333492,Milos Kopecny,2026,TSP,5545,False,3,0,0,0,0,0,0,0,0
 333492,Milos Kopecny,2026,TS1,5545,False,17,12,0,1034,1,0,6,1,3
 367653,Antonin Krapka,2026,TSP,5545,False,3,1,0,90,0,0,0,0,0
 367653,Antonin Krapka,2026,TS1,5545,False,17,10,0,839,0,0,2,0,1
+146712,Jakub Jugas,2026,TSP,5545,False,3,0,3,0,0,0,0,0,0
+146712,Jakub Jugas,2026,TS1,5545,False,17,0,17,0,0,0,0,0,0
 145821,Lukas Bartosak,2026,TSP,5545,False,3,3,0,159,0,0,0,0,0
 145821,Lukas Bartosak,2026,TS1,5545,False,17,8,0,244,0,0,5,1,3
 145821,Lukas Bartosak,2026,CZ3M,13905,False,1,1,0,65,0,0,0,0,0
-146712,Jakub Jugas,2026,TSP,5545,False,3,0,3,0,0,0,0,0,0
-146712,Jakub Jugas,2026,TS1,5545,False,17,0,17,0,0,0,0,0,0
 70699,Jan Kalabiska,2026,TSP,46942,False,1,1,0,65,0,0,0,0,0
 70699,Jan Kalabiska,2026,CZ3M,46942,False,17,14,0,1144,2,0,0,0,1
 891070,Stanislav Petruța,2026,TSP,5545,False,3,1,1,21,0,0,0,0,0
@@ -1909,7 +1911,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 533762,Stanley Kanu,2026,TSP,5545,False,3,2,0,66,0,0,0,0,0
 533762,Stanley Kanu,2026,TS1,5545,False,17,11,0,306,0,1,7,1,0
 533762,Stanley Kanu,2026,CZ3M,13905,False,1,1,0,80,0,1,0,0,0
-682856,Zviad Natchkebia,2026,UCOL,41133,False,5,5,0,324,0,0,2,0,1
+682856,Zviad Natchkebia,2026,UCOL,41133,False,6,6,0,409,0,0,4,0,1
 682856,Zviad Natchkebia,2026,ELQ,41133,False,4,4,0,385,1,0,6,2,1
 682856,Zviad Natchkebia,2026,CLQ,41133,False,4,4,0,360,1,1,0,0,1
 635888,Matej Koubek,2026,SLO1,7087,False,18,14,0,428,2,0,12,6,1
@@ -1961,11 +1963,6 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 890617,Tobias Guddal,2026,ELQ,1293,False,2,2,0,180,0,0,0,0,0
 890617,Tobias Guddal,2026,EL,197,False,6,5,1,364,2,0,5,3,2
 890617,Tobias Guddal,2026,CLQ,197,False,2,0,2,0,0,0,0,0,0
-543726,Krisztián Hegyi,2026,UNLB,3468,True,6,0,0,0,0,0,0,0,0
-543726,Krisztián Hegyi,2026,TSP,197,False,2,2,0,180,0,0,0,0,0
-543726,Krisztián Hegyi,2026,TS1,197,False,18,1,0,90,0,0,0,0,1
-543726,Krisztián Hegyi,2026,EL,197,False,6,1,0,90,0,0,0,0,0
-543726,Krisztián Hegyi,2026,CLQ,197,False,2,0,0,0,0,0,0,0,0
 485583,Ki-Jana Hoever,2026,TSP,197,False,2,0,1,0,0,0,0,0,0
 485583,Ki-Jana Hoever,2026,TS1,197,False,13,10,2,638,0,3,9,4,4
 485583,Ki-Jana Hoever,2026,GB2,543,False,2,0,2,0,0,0,0,0,0
@@ -1976,6 +1973,11 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 463610,Loïc Mbe Soh,2026,ELQ,475,False,1,0,0,0,0,0,0,0,0
 463610,Loïc Mbe Soh,2026,EL,197,False,6,4,1,360,0,0,6,1,0
 463610,Loïc Mbe Soh,2026,BE1,475,False,2,2,0,180,0,0,1,0,1
+543726,Krisztián Hegyi,2026,UNLB,3468,True,6,0,0,0,0,0,0,0,0
+543726,Krisztián Hegyi,2026,TSP,197,False,2,2,0,180,0,0,0,0,0
+543726,Krisztián Hegyi,2026,TS1,197,False,18,1,0,90,0,0,0,0,1
+543726,Krisztián Hegyi,2026,EL,197,False,6,1,0,90,0,0,0,0,0
+543726,Krisztián Hegyi,2026,CLQ,197,False,2,0,0,0,0,0,0,0,0
 1161671,Viktor Vitályos,2026,U19Q,22513,True,3,0,0,0,0,0,0,0,0
 1161671,Viktor Vitályos,2026,TSP,197,False,2,2,0,180,0,0,0,0,0
 1161671,Viktor Vitályos,2026,TS1,197,False,18,6,2,260,0,1,1,0,0
@@ -2065,14 +2067,14 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 707499,Igor Brzyski,2026,POPU,324,False,1,0,0,0,0,0,0,0,0
 707499,Igor Brzyski,2026,PL1,324,False,6,0,0,0,0,0,0,0,0
 707499,Igor Brzyski,2026,CZ3M,6038,False,3,2,0,160,0,0,0,0,1
+806524,Hilmir Rafn Mikaelsson,2026,TSP,2311,False,1,1,0,46,0,0,0,0,0
+806524,Hilmir Rafn Mikaelsson,2026,TS1,2311,False,18,9,0,275,1,0,7,4,2
+806524,Hilmir Rafn Mikaelsson,2026,CZ3M,6038,False,1,1,0,79,1,0,0,0,0
 1190893,Nikola Jadrnicek,2026,U19Q,21102,True,6,5,0,318,2,0,0,0,0
 1190893,Nikola Jadrnicek,2026,TS1,2311,False,3,0,0,0,0,0,0,0,0
 1190893,Nikola Jadrnicek,2026,FS,21102,True,3,3,0,95,0,0,0,0,0
 1190893,Nikola Jadrnicek,2026,CZ3M,6038,False,5,4,0,304,0,0,0,0,0
 1190893,Nikola Jadrnicek,2026,CZ19,13925,False,15,9,0,797,2,0,0,0,1
-806524,Hilmir Rafn Mikaelsson,2026,TSP,2311,False,1,1,0,46,0,0,0,0,0
-806524,Hilmir Rafn Mikaelsson,2026,TS1,2311,False,18,9,0,275,1,0,7,4,2
-806524,Hilmir Rafn Mikaelsson,2026,CZ3M,6038,False,1,1,0,79,1,0,0,0,0
 1191206,Marek Kriklava,2026,TS1,2311,False,4,1,0,5,0,0,0,0,0
 1191206,Marek Kriklava,2026,CZ19,13925,False,15,5,0,395,2,0,0,0,0
 1408767,Dominik Dobes,2026,TSP,697,False,3,0,0,0,0,0,0,0,0
@@ -2162,22 +2164,22 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1405829,Abdullahi Umar,2026,FS,3444,True,1,1,0,20,0,1,0,0,0
 1405829,Abdullahi Umar,2026,ELQ,1897,False,4,4,0,75,0,0,1,1,1
 1405829,Abdullahi Umar,2026,ECLQ,1897,False,2,2,0,89,2,0,0,0,0
-687602,Michal Kukucka,2026,UCOL,1322,False,5,0,3,0,0,0,0,0,0
+687602,Michal Kukucka,2026,UCOL,1322,False,6,0,4,0,0,0,0,0,0
 687602,Michal Kukucka,2026,TSP,1322,False,2,2,0,180,0,0,0,0,0
 687602,Michal Kukucka,2026,TS1,1322,False,17,0,0,0,0,0,0,0,0
 687602,Michal Kukucka,2026,ECLQ,1322,False,6,0,6,0,0,0,0,0,0
 687602,Michal Kukucka,2026,CZ3C,6488,False,10,4,0,315,0,0,0,0,0
-870285,Dusan Pavlovic,2026,UCOL,1322,False,5,5,0,450,0,0,1,0,3
+870285,Dusan Pavlovic,2026,UCOL,1322,False,6,6,0,540,0,0,2,0,3
 870285,Dusan Pavlovic,2026,TSP,1322,False,2,1,0,90,0,0,0,0,1
 870285,Dusan Pavlovic,2026,TS1,1322,False,17,16,0,1367,1,0,14,4,2
 870285,Dusan Pavlovic,2026,ECLQ,1322,False,6,5,0,480,1,0,0,0,0
-666951,Saidou Alioum,2026,UCOL,1322,False,5,5,0,296,0,0,9,3,0
+666951,Saidou Alioum,2026,UCOL,1322,False,6,6,0,374,0,0,12,4,0
 666951,Saidou Alioum,2026,TSP,1322,False,2,0,0,0,0,0,0,0,0
 666951,Saidou Alioum,2026,TS1,1322,False,14,13,1,650,2,2,24,12,5
 666951,Saidou Alioum,2026,ECLQ,801,False,4,2,0,64,2,0,0,0,1
 666951,Saidou Alioum,2026,ECLQ,1322,False,2,0,2,0,0,0,0,0,0
 666951,Saidou Alioum,2026,AFCQ,3434,True,4,4,0,190,2,0,4,2,1
-891395,Hugo Ahl,2026,UCOL,1322,False,5,0,5,0,0,0,0,0,0
+891395,Hugo Ahl,2026,UCOL,1322,False,6,0,6,0,0,0,0,0,0
 891395,Hugo Ahl,2026,TSP,1322,False,2,1,0,15,0,0,0,0,0
 891395,Hugo Ahl,2026,TS1,1322,False,17,8,0,202,0,0,12,6,0
 891395,Hugo Ahl,2026,ECLQ,1322,False,6,4,0,80,0,0,0,0,1
@@ -2238,11 +2240,9 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 955192,Lukas Saal,2026,TSP,5225,False,3,2,0,106,0,2,0,0,0
 955192,Lukas Saal,2026,TS1,5225,False,18,11,0,285,0,0,2,1,2
 235413,Jaromir Zmrhal,2026,TSP,5225,False,3,3,0,247,0,2,0,0,0
-235413,Jaromir Zmrhal,2026,TS1,5225,False,18,11,0,336,0,1,0,0,0
+235413,Jaromir Zmrhal,2026,TS1,5225,False,18,11,0,336,0,1,2,1,0
 765111,Filip Vecera,2026,TS1,5225,False,4,1,0,22,0,0,0,0,0
 765111,Filip Vecera,2026,CZ3M,8890,False,17,2,0,57,0,1,0,0,0
-806684,Justin Araujo-Wilson,2026,TSP,5225,False,3,0,0,0,0,0,0,0,0
-806684,Justin Araujo-Wilson,2026,TS1,5225,False,18,0,0,0,0,0,0,0,0
 576603,Oskars Vientiess,2026,UNLC,3555,True,6,5,0,382,0,0,2,0,1
 576603,Oskars Vientiess,2026,TSP,814,False,3,1,0,27,0,0,0,0,0
 576603,Oskars Vientiess,2026,TS1,814,False,18,18,0,1596,0,2,6,0,2
@@ -2262,10 +2262,10 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1369811,Abdourahman Badamosi,2026,ESTP,23371,False,1,1,0,57,1,0,0,0,0
 1369811,Abdourahman Badamosi,2026,ECLQ,23371,False,6,5,0,338,2,1,2,1,0
 1369811,Abdourahman Badamosi,2026,CZ3C,12864,False,8,3,0,254,0,0,0,0,0
-473887,David Heidenreich,2026,TSP,715,False,3,2,0,134,0,1,0,0,0
-473887,David Heidenreich,2026,TS1,715,False,17,12,0,367,0,1,1,1,0
 400649,Roman Kvet,2026,TSP,715,False,3,3,0,137,0,1,0,0,0
 400649,Roman Kvet,2026,TS1,715,False,16,16,0,1200,5,3,30,17,3
+473887,David Heidenreich,2026,TSP,715,False,3,2,0,134,0,1,0,0,0
+473887,David Heidenreich,2026,TS1,715,False,17,12,0,367,0,1,1,1,0
 1240796,Matej Suryn,2026,TSP,715,False,3,0,0,0,0,0,0,0,0
 1240796,Matej Suryn,2026,TS1,715,False,17,0,0,0,0,0,0,0,0
 1240796,Matej Suryn,2026,CZ3C,37465,False,15,12,0,787,1,2,0,0,3

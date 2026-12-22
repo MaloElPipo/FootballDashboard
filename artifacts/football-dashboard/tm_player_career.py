@@ -22,7 +22,9 @@ Pipeline :
        - career  : 1 ligne par (player, season, competition, club)
        - matches : 10 derniers matchs OU 3 derniers mois (max des 2),
                    avec participation_state natif TM (played/injured/...)
-  4) Sortie : 3 CSV dans live/data/tm_career/{league}_{summary|career|matches}.csv
+  4) Les joueurs dont les tirs ont disparu de la fiche (tm_shots_recovery) sont relus,
+     sinon on garde les tirs de l'export précédent.
+  5) Sortie : 3 CSV dans live/data/tm_career/{league}_{summary|career|matches}.csv
 
 Note : on conserve les matchs en sélection nationale (isNationalGame=true)
 dans les 3 fichiers, marqués via la colonne is_national_team.
@@ -59,6 +61,7 @@ import tm_waf
 from collection_metadata import start_attempt, complete_attempt, fail_attempt
 from career_export_transaction import export_transaction
 from tm_career_checkpoints import Checkpoints, CheckpointStorageError, valid_payload
+from tm_shots_recovery import Baseline, recover, retries as shots_retries
 
 # ============================================================
 # Config
@@ -635,6 +638,50 @@ def scrape_players(
     return summary_all, career_all, matches_all, dict(comp_id_counts), failed_ids
 
 
+def refetch_player(pid: str, meta_by_id: dict[str, dict]):
+    """Relit la fiche d'un joueur, à la cadence habituelle.
+
+    Retourne (ligne joueurs, lignes carrière, lignes matchs, réponse), ou None si la relecture
+    échoue ou si la source ne doit plus être sollicitée.
+    """
+    if _blocked.is_set() or not _within_budget():
+        return None
+    _polite_pause()
+    if _blocked.is_set() or not _within_budget():
+        return None
+    data = fetch_player_career(pid)
+    if not valid_payload(data):
+        return None
+    meta = meta_by_id[pid]
+    summary, career, matches, _ = aggregate_player(
+        pid, meta.get("player_name") or f"player_{pid}", meta, data)
+    return summary, career, matches, data
+
+
+def recover_lost_shots(args, label, meta_by_id, summary, career, matches, checkpoints):
+    """Relit les fiches dont les tirs ont disparu, sinon garde ceux de l'export précédent.
+
+    Un plus, jamais une cause d'échec : toute erreur autre que le stockage des points de reprise
+    laisse les lignes telles que collectées.
+    """
+    try:
+        report = recover(
+            summary, career, matches, Baseline(args.out_dir, label),
+            refetch=lambda pid: refetch_player(pid, meta_by_id),
+            keep=checkpoints.put,
+            stop=lambda: _blocked.is_set() or not _within_budget(),
+            tries=shots_retries(),
+        )
+    except CheckpointStorageError:
+        raise
+    except Exception as error:  # noqa: BLE001 - voir la docstring
+        _log(f"TM_SHOTS_SKIPPED {label}: {type(error).__name__}: {error}")
+        return None
+    if report["suspects"]:
+        _log("TM_SHOTS " + json.dumps({"league": label, **report}))
+    return report
+
+
 def write_csv(path: str, rows: list[dict], cols: list[str]) -> None:
     os.makedirs(os.path.dirname(path), exist_ok=True)
     with open(path, "w", encoding="utf-8", newline="") as f:
@@ -809,11 +856,16 @@ def _collect(args, transaction):
     _log(f"\n>>> Scraping carrière {league_label} ({len(player_meta_by_id)} joueurs, "
          f"{args.workers} workers)...\n")
     t0 = time.time()
+    shots_report = None
     try:
         with checkpoints.periodic_flush():
             summary, career, matches, comp_counts, failed = scrape_players(
                 player_meta_by_id, workers=args.workers, checkpoints=checkpoints
             )
+            # Tirs disparus d'une fiche : relecture dans le même budget, avant le dernier flush.
+            if args.record_collection and summary and not failed:
+                shots_report = recover_lost_shots(
+                    args, league_label, player_meta_by_id, summary, career, matches, checkpoints)
     except CheckpointStorageError:
         _record_failure(args, "checkpoint_storage")
         raise
@@ -874,6 +926,8 @@ def _collect(args, transaction):
 
     try:
         evidence = checkpoints.evidence(player_meta_by_id) if args.record_collection else None
+        if evidence is not None and shots_report and shots_report["suspects"]:
+            evidence["shots_recovery"] = shots_report
         transaction.write(prepare_exports)
         if args.record_collection:
             complete_attempt(out, league_label, evidence=evidence)

@@ -1,6 +1,6 @@
 player_id,player_name,season,competition_id,club_id,is_national_team,matches_total,matches_played,matches_injured_absent,minutes,goals,assists,shots_total,shots_on_goal,yellow_cards
 100131,William Carvalho,2026,UAEP,122768,False,2,2,0,156,0,0,0,0,1
-100131,William Carvalho,2026,UAE2,122768,False,12,9,0,540,0,0,0,0,0
+100131,William Carvalho,2026,UAE2,122768,False,13,9,0,540,0,0,0,0,0
 371167,André Alcaráz,2026,ECLQ,10854,False,4,4,0,360,0,0,0,0,0
 371167,André Alcaráz,2026,AND1,10741,False,12,12,0,1080,0,0,0,0,0
 820227,Ricardo Rodríguez,2026,POMX,3711,False,6,0,0,0,0,0,0,0,0
@@ -38,10 +38,10 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1101843,Said Godínez,2026,M21A,110446,False,6,6,0,449,1,0,0,0,0
 950872,Daniel Hernández,2026,MXBA,42781,False,2,2,0,46,1,0,0,0,0
 950872,Daniel Hernández,2026,MEXB,42781,False,15,10,0,372,0,0,7,2,1
-283473,Yoel Bárcenas,2026,GR1,47,False,13,6,3,190,1,0,6,3,1
+283473,Yoel Bárcenas,2026,GR1,47,False,14,7,3,253,1,0,6,3,2
 283473,Yoel Bárcenas,2026,FS,3577,True,3,0,3,0,0,0,0,0,0
 283473,Yoel Bárcenas,2026,CNNF,3577,True,2,1,0,45,0,0,0,0,1
-570547,Brian Rubio,2026,IN1L,72750,False,14,11,0,915,5,1,0,0,3
+570547,Brian Rubio,2026,IN1L,72750,False,16,13,0,1095,6,1,0,0,4
 570547,Brian Rubio,2026,ILC3,72750,False,2,0,0,0,0,0,0,0,0
 325600,Mauro Laínez,2026,MEXA,7055,False,16,13,0,966,0,0,2,0,2
 1087352,Omar Moreno,2026,MEXA,5662,False,17,13,0,612,3,1,13,6,0
@@ -88,7 +88,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 692612,Agustín Rodríguez,2026,MEXA,8590,False,2,0,0,0,0,0,0,0,0
 837619,Armando González,2026,MEXA,6711,False,4,3,0,195,0,0,8,4,0
 837619,Armando González,2026,GRP,683,False,4,2,0,151,3,2,0,0,0
-837619,Armando González,2026,GR1,683,False,13,10,0,366,2,0,14,6,0
+837619,Armando González,2026,GR1,683,False,14,11,0,432,4,0,16,8,0
 837619,Armando González,2026,FS,6303,True,4,3,0,156,0,0,3,1,0
 837619,Armando González,2026,EL,683,False,6,6,0,256,2,0,10,4,0
 837619,Armando González,2026,CNNF,6303,True,2,1,0,7,0,0,0,0,0
@@ -105,13 +105,13 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1096389,Juan Cázares,2026,MXBA,23505,False,4,4,0,44,0,0,0,0,1
 1096389,Juan Cázares,2026,MEXB,23505,False,9,8,0,125,1,0,7,3,0
 1096389,Juan Cázares,2026,MEXA,4961,False,5,1,0,59,0,0,1,0,0
-189475,Carlos Gruezo,2026,MEXA,1403,False,7,2,0,152,0,0,1,0,1
 532389,Sebastián Cáceres,2026,MEXA,3631,False,6,2,0,180,0,0,0,0,0
 532389,Sebastián Cáceres,2026,FS,3449,True,5,2,2,122,0,0,0,0,0
-532389,Sebastián Cáceres,2026,ES1,940,False,12,7,0,588,0,0,2,0,1
+532389,Sebastián Cáceres,2026,ES1,940,False,14,7,0,588,0,0,2,0,1
 532389,Sebastián Cáceres,2026,EL,940,False,6,1,0,90,0,0,0,0,0
 532389,Sebastián Cáceres,2026,CDR,940,False,2,0,0,0,0,0,0,0,0
 387611,Lima,2026,MEXA,3631,False,6,0,0,0,0,0,0,0,0
+189475,Carlos Gruezo,2026,MEXA,1403,False,7,2,0,152,0,0,1,0,1
 700503,Santiago Naveda,2026,MXBA,18662,False,2,2,0,180,0,0,0,0,1
 700503,Santiago Naveda,2026,MEXB,18662,False,8,8,0,634,1,0,9,2,3
 700503,Santiago Naveda,2026,MEXA,3631,False,6,0,0,0,0,0,0,0,0
@@ -139,20 +139,21 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 532240,Ricardo Monreal,2026,MEXA,1146,False,5,4,0,289,0,0,6,1,2
 1292706,Jean Unjanque,2026,SCC,625,False,2,1,0,15,0,0,0,0,0
 1292706,Jean Unjanque,2026,MEXA,4961,False,6,3,0,68,0,0,3,0,1
-1292706,Jean Unjanque,2026,C2,625,False,10,6,1,266,0,0,8,3,1
+1292706,Jean Unjanque,2026,C2,625,False,11,6,2,266,0,0,8,3,1
 577489,Emiliano Gómez,2026,MEXA,7055,False,10,9,0,479,0,1,10,4,0
 577489,Emiliano Gómez,2026,MEXA,5662,False,6,4,0,353,1,0,4,2,0
 1100494,Axl Padilla,2026,MEXB,12728,False,8,7,0,630,0,0,5,0,0
 1100494,Axl Padilla,2026,MEXA,6709,False,7,1,0,7,0,0,0,0,0
 1100494,Axl Padilla,2026,M21A,143244,False,4,4,0,338,0,0,0,0,1
+395122,Santiago Colombatto,2026,MEXA,4941,False,8,0,0,0,0,0,0,0,0
+395122,Santiago Colombatto,2026,M21A,110460,False,9,2,0,138,0,0,0,0,0
+395122,Santiago Colombatto,2026,21MA,110460,False,4,0,0,0,0,0,0,0,0
 1364049,Sebastián Aceves,2026,POMX,1804,False,4,0,0,0,0,0,0,0,0
 1364049,Sebastián Aceves,2026,MEXA,1804,False,14,2,0,91,0,0,0,0,0
 1364049,Sebastián Aceves,2026,M21A,110452,False,17,11,0,929,0,0,0,0,2
 1364049,Sebastián Aceves,2026,FIC1,1804,False,1,0,0,0,0,0,0,0,0
 1364049,Sebastián Aceves,2026,21MA,110452,False,4,3,0,270,0,0,0,0,0
-395122,Santiago Colombatto,2026,MEXA,4941,False,8,0,0,0,0,0,0,0,0
-395122,Santiago Colombatto,2026,M21A,110460,False,9,2,0,138,0,0,0,0,0
-395122,Santiago Colombatto,2026,21MA,110460,False,4,0,0,0,0,0,0,0,0
+432215,Kevin Ortega,2026,MEX1,40188,False,1,0,0,0,0,0,0,0,0
 1176820,Rubén Coubert,2026,MEXA,6709,False,17,0,0,0,0,0,0,0,0
 1176820,Rubén Coubert,2026,M21A,143244,False,17,12,0,708,3,0,0,0,2
 1176820,Rubén Coubert,2026,21MA,143244,False,2,2,0,180,1,0,0,0,0
@@ -162,6 +163,8 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1154123,Mateo Levy,2026,MEXB,28185,False,1,1,0,79,0,0,4,2,0
 1154123,Mateo Levy,2026,MEXA,3711,False,14,0,11,0,0,0,0,0,0
 1154123,Mateo Levy,2026,M21A,110455,False,17,0,11,0,0,0,0,0,0
+448641,Armando Escobar,2026,MEXA,6709,False,17,8,0,294,0,0,4,1,0
+448641,Armando Escobar,2026,M21A,143244,False,7,7,0,630,0,0,0,0,3
 129031,Hugo González,2026,POMX,1804,False,4,1,0,90,0,0,0,0,0
 129031,Hugo González,2026,MEXA,1804,False,17,8,0,644,0,0,0,0,0
 129031,Hugo González,2026,FIC1,1804,False,1,1,0,90,0,0,0,0,0
@@ -363,7 +366,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1019485,Miguel Vázquez,2026,MEXA,3631,False,17,7,0,630,0,0,2,0,0
 1019485,Miguel Vázquez,2026,M21A,110449,False,9,4,0,333,0,0,0,0,0
 64134,Néstor Araújo,2026,POPO,3325,False,3,2,0,105,0,0,0,0,1
-64134,Néstor Araújo,2026,PO2,3325,False,10,4,0,283,0,0,0,0,0
+64134,Néstor Araújo,2026,PO2,3325,False,11,4,0,283,0,0,0,0,0
 432953,Raphael Veiga,2026,POMX,3631,False,2,0,0,0,0,0,0,0,0
 432953,Raphael Veiga,2026,MEXA,3631,False,17,9,0,594,1,2,24,9,2
 356099,Cristián Borja,2026,POMX,3631,False,2,1,0,22,0,0,0,0,0
@@ -378,7 +381,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 261503,Álvaro Fidalgo,2026,ES1,150,False,16,5,0,77,0,0,0,0,0
 261503,Álvaro Fidalgo,2026,CNNF,6303,True,2,1,0,90,0,0,1,0,0
 261503,Álvaro Fidalgo,2026,CL,150,False,6,2,0,56,0,0,1,0,0
-261503,Álvaro Fidalgo,2026,CDR,150,False,2,1,0,74,0,0,2,0,0
+261503,Álvaro Fidalgo,2026,CDR,150,False,3,2,0,157,1,0,3,1,0
 371171,Alexis Gutiérrez,2026,POMX,3631,False,2,0,0,0,0,0,0,0,0
 371171,Alexis Gutiérrez,2026,MEXA,3631,False,17,8,0,259,0,0,12,2,0
 465818,Brian Rodríguez,2026,POMX,3631,False,2,2,0,135,0,0,0,0,0
@@ -404,17 +407,17 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1095597,Diego Arriaga,2026,POMX,3631,False,2,0,0,0,0,0,0,0,0
 1095597,Diego Arriaga,2026,MEXA,3631,False,17,4,0,168,1,0,10,1,0
 1095597,Diego Arriaga,2026,M21A,110449,False,17,7,0,396,0,0,0,0,0
-1011028,Diego Reyes Costilla,2026,FS,26092,True,2,1,0,45,0,0,0,0,0
 688593,Santiago Ramos Mingo,2026,POMX,3631,False,2,2,0,180,0,0,0,0,0
 688593,Santiago Ramos Mingo,2026,MEXA,3631,False,11,7,0,630,0,0,1,0,0
-438001,Santiago Bueno,2026,POMX,3631,False,3,2,0,158,0,0,0,0,0
+438001,Santiago Bueno,2026,POMX,3631,False,2,2,0,158,0,0,0,0,0
 438001,Santiago Bueno,2026,MEXA,3631,False,11,6,1,535,1,0,1,1,0
 438001,Santiago Bueno,2026,GB2,543,False,5,0,0,0,0,0,0,0,0
 438001,Santiago Bueno,2026,CGB,543,False,2,0,0,0,0,0,0,0,0
+1011028,Diego Reyes Costilla,2026,FS,26092,True,2,1,0,45,0,0,0,0,0
 1100594,Franco Rossano,2026,POMX,3631,False,2,0,0,0,0,0,0,0,0
 1100594,Franco Rossano,2026,MEXA,3631,False,17,6,0,323,0,0,2,2,3
 1100594,Franco Rossano,2026,M21A,110449,False,4,2,0,180,0,0,0,0,0
-668179,Carlos Álvarez,2026,POMX,3631,False,3,2,0,27,0,0,0,0,1
+668179,Carlos Álvarez,2026,POMX,3631,False,2,2,0,27,0,0,0,0,1
 668179,Carlos Álvarez,2026,MEXA,3631,False,11,10,0,514,1,2,12,6,0
 668179,Carlos Álvarez,2026,ES1,3368,False,3,1,0,45,0,0,0,0,0
 652470,Edwin Cerrillo,2026,POMX,3631,False,2,2,0,117,0,0,0,0,2
@@ -527,6 +530,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1364421,Leonel Calderón,2026,M21A,110459,False,17,3,0,251,1,0,0,0,0
 1364421,Leonel Calderón,2026,21MA,110459,False,4,4,0,266,0,1,0,0,0
 994267,Fidel Barajas,2026,POMX,6711,False,5,0,0,0,0,0,0,0,0
+994267,Fidel Barajas,2026,MEX1,40188,False,1,0,0,0,0,0,0,0,0
 787256,Jesús Hernández,2026,POMX,6711,False,6,3,0,76,1,0,0,0,0
 787256,Jesús Hernández,2026,MEXB,13362,False,15,7,0,431,3,0,13,3,1
 787256,Jesús Hernández,2026,MEXA,6711,False,13,3,0,47,0,0,3,1,0
@@ -575,8 +579,8 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 602324,Érik Lira,2026,MEXA,3711,False,17,14,0,1080,1,1,7,2,2
 602324,Érik Lira,2026,FS,6303,True,4,3,0,233,0,0,1,0,0
 602324,Érik Lira,2026,CNNF,6303,True,2,2,0,180,0,0,0,0,0
-639152,José Paradela,2026,POMX,3711,False,6,6,0,456,4,0,0,0,0
-639152,José Paradela,2026,MEXA,3711,False,17,13,0,922,3,5,26,10,4
+639152,José Paradela,2026,POMX,3711,False,6,6,0,457,4,0,0,0,0
+639152,José Paradela,2026,MEXA,3711,False,17,13,4,922,3,5,26,10,4
 737125,Jeremy Márquez,2026,POMX,3711,False,6,6,0,338,0,0,0,0,2
 737125,Jeremy Márquez,2026,MEXA,3711,False,17,15,0,1007,3,2,21,8,4
 737125,Jeremy Márquez,2026,FS,6303,True,4,3,0,114,0,0,0,0,0
@@ -606,7 +610,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1118326,Amaury Morales,2026,MEXA,3711,False,17,0,17,0,0,0,0,0,0
 267753,Nicolás Ibáñez,2026,POMX,3711,False,6,6,0,285,3,0,0,0,0
 267753,Nicolás Ibáñez,2026,MEXA,3711,False,17,16,0,1031,6,3,40,19,2
-401932,Christian Ebere,2026,POMX,3711,False,6,4,0,123,0,0,0,0,1
+401932,Christian Ebere,2026,POMX,3711,False,6,4,0,122,0,0,0,0,1
 401932,Christian Ebere,2026,MEXA,3711,False,17,14,0,450,3,0,12,5,1
 259930,Gabriel Fernández,2026,POMX,3711,False,6,6,0,376,4,2,0,0,1
 259930,Gabriel Fernández,2026,MEXA,3711,False,17,15,0,718,5,1,39,15,3
@@ -677,10 +681,12 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 833268,Alonso Aceves,2026,MEXA,2407,False,17,9,0,520,0,0,4,0,2
 347577,Ricardo Chávez,2026,POMX,2407,False,4,2,0,30,0,0,0,0,0
 347577,Ricardo Chávez,2026,MEXA,2407,False,17,15,0,1100,0,2,10,2,5
+347577,Ricardo Chávez,2026,MEX1,2407,False,1,0,0,0,0,0,0,0,0
 295373,Érick Aguirre,2026,POMX,2407,False,4,0,0,0,0,0,0,0,0
 295373,Érick Aguirre,2026,MEXA,2407,False,17,7,0,279,0,0,1,0,0
 256866,Carlos Salcedo,2026,POMX,2407,False,4,1,0,7,0,0,0,0,0
 256866,Carlos Salcedo,2026,MEXA,2407,False,17,11,0,838,0,0,4,1,4
+256866,Carlos Salcedo,2026,MEX1,2407,False,1,0,0,0,0,0,0,0,0
 670185,Luis Sánchez,2026,MEXA,6709,False,17,5,0,444,0,0,2,0,1
 131093,Stefan Medina,2026,POMX,2407,False,4,3,0,252,1,0,0,0,1
 131093,Stefan Medina,2026,MEXA,2407,False,17,7,0,228,0,0,1,0,1
@@ -695,7 +701,8 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1429385,Diego García,2026,21MA,110461,False,2,2,0,180,1,0,0,0,1
 1095326,Iker Fimbres,2026,POMX,2407,False,4,1,0,20,0,0,0,0,0
 1095326,Iker Fimbres,2026,MEXA,2407,False,17,9,0,170,0,0,6,0,0
-66106,Sergio Canales,2026,ES1,630,False,16,16,0,1201,3,1,36,11,1
+66106,Sergio Canales,2026,MEX1,2407,False,1,0,0,0,0,0,0,0,0
+66106,Sergio Canales,2026,ES1,630,False,17,17,0,1259,3,1,36,11,1
 66106,Sergio Canales,2026,CDR,630,False,2,0,0,0,0,0,0,0,0
 723240,Fidel Ambríz,2026,POMX,2407,False,4,4,0,223,0,0,0,0,1
 723240,Fidel Ambríz,2026,MEXA,2407,False,17,12,0,454,0,1,6,2,1
@@ -799,6 +806,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1241242,Joban González,2026,MEXA,13353,False,17,5,0,166,0,0,1,0,1
 1241242,Joban González,2026,M21A,110454,False,17,4,0,295,1,0,0,0,0
 694157,Diego Abreu,2026,MEXA,13353,False,17,12,0,350,0,0,12,3,1
+694157,Diego Abreu,2026,FS,23134,True,1,0,0,0,0,0,0,0,0
 527972,Mourad El Ghezouani,2026,MEXA,13353,False,17,15,0,883,4,0,27,12,0
 162569,Josef Martínez,2026,MEXA,13353,False,3,0,0,0,0,0,0,0,0
 354666,Shamar Nicholson,2026,WRPO,36596,False,1,0,0,0,0,0,0,0,0
@@ -867,13 +875,13 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 687559,Rivaldo Lozano,2026,MEXA,8590,False,17,4,0,67,0,0,0,0,0
 419457,Gaddi Aguirre,2026,POMX,8590,False,2,1,0,83,0,0,0,0,0
 419457,Gaddi Aguirre,2026,MEXA,8590,False,17,7,0,430,0,0,7,0,0
-387129,Róber Pier,2026,MEXA,8590,False,5,0,0,0,0,0,0,0,0
-387129,Róber Pier,2026,E3G1,4542,False,16,10,0,710,2,0,8,5,4
-387129,Róber Pier,2026,CDR,4542,False,2,1,0,25,0,0,0,0,0
 854360,Jorge Rodríguez,2026,POMX,8590,False,2,2,0,124,0,0,0,0,0
 854360,Jorge Rodríguez,2026,MEXA,8590,False,17,10,0,376,0,1,2,0,0
 653152,Manuel Capasso,2026,POMX,8590,False,2,2,0,180,0,0,0,0,1
 653152,Manuel Capasso,2026,MEXA,8590,False,17,13,0,1004,3,0,13,6,4
+387129,Róber Pier,2026,MEXA,8590,False,5,0,0,0,0,0,0,0,0
+387129,Róber Pier,2026,E3G1,4542,False,17,11,0,800,2,0,10,6,5
+387129,Róber Pier,2026,CDR,4542,False,2,1,0,25,0,0,0,0,0
 614303,Adrián Mora,2026,POMX,8590,False,2,0,0,0,0,0,0,0,0
 614303,Adrián Mora,2026,MEXA,8590,False,17,1,0,5,0,0,0,0,0
 1094368,Jorge San Martín,2026,POMX,8590,False,2,0,0,0,0,0,0,0,0
@@ -906,7 +914,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 598838,Adonis Frías,2026,MEXA,8590,False,12,8,0,664,0,0,5,1,2
 422401,Milton Valenzuela,2026,POMX,8590,False,1,1,0,56,0,0,0,0,0
 422401,Milton Valenzuela,2026,MEXA,8590,False,17,15,0,1041,0,1,5,3,2
-609518,Luís Esteves,2026,POMX,8590,False,3,2,0,88,0,0,0,0,0
+609518,Luís Esteves,2026,POMX,8590,False,2,2,0,88,0,0,0,0,0
 609518,Luís Esteves,2026,MEXA,8590,False,17,17,0,1253,5,4,29,11,3
 829966,Kevin Zenón,2026,POMX,8590,False,2,2,0,180,1,0,0,0,0
 829966,Kevin Zenón,2026,MEXA,8590,False,10,7,0,581,2,5,16,8,0
@@ -1072,7 +1080,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1364504,Joshua Palacios,2026,M21A,110451,False,17,10,0,876,1,0,0,0,2
 1364504,Joshua Palacios,2026,FS,26092,True,2,0,0,0,0,0,0,0,0
 491707,Julián Carranza,2026,MEXA,1146,False,17,15,0,1148,8,2,44,18,0
-536619,Raúl Sánchez,2026,ES2,2502,False,18,11,0,302,0,0,8,2,1
+536619,Raúl Sánchez,2026,ES2,2502,False,19,12,0,390,0,1,11,2,1
 536619,Raúl Sánchez,2026,CDR,2502,False,3,3,0,247,0,0,0,0,0
 1233676,Luis Ibarra,2026,M21A,110451,False,17,7,0,172,0,0,0,0,0
 859020,Bryan Casas,2026,MEXB,64345,False,15,10,0,476,1,2,8,4,0
@@ -1140,8 +1148,8 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 241391,Oussama Idrissi,2026,MEXA,4035,False,17,17,0,1258,3,5,29,9,4
 955338,Alexéi Domínguez,2026,POMX,4035,False,2,0,0,0,0,0,0,0,0
 955338,Alexéi Domínguez,2026,MEXA,4035,False,17,3,0,60,0,0,1,0,0
-271256,Jhonder Cádiz,2026,FS,3504,True,2,1,0,21,0,0,1,0,0
 139503,Enner Valencia,2026,MEXA,4035,False,3,0,0,0,0,0,0,0,0
+271256,Jhonder Cádiz,2026,FS,3504,True,2,1,0,21,0,0,1,0,0
 80197,Salomón Rondón,2026,POMX,4035,False,2,2,0,180,1,1,0,0,0
 80197,Salomón Rondón,2026,MEXA,4035,False,17,17,0,1436,17,3,77,29,0
 281404,Kenedy,2026,POMX,4035,False,2,2,0,95,0,0,0,0,0
@@ -1164,32 +1172,49 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 704867,Illian Hernández,2026,MEXA,4035,False,17,1,0,3,0,0,0,0,0
 704867,Illian Hernández,2026,M21A,110447,False,13,6,0,489,1,0,0,0,0
 599331,Andrés Sánchez,2026,MEXA,40188,False,17,7,0,572,0,0,0,0,0
+599331,Andrés Sánchez,2026,MEX1,40188,False,1,0,0,0,0,0,0,0,0
 540305,César López,2026,MEXA,40188,False,17,0,0,0,0,0,0,0,0
+540305,César López,2026,MEX1,40188,False,1,0,0,0,0,0,0,0,0
 540305,César López,2026,M21A,110468,False,1,1,0,90,0,0,0,0,0
+446106,Juan Manuel Sanabria,2026,MEX1,40188,False,1,0,0,0,0,0,0,0,0
 446106,Juan Manuel Sanabria,2026,FS,3449,True,5,3,0,151,1,0,0,0,0
 242580,Gibrán Lajud,2026,MEXA,40188,False,17,11,0,958,0,0,0,0,0
 458715,Robson Bambu,2026,MEXA,40188,False,17,12,0,1037,0,0,3,0,5
 1035924,Eduardo Águila,2026,MEXA,40188,False,17,17,0,1530,1,0,12,5,2
+1035924,Eduardo Águila,2026,MEX1,40188,False,1,0,0,0,0,0,0,0,0
 1027076,Miguel García,2026,MEXA,40188,False,17,8,0,482,0,0,3,0,1
+1027076,Miguel García,2026,MEX1,40188,False,1,0,0,0,0,0,0,0,0
 688668,Lucas Esteves,2026,MEXA,40188,False,17,7,0,394,0,0,2,0,0
 959197,Román Torres,2026,MEXA,40188,False,17,17,0,1184,0,1,9,1,1
+959197,Román Torres,2026,MEX1,40188,False,1,0,0,0,0,0,0,0,0
 552960,Aldo Cruz,2026,MEXA,40188,False,17,15,0,1085,0,0,1,0,2
+552960,Aldo Cruz,2026,MEX1,40188,False,1,0,0,0,0,0,0,0,0
 552948,Benjamín Galindo,2026,MEXA,40188,False,17,6,0,421,0,0,1,0,1
 1006077,Javier Suárez,2026,POMX,3711,False,6,0,0,0,0,0,0,0,0
 1006077,Javier Suárez,2026,MEXB,28185,False,15,12,0,1080,1,0,14,5,4
 1006077,Javier Suárez,2026,MEXA,3711,False,15,1,0,4,0,0,0,0,0
+1006077,Javier Suárez,2026,MEX1,40188,False,1,0,0,0,0,0,0,0,0
 115333,Juanpe,2026,MEXA,40188,False,17,3,7,14,0,0,0,0,0
+115333,Juanpe,2026,MEX1,40188,False,1,0,0,0,0,0,0,0,0
+53180,Julio César Domínguez,2026,MEX1,40188,False,1,0,0,0,0,0,0,0,0
 288251,Sébastien Salles-Lamonge,2026,MEXA,40188,False,17,17,0,1497,3,2,34,9,0
+288251,Sébastien Salles-Lamonge,2026,MEX1,40188,False,1,0,0,0,0,0,0,0,0
 370864,Roberto Meraz,2026,MEXA,40188,False,17,10,0,169,0,0,4,0,1
 936956,Sebastián Pérez-Bouquet,2026,MEXA,40188,False,17,10,0,159,0,0,3,2,0
+936956,Sebastián Pérez-Bouquet,2026,MEX1,40188,False,1,0,0,0,0,0,0,0,0
 549419,Óscar Macías,2026,MEXA,40188,False,17,17,0,1414,2,1,13,5,1
+549419,Óscar Macías,2026,MEX1,40188,False,1,0,0,0,0,0,0,0,0
 854686,Jahaziel Marchand,2026,MXBA,23505,False,4,3,0,260,0,0,0,0,0
 854686,Jahaziel Marchand,2026,MEXB,23505,False,14,13,0,1170,3,0,16,4,4
+854686,Jahaziel Marchand,2026,MEX1,40188,False,1,0,0,0,0,0,0,0,0
 627211,David Rodríguez,2026,MEXA,40188,False,17,17,0,1342,3,1,38,14,0
+627211,David Rodríguez,2026,MEX1,40188,False,1,0,0,0,0,0,0,0,0
 660990,Benjamín Galdames,2026,MEXA,40188,False,17,10,3,420,1,0,7,2,1
+660990,Benjamín Galdames,2026,MEX1,40188,False,1,0,0,0,0,0,0,0,0
 928648,Anderson Duarte,2026,MEXA,40188,False,17,16,0,1002,0,2,18,6,1
 353037,Jesús Medina,2026,MEXA,40188,False,17,0,0,0,0,0,0,0,0
 129129,João Pedro,2026,MEXA,40188,False,17,0,17,0,0,0,0,0,0
+129129,João Pedro,2026,MEX1,40188,False,1,0,0,0,0,0,0,0,0
 704554,Santiago Muñóz,2026,MEXA,40188,False,17,7,0,68,0,0,4,2,0
 1011115,Leonardo Flores,2026,MEXA,40188,False,17,15,0,440,0,2,17,6,0
 176927,Felipe Mora,2026,MEXA,40188,False,15,12,0,767,3,2,19,9,0
@@ -1295,8 +1320,6 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 674500,Nico Carrera,2026,FS,31200,True,5,0,0,0,0,0,0,0,0
 401944,Diego Cruz,2026,MXBA,143245,False,4,4,0,343,0,2,0,0,1
 401944,Diego Cruz,2026,MEXB,143245,False,15,13,0,1086,3,1,16,9,4
-448641,Armando Escobar,2026,MEXA,6709,False,17,8,0,294,0,0,4,1,0
-448641,Armando Escobar,2026,M21A,143244,False,7,7,0,630,0,0,0,0,3
 1026988,Jonathan Tovar,2026,MEXB,12728,False,15,13,0,729,0,1,7,1,0
 1091848,Tristhan Jaimes,2026,MEXB,30111,False,15,6,0,397,0,0,9,3,0
 1026941,Emiliano Espinoza,2026,M21A,143244,False,17,15,0,1350,0,0,0,0,4
@@ -1328,8 +1351,8 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 415843,Walter Clar,2026,MEXA,6709,False,17,11,0,523,0,0,8,3,1
 804341,Walter Portales,2026,MEXA,6709,False,17,16,0,1378,1,2,11,5,3
 804341,Walter Portales,2026,M21A,143244,False,1,1,0,90,0,0,0,0,0
-670341,Martín Fernández,2026,MEXA,6709,False,17,9,0,430,0,0,2,0,2
 480892,Eduardo Tercero,2026,MEXA,6709,False,17,15,0,1235,1,0,4,1,2
+670341,Martín Fernández,2026,MEXA,6709,False,17,9,0,430,0,0,2,0,2
 955306,Octavio Vázquez,2026,MEXA,6709,False,17,5,0,140,0,0,0,0,0
 955306,Octavio Vázquez,2026,M21A,143244,False,8,4,0,288,1,0,0,0,1
 505002,Martín Sarrafiore,2026,MEXA,6709,False,14,14,0,1109,3,1,45,17,1

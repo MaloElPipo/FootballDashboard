@@ -118,7 +118,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 684302,Mustafa Kourouma,2020,AJ2,4269,False,3,3,0,270,0,0,0,0,1
 684302,Mustafa Kourouma,2019,BJ2,21055,False,21,5,0,46,0,0,0,0,1
 528697,Jérémy Mawatu,2026,LUXP,48712,False,3,1,0,90,0,0,0,0,0
-528697,Jérémy Mawatu,2026,LUX2,48712,False,15,2,0,163,0,0,0,0,0
+528697,Jérémy Mawatu,2026,LUX2,48712,False,15,3,0,253,0,2,0,0,0
 528697,Jérémy Mawatu,2025,LUXP,48712,False,2,0,0,0,0,0,0,0,0
 528697,Jérémy Mawatu,2025,LUX1,48712,False,30,0,0,0,0,0,0,0,0
 528697,Jérémy Mawatu,2024,LUXP,48712,False,4,0,3,0,0,0,0,0,0
@@ -210,13 +210,13 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1308291,Noa Lognard,2024,LUXP,48712,False,4,2,0,73,0,0,0,0,0
 1308291,Noa Lognard,2024,LUX1,48712,False,30,7,0,382,0,0,0,0,1
 1351955,Jean-Nathan Fanoux,2026,LUXP,48712,False,3,1,0,72,0,0,0,0,0
-1351955,Jean-Nathan Fanoux,2026,LUX2,48712,False,15,7,0,620,0,0,0,0,0
+1351955,Jean-Nathan Fanoux,2026,LUX2,48712,False,15,8,0,710,0,0,0,0,0
 1351955,Jean-Nathan Fanoux,2025,LUXP,48712,False,2,0,0,0,0,0,0,0,0
 1351955,Jean-Nathan Fanoux,2025,LUX1,48712,False,30,6,0,153,0,0,0,0,1
 1351955,Jean-Nathan Fanoux,2024,LUXP,48712,False,2,1,0,11,0,0,0,0,0
 1351955,Jean-Nathan Fanoux,2024,LUX1,48712,False,16,4,0,83,0,0,0,0,1
 1289891,Alfred Adomah,2026,LUXP,48712,False,3,2,0,180,0,0,0,0,0
-1289891,Alfred Adomah,2026,LUX2,48712,False,15,7,0,526,0,0,0,0,0
+1289891,Alfred Adomah,2026,LUX2,48712,False,15,8,0,616,0,0,0,0,1
 1289891,Alfred Adomah,2025,LUXP,48712,False,2,0,2,0,0,0,0,0,0
 1289891,Alfred Adomah,2025,LUX1,48712,False,30,0,22,0,0,0,0,0,0
 1289891,Alfred Adomah,2024,ESTP,28780,False,2,2,0,135,1,0,0,0,0
@@ -349,7 +349,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1452741,Ibrahima Diouf,2023,SEN1,13181,False,26,0,0,0,0,0,0,0,0
 1452741,Ibrahima Diouf,2022,SEN1,13181,False,3,0,0,0,0,0,0,0,0
 486045,Marouane Balouk,2026,LUXP,48712,False,3,2,0,162,0,1,0,0,0
-486045,Marouane Balouk,2026,LUX2,48712,False,15,7,0,563,0,5,0,0,0
+486045,Marouane Balouk,2026,LUX2,48712,False,15,8,0,653,0,6,0,0,0
 486045,Marouane Balouk,2025,LUXP,48712,False,2,0,0,0,0,0,0,0,0
 486045,Marouane Balouk,2025,LUX1,48712,False,30,5,0,121,0,0,0,0,1
 486045,Marouane Balouk,2024,BE3V,21366,False,15,8,0,214,0,0,0,0,1
@@ -443,7 +443,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1491392,Jorge Damiano Frunze,2025,LUX1,48712,False,16,0,0,0,0,0,0,0,0
 1535207,Georis Lebrun,2025,LUX1,48712,False,8,0,0,0,0,0,0,0,0
 1184317,Marcel Mbida,2026,LUXP,48712,False,3,2,0,124,1,0,0,0,0
-1184317,Marcel Mbida,2026,LUX2,48712,False,15,8,0,720,0,0,0,0,3
+1184317,Marcel Mbida,2026,LUX2,48712,False,15,9,0,810,0,0,0,0,3
 1184317,Marcel Mbida,2025,LUXP,48712,False,2,0,0,0,0,0,0,0,0
 1184317,Marcel Mbida,2025,LUX1,48712,False,26,14,0,1070,0,1,0,0,5
 1184317,Marcel Mbida,2024,SK2,34775,False,12,0,0,0,0,0,0,0,0
@@ -487,7 +487,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 337671,Adham El Idrissi,2013,NLAJ,2824,False,1,0,0,0,0,0,0,0,0
 1069750,Nuno Martins,2026,PT23,144058,False,8,6,0,376,0,0,0,0,0
 1069750,Nuno Martins,2026,POPO,3327,False,2,0,0,0,0,0,0,0,0
-1069750,Nuno Martins,2026,PO2,3327,False,14,2,0,6,0,0,0,0,0
+1069750,Nuno Martins,2026,PO2,3327,False,15,2,0,6,0,0,0,0,0
 1069750,Nuno Martins,2025,LUXP,48712,False,2,2,0,118,1,0,0,0,0
 1069750,Nuno Martins,2025,LUX1,48712,False,30,26,0,1815,7,2,0,0,4
 1069750,Nuno Martins,2024,ELQ,28633,False,2,0,0,0,0,0,0,0,0
@@ -539,7 +539,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 351098,Yannick Schaus,2015,FS,47912,True,2,1,0,80,1,0,0,0,0
 351098,Yannick Schaus,2015,FS,21647,True,2,2,0,151,0,0,0,0,0
 1432300,Isaac Ako,2026,LUXP,48712,False,3,2,0,151,1,0,0,0,0
-1432300,Isaac Ako,2026,LUX2,48712,False,15,7,0,613,4,0,0,0,0
+1432300,Isaac Ako,2026,LUX2,48712,False,15,8,0,703,6,0,0,0,1
 1432300,Isaac Ako,2025,LUXP,48712,False,2,1,0,13,1,0,0,0,0
 1432300,Isaac Ako,2025,LUX1,48712,False,30,17,1,649,1,1,0,0,3
 797562,Pepe Pereira Mendes,2026,RLB3,393,False,18,12,1,368,0,2,0,0,0
@@ -563,7 +563,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 797562,Pepe Pereira Mendes,2021,AJ1,2827,False,5,1,0,27,0,1,0,0,0
 797562,Pepe Pereira Mendes,2021,AJ,2827,False,3,2,0,25,0,0,0,0,0
 797562,Pepe Pereira Mendes,2020,BJ1,21066,False,4,4,0,306,2,1,0,0,0
-441054,Gonçalo Ferreira,2026,CPSD,1085,False,5,0,0,0,0,0,0,0,0
+441054,Gonçalo Ferreira,2026,CPSD,1085,False,6,2,0,53,1,0,0,0,0
 441054,Gonçalo Ferreira,2025,PT3A,2990,False,3,0,0,0,0,0,0,0,0
 441054,Gonçalo Ferreira,2025,LUXP,48712,False,2,2,0,78,1,0,0,0,0
 441054,Gonçalo Ferreira,2025,LUX1,48712,False,26,22,0,1188,3,0,0,0,3
@@ -661,7 +661,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 638400,Hugo Wolf,2019,OLRP,5406,False,21,1,0,90,0,0,0,0,0
 638400,Hugo Wolf,2018,LLSA,5406,False,11,0,0,0,0,0,0,0,0
 949429,Kevin Apolinario Xerxa Cruz,2026,LUXP,21803,False,3,0,0,0,0,0,0,0,0
-949429,Kevin Apolinario Xerxa Cruz,2026,LUX2,21803,False,15,4,0,360,0,0,0,0,0
+949429,Kevin Apolinario Xerxa Cruz,2026,LUX2,21803,False,15,5,0,450,0,0,0,0,0
 949429,Kevin Apolinario Xerxa Cruz,2025,LUXP,21803,False,5,1,0,90,0,0,0,0,1
 949429,Kevin Apolinario Xerxa Cruz,2025,LUX1,21803,False,30,0,0,0,0,0,0,0,0
 949429,Kevin Apolinario Xerxa Cruz,2024,LUXP,21273,False,3,3,0,270,0,0,0,0,0
@@ -723,7 +723,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1023117,Paul Mortas,2023,FR5I,51443,False,12,2,0,125,0,0,0,0,0
 1023117,Paul Mortas,2021,CAN,90919,False,1,1,0,61,0,0,0,0,0
 908876,Dinan Amiri,2026,LUXP,21803,False,3,1,0,35,1,0,0,0,0
-908876,Dinan Amiri,2026,LUX2,21803,False,15,2,0,167,1,1,0,0,0
+908876,Dinan Amiri,2026,LUX2,21803,False,15,3,0,257,2,1,0,0,0
 908876,Dinan Amiri,2025,LUXP,21803,False,5,3,0,120,0,0,0,0,1
 908876,Dinan Amiri,2025,LUX1,21803,False,30,16,3,988,4,3,0,0,7
 908876,Dinan Amiri,2024,LUXP,13467,False,5,2,0,119,0,0,0,0,1
@@ -737,7 +737,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 908876,Dinan Amiri,2021,LUX1,13467,False,30,15,0,835,0,0,0,0,6
 908876,Dinan Amiri,2021,ECLQ,13467,False,2,0,0,0,0,0,0,0,0
 328731,Aldin Skenderovic,2026,LUXP,21803,False,3,1,0,90,0,0,0,0,0
-328731,Aldin Skenderovic,2026,LUX2,21803,False,15,9,0,778,1,0,0,0,1
+328731,Aldin Skenderovic,2026,LUX2,21803,False,15,10,0,868,1,0,0,0,1
 328731,Aldin Skenderovic,2026,FS,47912,True,2,0,0,0,0,0,0,0,0
 328731,Aldin Skenderovic,2025,LUXP,21803,False,5,4,0,390,0,0,0,0,0
 328731,Aldin Skenderovic,2025,LUX1,21803,False,30,27,0,2340,0,0,0,0,4
@@ -835,7 +835,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 429732,Wilson Peprah,2016,FS,21648,True,2,2,0,76,0,0,0,0,0
 429732,Wilson Peprah,2015,FS,47912,True,1,1,0,40,0,0,0,0,0
 1159196,Lucas Taveira,2026,LUXP,24428,False,3,2,0,171,0,0,0,0,0
-1159196,Lucas Taveira,2026,LUX2,24428,False,15,7,0,409,0,0,0,0,1
+1159196,Lucas Taveira,2026,LUX2,24428,False,15,8,0,426,0,0,0,0,2
 1159196,Lucas Taveira,2025,LUXP,21803,False,5,2,0,80,0,0,0,0,0
 1159196,Lucas Taveira,2025,LUX1,21803,False,30,6,0,61,0,0,0,0,1
 1159196,Lucas Taveira,2024,LUXP,21803,False,2,0,0,0,0,0,0,0,0
@@ -855,6 +855,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 943534,Yann Kouadio,2021,FRC,69084,False,3,2,0,157,0,0,0,0,1
 943534,Yann Kouadio,2021,FR5G,69084,False,26,22,0,1807,1,0,0,0,4
 943534,Yann Kouadio,2019,F19B,106120,False,26,1,0,20,0,0,0,0,0
+1248682,Klaïd Leon,2026,FRC,10774,False,1,1,0,90,0,0,0,0,0
 1248682,Klaïd Leon,2024,LUXP,21803,False,2,1,0,12,0,0,0,0,0
 1248682,Klaïd Leon,2024,LUX1,21803,False,26,6,0,103,0,0,0,0,0
 1248682,Klaïd Leon,2023,OCL,17856,False,2,2,0,121,1,0,0,0,0
@@ -916,7 +917,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 617362,Gianni Monteiro Lima,2018,FS,21648,True,1,1,0,32,0,0,0,0,0
 617362,Gianni Monteiro Lima,2017,FS,21648,True,1,0,0,0,0,0,0,0,0
 798280,Luka Rakic,2026,LUXP,21803,False,3,2,0,193,0,0,0,0,0
-798280,Luka Rakic,2026,LUX2,21803,False,15,7,0,551,0,1,0,0,2
+798280,Luka Rakic,2026,LUX2,21803,False,15,8,0,613,0,1,0,0,2
 798280,Luka Rakic,2025,LUXP,21803,False,5,2,0,171,0,0,0,0,1
 798280,Luka Rakic,2025,LUX1,21803,False,30,22,0,1861,0,1,0,0,4
 798280,Luka Rakic,2024,LUXP,21803,False,2,2,0,180,0,0,0,0,0
@@ -964,7 +965,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 274647,Filip Bojic,2013,ATRO,4458,False,15,14,0,967,1,1,0,0,3
 274647,Filip Bojic,2013,A4B,20169,False,15,14,1,1147,3,0,0,0,1
 894667,Brandon Lima Lizardo,2026,LUXP,21803,False,1,1,0,46,0,0,0,0,0
-894667,Brandon Lima Lizardo,2026,LUX2,21803,False,7,6,0,483,1,1,0,0,2
+894667,Brandon Lima Lizardo,2026,LUX2,21803,False,8,7,0,511,1,1,0,0,2
 894667,Brandon Lima Lizardo,2025,LUXP,21803,False,5,4,0,263,0,0,0,0,1
 894667,Brandon Lima Lizardo,2025,LUX1,21803,False,30,28,0,1990,1,1,0,0,10
 894667,Brandon Lima Lizardo,2024,LUXP,21803,False,2,1,0,63,0,0,0,0,0
@@ -1091,7 +1092,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 353940,Kévin Schur,2011,FRC,13466,False,1,0,0,0,0,0,0,0,0
 353940,Kévin Schur,2010,FRC,79701,False,1,0,0,0,0,0,0,0,0
 207827,Yanis Mbombo,2026,LUX2,21803,False,2,0,0,0,0,0,0,0,0
-207827,Yanis Mbombo,2026,ACFF,3728,False,16,10,0,620,1,0,0,0,0
+207827,Yanis Mbombo,2026,ACFF,3728,False,17,10,0,620,1,0,0,0,0
 207827,Yanis Mbombo,2025,LUXP,21803,False,3,0,0,0,0,0,0,0,0
 207827,Yanis Mbombo,2025,LUX1,21803,False,15,9,0,761,5,0,0,0,1
 207827,Yanis Mbombo,2024,BE3A,1199,False,22,11,0,308,1,0,0,0,1
@@ -1463,7 +1464,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 665761,Gabriel Castro,2020,P232,68403,False,10,0,0,0,0,0,0,0,0
 665761,Gabriel Castro,2019,PT23,68403,False,34,13,0,522,0,0,0,0,3
 1057534,Olivier Mutamba,2026,LUXP,21454,False,2,2,0,134,0,0,0,0,1
-1057534,Olivier Mutamba,2026,LUX2,21454,False,15,10,0,719,0,1,0,0,2
+1057534,Olivier Mutamba,2026,LUX2,21454,False,15,10,0,717,0,1,0,0,2
 1057534,Olivier Mutamba,2025,POLU,21465,False,1,0,0,0,0,0,0,0,0
 1057534,Olivier Mutamba,2025,LUXP,21465,False,3,1,0,67,1,0,0,0,0
 1057534,Olivier Mutamba,2025,LUX1,21465,False,30,4,0,81,0,0,0,0,1
@@ -1669,7 +1670,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 286067,Filipe Aguiar,2013,MAL1,24985,False,22,18,0,1427,1,0,0,0,5
 286067,Filipe Aguiar,2011,POPO,6911,False,4,0,0,0,0,0,0,0,0
 286067,Filipe Aguiar,2010,POPO,6911,False,2,0,0,0,0,0,0,0,0
-741005,Julien Masson,2026,FRC,1081,False,2,2,0,105,1,0,0,0,0
+741005,Julien Masson,2026,FRC,1081,False,4,3,0,166,1,0,0,0,0
 741005,Julien Masson,2025,POLU,21465,False,1,0,0,0,0,0,0,0,0
 741005,Julien Masson,2025,LUXP,21465,False,1,1,0,55,0,0,0,0,0
 741005,Julien Masson,2025,LUX1,21465,False,15,6,1,235,0,0,0,0,2
@@ -1751,7 +1752,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 568046,Nicolau Gomes,2018,CPSD,22213,False,34,0,0,0,0,0,0,0,0
 568046,Nicolau Gomes,2017,PO2,25817,False,14,0,0,0,0,0,0,0,0
 869912,Balsa Perkovic,2026,LUXP,21809,False,3,2,0,116,3,0,0,0,0
-869912,Balsa Perkovic,2026,LUX2,21809,False,15,9,0,545,5,0,0,0,0
+869912,Balsa Perkovic,2026,LUX2,21809,False,15,10,0,635,5,0,0,0,0
 869912,Balsa Perkovic,2025,POLU,21465,False,1,0,0,0,0,0,0,0,0
 869912,Balsa Perkovic,2025,LUXP,21465,False,3,3,0,191,3,2,0,0,1
 869912,Balsa Perkovic,2025,LUX1,21465,False,30,23,0,795,2,1,0,0,3
@@ -1843,7 +1844,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 85538,Maurice Deville,2008,U17Q,21647,True,3,3,0,240,1,0,0,0,1
 85538,Maurice Deville,2008,FS,21647,True,2,1,0,80,0,0,0,0,0
 85538,Maurice Deville,2008,BJ2,21052,False,26,21,0,1186,5,0,0,0,3
-85538,Maurice Deville,2007,U17Q,21647,True,3,0,0,0,0,0,0,0,0
+85538,Maurice Deville,2007,U17Q,21647,True,3,2,0,26,0,0,0,0,0
 85538,Maurice Deville,2007,FS,21647,True,1,1,0,40,0,0,0,0,0
 238459,Rodrigo Parreira,2025,POLU,21465,False,1,1,0,20,0,0,0,0,0
 238459,Rodrigo Parreira,2025,LUXP,21465,False,3,2,0,116,1,0,0,0,1
@@ -1938,7 +1939,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 947357,Mehdi Bariki,2018,FR5J,10825,False,26,6,0,308,0,0,0,0,0
 947357,Mehdi Bariki,2017,FRYC,10826,False,2,2,0,153,0,0,0,0,0
 607674,Max Schreiber,2026,OLMR,21476,False,1,1,0,90,0,0,0,0,0
-607674,Max Schreiber,2026,L3,92,False,2,0,0,0,0,0,0,0,0
+607674,Max Schreiber,2026,L3,92,False,3,0,0,0,0,0,0,0,0
 607674,Max Schreiber,2025,POLU,21454,False,1,1,0,90,0,0,0,0,0
 607674,Max Schreiber,2025,LUXP,21454,False,3,1,0,90,0,0,0,0,0
 607674,Max Schreiber,2025,LUX1,21454,False,29,25,0,2250,0,0,0,0,0
@@ -2061,7 +2062,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 614277,Blaise Baillet,2019,ACFF,29493,False,30,20,0,1800,6,0,0,0,6
 614277,Blaise Baillet,2018,CCB,29493,False,1,1,0,89,1,1,0,0,0
 460316,Benjamin Schmit,2026,LUXP,21454,False,2,2,0,180,0,0,0,0,1
-460316,Benjamin Schmit,2026,LUX2,21454,False,15,10,0,843,0,2,0,0,1
+460316,Benjamin Schmit,2026,LUX2,21454,False,15,10,0,843,0,1,0,0,1
 460316,Benjamin Schmit,2025,POLU,21454,False,1,1,0,90,0,0,0,0,0
 460316,Benjamin Schmit,2025,LUXP,21454,False,3,3,0,258,1,0,0,0,1
 460316,Benjamin Schmit,2025,LUX1,21454,False,30,27,0,2391,0,2,0,0,7
@@ -2269,7 +2270,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 248051,Kevin Kerger,2012,FS,21648,True,1,1,0,8,0,0,0,0,0
 248051,Kevin Kerger,2011,LUXP,21276,False,1,1,0,90,0,0,0,0,0
 333899,Rachid Erragui,2026,LUXP,24428,False,3,2,0,76,0,0,0,0,0
-333899,Rachid Erragui,2026,LUX2,24428,False,15,9,0,784,1,0,0,0,2
+333899,Rachid Erragui,2026,LUX2,24428,False,15,10,0,874,1,0,0,0,3
 333899,Rachid Erragui,2025,POLU,21454,False,1,0,0,0,0,0,0,0,0
 333899,Rachid Erragui,2025,LUXP,21454,False,3,2,0,194,0,0,0,0,0
 333899,Rachid Erragui,2025,LUX1,21454,False,30,20,0,708,1,0,0,0,3
@@ -2294,7 +2295,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 333899,Rachid Erragui,2015,LUXP,30400,False,1,1,0,90,0,0,0,0,0
 333899,Rachid Erragui,2014,LUX2,10541,False,26,24,0,2022,1,0,0,0,4
 626907,Billal Chibani,2026,LUXP,21454,False,2,2,0,152,1,1,0,0,0
-626907,Billal Chibani,2026,LUX2,21454,False,15,11,0,780,4,4,0,0,2
+626907,Billal Chibani,2026,LUX2,21454,False,15,11,0,785,4,4,0,0,2
 626907,Billal Chibani,2025,POLU,21454,False,1,1,0,90,0,0,0,0,1
 626907,Billal Chibani,2025,LUXP,21454,False,1,1,0,90,0,0,0,0,0
 626907,Billal Chibani,2025,LUXP,13467,False,2,0,1,0,0,0,0,0,0
@@ -2309,7 +2310,6 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 626907,Billal Chibani,2018,POBE,29228,False,10,1,0,19,0,0,0,0,0
 626907,Billal Chibani,2018,CCB,29228,False,1,1,0,9,0,0,0,0,0
 626907,Billal Chibani,2018,BE1,29228,False,21,6,0,233,0,0,0,0,2
-1178890,Ibrahima Sylla,2026,FRC,46325,False,1,1,0,24,0,0,0,0,0
 1178890,Ibrahima Sylla,2025,POLU,21454,False,1,0,0,0,0,0,0,0,0
 1178890,Ibrahima Sylla,2025,LUXP,21454,False,3,0,0,0,0,0,0,0,0
 1178890,Ibrahima Sylla,2025,LUX1,21454,False,30,4,0,150,0,0,0,0,2
@@ -2408,7 +2408,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1168288,Léo Montout,2022,FRYC,10849,False,4,2,0,70,2,0,0,0,0
 1168288,Léo Montout,2022,F19B,10849,False,26,18,0,711,0,0,0,0,0
 953298,Lorenzo Rapaille,2026,LUXP,21454,False,1,1,0,90,0,0,0,0,1
-953298,Lorenzo Rapaille,2026,LUX2,21454,False,4,3,0,136,0,0,0,0,1
+953298,Lorenzo Rapaille,2026,LUX2,21454,False,4,3,0,131,0,0,0,0,1
 953298,Lorenzo Rapaille,2025,POLU,21454,False,1,1,0,90,0,0,0,0,1
 953298,Lorenzo Rapaille,2025,LUXP,21454,False,3,3,0,158,0,0,0,0,1
 953298,Lorenzo Rapaille,2025,LUX1,21454,False,30,23,0,1515,4,2,0,0,4
@@ -2553,6 +2553,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 586672,Thomas Schroeder,2022,LUCP,20557,False,1,1,0,90,0,0,0,0,0
 586672,Thomas Schroeder,2019,FS,47912,True,1,0,0,0,0,0,0,0,0
 586672,Thomas Schroeder,2017,FS,21646,True,1,0,0,0,0,0,0,0,0
+684214,Jordan Tawaba,2026,FRC,11294,False,1,1,0,67,0,0,0,0,0
 684214,Jordan Tawaba,2025,LUXP,12004,False,2,0,0,0,0,0,0,0,0
 684214,Jordan Tawaba,2025,LUX1,12004,False,30,3,0,73,0,0,0,0,0
 684214,Jordan Tawaba,2024,LUX1,11976,False,2,0,0,0,0,0,0,0,0
@@ -2631,7 +2632,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 995138,Arnold Qevani,2026,UNLC,3580,True,1,0,0,0,0,0,0,0,0
 995138,Arnold Qevani,2026,FS,21649,True,2,2,0,92,0,0,0,0,0
 995138,Arnold Qevani,2026,CCB,3159,False,2,0,0,0,0,0,0,0,0
-995138,Arnold Qevani,2026,BE2,3159,False,13,6,1,103,0,0,3,2,1
+995138,Arnold Qevani,2026,BE2,3159,False,14,6,1,103,0,0,3,2,1
 995138,Arnold Qevani,2025,U21Q,21649,True,5,3,0,153,0,0,0,0,0
 995138,Arnold Qevani,2025,U19Q,21648,True,3,2,0,114,0,0,0,0,1
 995138,Arnold Qevani,2025,LUXP,13467,False,3,3,0,114,0,0,0,0,0
@@ -2767,7 +2768,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1078239,Pedro Costa,2026,POPO,4814,False,2,2,0,167,0,0,0,0,0
 1078239,Pedro Costa,2026,LUCL,11914,False,1,0,0,0,0,0,0,0,0
 1078239,Pedro Costa,2026,ECLQ,11914,False,2,0,0,0,0,0,0,0,0
-1078239,Pedro Costa,2026,CPSC,4814,False,11,10,0,752,4,1,0,0,2
+1078239,Pedro Costa,2026,CPSC,4814,False,12,11,0,797,4,1,0,0,2
 1078239,Pedro Costa,2025,POPO,4814,False,2,1,0,18,0,0,0,0,0
 1078239,Pedro Costa,2025,LUXP,11914,False,4,1,0,48,1,0,0,0,0
 1078239,Pedro Costa,2025,LUX1,11914,False,15,10,0,175,0,0,0,0,0
@@ -2814,7 +2815,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1101789,Hugo Pinto,2023,FS,16371,True,3,2,0,55,1,0,0,0,0
 847601,Ivo Nabais,2026,POPO,24518,False,4,4,0,275,3,0,0,0,0
 847601,Ivo Nabais,2026,ECLQ,11914,False,2,1,0,26,0,0,0,0,0
-847601,Ivo Nabais,2026,CPSC,24518,False,11,9,1,714,4,0,0,0,1
+847601,Ivo Nabais,2026,CPSC,24518,False,12,11,1,894,5,0,0,0,1
 847601,Ivo Nabais,2025,POPO,24518,False,1,1,0,15,0,0,0,0,0
 847601,Ivo Nabais,2025,CPSC,24518,False,26,22,0,1867,16,1,0,0,1
 847601,Ivo Nabais,2024,POPO,19561,False,2,2,0,149,1,0,0,0,0
@@ -2904,7 +2905,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 785057,Tyron Crame,2026,ECLQ,21640,False,2,1,0,70,0,0,3,0,0
 785057,Tyron Crame,2026,CLQ,21640,False,2,1,0,61,0,0,0,0,0
 785057,Tyron Crame,2026,CCB,3146,False,2,2,0,132,0,0,0,0,0
-785057,Tyron Crame,2026,BE3A,3146,False,17,14,0,1143,8,0,0,0,3
+785057,Tyron Crame,2026,BE3A,3146,False,17,16,0,1323,8,0,0,0,3
 785057,Tyron Crame,2025,CCB,3772,False,3,2,0,104,2,0,0,0,0
 785057,Tyron Crame,2025,BE3A,3772,False,22,21,0,1682,10,0,0,0,2
 785057,Tyron Crame,2025,B3AB,3772,False,10,9,0,665,3,0,0,0,1
@@ -2928,7 +2929,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 462903,Ricardo Sousa Duarte,2019,LUXP,33344,False,1,1,0,28,0,0,0,0,0
 462903,Ricardo Sousa Duarte,2016,LUXP,33344,False,1,0,0,0,0,0,0,0,0
 540685,Ismaël Sow,2026,LUXP,21803,False,3,3,0,330,0,0,0,0,1
-540685,Ismaël Sow,2026,LUX2,21803,False,15,8,0,717,1,3,0,0,3
+540685,Ismaël Sow,2026,LUX2,21803,False,15,9,0,727,1,3,0,0,3
 540685,Ismaël Sow,2025,POLU,33344,False,1,1,0,90,0,0,0,0,1
 540685,Ismaël Sow,2025,LUXP,13467,False,2,0,0,0,0,0,0,0,0
 540685,Ismaël Sow,2025,LUX2,33344,False,15,14,0,1260,0,1,0,0,3
@@ -2993,7 +2994,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1042580,Brian Silva,2026,ECLQ,21640,False,2,0,0,0,0,0,0,0,0
 1042580,Brian Silva,2026,CLQ,21640,False,2,1,0,72,0,0,0,0,0
 1042580,Brian Silva,2026,CCB,3146,False,2,1,0,88,0,0,0,0,1
-1042580,Brian Silva,2026,BE3A,3146,False,17,9,0,599,0,0,0,0,0
+1042580,Brian Silva,2026,BE3A,3146,False,17,10,0,689,0,0,0,0,0
 1042580,Brian Silva,2025,LUXP,21640,False,2,0,0,0,0,0,0,0,0
 1042580,Brian Silva,2025,LUX1,21640,False,15,14,0,572,0,0,0,0,4
 1042580,Brian Silva,2022,ITJE,11997,False,1,0,0,0,0,0,0,0,0
@@ -3003,9 +3004,9 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1042580,Brian Silva,2022,CITP,11997,False,4,0,0,0,0,0,0,0,0
 1042580,Brian Silva,2022,CIT,12,False,1,0,0,0,0,0,0,0,0
 1042580,Brian Silva,2021,F19A,87140,False,25,16,0,1012,0,0,0,0,6
-986872,Grégoire Herbin,2026,LUX1,9284,False,2,0,0,0,0,0,0,0,0
+986872,Grégoire Herbin,2026,LUX1,9284,False,2,0,1,0,0,0,0,0,0
 986872,Grégoire Herbin,2026,FRC,30612,False,1,1,0,5,0,0,0,0,0
-986872,Grégoire Herbin,2026,FR4B,30612,False,12,7,0,313,0,0,0,0,0
+986872,Grégoire Herbin,2026,FR4B,30612,False,12,7,3,313,0,0,0,0,0
 986872,Grégoire Herbin,2025,LUXP,9284,False,2,2,0,180,0,0,0,0,1
 986872,Grégoire Herbin,2025,LUX1,9284,False,30,28,0,2482,0,6,0,0,13
 986872,Grégoire Herbin,2024,FR5E,8152,False,26,24,0,1790,1,0,0,0,3
@@ -3078,7 +3079,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 927049,Mahamadou Cissé,2022,FR4D,91662,False,21,0,0,0,0,0,0,0,0
 927049,Mahamadou Cissé,2021,FR4C,494,False,30,2,0,180,0,0,0,0,0
 927049,Mahamadou Cissé,2020,F19A,89791,False,9,3,0,270,0,0,0,0,0
-975734,Alex Taylor,2026,GI1,42382,False,13,6,0,50,1,0,0,0,1
+975734,Alex Taylor,2026,GI1,42382,False,14,6,0,50,1,0,0,0,1
 975734,Alex Taylor,2025,POLU,3905,False,1,0,0,0,0,0,0,0,0
 975734,Alex Taylor,2025,LUXP,3905,False,3,1,0,25,0,0,0,0,0
 975734,Alex Taylor,2025,LUX2,3905,False,30,10,0,291,1,0,0,0,0
@@ -3111,7 +3112,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 770644,Mamadou Kaloga,2017,FRC,3135,False,2,0,0,0,0,0,0,0,0
 770644,Mamadou Kaloga,2017,FR4C,3135,False,30,8,0,345,1,0,0,0,1
 1111567,Jules-Nde Foutey Fonkam,2026,LUX1,9283,False,4,0,0,0,0,0,0,0,0
-1111567,Jules-Nde Foutey Fonkam,2026,E4G3,18669,False,15,5,0,239,0,0,0,0,0
+1111567,Jules-Nde Foutey Fonkam,2026,E4G3,18669,False,16,5,0,239,0,0,0,0,0
 1111567,Jules-Nde Foutey Fonkam,2025,LUXP,9283,False,2,1,0,29,0,0,0,0,0
 1111567,Jules-Nde Foutey Fonkam,2025,LUX2,9283,False,30,4,0,360,0,0,0,0,3
 1111567,Jules-Nde Foutey Fonkam,2024,U19Q,21648,True,6,1,0,1,0,0,0,0,0
@@ -3544,7 +3545,6 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 586665,Rony Moreira,2021,LUX1,1257,False,15,1,0,1,0,0,0,0,0
 586665,Rony Moreira,2019,FS,47912,True,1,1,0,23,0,0,0,0,0
 586665,Rony Moreira,2017,FS,21646,True,2,2,0,80,0,0,0,0,0
-415701,Alexis Larriere,2026,FRC,46325,False,1,1,0,59,0,0,0,0,0
 415701,Alexis Larriere,2025,LUXP,1257,False,2,1,0,74,0,0,0,0,0
 415701,Alexis Larriere,2025,LUX1,1257,False,15,5,0,90,0,0,0,0,1
 415701,Alexis Larriere,2024,LUXP,1257,False,1,0,0,0,0,0,0,0,0
@@ -3832,7 +3832,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 985932,Yassine Gourari Tebaa,2026,ECLQ,21640,False,2,1,0,90,0,0,0,0,0
 985932,Yassine Gourari Tebaa,2026,CLQ,21640,False,2,1,0,90,0,0,0,0,0
 985932,Yassine Gourari Tebaa,2026,ALG1,8850,False,11,1,0,90,0,0,0,0,1
-985932,Yassine Gourari Tebaa,2026,ACL,8850,False,6,0,0,0,0,0,0,0,0
+985932,Yassine Gourari Tebaa,2026,ACL,8850,False,7,1,0,62,0,0,0,0,0
 985932,Yassine Gourari Tebaa,2025,LUXP,21640,False,4,3,0,300,0,0,0,0,1
 985932,Yassine Gourari Tebaa,2025,LUX1,21640,False,30,27,0,2430,0,0,0,0,3
 985932,Yassine Gourari Tebaa,2024,POLU,21640,False,1,1,0,90,0,0,0,0,1
@@ -3985,7 +3985,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 818242,Kénio Cabral,2022,P23C,101419,False,10,1,0,9,0,0,0,0,0
 818242,Kénio Cabral,2022,P23A,101419,False,3,2,0,120,0,0,0,0,0
 818242,Kénio Cabral,2021,PO2,2431,False,18,0,0,0,0,0,0,0,0
-762094,Sami El Anabi,2026,OM1L,34037,False,9,8,0,698,0,0,0,0,0
+762094,Sami El Anabi,2026,OM1L,34037,False,10,8,0,698,0,0,0,0,0
 762094,Sami El Anabi,2026,LUCL,21640,False,1,0,0,0,0,0,0,0,0
 762094,Sami El Anabi,2025,LUXP,21640,False,4,2,0,128,0,0,0,0,0
 762094,Sami El Anabi,2025,LUX1,21640,False,30,13,0,681,0,0,0,0,4
@@ -4155,7 +4155,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 468342,Adriel Santos,2016,CPSP,30208,False,14,0,0,0,0,0,0,0,0
 468342,Adriel Santos,2016,CPSD,30208,False,4,0,0,0,0,0,0,0,0
 1055818,Reda Eddarraj,2026,UNGP,709,False,2,2,0,149,1,0,0,0,0
-1055818,Reda Eddarraj,2026,UNG1,709,False,13,10,0,395,1,0,8,1,4
+1055818,Reda Eddarraj,2026,UNG1,709,False,14,10,0,395,1,0,8,1,4
 1055818,Reda Eddarraj,2026,LUX1,21640,False,4,3,0,270,0,0,0,0,0
 1055818,Reda Eddarraj,2026,LUCL,21640,False,1,1,0,60,0,0,0,0,0
 1055818,Reda Eddarraj,2026,ECLQ,21640,False,2,2,0,180,0,0,5,3,0
@@ -4328,7 +4328,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 337689,Roman Ferber,2014,CCB,1411,False,1,1,0,24,0,0,0,0,1
 337689,Roman Ferber,2014,BE2,1411,False,27,26,1,2006,6,0,0,0,8
 170905,Florian David,2026,LUXP,21823,False,2,2,0,150,1,0,0,0,2
-170905,Florian David,2026,LUX2,21823,False,15,7,0,609,4,0,0,0,3
+170905,Florian David,2026,LUX2,21823,False,15,8,0,687,4,0,0,0,4
 170905,Florian David,2026,LUCL,21640,False,1,0,0,0,0,0,0,0,0
 170905,Florian David,2025,LUXP,21640,False,4,4,0,174,2,0,0,0,1
 170905,Florian David,2025,LUX1,21640,False,30,19,0,795,1,2,0,0,2
@@ -5070,7 +5070,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 409008,Jimmy Goncalves,2015,LUXP,24206,False,1,1,0,9,0,0,0,0,0
 696745,Amine Zenadji,2026,LUX1,21835,False,3,3,0,178,0,2,0,0,0
 696745,Amine Zenadji,2026,ECLQ,21835,False,4,4,0,137,0,0,0,0,0
-696745,Amine Zenadji,2026,ALG1,18272,False,12,3,0,216,0,0,0,0,0
+696745,Amine Zenadji,2026,ALG1,18272,False,13,3,0,216,0,0,0,0,0
 696745,Amine Zenadji,2025,LUXP,21835,False,3,3,0,228,1,1,0,0,1
 696745,Amine Zenadji,2025,LUX1,21835,False,30,24,0,1623,5,1,0,0,4
 696745,Amine Zenadji,2025,ECLQ,21835,False,2,1,1,28,0,0,0,0,0
@@ -5149,7 +5149,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 364129,David Dadashev,2015,U17Q,21647,True,3,1,0,40,0,0,0,0,0
 364129,David Dadashev,2015,FS,21647,True,2,1,0,61,0,0,0,0,0
 364129,David Dadashev,2014,FS,47912,True,1,1,0,3,0,0,0,0,0
-309399,Riccardo Grym,2026,OLNI,22009,False,4,3,0,266,2,0,0,0,2
+309399,Riccardo Grym,2026,OLNI,22009,False,5,3,0,266,2,0,0,0,2
 309399,Riccardo Grym,2025,LUXP,21835,False,3,2,0,88,1,0,0,0,0
 309399,Riccardo Grym,2025,LUX1,21835,False,30,25,0,705,2,3,0,0,2
 309399,Riccardo Grym,2025,ECLQ,21835,False,1,0,0,0,0,0,0,0,0
@@ -5490,7 +5490,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 509594,Erkan Agovic,2017,LUX1,11914,False,26,0,0,0,0,0,0,0,0
 509594,Erkan Agovic,2017,ELQ,11914,False,1,0,0,0,0,0,0,0,0
 235561,Dany Rodrigues,2026,LUXP,24428,False,3,2,0,210,0,0,0,0,0
-235561,Dany Rodrigues,2026,LUX2,24428,False,15,10,0,900,0,0,0,0,1
+235561,Dany Rodrigues,2026,LUX2,24428,False,15,11,0,990,0,0,0,0,1
 235561,Dany Rodrigues,2025,LUXP,21274,False,3,1,0,90,0,0,0,0,0
 235561,Dany Rodrigues,2025,LUX1,21274,False,30,0,0,0,0,0,0,0,0
 235561,Dany Rodrigues,2024,LUXP,21274,False,2,0,0,0,0,0,0,0,0
@@ -5782,7 +5782,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 308009,Ahmed Benhemine,2011,ALGP,37160,False,1,0,0,0,0,0,0,0,0
 308009,Ahmed Benhemine,2010,FR4B,10838,False,2,2,0,9,0,0,0,0,0
 1149244,Alessio Ubaldini,2026,LUXP,21803,False,3,3,0,330,0,0,0,0,1
-1149244,Alessio Ubaldini,2026,LUX2,21803,False,15,9,0,784,0,0,0,0,1
+1149244,Alessio Ubaldini,2026,LUX2,21803,False,15,10,0,874,0,0,0,0,2
 1149244,Alessio Ubaldini,2025,LUXP,21274,False,3,2,0,109,0,0,0,0,0
 1149244,Alessio Ubaldini,2025,LUX1,21274,False,30,9,0,142,0,0,0,0,0
 1149244,Alessio Ubaldini,2024,LUXP,21274,False,2,2,0,169,0,0,0,0,1
@@ -6337,7 +6337,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1403376,Raphaël Da Silva Correia,2024,POLU,29561,False,1,0,0,0,0,0,0,0,0
 1403376,Raphaël Da Silva Correia,2024,LUX1,29561,False,6,1,0,90,0,0,0,0,0
 631486,Evan da Costa,2026,LUXP,21823,False,2,0,0,0,0,0,0,0,0
-631486,Evan da Costa,2026,LUX2,21823,False,15,7,0,567,0,0,0,0,1
+631486,Evan da Costa,2026,LUX2,21823,False,15,8,0,657,0,0,0,0,1
 631486,Evan da Costa,2026,LUCL,11914,False,1,0,0,0,0,0,0,0,0
 631486,Evan da Costa,2025,LUXP,11914,False,6,3,0,300,0,0,0,0,0
 631486,Evan da Costa,2025,LUX1,11914,False,30,2,0,180,0,0,0,0,0
@@ -6687,7 +6687,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 471896,Luis Jakobi,2018,AJ3,5369,False,26,17,0,935,1,2,0,0,1
 471896,Luis Jakobi,2017,BJ3,21051,False,26,16,0,922,1,0,0,0,1
 479637,Ronaldo Camará,2026,POPO,4814,False,1,1,0,12,0,0,0,0,0
-479637,Ronaldo Camará,2026,CPSC,4814,False,9,3,0,85,0,0,0,0,1
+479637,Ronaldo Camará,2026,CPSC,4814,False,10,3,0,85,0,0,0,0,1
 479637,Ronaldo Camará,2025,LUXP,11914,False,2,0,0,0,0,0,0,0,0
 479637,Ronaldo Camará,2025,LUX1,11914,False,16,1,0,27,0,0,0,0,0
 479637,Ronaldo Camará,2025,LTVP,23559,False,2,0,0,0,0,0,0,0,0
@@ -6801,7 +6801,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1265171,Pedro Alves,2024,ECLQ,11914,False,2,0,0,0,0,0,0,0,0
 1265171,Pedro Alves,2024,CLQ,11914,False,2,0,0,0,0,0,0,0,0
 1265171,Pedro Alves,2023,LUCP,20547,False,1,1,0,90,0,0,0,0,0
-842934,Amine Haboubi,2026,TUN1,4812,False,12,1,0,8,0,0,0,0,0
+842934,Amine Haboubi,2026,TUN1,4812,False,13,1,0,8,0,0,0,0,0
 842934,Amine Haboubi,2025,TUNP,4812,False,1,1,0,59,0,0,0,0,0
 842934,Amine Haboubi,2025,TUN1,4812,False,27,23,0,1206,4,0,0,0,6
 842934,Amine Haboubi,2025,LUX1,11914,False,1,1,0,90,0,0,0,0,0
@@ -6871,7 +6871,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 236562,Artur Abreu,2013,LUX1,11914,False,13,0,0,0,0,0,0,0,0
 236562,Artur Abreu,2013,ELQ,11914,False,6,0,0,0,0,0,0,0,0
 236562,Artur Abreu,2011,LUCP,20547,False,1,1,0,90,0,0,0,0,0
-694926,Edgar Pacheco,2026,PT3A,5227,False,12,4,0,136,0,0,0,0,1
+694926,Edgar Pacheco,2026,PT3A,5227,False,13,5,0,137,0,0,0,0,1
 694926,Edgar Pacheco,2026,POPO,5227,False,5,2,0,83,0,0,0,0,0
 694926,Edgar Pacheco,2026,LUCL,11914,False,1,0,0,0,0,0,0,0,0
 694926,Edgar Pacheco,2026,ECLQ,11914,False,2,0,0,0,0,0,0,0,0
@@ -6981,7 +6981,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 71716,Samir Hadji,2007,OL8,1,False,34,2,0,15,1,0,0,0,0
 1062163,André Mendy,2026,POPO,1436,False,2,1,0,22,0,0,0,0,0
 1062163,André Mendy,2026,LUCL,11914,False,1,0,0,0,0,0,0,0,0
-1062163,André Mendy,2026,CPSB,1436,False,11,7,0,180,0,0,0,0,1
+1062163,André Mendy,2026,CPSB,1436,False,12,7,0,180,0,0,0,0,1
 1062163,André Mendy,2025,LUXP,11914,False,6,1,2,39,0,0,0,0,1
 1062163,André Mendy,2025,LUX1,11914,False,30,1,17,4,0,0,0,0,0
 1062163,André Mendy,2025,ECLQ,11914,False,6,0,6,0,0,0,0,0,0
@@ -7280,7 +7280,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1135125,Luca Intini,2023,LUX1,12004,False,29,16,0,920,0,0,0,0,0
 1135125,Luca Intini,2022,LUCP,20557,False,1,1,0,90,0,0,0,0,0
 859015,Elysée Lecomte,2026,LUXP,21803,False,3,3,0,330,2,0,0,0,1
-859015,Elysée Lecomte,2026,LUX2,21803,False,15,9,0,807,2,1,0,0,1
+859015,Elysée Lecomte,2026,LUX2,21803,False,15,10,0,897,2,2,0,0,2
 859015,Elysée Lecomte,2025,LUXP,12004,False,2,2,0,180,0,1,0,0,1
 859015,Elysée Lecomte,2025,LUX1,12004,False,30,19,0,1108,0,1,0,0,5
 859015,Elysée Lecomte,2024,LUXP,12004,False,3,3,0,246,1,0,0,0,1
@@ -8075,7 +8075,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 341533,Kenan Avdusinovic,2014,U17Q,21647,True,3,3,0,178,1,0,0,0,0
 341533,Kenan Avdusinovic,2014,FS,21647,True,5,4,0,47,1,0,0,0,0
 833371,Bilal Hend,2026,LUX1,12346,False,1,1,0,68,0,0,0,0,0
-833371,Bilal Hend,2026,ALG1,39035,False,12,11,0,717,0,0,0,0,1
+833371,Bilal Hend,2026,ALG1,39035,False,13,11,0,717,0,0,0,0,1
 833371,Bilal Hend,2025,LUXP,12346,False,5,5,0,392,1,0,0,0,1
 833371,Bilal Hend,2025,LUX1,12346,False,30,28,0,2319,8,4,0,0,2
 833371,Bilal Hend,2024,FRC,13466,False,4,2,0,107,0,0,0,0,0
@@ -8170,7 +8170,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 877232,Ibrahim Baradji,2018,FR5I,1773,False,26,10,0,596,3,0,0,0,0
 877232,Ibrahim Baradji,2017,FR5F,30949,False,26,22,0,1326,5,0,0,0,0
 674015,Hugo Chambon,2026,LUX1,12346,False,1,0,0,0,0,0,0,0,0
-674015,Hugo Chambon,2026,FRC,21288,False,4,3,0,127,3,0,0,0,0
+674015,Hugo Chambon,2026,FRC,21288,False,5,3,0,127,3,0,0,0,0
 674015,Hugo Chambon,2026,FR4B,21288,False,12,12,0,651,2,0,0,0,0
 674015,Hugo Chambon,2025,LUXP,12346,False,5,2,0,80,1,0,0,0,0
 674015,Hugo Chambon,2025,LUX1,12346,False,30,20,0,627,1,0,0,0,0
@@ -8258,7 +8258,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 137563,Ken Corral,2011,ELQ,12004,False,2,2,0,150,0,1,0,0,0
 137563,Ken Corral,2010,LUXP,12004,False,1,1,0,29,0,0,0,0,0
 137563,Ken Corral,2010,LUX1,12004,False,11,8,0,549,2,1,0,0,0
-137563,Ken Corral,2007,U17Q,21647,True,2,0,0,0,0,0,0,0,0
+137563,Ken Corral,2007,U17Q,21647,True,3,2,0,39,0,0,0,0,0
 137563,Ken Corral,2007,FS,21647,True,1,0,0,0,0,0,0,0,0
 367997,Vincent Boesen,2026,THFA,129646,False,2,0,0,0,0,0,0,0,0
 367997,Vincent Boesen,2025,RHL,852,False,15,15,0,1291,9,9,0,0,3
@@ -8402,7 +8402,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 801565,Joakim Kada,2019,FR4D,8524,False,21,18,0,1558,0,0,0,0,4
 801565,Joakim Kada,2018,FR4A,8524,False,26,10,0,439,0,0,0,0,1
 1072729,Milan Hofland,2026,NLP,384,False,1,0,0,0,0,0,0,0,0
-1072729,Milan Hofland,2026,NL2,384,False,19,7,12,577,0,1,3,1,1
+1072729,Milan Hofland,2026,NL2,384,False,20,7,13,577,0,1,3,1,1
 1072729,Milan Hofland,2025,LUXP,13467,False,4,4,0,241,2,1,0,0,1
 1072729,Milan Hofland,2025,LUX1,13467,False,27,23,0,1653,0,1,0,0,6
 1072729,Milan Hofland,2025,511,1097,False,3,3,0,270,1,0,0,0,0
@@ -9013,8 +9013,8 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 974893,Abdourahmane Diakhité,2021,FR5J,10825,False,18,3,0,263,0,2,0,0,0
 974893,Abdourahmane Diakhité,2021,F19B,10826,False,26,20,0,1586,0,0,0,0,0
 974893,Abdourahmane Diakhité,2020,F19A,87140,False,9,0,0,0,0,0,0,0,0
-800242,Enzo Daoud,2026,FRC,10838,False,4,4,0,342,3,0,0,0,0
-800242,Enzo Daoud,2026,FR4A,10838,False,12,10,0,724,4,0,0,0,1
+800242,Enzo Daoud,2026,FRC,10838,False,5,5,0,420,3,0,2,1,0
+800242,Enzo Daoud,2026,FR4A,10838,False,12,11,0,808,6,0,0,0,1
 800242,Enzo Daoud,2025,LUX1,13467,False,3,3,0,186,0,0,0,0,1
 800242,Enzo Daoud,2025,FRC,2257,False,2,2,0,157,2,0,0,0,1
 800242,Enzo Daoud,2025,FR4C,46326,False,17,16,0,861,1,2,0,0,3
@@ -9049,7 +9049,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1376666,Henoc Mahi,2025,19YL,101600,False,4,3,0,206,0,1,0,0,2
 1376666,Henoc Mahi,2024,LUXP,13467,False,3,0,0,0,0,0,0,0,0
 1376666,Henoc Mahi,2024,LUX1,13467,False,14,0,0,0,0,0,0,0,0
-1458305,William Messan,2026,ACFF,51570,False,17,11,0,354,1,0,0,0,0
+1458305,William Messan,2026,ACFF,51570,False,18,11,0,354,1,0,0,0,0
 1458305,William Messan,2025,LUXP,13467,False,2,0,0,0,0,0,0,0,0
 1458305,William Messan,2025,LUX1,13467,False,16,2,0,64,0,0,0,0,0
 1458305,William Messan,2025,19YL,101600,False,4,4,0,280,1,0,0,0,0
@@ -9541,7 +9541,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 231878,Frederick Kyereh,2013,L3,64,False,36,19,0,874,0,1,0,0,3
 231878,Frederick Kyereh,2012,OLRP,5406,False,34,23,0,1314,1,2,0,0,3
 593013,Mikail Arslan,2026,TRP,83909,False,2,2,0,138,0,0,0,0,0
-593013,Mikail Arslan,2026,TR3B,83909,False,15,10,0,123,0,0,0,0,0
+593013,Mikail Arslan,2026,TR3B,83909,False,16,10,0,123,0,0,0,0,0
 593013,Mikail Arslan,2025,LUXP,2660,False,6,5,0,201,1,3,0,0,1
 593013,Mikail Arslan,2025,LUX1,2660,False,30,24,0,1565,3,2,0,0,6
 593013,Mikail Arslan,2024,WFVP,1262,False,2,2,0,57,0,0,0,0,0
@@ -9641,7 +9641,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 289538,Kino Delorge,2013,FS,23282,True,10,7,0,440,0,1,0,0,0
 289538,Kino Delorge,2012,FS,34680,True,5,3,0,240,0,0,0,0,0
 685773,Adrien Pianelli,2026,FRC,38655,False,4,2,0,11,0,0,0,0,0
-685773,Adrien Pianelli,2026,FR4A,38655,False,12,4,0,80,0,0,0,0,0
+685773,Adrien Pianelli,2026,FR4A,38655,False,12,5,0,86,0,0,0,0,0
 685773,Adrien Pianelli,2025,LUXP,853,False,2,2,0,210,0,0,0,0,0
 685773,Adrien Pianelli,2025,LUX1,853,False,30,29,0,2531,1,1,0,0,5
 685773,Adrien Pianelli,2025,ECLQ,853,False,2,2,0,180,0,0,0,0,0
@@ -9856,7 +9856,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1295878,Mario Mancini,2024,ECLQ,853,False,4,0,0,0,0,0,0,0,0
 609692,Bilal Benkhedim,2026,U17Q,10831,True,3,0,0,0,0,0,0,0,0
 609692,Bilal Benkhedim,2026,FS,10831,True,4,0,0,0,0,0,0,0,0
-609692,Bilal Benkhedim,2026,ALG1,8851,False,12,5,0,320,1,0,0,0,1
+609692,Bilal Benkhedim,2026,ALG1,8851,False,13,5,0,320,1,0,0,0,1
 609692,Bilal Benkhedim,2025,U17Q,10831,True,6,0,0,0,0,0,0,0,0
 609692,Bilal Benkhedim,2025,LUXP,853,False,2,1,0,30,1,0,0,0,0
 609692,Bilal Benkhedim,2025,LUX1,853,False,15,15,0,1112,8,6,0,0,4
@@ -10186,7 +10186,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 396127,Teddy da Silva,2016,LUX2,21438,False,26,8,0,720,0,0,0,0,0
 396127,Teddy da Silva,2016,LURE,21438,False,1,1,0,90,0,0,0,0,0
 396127,Teddy da Silva,2015,LUX2,21438,False,26,8,0,720,0,0,0,0,0
-540071,Rayed Derbali,2026,TUN1,4812,False,12,10,0,900,0,0,0,0,2
+540071,Rayed Derbali,2026,TUN1,4812,False,13,11,0,990,0,0,0,0,3
 540071,Rayed Derbali,2025,LUXP,21645,False,3,2,0,135,0,0,0,0,1
 540071,Rayed Derbali,2025,LUX1,21645,False,30,28,0,2456,2,0,0,0,9
 540071,Rayed Derbali,2024,LUXP,21645,False,1,1,0,90,0,0,0,0,1
@@ -10283,7 +10283,6 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1403674,Luca Cungs,2025,LUX1,21645,False,30,2,0,62,0,0,0,0,0
 1403674,Luca Cungs,2025,LUCP,33335,False,1,1,0,90,0,0,0,0,1
 1403674,Luca Cungs,2024,LUX1,21645,False,5,2,0,22,0,0,0,0,0
-1086366,Banton Ales,2026,FRC,46325,False,1,1,0,90,1,0,0,0,1
 1086366,Banton Ales,2025,LUXP,21645,False,2,2,0,91,0,0,0,0,0
 1086366,Banton Ales,2025,LUX1,21645,False,15,3,0,225,0,0,0,0,2
 1086366,Banton Ales,2024,LUXP,21645,False,3,0,0,0,0,0,0,0,0
@@ -11081,7 +11080,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 995133,Tim Leßing,2021,FS,47912,True,2,2,0,30,0,0,0,0,0
 995133,Tim Leßing,2021,FS,21646,True,1,1,0,90,0,0,0,0,0
 965256,Milane Nanitelamio,2026,LUXP,33354,False,2,1,0,62,0,0,0,0,1
-965256,Milane Nanitelamio,2026,LUX2,33354,False,15,7,0,296,0,0,0,0,2
+965256,Milane Nanitelamio,2026,LUX2,33354,False,15,8,0,386,0,0,0,0,2
 965256,Milane Nanitelamio,2025,LUXP,19689,False,2,2,0,210,0,0,0,0,1
 965256,Milane Nanitelamio,2025,LUX2,19689,False,30,17,0,748,0,0,0,0,0
 965256,Milane Nanitelamio,2024,LUXP,21273,False,1,1,0,69,0,0,0,0,1
@@ -12177,7 +12176,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 342204,Pierre-Daniel Nguinda,2013,FRYC,9669,False,3,0,0,0,0,0,0,0,0
 342204,Pierre-Daniel Nguinda,2013,FR4C,9668,False,7,1,0,76,0,0,0,0,0
 586664,Dylan de Jesus Cardoso,2026,LUXP,11976,False,1,1,0,45,0,0,0,0,1
-586664,Dylan de Jesus Cardoso,2026,LUX2,11976,False,15,6,0,118,0,0,0,0,0
+586664,Dylan de Jesus Cardoso,2026,LUX2,11976,False,15,7,0,153,0,0,0,0,1
 586664,Dylan de Jesus Cardoso,2025,LUXP,9284,False,2,2,0,157,0,0,0,0,2
 586664,Dylan de Jesus Cardoso,2025,LUX1,9284,False,30,8,0,521,0,0,0,0,3
 586664,Dylan de Jesus Cardoso,2024,LUXP,9284,False,2,2,0,65,0,0,0,0,0
@@ -12218,7 +12217,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 487575,Edgar Neves,2022,LUX1,11914,False,30,5,0,345,0,1,0,0,1
 487575,Edgar Neves,2022,ECLQ,11914,False,2,0,0,0,0,0,0,0,0
 487575,Edgar Neves,2021,LUXP,21280,False,2,2,0,210,1,1,0,0,0
-487575,Edgar Neves,2021,LUX2,21280,False,30,27,0,2116,2,2,0,0,1
+487575,Edgar Neves,2021,LUX2,21280,False,30,28,0,2206,2,2,0,0,1
 487575,Edgar Neves,2020,LUXP,9284,False,1,0,0,0,0,0,0,0,0
 487575,Edgar Neves,2020,LUX1,9284,False,8,0,0,0,0,0,0,0,0
 487575,Edgar Neves,2019,LUXP,9284,False,3,0,0,0,0,0,0,0,0
@@ -12648,7 +12647,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 290940,Raphaël Diarra,2014,FR4C,9668,False,30,23,0,1957,1,0,0,0,2
 290940,Raphaël Diarra,2013,FS,23101,True,2,2,0,180,0,0,0,0,0
 290940,Raphaël Diarra,2013,FR4C,9668,False,28,14,0,1209,0,0,0,0,2
-817669,Duarte Maneta,2026,PT3A,3267,False,9,4,3,254,1,0,0,0,1
+817669,Duarte Maneta,2026,PT3A,3267,False,10,5,3,344,1,0,0,0,1
 817669,Duarte Maneta,2026,POPO,3267,False,3,2,0,105,0,0,0,0,0
 817669,Duarte Maneta,2026,LUX1,21640,False,5,1,0,6,0,0,0,0,0
 817669,Duarte Maneta,2026,LUCL,21640,False,1,0,0,0,0,0,0,0,0
@@ -13166,7 +13165,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 590881,Marco Grilo,2024,P3As,74155,False,10,10,0,873,0,0,0,0,3
 590881,Marco Grilo,2023,POPO,74155,False,2,2,0,165,0,1,0,0,1
 590881,Marco Grilo,2023,CPSP,74155,False,6,2,0,94,0,0,0,0,0
-590881,Marco Grilo,2023,CPSC,74155,False,26,13,0,1153,1,0,0,0,4
+590881,Marco Grilo,2023,CPSC,74155,False,26,18,0,1594,1,1,0,0,8
 590881,Marco Grilo,2022,PT3A,2990,False,22,11,0,897,0,1,0,0,2
 590881,Marco Grilo,2022,POPO,2990,False,1,1,0,86,0,0,0,0,0
 590881,Marco Grilo,2022,P3As,2990,False,6,6,0,436,0,0,0,0,3
@@ -14604,7 +14603,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 288854,Sékou Condé,2016,FS,3856,True,4,3,0,140,0,0,0,0,0
 288854,Sékou Condé,2015,UKRP,23611,False,3,3,0,225,0,0,0,0,0
 288854,Sékou Condé,2015,UKR1,23611,False,26,13,0,731,0,0,0,0,4
-288854,Sékou Condé,2015,UA2P,45541,False,1,1,0,90,0,0,0,0,1
+288854,Sékou Condé,2015,UA2P,45541,False,9,2,0,122,0,0,0,0,1
 288854,Sékou Condé,2015,FS,3856,True,2,2,0,113,0,0,0,0,2
 288854,Sékou Condé,2015,CHAN,3856,True,6,0,0,0,0,0,0,0,0
 288854,Sékou Condé,2015,AFCQ,3856,True,4,2,0,135,0,0,0,0,0

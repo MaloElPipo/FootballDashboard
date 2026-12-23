@@ -52,6 +52,7 @@ ne fait jamais échouer la ligue : elle est journalisée (`TM_SHOTS_SKIPPED`) et
 
 - Un match joué depuis l'export précédent dont la fiche reste sans tirs a 0 tir (on n'en connaît pas
   la valeur) ; le total du joueur reste celui de l'export précédent jusqu'à ce que la source les serve.
-- Un export déjà publié avec des zéros n'est pas corrigé après coup : la collecte suivante relit
-  toutes les fiches, et les tirs muets restants sont relus à ce moment-là.
+- Un export déjà publié avec des zéros n'est pas corrigé par la collecte : la collecte suivante relit
+  toutes les fiches, et les tirs muets restants sont relus à ce moment-là. Pour corriger sans attendre,
+  voir [tm-shots-repair.md](tm-shots-repair.md) (rattrapage ciblé, sur accord, en deux temps).
 - Si Transfermarkt retirait vraiment tous les tirs d'un joueur, l'ancienne valeur serait conservée.

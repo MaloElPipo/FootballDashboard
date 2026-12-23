@@ -1,0 +1,137 @@
+name: Rattrapage des tirs perdus (Transfermarkt)
+
+# Corrige, dans les exports DÉJÀ publiés, les joueurs dont les tirs sont tombés à 0 alors que la semaine
+# précédente en avait (docs/tm-shots-repair.md). Lancement manuel uniquement, en deux temps :
+#   1. SANS confirmation : simulation. Aucune requête, aucune écriture. Le bilan donne le plan et son code
+#      RATTRAPAGE-… (page du run, artefact tm-shots-repair).
+#   2. AVEC ce code : relecture des seules fiches concernées (cadence et détection de refus de la collecte,
+#      un refus arrête tout sans rien écrire), correction des CSV, saison courante, commit sur main si le
+#      périmètre est exact. Le code lie le plan aux fichiers examinés : si main a bougé, il ne correspond plus.
+# La publication des archives reste une étape à part : « Reconstruction seule » de scrape-weekly.
+on:
+  workflow_dispatch:
+    inputs:
+      reference:
+        description: "Commit de l'export de la semaine précédente (SHA complet, 40 caractères)"
+        required: true
+      leagues:
+        description: "Codes de ligues séparés par des virgules ; vide = toutes les ligues concernées"
+        default: ""
+      refetch:
+        description: "Relire les fiches chez la source (sinon : tirs de la référence seulement, aucune requête)"
+        type: boolean
+        default: true
+      confirmation:
+        description: "Vide = simulation ; sinon recopier le code RATTRAPAGE-… de la simulation"
+        default: ""
+
+permissions:
+  contents: write
+  actions: read
+
+# Même verrou que la collecte et l'administration de la file : jamais deux écrivains sur main.
+concurrency:
+  group: scrape-weekly
+  cancel-in-progress: false
+
+jobs:
+  repair:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ github.token }}
+      REFERENCE: ${{ inputs.reference }}
+      LEAGUES: ${{ inputs.leagues }}
+      REFETCH: ${{ inputs.refetch }}
+      CONFIRMATION: ${{ inputs.confirmation }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Vérifier les paramètres
+        run: |
+          if ! [[ "$REFERENCE" =~ ^[0-9a-f]{40}$ ]]; then
+            echo "::error::reference doit être un SHA complet de 40 caractères hexadécimaux minuscules"; exit 1
+          fi
+          if ! [[ "$LEAGUES" =~ ^[a-z0-9_,\ -]*$ ]]; then
+            echo "::error::leagues : codes en minuscules séparés par des virgules"; exit 1
+          fi
+          if ! [[ -z "$CONFIRMATION" || "$CONFIRMATION" =~ ^RATTRAPAGE-[0-9A-F]{10}$ ]]; then
+            echo "::error::confirmation : vide (simulation) ou code RATTRAPAGE-XXXXXXXXXX de la simulation"; exit 1
+          fi
+          # La référence doit appartenir à l'historique de main : pas de commit étranger ni de faute de frappe.
+          relation=$(gh api "repos/${GITHUB_REPOSITORY}/compare/${REFERENCE}...main" --jq .status)
+          if [ "$relation" != ahead ] && [ "$relation" != identical ]; then
+            echo "::error::la référence n'est pas un ancêtre de main (état : ${relation})"; exit 1
+          fi
+
+      - name: Récupérer l'export de référence (lecture seule, commit exact)
+        run: |
+          git fetch --no-tags --depth=1 origin "$REFERENCE"
+          mkdir -p "$RUNNER_TEMP/reference"
+          git archive "$REFERENCE" artifacts/football-dashboard/live/data/tm_career | tar -x -C "$RUNNER_TEMP/reference"
+
+      - name: Installer le navigateur (seulement pour relire des fiches)
+        if: ${{ inputs.confirmation != '' && inputs.refetch }}
+        run: |
+          python -m pip install playwright
+          python -m playwright install --with-deps chromium
+
+      - name: Simulation, ou rattrapage si la confirmation est donnée
+        working-directory: artifacts/football-dashboard
+        run: |
+          ARGS=(--baseline-dir "$RUNNER_TEMP/reference/artifacts/football-dashboard/live/data/tm_career"
+                --reference "$REFERENCE" --leagues "$LEAGUES" --confirmation "$CONFIRMATION"
+                --report "$RUNNER_TEMP/tm-shots-repair.json" --summary "$GITHUB_STEP_SUMMARY")
+          if [ "$REFETCH" != true ]; then ARGS+=(--no-refetch); fi
+          python3 tm_shots_repair.py "${ARGS[@]}"
+
+      - name: Refaire la saison courante des ligues corrigées
+        if: ${{ inputs.confirmation != '' }}
+        working-directory: artifacts/football-dashboard
+        run: |
+          CODES=$(python3 -c 'import json,os; print(" ".join(json.load(open(os.environ["RUNNER_TEMP"] + "/tm-shots-repair.json"))["changed_leagues"]))')
+          if [ -n "$CODES" ]; then python3 scripts/make_current_season.py $CODES; fi
+
+      - name: Contrôler le périmètre puis enregistrer sur main
+        if: ${{ inputs.confirmation != '' }}
+        run: |
+          CODES=$(python3 -c 'import json,os; print(" ".join(json.load(open(os.environ["RUNNER_TEMP"] + "/tm-shots-repair.json"))["changed_leagues"]))')
+          if [ -z "$CODES" ]; then echo "Aucune ligue corrigée : rien à enregistrer."; exit 0; fi
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git config user.name "github-actions[bot]"
+          DATA=artifacts/football-dashboard/live/data
+          for code in $CODES; do
+            if ! [[ "$code" =~ ^[a-z0-9_]+$ ]]; then echo "::error::code de ligue inattendu"; exit 1; fi
+            git add --force -- \
+              "$DATA/tm_career/${code}_summary.csv" "$DATA/tm_career/${code}_career.csv" \
+              "$DATA/tm_career/${code}_matches.csv" "$DATA/tm_career/${code}_collection.json" \
+              "$DATA/tm_career_current/${code}_career.csv" "$DATA/tm_career_current/${code}_matches.csv"
+          done
+          if [ -n "$(git diff --name-only)" ]; then
+            echo "::error::Fichiers modifiés hors périmètre :"; git diff --name-only; exit 1
+          fi
+          if git diff --cached --name-only | grep -Ev "^${DATA}/(tm_career/[a-z0-9_]+_(summary|career|matches)\.csv|tm_career/[a-z0-9_]+_collection\.json|tm_career_current/[a-z0-9_]+_(career|matches)\.csv)$"; then
+            echo "::error::Fichiers préparés hors périmètre"; exit 1
+          fi
+          if git diff --cached --quiet; then echo "Aucun changement à enregistrer."; exit 0; fi
+          git diff --cached --stat | tail -n 3
+          git commit -q -m "fix(data): rattrapage des tirs perdus, $(echo $CODES | wc -w) ligue(s)" \
+            -m "Référence : ${REFERENCE}. Code du plan : ${CONFIRMATION}. Aucune collecte de ligue refaite : seules les lignes des joueurs concernés changent."
+          git pull --rebase origin main
+          git push origin HEAD:main
+          echo "Enregistré sur main : $(git rev-parse --short HEAD). Publication des archives : « Reconstruction seule » de scrape-weekly." >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Conserver le bilan
+        if: ${{ always() }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: tm-shots-repair
+          path: ${{ runner.temp }}/tm-shots-repair.json
+          if-no-files-found: ignore
+          retention-days: 30

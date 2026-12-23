@@ -6,10 +6,6 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1430645,Jinhong Liang,2025,ACLE,27190,False,2,0,0,0,0,0,0,0,0
 1430645,Jinhong Liang,2024,CHL3,115122,False,22,0,0,0,0,0,0,0,0
 1430645,Jinhong Liang,2024,CH3R,115122,False,8,8,0,503,0,0,0,0,0
-1509924,Boyang Zhao,2025,CSL,51120,False,16,0,0,0,0,0,0,0,0
-1509924,Boyang Zhao,2025,CL3S,108134,False,8,4,0,100,0,0,0,0,1
-1509924,Boyang Zhao,2025,CHFA,51120,False,1,0,0,0,0,0,0,0,0
-1509924,Boyang Zhao,2025,CH3R,108134,False,8,0,0,0,0,0,0,0,0
 1089665,Daoxin Ye,2025,CSL,17276,False,16,0,0,0,0,0,0,0,0
 1089665,Daoxin Ye,2025,CL3S,107764,False,9,8,0,619,1,0,0,0,3
 1089665,Daoxin Ye,2025,CHFA,17276,False,1,0,0,0,0,0,0,0,0
@@ -24,6 +20,10 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1089665,Daoxin Ye,2023,ACLQ,17276,False,1,0,0,0,0,0,0,0,0
 1089665,Daoxin Ye,2022,CSL,17276,False,30,0,0,0,0,0,0,0,0
 1089665,Daoxin Ye,2022,CHFA,17276,False,2,0,0,0,0,0,0,0,0
+1509924,Boyang Zhao,2025,CSL,51120,False,16,0,0,0,0,0,0,0,0
+1509924,Boyang Zhao,2025,CL3S,108134,False,8,4,0,100,0,0,0,0,1
+1509924,Boyang Zhao,2025,CHFA,51120,False,1,0,0,0,0,0,0,0,0
+1509924,Boyang Zhao,2025,CH3R,108134,False,8,0,0,0,0,0,0,0,0
 1376884,Zicheng Tang,2025,CSL,65791,False,15,0,0,0,0,0,0,0,0
 1376884,Zicheng Tang,2025,CL3S,125740,False,22,1,0,90,0,0,0,0,0
 1376884,Zicheng Tang,2025,CHFA,65791,False,1,0,0,0,0,0,0,0,0
@@ -563,6 +563,53 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 122721,Nico Yennaris,2010,GBR,9249,False,10,6,0,328,0,0,0,0,0
 122721,Nico Yennaris,2010,FS,31269,True,1,1,0,90,0,0,0,0,0
 122721,Nico Yennaris,2009,GBRS,9249,False,11,6,0,272,0,0,0,0,0
+156057,Peng Lü,2025,CSL,98080,False,30,14,0,411,0,0,0,0,1
+156057,Peng Lü,2025,CHFA,98080,False,4,4,0,140,0,0,0,0,0
+156057,Peng Lü,2024,CSL,98080,False,30,27,0,1344,0,0,3,1,3
+156057,Peng Lü,2024,CHFA,98080,False,2,1,0,120,0,0,0,0,0
+156057,Peng Lü,2023,CLO,98080,False,30,30,0,2695,0,2,7,4,4
+156057,Peng Lü,2023,CHFA,98080,False,1,1,0,28,0,0,0,0,0
+156057,Peng Lü,2022,CSL,33304,False,30,27,0,2113,0,1,10,3,2
+156057,Peng Lü,2022,CHFA,33304,False,4,2,0,180,0,0,0,0,1
+156057,Peng Lü,2021,CSL,33304,False,34,30,0,2382,2,3,28,5,7
+156057,Peng Lü,2021,CHFA,33304,False,1,1,0,45,0,0,0,0,0
+156057,Peng Lü,2020,CSLR,38987,False,2,2,0,180,0,0,0,0,0
+156057,Peng Lü,2020,CSL,38987,False,22,20,0,1479,0,0,4,0,3
+156057,Peng Lü,2020,CHFA,38987,False,2,2,0,98,0,0,0,0,0
+156057,Peng Lü,2019,CSLC,3176,False,6,1,0,10,0,0,0,0,0
+156057,Peng Lü,2019,CSL,3176,False,14,6,0,270,0,0,1,0,1
+156057,Peng Lü,2019,CHFA,3176,False,3,1,0,90,0,0,0,0,0
+156057,Peng Lü,2019,AFCL,3176,False,8,5,0,165,0,0,3,1,0
+156057,Peng Lü,2018,CSL,3176,False,30,11,0,474,0,0,1,0,1
+156057,Peng Lü,2018,CHSC,3176,False,1,1,0,90,0,0,0,0,0
+156057,Peng Lü,2018,CHFA,3176,False,3,3,0,279,0,1,0,0,1
+156057,Peng Lü,2018,AFCL,3176,False,6,3,0,181,0,0,0,0,0
+156057,Peng Lü,2017,CSL,3176,False,30,6,0,362,0,0,0,0,1
+156057,Peng Lü,2017,CHFA,3176,False,8,3,0,7,0,0,0,0,0
+156057,Peng Lü,2016,CSL,3176,False,30,10,0,237,0,1,0,0,0
+156057,Peng Lü,2016,CHFA,3176,False,2,0,0,0,0,0,0,0,0
+156057,Peng Lü,2015,CLO,29301,False,30,29,0,2610,1,0,0,0,6
+156057,Peng Lü,2015,CHFA,29301,False,2,1,0,90,0,0,0,0,0
+156057,Peng Lü,2014,CLO,29301,False,30,29,0,2610,0,1,0,0,6
+156057,Peng Lü,2014,CHFA,29301,False,6,3,0,270,0,0,0,0,0
+156057,Peng Lü,2013,CSL,33304,False,30,22,0,1826,0,3,0,0,8
+156057,Peng Lü,2013,CHFA,33304,False,1,0,0,0,0,0,0,0,0
+156057,Peng Lü,2012,FS,5598,True,4,4,0,219,0,0,0,0,1
+156057,Peng Lü,2012,CSL,33304,False,15,15,0,1254,0,0,0,0,1
+156057,Peng Lü,2012,CHFA,33304,False,4,4,0,358,0,0,0,0,0
+156057,Peng Lü,2011,WMQ1,5598,True,8,1,0,90,0,0,0,0,0
+156057,Peng Lü,2011,FS,5598,True,3,2,0,31,0,0,0,0,1
+156057,Peng Lü,2011,CSL,3178,False,30,29,0,2585,0,0,0,0,4
+156057,Peng Lü,2011,CHFA,3178,False,2,1,0,90,1,0,0,0,0
+156057,Peng Lü,2010,FS,5598,True,5,1,0,90,0,0,0,0,1
+156057,Peng Lü,2010,CSL,3178,False,30,29,0,2406,0,0,0,0,6
+156057,Peng Lü,2010,CHFA,3178,False,1,0,0,0,0,0,0,0,0
+156057,Peng Lü,2009,CSL,3178,False,30,28,0,2223,0,1,0,0,7
+156057,Peng Lü,2008,CSL,3178,False,30,18,0,1485,0,0,0,0,1
+156057,Peng Lü,2007,SINP,22761,False,1,1,0,81,0,0,0,0,0
+156057,Peng Lü,2007,SINC,22761,False,1,1,0,90,0,0,0,0,0
+156057,Peng Lü,2007,SIN1,22761,False,14,14,0,1260,3,0,0,0,3
+156057,Peng Lü,2007,CSL,3178,False,22,1,0,90,0,0,0,0,0
 589614,Zihao Huang,2026,FS,47233,True,3,0,0,0,0,0,0,0,0
 589614,Zihao Huang,2025,FS,47233,True,9,0,0,0,0,0,0,0,0
 589614,Zihao Huang,2025,CSL,98080,False,30,11,0,990,0,0,0,0,2
@@ -1254,53 +1301,6 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1267468,Yihan Yan,2024,CN44,117594,False,7,4,0,256,2,0,0,0,0
 1267468,Yihan Yan,2024,CN43,107868,False,15,4,0,99,2,0,0,0,0
 1267468,Yihan Yan,2023,FS,28420,True,4,2,0,135,0,0,0,0,0
-156057,Peng Lü,2025,CSL,98080,False,30,14,0,411,0,0,0,0,1
-156057,Peng Lü,2025,CHFA,98080,False,4,4,0,140,0,0,0,0,0
-156057,Peng Lü,2024,CSL,98080,False,30,27,0,1344,0,0,3,1,3
-156057,Peng Lü,2024,CHFA,98080,False,2,1,0,120,0,0,0,0,0
-156057,Peng Lü,2023,CLO,98080,False,30,30,0,2695,0,2,7,4,4
-156057,Peng Lü,2023,CHFA,98080,False,1,1,0,28,0,0,0,0,0
-156057,Peng Lü,2022,CSL,33304,False,30,27,0,2113,0,1,10,3,2
-156057,Peng Lü,2022,CHFA,33304,False,4,2,0,180,0,0,0,0,1
-156057,Peng Lü,2021,CSL,33304,False,34,30,0,2382,2,3,28,5,7
-156057,Peng Lü,2021,CHFA,33304,False,1,1,0,45,0,0,0,0,0
-156057,Peng Lü,2020,CSLR,38987,False,2,2,0,180,0,0,0,0,0
-156057,Peng Lü,2020,CSL,38987,False,22,20,0,1479,0,0,4,0,3
-156057,Peng Lü,2020,CHFA,38987,False,2,2,0,98,0,0,0,0,0
-156057,Peng Lü,2019,CSLC,3176,False,6,1,0,10,0,0,0,0,0
-156057,Peng Lü,2019,CSL,3176,False,14,6,0,270,0,0,1,0,1
-156057,Peng Lü,2019,CHFA,3176,False,3,1,0,90,0,0,0,0,0
-156057,Peng Lü,2019,AFCL,3176,False,8,5,0,165,0,0,3,1,0
-156057,Peng Lü,2018,CSL,3176,False,30,11,0,474,0,0,1,0,1
-156057,Peng Lü,2018,CHSC,3176,False,1,1,0,90,0,0,0,0,0
-156057,Peng Lü,2018,CHFA,3176,False,3,3,0,279,0,1,0,0,1
-156057,Peng Lü,2018,AFCL,3176,False,6,3,0,181,0,0,0,0,0
-156057,Peng Lü,2017,CSL,3176,False,30,6,0,362,0,0,0,0,1
-156057,Peng Lü,2017,CHFA,3176,False,8,3,0,7,0,0,0,0,0
-156057,Peng Lü,2016,CSL,3176,False,30,10,0,237,0,1,0,0,0
-156057,Peng Lü,2016,CHFA,3176,False,2,0,0,0,0,0,0,0,0
-156057,Peng Lü,2015,CLO,29301,False,30,29,0,2610,1,0,0,0,6
-156057,Peng Lü,2015,CHFA,29301,False,2,1,0,90,0,0,0,0,0
-156057,Peng Lü,2014,CLO,29301,False,30,29,0,2610,0,1,0,0,6
-156057,Peng Lü,2014,CHFA,29301,False,6,3,0,270,0,0,0,0,0
-156057,Peng Lü,2013,CSL,33304,False,30,22,0,1826,0,3,0,0,8
-156057,Peng Lü,2013,CHFA,33304,False,1,0,0,0,0,0,0,0,0
-156057,Peng Lü,2012,FS,5598,True,4,4,0,219,0,0,0,0,1
-156057,Peng Lü,2012,CSL,33304,False,15,15,0,1254,0,0,0,0,1
-156057,Peng Lü,2012,CHFA,33304,False,4,4,0,358,0,0,0,0,0
-156057,Peng Lü,2011,WMQ1,5598,True,8,1,0,90,0,0,0,0,0
-156057,Peng Lü,2011,FS,5598,True,3,2,0,31,0,0,0,0,1
-156057,Peng Lü,2011,CSL,3178,False,30,29,0,2585,0,0,0,0,4
-156057,Peng Lü,2011,CHFA,3178,False,2,1,0,90,1,0,0,0,0
-156057,Peng Lü,2010,FS,5598,True,5,1,0,90,0,0,0,0,1
-156057,Peng Lü,2010,CSL,3178,False,30,29,0,2406,0,0,0,0,6
-156057,Peng Lü,2010,CHFA,3178,False,1,0,0,0,0,0,0,0,0
-156057,Peng Lü,2009,CSL,3178,False,30,28,0,2223,0,1,0,0,7
-156057,Peng Lü,2008,CSL,3178,False,30,18,0,1485,0,0,0,0,1
-156057,Peng Lü,2007,SINP,22761,False,1,1,0,81,0,0,0,0,0
-156057,Peng Lü,2007,SINC,22761,False,1,1,0,90,0,0,0,0,0
-156057,Peng Lü,2007,SIN1,22761,False,14,14,0,1260,3,0,0,0,3
-156057,Peng Lü,2007,CSL,3178,False,22,1,0,90,0,0,0,0,0
 1299729,Chengrui Zhang,2025,CSL,98080,False,30,1,0,10,0,0,1,0,0
 1299729,Chengrui Zhang,2025,CHL3,137958,False,20,7,0,391,0,0,0,0,0
 1299729,Chengrui Zhang,2025,CHFA,98080,False,4,0,0,0,0,0,0,0,0
@@ -1856,7 +1856,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 424939,Zhen Wei,2015,CSL,27190,False,13,0,0,0,0,0,0,0,0
 424939,Zhen Wei,2015,AFCL,27190,False,2,0,0,0,0,0,0,0,0
 156934,Tyias Browning,2026,FS,5598,True,6,4,0,255,0,0,0,0,0
-156934,Tyias Browning,2026,ACLE,27190,False,6,3,1,268,0,0,0,0,0
+156934,Tyias Browning,2026,ACLE,27190,False,6,3,3,268,0,0,0,0,0
 156934,Tyias Browning,2025,FS,5598,True,4,0,4,0,0,0,0,0,0
 156934,Tyias Browning,2025,CSL,27190,False,30,16,11,1108,1,0,4,1,1
 156934,Tyias Browning,2025,CHSC,27190,False,1,0,1,0,0,0,0,0,0
@@ -4259,19 +4259,6 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 946850,Haofan Liu,2022,A920,7689,True,4,4,0,375,0,0,2,2,1
 946850,Haofan Liu,2021,CSL,17276,False,34,7,0,298,0,0,3,2,1
 946850,Haofan Liu,2021,CHFA,17276,False,6,3,0,161,0,0,0,0,0
-1267177,Aihui Zhang,2026,FS,5598,True,4,1,0,45,0,0,0,0,0
-1267177,Aihui Zhang,2026,FS,35185,True,1,0,0,0,0,0,0,0,0
-1267177,Aihui Zhang,2025,FS,36037,True,2,1,0,27,0,0,0,0,0
-1267177,Aihui Zhang,2025,FS,35185,True,8,4,0,254,0,0,0,0,1
-1267177,Aihui Zhang,2025,CSL,17276,False,30,18,0,1343,1,0,5,1,2
-1267177,Aihui Zhang,2025,CHFA,17276,False,1,1,0,90,0,0,0,0,0
-1267177,Aihui Zhang,2025,23AF,35185,True,6,2,0,54,0,0,1,0,1
-1267177,Aihui Zhang,2024,FS,28420,True,2,1,0,70,0,0,0,0,0
-1267177,Aihui Zhang,2024,CSL,17276,False,14,12,0,989,0,1,2,0,1
-1267177,Aihui Zhang,2024,CN44,107862,False,5,2,0,119,0,0,0,0,1
-1267177,Aihui Zhang,2024,CN43,107862,False,21,2,0,180,0,0,0,0,0
-1267177,Aihui Zhang,2023,CN44,107862,False,13,8,0,622,0,0,0,0,1
-1267177,Aihui Zhang,2023,CN43,107862,False,6,1,0,90,0,0,0,0,0
 312123,Lucas Possignolo,2025,CSL,17276,False,30,25,0,2192,0,1,22,5,6
 312123,Lucas Possignolo,2025,CHFA,17276,False,1,1,0,29,0,0,0,0,0
 312123,Lucas Possignolo,2024,CSL,17276,False,30,29,0,2610,3,0,20,9,2
@@ -4307,6 +4294,19 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 312123,Lucas Possignolo,2015,POCP,7378,False,6,4,0,360,0,0,0,0,0
 312123,Lucas Possignolo,2015,PO2,7378,False,46,33,0,2838,1,0,0,0,5
 312123,Lucas Possignolo,2013,PO2,7378,False,15,7,0,546,0,0,0,0,2
+1267177,Aihui Zhang,2026,FS,5598,True,4,1,0,45,0,0,0,0,0
+1267177,Aihui Zhang,2026,FS,35185,True,1,0,0,0,0,0,0,0,0
+1267177,Aihui Zhang,2025,FS,36037,True,2,1,0,27,0,0,0,0,0
+1267177,Aihui Zhang,2025,FS,35185,True,8,4,0,254,0,0,0,0,1
+1267177,Aihui Zhang,2025,CSL,17276,False,30,18,0,1343,1,0,5,1,2
+1267177,Aihui Zhang,2025,CHFA,17276,False,1,1,0,90,0,0,0,0,0
+1267177,Aihui Zhang,2025,23AF,35185,True,6,2,0,54,0,0,1,0,1
+1267177,Aihui Zhang,2024,FS,28420,True,2,1,0,70,0,0,0,0,0
+1267177,Aihui Zhang,2024,CSL,17276,False,14,12,0,989,0,1,2,0,1
+1267177,Aihui Zhang,2024,CN44,107862,False,5,2,0,119,0,0,0,0,1
+1267177,Aihui Zhang,2024,CN43,107862,False,21,2,0,180,0,0,0,0,0
+1267177,Aihui Zhang,2023,CN44,107862,False,13,8,0,622,0,0,0,0,1
+1267177,Aihui Zhang,2023,CN43,107862,False,6,1,0,90,0,0,0,0,0
 1089663,Junchi Xu,2025,CSL,17276,False,30,25,1,1339,0,0,3,1,2
 1089663,Junchi Xu,2025,CHFA,17276,False,1,1,0,45,0,0,0,0,1
 1089663,Junchi Xu,2024,FS,28420,True,5,3,0,110,0,0,0,0,0
@@ -6243,22 +6243,6 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 690671,Jianzhi Zhang,2019,AFCL,10948,False,4,0,0,0,0,0,0,0,0
 690671,Jianzhi Zhang,2018,CSL,10948,False,10,0,0,0,0,0,0,0,0
 690671,Jianzhi Zhang,2018,AFCL,10948,False,4,0,0,0,0,0,0,0,0
-946737,Nureli Abbas,2026,ACLE,3176,False,4,0,0,0,0,0,0,0,0
-946737,Nureli Abbas,2025,CSL,3176,False,30,0,0,0,0,0,0,0,0
-946737,Nureli Abbas,2025,CHSC,3176,False,1,0,0,0,0,0,0,0,0
-946737,Nureli Abbas,2025,CHFA,3176,False,4,0,0,0,0,0,0,0,0
-946737,Nureli Abbas,2025,ACL2,3176,False,6,2,0,180,0,0,0,0,0
-946737,Nureli Abbas,2024,FS,66786,True,3,0,0,0,0,0,0,0,0
-946737,Nureli Abbas,2024,CSL,3176,False,30,0,0,0,0,0,0,0,0
-946737,Nureli Abbas,2024,CHFA,3176,False,5,0,0,0,0,0,0,0,0
-946737,Nureli Abbas,2023,CSL,3176,False,30,0,0,0,0,0,0,0,0
-946737,Nureli Abbas,2023,CN44,93911,False,11,2,0,180,0,0,0,0,1
-946737,Nureli Abbas,2023,CN43,93911,False,6,2,0,180,0,0,0,0,0
-946737,Nureli Abbas,2023,CHFA,3176,False,3,0,0,0,0,0,0,0,0
-946737,Nureli Abbas,2022,CSL,3176,False,30,0,0,0,0,0,0,0,0
-946737,Nureli Abbas,2022,CHFA,3176,False,3,0,0,0,0,0,0,0,0
-946737,Nureli Abbas,2021,CL3C,56198,False,10,6,0,540,0,0,0,0,0
-946737,Nureli Abbas,2021,CH3R,56198,False,5,5,0,450,0,0,0,0,0
 147782,Sen Hou,2026,ACLE,3176,False,6,6,0,540,0,0,0,0,0
 147782,Sen Hou,2025,CSL,3176,False,30,27,0,2430,0,0,0,0,2
 147782,Sen Hou,2025,CHSC,3176,False,1,1,0,90,0,0,0,0,0
@@ -6312,6 +6296,22 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 147782,Sen Hou,2007,CSL,3176,False,30,0,0,0,0,0,0,0,0
 147782,Sen Hou,2007,AFCL,3176,False,6,0,0,0,0,0,0,0,0
 147782,Sen Hou,2006,CSL,3176,False,28,0,0,0,0,0,0,0,0
+946737,Nureli Abbas,2026,ACLE,3176,False,4,0,0,0,0,0,0,0,0
+946737,Nureli Abbas,2025,CSL,3176,False,30,0,0,0,0,0,0,0,0
+946737,Nureli Abbas,2025,CHSC,3176,False,1,0,0,0,0,0,0,0,0
+946737,Nureli Abbas,2025,CHFA,3176,False,4,0,0,0,0,0,0,0,0
+946737,Nureli Abbas,2025,ACL2,3176,False,6,2,0,180,0,0,0,0,0
+946737,Nureli Abbas,2024,FS,66786,True,3,0,0,0,0,0,0,0,0
+946737,Nureli Abbas,2024,CSL,3176,False,30,0,0,0,0,0,0,0,0
+946737,Nureli Abbas,2024,CHFA,3176,False,5,0,0,0,0,0,0,0,0
+946737,Nureli Abbas,2023,CSL,3176,False,30,0,0,0,0,0,0,0,0
+946737,Nureli Abbas,2023,CN44,93911,False,11,2,0,180,0,0,0,0,1
+946737,Nureli Abbas,2023,CN43,93911,False,6,2,0,180,0,0,0,0,0
+946737,Nureli Abbas,2023,CHFA,3176,False,3,0,0,0,0,0,0,0,0
+946737,Nureli Abbas,2022,CSL,3176,False,30,0,0,0,0,0,0,0,0
+946737,Nureli Abbas,2022,CHFA,3176,False,3,0,0,0,0,0,0,0,0
+946737,Nureli Abbas,2021,CL3C,56198,False,10,6,0,540,0,0,0,0,0
+946737,Nureli Abbas,2021,CH3R,56198,False,5,5,0,450,0,0,0,0,0
 966946,Shaoziyang Liu,2026,ACLE,3176,False,6,0,0,0,0,0,0,0,0
 966946,Shaoziyang Liu,2025,RLB3,28,False,8,0,0,0,0,0,0,0,0
 966946,Shaoziyang Liu,2025,MNP3,102400,False,15,2,0,180,0,0,0,0,0
@@ -6414,7 +6414,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 542228,Tze-Nam Yue,2017,HKFA,15974,False,1,0,0,0,0,0,0,0,0
 542228,Tze-Nam Yue,2017,HGKG,15974,False,18,1,0,70,0,0,0,0,0
 542228,Tze-Nam Yue,2017,ACLQ,15974,False,1,0,0,0,0,0,0,0,0
-160222,Uros Spajic,2026,ACLE,3176,False,4,2,1,180,0,1,0,0,0
+160222,Uros Spajic,2026,ACLE,3176,False,6,2,3,180,0,1,0,0,0
 160222,Uros Spajic,2025,CSL,3176,False,30,6,24,429,0,0,3,0,2
 160222,Uros Spajic,2025,CHSC,3176,False,1,0,1,0,0,0,0,0,0
 160222,Uros Spajic,2025,CHFA,3176,False,4,0,4,0,0,0,0,0,0
@@ -6540,7 +6540,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 449191,Abduhamit Abdugheni,2017,CHFA,22219,False,4,0,0,0,0,0,0,0,0
 449191,Abduhamit Abdugheni,2016,CLO,36879,False,30,19,0,1621,4,2,0,0,5
 449191,Abduhamit Abdugheni,2016,CHFA,36879,False,1,0,0,0,0,0,0,0,0
-492289,Yang Bai,2026,ACLE,3176,False,5,4,0,262,0,0,0,0,2
+492289,Yang Bai,2026,ACLE,3176,False,6,4,0,262,0,0,0,0,2
 492289,Yang Bai,2025,CSL,3176,False,30,27,0,2163,0,1,8,2,0
 492289,Yang Bai,2025,CHSC,3176,False,1,0,0,0,0,0,0,0,0
 492289,Yang Bai,2025,CHFA,3176,False,4,4,0,342,0,0,2,0,0
@@ -6608,7 +6608,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 468283,Shaocong Wu,2017,A198,28420,True,1,1,0,45,0,0,0,0,0
 468283,Shaocong Wu,2016,FS,28420,True,3,0,0,0,0,0,0,0,0
 468283,Shaocong Wu,2016,FS,26944,True,6,6,0,540,0,0,0,0,0
-1130473,Shuangjie Fan,2026,ACLE,3176,False,5,0,0,0,0,0,0,0,0
+1130473,Shuangjie Fan,2026,ACLE,3176,False,6,0,0,0,0,0,0,0,0
 1130473,Shuangjie Fan,2025,CSL,3176,False,30,3,0,64,0,0,0,0,0
 1130473,Shuangjie Fan,2025,CHSC,3176,False,1,0,0,0,0,0,0,0,0
 1130473,Shuangjie Fan,2025,CHFA,3176,False,4,2,0,131,0,0,0,0,0
@@ -6841,7 +6841,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 649017,Boubacar Konté,2018,20WC,32441,True,5,5,0,226,2,0,4,3,0
 649017,Boubacar Konté,2018,20AC,32441,True,5,4,0,136,0,0,0,0,0
 329013,Serginho,2026,FS,5598,True,6,0,0,0,0,0,0,0,0
-329013,Serginho,2026,ACLE,3176,False,5,4,0,171,0,0,5,0,1
+329013,Serginho,2026,ACLE,3176,False,6,4,0,171,0,0,5,0,1
 329013,Serginho,2025,FS,5598,True,4,2,0,152,1,0,6,2,0
 329013,Serginho,2025,CSL,3176,False,30,27,0,2217,6,8,50,18,1
 329013,Serginho,2025,CHSC,3176,False,1,1,0,90,0,0,1,0,0
@@ -6898,7 +6898,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 329013,Serginho,2013,BRA1,221,False,38,5,0,162,0,0,0,0,0
 329013,Serginho,2013,BCPF,221,False,4,0,0,0,0,0,0,0,0
 329013,Serginho,2013,BCP1,221,False,15,1,0,15,0,0,0,0,0
-147359,Jeremy Dudziak,2026,U19Q,5710,True,6,0,0,0,0,0,0,0,0
+147359,Jeremy Dudziak,2026,U19Q,5710,True,3,0,0,0,0,0,0,0,0
 147359,Jeremy Dudziak,2026,FS,5710,True,3,0,0,0,0,0,0,0,0
 147359,Jeremy Dudziak,2026,ACLE,3176,False,6,6,0,387,2,1,5,2,0
 147359,Jeremy Dudziak,2025,U19Q,5710,True,6,0,0,0,0,0,0,0,0
@@ -7026,6 +7026,13 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 539224,Dawhan,2016,BRC,18545,False,1,0,0,0,0,0,0,0,0
 539224,Dawhan,2016,BRAL,18545,False,19,14,0,1155,0,0,0,0,4
 539224,Dawhan,2016,BRA3,18545,False,24,22,0,1954,2,0,0,0,9
+539224,Dawhan,2015,CLI,199,False,8,0,0,0,0,0,0,0,0
+539224,Dawhan,2015,BRC,199,False,4,0,0,0,0,0,0,0,0
+539224,Dawhan,2015,BRA1,199,False,38,0,0,0,0,0,0,0,0
+539224,Dawhan,2015,BCPF,199,False,2,0,0,0,0,0,0,0,0
+539224,Dawhan,2015,BCP1,199,False,15,0,0,0,0,0,0,0,0
+539224,Dawhan,2014,BRC,199,False,2,0,0,0,0,0,0,0,0
+539224,Dawhan,2014,BRA1,199,False,29,0,0,0,0,0,0,0,0
 911064,Yu Wang,2026,ACLE,3176,False,6,2,0,27,0,0,0,0,1
 911064,Yu Wang,2025,CSL,3176,False,30,5,0,143,0,0,0,0,2
 911064,Yu Wang,2025,CHSC,3176,False,1,0,0,0,0,0,0,0,0
@@ -7256,7 +7263,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 292398,Fabio Abreu,2014,PO1,1301,False,16,7,0,52,0,0,0,0,0
 292398,Fabio Abreu,2013,PO2,10787,False,42,32,0,1529,3,0,0,0,3
 264429,Yuning Zhang,2026,FS,5598,True,6,2,0,89,2,0,4,3,0
-264429,Yuning Zhang,2026,ACLE,3176,False,4,2,0,51,0,0,0,0,0
+264429,Yuning Zhang,2026,ACLE,3176,False,6,2,0,51,0,0,0,0,0
 264429,Yuning Zhang,2025,FS,5598,True,4,4,0,274,2,1,8,4,1
 264429,Yuning Zhang,2025,CSL,3176,False,30,29,0,2300,15,7,87,35,2
 264429,Yuning Zhang,2025,CHSC,3176,False,1,1,0,59,0,0,1,1,1
@@ -11765,27 +11772,6 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 224774,Cristian Salvador,2013,ES3A,10907,False,36,15,0,593,2,0,0,0,1
 224774,Cristian Salvador,2012,ES3A,10907,False,23,11,0,609,0,0,0,0,1
 224774,Cristian Salvador,2011,ES3B,10907,False,1,1,0,53,0,0,0,0,1
-597584,Shengpan Ji,2025,CSL,3187,False,30,26,0,605,4,2,22,8,0
-597584,Shengpan Ji,2025,CHFA,3187,False,1,1,0,31,0,0,0,0,0
-597584,Shengpan Ji,2024,CSL,38929,False,30,15,0,346,2,0,10,2,0
-597584,Shengpan Ji,2024,CHFA,38929,False,1,1,0,79,1,0,0,0,0
-597584,Shengpan Ji,2023,CSL,46487,False,30,22,1,821,1,1,18,8,4
-597584,Shengpan Ji,2023,CHFA,46487,False,2,2,0,152,0,0,0,0,0
-597584,Shengpan Ji,2023,AFCL,17276,False,6,0,0,0,0,0,0,0,0
-597584,Shengpan Ji,2023,ACLQ,17276,False,1,0,0,0,0,0,0,0,0
-597584,Shengpan Ji,2022,CSL,17276,False,30,10,0,302,1,0,5,3,1
-597584,Shengpan Ji,2022,CHFA,17276,False,2,1,0,13,0,0,0,0,0
-597584,Shengpan Ji,2021,CLO,36654,False,34,33,0,2481,12,1,0,0,1
-597584,Shengpan Ji,2021,CHFA,36654,False,3,2,0,179,1,0,0,0,0
-597584,Shengpan Ji,2020,CLO,29301,False,34,34,0,2133,7,1,0,0,2
-597584,Shengpan Ji,2020,CHFA,29301,False,2,0,0,0,0,0,0,0,0
-597584,Shengpan Ji,2019,CL3S,36654,False,10,9,0,545,2,0,0,0,0
-597584,Shengpan Ji,2019,CL3P,36654,False,3,3,0,178,0,0,0,0,0
-597584,Shengpan Ji,2018,FS,28420,True,1,0,0,0,0,0,0,0,0
-597584,Shengpan Ji,2018,CL3P,36654,False,2,2,0,169,1,0,0,0,0
-597584,Shengpan Ji,2018,CHL3,36654,False,11,8,0,620,2,0,0,0,0
-597584,Shengpan Ji,2017,CL3P,36654,False,2,2,0,180,2,0,0,0,0
-597584,Shengpan Ji,2017,CHL3,36654,False,12,2,0,154,0,0,0,0,1
 944760,Zhexuan Chen,2025,FS,36037,True,2,1,0,3,0,0,0,0,0
 944760,Zhexuan Chen,2025,FS,35185,True,2,1,0,45,0,0,0,0,0
 944760,Zhexuan Chen,2025,CSL,3187,False,30,20,0,718,0,0,3,0,4
@@ -12061,6 +12047,27 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 525911,Weijun Xie,2017,CSL,3187,False,30,15,0,553,2,1,14,5,0
 525911,Weijun Xie,2017,CHFA,3187,False,2,0,0,0,0,0,0,0,0
 525911,Weijun Xie,2016,CL3P,61242,False,2,2,0,180,1,0,0,0,0
+597584,Shengpan Ji,2025,CSL,3187,False,30,26,0,605,4,2,22,8,0
+597584,Shengpan Ji,2025,CHFA,3187,False,1,1,0,31,0,0,0,0,0
+597584,Shengpan Ji,2024,CSL,38929,False,30,15,0,346,2,0,10,2,0
+597584,Shengpan Ji,2024,CHFA,38929,False,1,1,0,79,1,0,0,0,0
+597584,Shengpan Ji,2023,CSL,46487,False,30,22,1,821,1,1,18,8,4
+597584,Shengpan Ji,2023,CHFA,46487,False,2,2,0,152,0,0,0,0,0
+597584,Shengpan Ji,2023,AFCL,17276,False,6,0,0,0,0,0,0,0,0
+597584,Shengpan Ji,2023,ACLQ,17276,False,1,0,0,0,0,0,0,0,0
+597584,Shengpan Ji,2022,CSL,17276,False,30,10,0,302,1,0,5,3,1
+597584,Shengpan Ji,2022,CHFA,17276,False,2,1,0,13,0,0,0,0,0
+597584,Shengpan Ji,2021,CLO,36654,False,34,33,0,2481,12,1,0,0,1
+597584,Shengpan Ji,2021,CHFA,36654,False,3,2,0,179,1,0,0,0,0
+597584,Shengpan Ji,2020,CLO,29301,False,34,34,0,2133,7,1,0,0,2
+597584,Shengpan Ji,2020,CHFA,29301,False,2,0,0,0,0,0,0,0,0
+597584,Shengpan Ji,2019,CL3S,36654,False,10,9,0,545,2,0,0,0,0
+597584,Shengpan Ji,2019,CL3P,36654,False,3,3,0,178,0,0,0,0,0
+597584,Shengpan Ji,2018,FS,28420,True,1,0,0,0,0,0,0,0,0
+597584,Shengpan Ji,2018,CL3P,36654,False,2,2,0,169,1,0,0,0,0
+597584,Shengpan Ji,2018,CHL3,36654,False,11,8,0,620,2,0,0,0,0
+597584,Shengpan Ji,2017,CL3P,36654,False,2,2,0,180,2,0,0,0,0
+597584,Shengpan Ji,2017,CHL3,36654,False,12,2,0,154,0,0,0,0,1
 589604,Junxian Liu,2026,FS,28420,True,2,0,0,0,0,0,0,0,0
 589604,Junxian Liu,2025,FS,28420,True,8,0,0,0,0,0,0,0,0
 589604,Junxian Liu,2025,CSL,3187,False,30,10,0,103,1,1,9,2,0
@@ -12784,7 +12791,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1520767,Hanyang Chen,2025,CSL,9982,False,30,0,0,0,0,0,0,0,0
 1520767,Hanyang Chen,2025,CHFA,9982,False,2,0,0,0,0,0,0,0,0
 331498,Jordi Mboula,2026,GRP,30120,False,5,5,0,294,1,0,0,0,1
-331498,Jordi Mboula,2026,GR1,30120,False,14,9,0,308,2,1,7,3,0
+331498,Jordi Mboula,2026,GR1,30120,False,15,10,0,387,2,2,9,3,1
 331498,Jordi Mboula,2026,AFCQ,3702,True,2,2,0,69,0,0,1,0,1
 331498,Jordi Mboula,2025,PO1,2424,False,4,0,0,0,0,0,0,0,0
 331498,Jordi Mboula,2025,ES2,4542,False,19,12,0,484,0,1,8,3,0
@@ -13601,6 +13608,21 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 363791,Binbin Chen,2016,CHFA,27190,False,8,1,0,18,0,0,0,0,0
 363791,Binbin Chen,2016,AFCL,27190,False,12,0,0,0,0,0,0,0,0
 363791,Binbin Chen,2016,ACLQ,27190,False,1,0,0,0,0,0,0,0,0
+810621,Zihan Gui,2025,CSL,50973,False,18,0,0,0,0,0,0,0,0
+810621,Zihan Gui,2025,CLO,85923,False,16,10,0,614,0,1,1,0,3
+810621,Zihan Gui,2025,CHFA,50973,False,1,1,0,59,0,0,0,0,0
+810621,Zihan Gui,2024,CLO,50973,False,30,27,0,692,1,1,10,4,1
+810621,Zihan Gui,2024,CHFA,50973,False,2,2,0,180,0,0,0,0,0
+810621,Zihan Gui,2023,CLO,50973,False,30,20,0,623,3,2,14,6,0
+810621,Zihan Gui,2023,CHFA,50973,False,1,1,0,90,0,0,0,0,0
+810621,Zihan Gui,2022,CLO,70662,False,30,7,0,212,1,0,4,2,1
+810621,Zihan Gui,2022,CHFA,70662,False,3,0,0,0,0,0,0,0,0
+810621,Zihan Gui,2021,CSL,33304,False,23,4,0,148,0,0,1,0,0
+810621,Zihan Gui,2021,CSL,3187,False,13,0,0,0,0,0,0,0,0
+810621,Zihan Gui,2021,CHFA,33304,False,1,1,0,45,0,0,0,0,0
+810621,Zihan Gui,2020,CLO,50973,False,33,23,0,1543,2,1,0,0,2
+810621,Zihan Gui,2020,CHFA,50973,False,1,1,0,90,1,0,0,0,0
+810621,Zihan Gui,2019,CLO,50973,False,4,3,0,48,0,0,0,0,1
 571341,Yuda Tian,2026,FS,47233,True,3,0,0,0,0,0,0,0,0
 571341,Yuda Tian,2025,FS,47233,True,9,0,0,0,0,0,0,0,0
 571341,Yuda Tian,2025,CSL,50973,False,30,14,0,107,2,1,5,4,0
@@ -13626,21 +13648,6 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 571341,Yuda Tian,2017,A169,47233,True,3,0,0,0,0,0,0,0,0
 571341,Yuda Tian,2016,FS,47233,True,1,0,0,0,0,0,0,0,0
 571341,Yuda Tian,2016,FS,26944,True,1,0,0,0,0,0,0,0,0
-810621,Zihan Gui,2025,CSL,50973,False,18,0,0,0,0,0,0,0,0
-810621,Zihan Gui,2025,CLO,85923,False,16,10,0,614,0,1,1,0,3
-810621,Zihan Gui,2025,CHFA,50973,False,1,1,0,59,0,0,0,0,0
-810621,Zihan Gui,2024,CLO,50973,False,30,27,0,692,1,1,10,4,1
-810621,Zihan Gui,2024,CHFA,50973,False,2,2,0,180,0,0,0,0,0
-810621,Zihan Gui,2023,CLO,50973,False,30,20,0,623,3,2,14,6,0
-810621,Zihan Gui,2023,CHFA,50973,False,1,1,0,90,0,0,0,0,0
-810621,Zihan Gui,2022,CLO,70662,False,30,7,0,212,1,0,4,2,1
-810621,Zihan Gui,2022,CHFA,70662,False,3,0,0,0,0,0,0,0,0
-810621,Zihan Gui,2021,CSL,33304,False,23,4,0,148,0,0,1,0,0
-810621,Zihan Gui,2021,CSL,3187,False,13,0,0,0,0,0,0,0,0
-810621,Zihan Gui,2021,CHFA,33304,False,1,1,0,45,0,0,0,0,0
-810621,Zihan Gui,2020,CLO,50973,False,33,23,0,1543,2,1,0,0,2
-810621,Zihan Gui,2020,CHFA,50973,False,1,1,0,90,1,0,0,0,0
-810621,Zihan Gui,2019,CLO,50973,False,4,3,0,48,0,0,0,0,1
 224622,Yifeng Zang,2025,CSL,50973,False,30,17,0,644,1,2,10,2,3
 224622,Yifeng Zang,2025,CHFA,50973,False,1,1,0,90,0,0,0,0,0
 224622,Yifeng Zang,2024,CLO,50973,False,30,29,0,2332,10,9,37,18,4
@@ -14738,7 +14745,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 448145,Shenyuan Li,2018,AFCL,27190,False,10,0,0,0,0,0,0,0,0
 448145,Shenyuan Li,2017,CSL,27190,False,19,0,0,0,0,0,0,0,0
 448145,Shenyuan Li,2017,CHFA,27190,False,1,0,0,0,0,0,0,0,0
-257394,Yiming Liu,2025,CSL,70657,False,29,10,0,246,0,0,0,0,2
+257394,Yiming Liu,2025,CSL,70657,False,30,10,0,246,0,0,0,0,2
 257394,Yiming Liu,2025,CHFA,70657,False,2,1,0,91,0,0,0,0,0
 257394,Yiming Liu,2025,AG18,53844,True,6,0,0,0,0,0,0,0,0
 257394,Yiming Liu,2024,FS,7689,True,1,0,0,0,0,0,0,0,0

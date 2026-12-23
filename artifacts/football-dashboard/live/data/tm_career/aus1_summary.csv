@@ -1,14 +1,14 @@
 player_id,player_name,current_team_id,current_team_name,current_position,current_age,nationality,shirt_number,career_seasons,career_clubs,career_competitions,career_matches_in_squad,career_matches_played,career_minutes,career_goals,career_assists,career_shots_total,career_shots_on_goal,career_yellow_cards,career_national_team_matches,first_season,last_season
 1118893,Benjamin Dunbar,25580,Melbourne City FC,Central Midfield,20,Australia,42,6,3,10,120,14,465,0,1,3,3,3,3,2021,2026
+1373902,Daniel Lazarevski,7006,Melbourne Victory,Centre-Forward,20,Australia,31,3,3,6,75,34,1904,8,4,1,1,3,1,2021,2025
+1064377,Paul Okon-Engstler,8054,Sydney FC,Defensive Midfield,21,Australia,24,5,5,17,200,126,9138,1,7,25,6,21,37,2022,2026
 1338239,Logan Sambrook,6954,Central Coast Mariners,Attacking Midfield,18,Australia,39,1,1,3,36,23,1102,0,0,1,0,1,4,2024,2024
-1064377,Paul Okon-Engstler,8054,Sydney FC,Defensive Midfield,21,Australia,24,5,5,17,199,125,9048,1,7,25,6,21,37,2022,2026
-1373902,Daniel Lazarevski,7006,Melbourne Victory,Centre-Forward,20,Australia,31,3,3,6,75,33,1888,8,4,1,1,3,1,2021,2025
 149579,Elbasan Rashani,25580,Melbourne City FC,Left Winger,33,Kosovo,11,18,8,25,739,437,26475,67,55,291,98,59,46,2009,2026
 1150896,Lachlan Middleton,8054,Sydney FC,Central Midfield,20,Australia,27,5,2,6,176,85,6636,3,2,5,2,7,1,2021,2025
-1225803,Luke Brooke-Smith,8445,Wellington Phoenix,Attacking Midfield,18,New Zealand,29,4,4,11,131,71,3177,9,4,33,10,5,9,2023,2026
+1225803,Luke Brooke-Smith,8445,Wellington Phoenix,Attacking Midfield,18,New Zealand,29,4,4,11,132,71,3177,9,4,33,10,5,9,2023,2026
 1110883,Jesse Cameron,36100,Western Sydney Wanderers,Right-Back,20,Australia,41,4,3,7,182,103,7453,4,4,5,2,16,4,2022,2025
-1255623,Khoa Ngo,970,Perth Glory,Left Winger,20,Vietnam,0,4,2,8,88,61,2416,5,4,1,1,4,6,2023,2026
-888140,Nishan Velupillay,7006,Melbourne Victory,Left Winger,25,Australia,17,7,2,12,223,175,8908,32,17,213,82,8,22,2020,2026
+1255623,Khoa Ngo,970,Perth Glory,Left Winger,20,Vietnam,0,4,2,8,89,63,2514,5,4,1,1,4,6,2023,2026
+888140,Nishan Velupillay,7006,Melbourne Victory,Left Winger,25,Australia,17,7,2,12,224,176,8971,32,17,213,82,9,22,2020,2026
 897306,James Mitchell,118373,Auckland FC,Central Midfield,20,New Zealand,0,6,5,7,177,92,6152,2,1,0,0,14,0,2021,2026
 1142610,Blake Callinan,118373,Auckland FC,Goalkeeper,20,New Zealand,40,3,3,6,110,24,2160,0,0,0,0,2,0,2023,2025
 1375572,Eli Jones,118373,Auckland FC,Goalkeeper,19,New Zealand,50,3,2,9,125,30,2667,0,0,0,0,2,1,2024,2026
@@ -23,480 +23,481 @@ player_id,player_name,current_team_id,current_team_name,current_position,current
 867764,Aaron Gurd,8054,Sydney FC,Centre-Back,24,Thailand,0,7,4,9,205,83,6129,1,2,15,5,11,0,2019,2025
 1104718,Mitch Glasson,8054,Sydney FC,Centre-Forward,20,Australia,19,4,4,14,209,123,6282,30,6,59,20,16,9,2022,2025
 44068,Juan Mata,7006,Melbourne Victory,Attacking Midfield,38,Spain,64,21,8,33,1150,771,50704,168,182,150,61,54,72,2005,2025
-1234191,Lachie Charles,25580,Melbourne City FC,Goalkeeper,19,Australia,42,3,4,8,83,24,2058,0,0,0,0,0,0,2023,2025
-983578,Patrick Beach,25580,Melbourne City FC,Goalkeeper,21,Australia,1,7,4,12,203,106,9629,0,0,0,0,4,20,2020,2026
-1066861,Arion Sulemani,970,Perth Glory,Centre-Forward,21,Australia,17,5,3,7,143,32,1419,6,2,18,7,2,5,2021,2025
-1064381,James Nieuwenhuizen,25580,Melbourne City FC,Goalkeeper,22,Australia,40,8,2,11,239,18,1575,0,0,0,0,1,2,2019,2026
+1234191,Lachie Charles,25580,Melbourne City FC,Goalkeeper,19,Australia,42,3,4,8,83,25,2178,0,0,0,0,0,0,2023,2025
+983578,Patrick Beach,25580,Melbourne City FC,Goalkeeper,21,Australia,1,7,4,13,204,107,9719,0,0,0,0,4,20,2020,2026
+1066861,Arion Sulemani,970,Perth Glory,Centre-Forward,21,Australia,17,5,3,7,143,33,1465,6,3,18,7,2,5,2021,2025
+1064381,James Nieuwenhuizen,25580,Melbourne City FC,Goalkeeper,22,Australia,40,8,2,11,240,19,1665,0,0,0,0,1,2,2019,2026
 734488,Dakota Ochsenham,25580,Melbourne City FC,Goalkeeper,25,Australia,0,5,3,4,84,3,300,0,0,0,0,0,0,2019,2025
-556038,Nathaniel Atkinson,25580,Melbourne City FC,Right-Back,27,Australia,13,10,2,20,370,237,17155,8,17,125,37,50,20,2017,2026
-294857,Germán Ferreyra,36100,Western Sydney Wanderers,Centre-Back,30,Argentina,33,14,8,18,374,215,16566,10,8,35,8,48,8,2012,2026
-1118925,Liam Bonetig,25580,Melbourne City FC,Centre-Back,21,Australia,4,5,5,14,175,74,4895,0,0,4,1,10,10,2022,2026
-318541,Harrison Delbridge,25580,Melbourne City FC,Centre-Back,34,Australia,2,15,6,15,458,317,24840,9,7,105,25,50,1,2012,2026
-1144487,Harrison Shillington,7006,Melbourne Victory,Right-Back,21,Australia,36,5,4,9,152,46,2493,1,1,12,2,0,3,2022,2026
-136834,Aziz Behich,25580,Melbourne City FC,Left-Back,36,Australia,16,18,9,30,809,543,45277,21,34,137,46,85,92,2009,2026
-1104712,Peter Antoniou,25580,Melbourne City FC,Right-Back,19,Australia,22,6,3,12,138,49,2774,3,2,7,3,4,21,2021,2026
-1275360,Mathew Baker,25580,Melbourne City FC,Left-Back,17,Indonesia,36,4,2,11,111,43,3478,1,3,10,2,4,28,2023,2026
+556038,Nathaniel Atkinson,25580,Melbourne City FC,Right-Back,27,Australia,13,10,2,20,371,238,17245,8,17,125,37,51,20,2017,2026
+294857,Germán Ferreyra,36100,Western Sydney Wanderers,Centre-Back,30,Argentina,33,14,8,18,375,216,16656,10,8,35,8,48,8,2012,2026
+1118925,Liam Bonetig,25580,Melbourne City FC,Centre-Back,21,Australia,4,5,5,14,176,74,4895,0,0,4,1,10,10,2022,2026
+318541,Harrison Delbridge,25580,Melbourne City FC,Centre-Back,34,Australia,2,15,6,15,459,318,24930,9,7,109,26,50,1,2012,2026
+1144487,Harrison Shillington,7006,Melbourne Victory,Right-Back,21,Australia,36,5,4,9,153,46,2493,1,1,12,2,0,3,2022,2026
+136834,Aziz Behich,25580,Melbourne City FC,Left-Back,36,Australia,16,18,9,30,810,544,45367,21,34,138,46,85,92,2009,2026
+1104712,Peter Antoniou,25580,Melbourne City FC,Right-Back,19,Australia,22,6,3,12,139,49,2774,3,2,7,3,4,21,2021,2026
+1275360,Mathew Baker,25580,Melbourne City FC,Left-Back,17,Indonesia,36,4,2,11,112,43,3478,1,3,10,2,4,28,2023,2026
 60599,Samuel Souprayen,25580,Melbourne City FC,Centre-Back,36,France,26,19,8,24,778,483,40816,8,11,31,11,84,9,2007,2025
-1234223,Jayden Necovski,25580,Melbourne City FC,Centre-Back,18,Australia,34,4,3,8,114,20,1613,3,1,1,0,3,6,2023,2026
+1234223,Jayden Necovski,25580,Melbourne City FC,Centre-Back,18,Australia,34,4,3,8,115,20,1613,3,1,1,0,3,6,2023,2026
 691326,Kai Trewin,25580,Melbourne City FC,Defensive Midfield,24,Australia,0,8,3,13,275,196,16214,5,3,113,28,20,16,2018,2025
-1102336,Ryan Kalms,25580,Melbourne City FC,Centre-Back,20,Australia,26,5,3,8,80,25,2059,1,0,0,0,1,2,2022,2026
-616431,Ryan Teague,25580,Melbourne City FC,Defensive Midfield,23,Australia,8,10,8,26,294,189,13716,8,9,69,15,17,33,2017,2026
-1234222,Kavian Rahmani,25580,Melbourne City FC,Attacking Midfield,19,Australia,24,4,3,7,84,64,3300,2,4,42,12,5,2,2023,2026
-1111965,Zane Schreiber,5551,Newcastle United Jets,Defensive Midfield,21,Australia,6,6,4,9,155,97,4984,3,2,30,8,18,8,2021,2026
+1102336,Ryan Kalms,25580,Melbourne City FC,Centre-Back,20,Australia,26,5,3,8,81,25,2059,1,0,0,0,1,2,2022,2026
+616431,Ryan Teague,25580,Melbourne City FC,Defensive Midfield,23,Australia,8,10,8,26,296,190,13806,9,9,69,15,17,33,2017,2026
+1234222,Kavian Rahmani,25580,Melbourne City FC,Attacking Midfield,19,Australia,24,4,3,7,85,65,3390,2,4,42,12,5,2,2023,2026
+1111965,Zane Schreiber,5551,Newcastle United Jets,Defensive Midfield,21,Australia,6,6,4,9,156,98,5029,3,2,30,8,18,8,2021,2026
 186798,Andreas Kuen,25580,Melbourne City FC,Central Midfield,30,Austria,30,16,11,20,686,342,22495,32,51,164,50,45,8,2010,2025
-819840,Alessandro Lopane,25580,Melbourne City FC,Attacking Midfield,22,Australia,21,8,3,12,249,104,4981,5,5,56,24,8,16,2019,2026
-1066862,Emin Durakovic,7831,Brisbane Roar,Central Midfield,21,Australia,14,6,3,7,156,44,1649,1,3,17,4,1,3,2021,2026
-1273787,Besian Kutleshi,25580,Melbourne City FC,Defensive Midfield,17,Australia,14,4,3,10,129,48,2895,1,3,24,6,7,19,2023,2026
-1289575,Lawrence Wong,25580,Melbourne City FC,Attacking Midfield,19,Australia,41,4,2,7,112,46,1907,6,4,23,6,4,7,2023,2026
+819840,Alessandro Lopane,25580,Melbourne City FC,Attacking Midfield,22,Australia,21,8,3,12,250,105,5010,5,5,57,24,8,16,2019,2026
+1066862,Emin Durakovic,7831,Brisbane Roar,Central Midfield,21,Australia,14,6,3,7,157,45,1669,1,3,18,5,1,3,2021,2026
+1273787,Besian Kutleshi,25580,Melbourne City FC,Defensive Midfield,17,Australia,14,4,3,10,130,49,2896,1,3,24,6,7,19,2023,2026
+1289575,Lawrence Wong,25580,Melbourne City FC,Attacking Midfield,19,Australia,41,4,2,7,113,46,1907,6,4,23,6,4,7,2023,2026
 1099720,Marcus Younis,25580,Melbourne City FC,Right Winger,19,Australia,28,5,6,14,192,137,8197,37,24,192,66,26,14,2022,2026
 1432379,Angus Mackintosh,25580,Melbourne City FC,Central Midfield,18,Australia,0,2,2,5,64,22,1702,1,1,0,0,5,0,2024,2025
-399997,Daniel Arzani,25580,Melbourne City FC,Left Winger,26,Australia,14,14,10,33,552,207,11209,24,34,217,84,34,24,2013,2026
-899868,Max Caputo,25580,Melbourne City FC,Centre-Forward,21,Australia,9,7,1,9,219,100,5135,25,6,147,67,8,9,2020,2026
-1183854,Medin Memeti,25580,Melbourne City FC,Centre-Forward,19,Australia,23,5,3,10,156,78,4324,29,8,87,43,3,14,2022,2026
-126214,Mathew Leckie,25580,Melbourne City FC,Left Winger,35,Australia,7,19,9,21,850,480,32187,85,56,230,84,62,84,2007,2026
-257110,Takeshi Kanamori,25580,Melbourne City FC,Right Winger,32,Japan,77,15,4,19,672,430,21746,50,32,200,66,31,3,2012,2026
-247289,Andrew Nabbout,25580,Melbourne City FC,Right Winger,34,Australia,15,14,4,14,487,279,16844,55,38,337,116,26,10,2012,2026
-1183855,Benjamin Mazzeo,25580,Melbourne City FC,Right Winger,21,Australia,20,5,2,6,121,48,1911,8,1,30,11,0,0,2022,2026
-1429538,Beckham Baker,25580,Melbourne City FC,Right Winger,18,Australia,38,3,2,12,107,35,1994,2,4,6,1,3,7,2024,2026
-1517838,Roland Ballah,25580,Melbourne City FC,Left Winger,18,Australia,39,2,2,3,33,25,1426,12,2,1,1,1,0,2025,2026
-1432380,Akeem Gerald,25580,Melbourne City FC,Right Winger,16,Australia,37,3,2,10,98,30,1412,2,2,4,3,1,15,2024,2026
-877833,Harrison Devenish-Meares,8054,Sydney FC,Goalkeeper,30,Australia,12,8,6,11,162,96,8614,0,0,0,0,4,0,2018,2026
-1109829,Gus Hoefsloot,8054,Sydney FC,Goalkeeper,20,Australia,1,6,2,11,297,41,3711,0,0,0,0,1,2,2021,2026
-1169773,Alexander Zaverdinos,8054,Sydney FC,Goalkeeper,19,Australia,30,5,2,4,125,35,3150,0,0,0,0,1,0,2022,2026
-170463,Marcel Tisserand,8054,Sydney FC,Centre-Back,33,DR Congo,32,17,14,29,676,394,32008,11,12,115,36,66,36,2010,2026
-691325,Jordan Courtney-Perkins,8054,Sydney FC,Centre-Back,24,Australia,4,10,5,17,309,175,12737,8,6,64,21,23,30,2017,2026
-225068,Alex Grant,5551,Newcastle United Jets,Centre-Back,32,Australia,2,16,9,22,540,274,22524,20,1,115,42,51,0,2011,2026
-187359,Ben Garuccio,8054,Sydney FC,Left-Back,31,Australia,17,15,5,11,473,283,22232,13,32,127,42,47,4,2012,2026
-904309,Alexandar Popovic,8054,Sydney FC,Centre-Back,24,Australia,41,8,3,12,216,121,9837,6,2,44,17,27,5,2017,2026
-616430,Joel King,7831,Brisbane Roar,Left-Back,26,Australia,16,10,4,16,332,195,14299,5,14,41,10,20,9,2017,2026
-108108,Rhyan Grant,8054,Sydney FC,Right-Back,35,Australia,23,19,1,14,667,438,36200,20,37,166,47,76,27,2008,2026
-1291441,Ethan Dyer,8054,Sydney FC,Centre-Back,17,New Zealand,28,4,2,6,69,37,2503,2,1,2,1,2,16,2023,2026
+399997,Daniel Arzani,25580,Melbourne City FC,Left Winger,26,Australia,14,14,10,33,553,207,11209,24,34,217,84,34,24,2013,2026
+899868,Max Caputo,25580,Melbourne City FC,Centre-Forward,21,Australia,9,7,1,9,220,101,5136,25,6,147,67,8,9,2020,2026
+1183854,Medin Memeti,25580,Melbourne City FC,Centre-Forward,19,Australia,23,5,3,10,157,79,4414,29,8,90,43,3,14,2022,2026
+126214,Mathew Leckie,25580,Melbourne City FC,Left Winger,35,Australia,7,19,9,21,851,481,32248,85,56,232,84,62,84,2007,2026
+257110,Takeshi Kanamori,25580,Melbourne City FC,Right Winger,32,Japan,77,15,4,19,673,430,21746,50,32,200,66,31,3,2012,2026
+247289,Andrew Nabbout,25580,Melbourne City FC,Right Winger,34,Australia,15,14,4,14,488,280,16872,55,38,338,116,26,10,2012,2026
+1183855,Benjamin Mazzeo,25580,Melbourne City FC,Right Winger,21,Australia,20,5,2,6,122,48,1911,8,1,30,11,0,0,2022,2026
+1429538,Beckham Baker,25580,Melbourne City FC,Right Winger,18,Australia,38,3,2,12,108,35,1994,2,4,6,1,3,7,2024,2026
+1517838,Roland Ballah,25580,Melbourne City FC,Left Winger,19,Australia,39,2,2,3,34,26,1427,12,2,1,1,1,0,2025,2026
+1432380,Akeem Gerald,25580,Melbourne City FC,Right Winger,16,Australia,37,3,2,10,99,30,1412,2,2,4,3,1,15,2024,2026
+877833,Harrison Devenish-Meares,8054,Sydney FC,Goalkeeper,30,Australia,12,8,6,11,163,97,8704,0,0,0,0,4,0,2018,2026
+1109829,Gus Hoefsloot,8054,Sydney FC,Goalkeeper,20,Australia,1,6,2,11,298,41,3711,0,0,0,0,1,2,2021,2026
+1169773,Alexander Zaverdinos,8054,Sydney FC,Goalkeeper,19,Australia,30,5,2,4,126,35,3150,0,0,0,0,1,0,2022,2026
+170463,Marcel Tisserand,8054,Sydney FC,Centre-Back,33,DR Congo,32,17,14,29,677,394,32008,11,12,115,36,66,36,2010,2026
+691325,Jordan Courtney-Perkins,8054,Sydney FC,Centre-Back,24,Australia,4,10,5,17,310,176,12827,8,6,65,21,23,30,2017,2026
+225068,Alex Grant,5551,Newcastle United Jets,Centre-Back,32,Australia,2,16,9,22,541,275,22600,20,1,115,42,51,0,2011,2026
+187359,Ben Garuccio,8054,Sydney FC,Left-Back,31,Australia,17,15,5,11,474,284,22322,13,32,127,42,47,4,2012,2026
+904309,Alexandar Popovic,8054,Sydney FC,Centre-Back,24,Australia,41,8,3,12,217,122,9927,6,3,47,18,27,5,2017,2026
+616430,Joel King,7831,Brisbane Roar,Left-Back,26,Australia,16,10,4,16,333,196,14389,5,14,41,10,20,9,2017,2026
+108108,Rhyan Grant,8054,Sydney FC,Right-Back,35,Australia,23,19,1,14,668,439,36290,20,37,167,48,77,27,2008,2026
+1291441,Ethan Dyer,8054,Sydney FC,Centre-Back,17,New Zealand,28,4,2,6,70,37,2503,2,1,2,1,2,16,2023,2026
 871655,Piero Quispe,8054,Sydney FC,Attacking Midfield,23,Peru,7,7,3,17,281,219,14015,19,19,180,67,19,13,2020,2026
-1226710,Tyler Williams,8054,Sydney FC,Centre-Back,18,Australia,34,4,2,7,162,88,6364,0,0,2,0,15,11,2023,2026
-1109205,Tiago Quintal,8054,Sydney FC,Attacking Midfield,20,Australia,20,6,2,13,185,126,6513,26,12,81,28,10,31,2021,2026
-296787,Takahiro Sekine,8054,Sydney FC,Left Winger,31,Japan,14,15,5,20,621,447,27759,44,55,280,81,48,3,2012,2026
-1158288,Wataru Kamijo,8054,Sydney FC,Central Midfield,20,Australia,8,5,2,6,170,80,4843,2,3,15,2,15,1,2022,2026
-1075719,Rhys Youlley,8054,Sydney FC,Central Midfield,21,Australia,36,6,5,15,222,105,7282,6,4,76,24,14,19,2021,2026
-209686,Ahmet Arslan,8054,Sydney FC,Attacking Midfield,31,Türkiye,70,15,14,18,599,410,29044,165,78,310,114,56,0,2012,2026
+1226710,Tyler Williams,8054,Sydney FC,Centre-Back,19,Australia,34,4,2,7,163,88,6364,0,0,2,0,15,11,2023,2026
+1109205,Tiago Quintal,8054,Sydney FC,Attacking Midfield,20,Australia,20,6,2,13,186,127,6537,26,13,84,29,10,31,2021,2026
+296787,Takahiro Sekine,8054,Sydney FC,Left Winger,31,Japan,14,15,5,20,622,448,27783,44,55,281,81,48,3,2012,2026
+1158288,Wataru Kamijo,8054,Sydney FC,Central Midfield,20,Australia,8,5,2,6,171,81,4920,2,3,16,2,15,1,2022,2026
+1075719,Rhys Youlley,8054,Sydney FC,Central Midfield,21,Australia,36,6,5,15,223,106,7372,6,4,78,25,14,19,2021,2026
+209686,Ahmet Arslan,8054,Sydney FC,Attacking Midfield,31,Türkiye,70,15,14,18,600,411,29134,166,78,310,114,56,0,2012,2026
 890186,Corey Hollman,8054,Sydney FC,Defensive Midfield,21,Australia,6,6,2,10,160,78,4677,1,4,28,5,4,2,2020,2025
-1158702,Joseph Lacey,8054,Sydney FC,Central Midfield,19,Wales,29,5,2,8,172,61,3525,5,6,9,2,12,5,2022,2026
+1158702,Joseph Lacey,8054,Sydney FC,Central Midfield,19,Wales,29,5,2,8,173,61,3525,5,6,9,2,12,5,2022,2026
 1226706,Nickolas Alfaro,8054,Sydney FC,Central Midfield,17,Australia,0,3,2,9,126,45,1803,2,1,1,1,3,14,2023,2025
-287167,Joe Lolley,5551,Newcastle United Jets,Right Winger,34,England,11,14,6,13,607,419,27020,84,69,752,239,18,0,2013,2026
-547924,Apostolos Stamatelopoulos,71085,Macarthur FC,Centre-Forward,27,Australia,16,11,8,14,331,173,10203,48,10,0,0,22,5,2016,2026
-394285,Víctor Campuzano,8054,Sydney FC,Centre-Forward,29,Spain,0,12,5,13,456,253,11745,47,10,191,89,23,1,2015,2026
-692440,Al Hassan Touré,8054,Sydney FC,Left Winger,26,Australia,35,9,7,14,266,161,7989,30,14,184,56,12,7,2018,2026
-1334905,Akol Akon,8054,Sydney FC,Right Winger,17,Australia,7,3,3,9,118,51,2653,2,12,40,20,3,16,2024,2026
-1146650,Abel Walatee,8054,Sydney FC,Left Winger,22,Australia,11,4,4,8,109,52,2244,8,0,33,17,3,2,2023,2026
-833603,Patrick Wood,5551,Newcastle United Jets,Centre-Forward,24,Australia,8,8,4,10,238,149,5220,34,8,180,83,21,7,2019,2026
-692321,Gabriel Popovic,8054,Sydney FC,Centre-Forward,23,Australia,16,8,7,17,275,110,5307,26,2,23,13,9,8,2018,2026
-1226712,Mathias Macallister,8054,Sydney FC,Centre-Forward,19,Australia,22,4,2,8,141,78,4216,27,2,21,11,6,10,2023,2026
-1179902,Marin France,8054,Sydney FC,Left Winger,19,Australia,33,5,2,6,168,63,3682,12,3,2,1,5,1,2022,2026
-350347,Michael Woud,118373,Auckland FC,Goalkeeper,27,New Zealand,1,12,9,36,531,192,17255,0,1,1,0,11,33,2014,2026
-290838,Oliver Sail,118373,Auckland FC,Goalkeeper,30,New Zealand,20,15,6,19,537,196,17268,0,0,0,0,13,13,2012,2026
-740164,Oscar Mason,118373,Auckland FC,Goalkeeper,22,New Zealand,0,8,5,10,232,150,13480,0,0,0,0,9,1,2019,2026
-1128985,James Hilton,71085,Macarthur FC,Goalkeeper,24,Australia,13,5,3,7,131,90,8115,0,0,0,0,5,0,2022,2026
-867761,Jake Girdwood-Reich,118373,Auckland FC,Centre-Back,21,Australia,3,8,6,18,260,139,8728,4,2,53,15,10,8,2019,2026
-833592,Daniel Hall,118373,Auckland FC,Centre-Back,26,Australia,23,7,3,8,237,147,12113,4,2,37,14,15,0,2020,2026
-887859,Joseph Knowles,118373,Auckland FC,Goalkeeper,22,New Zealand,30,7,6,11,225,75,6780,0,0,0,0,1,1,2020,2026
-207061,Francis de Vries,118373,Auckland FC,Left-Back,32,New Zealand,15,12,8,24,408,285,23289,18,35,39,13,27,23,2011,2026
-482204,Callan Elliot,118373,Auckland FC,Right-Back,27,New Zealand,17,11,6,20,374,185,11664,6,9,46,13,28,33,2016,2026
-83002,Hiroki Sakai,118373,Auckland FC,Right-Back,36,Japan,2,19,6,35,1003,606,48898,22,57,99,36,96,93,2008,2026
-455425,Nando Pijnaker,118373,Auckland FC,Centre-Back,27,New Zealand,4,9,8,29,379,196,15365,6,6,90,24,32,36,2018,2026
-1153793,Luka Vicelich,118373,Auckland FC,Centre-Back,18,New Zealand,25,4,3,12,130,39,2344,2,0,5,3,5,8,2023,2026
+287167,Joe Lolley,5551,Newcastle United Jets,Right Winger,34,England,11,14,6,13,608,420,27090,84,69,754,241,18,0,2013,2026
+547924,Apostolos Stamatelopoulos,71085,Macarthur FC,Centre-Forward,27,Australia,16,11,8,14,332,174,10293,48,10,234,96,22,5,2016,2026
+394285,Víctor Campuzano,8054,Sydney FC,Centre-Forward,29,Spain,0,12,5,13,457,253,11745,47,10,191,89,23,1,2015,2026
+692440,Al Hassan Touré,8054,Sydney FC,Right Winger,26,Australia,35,9,7,14,267,162,8079,30,14,187,56,12,7,2018,2026
+1334905,Akol Akon,8054,Sydney FC,Right Winger,17,Australia,7,3,3,9,119,52,2719,2,12,44,22,4,16,2024,2026
+1146650,Abel Walatee,8054,Sydney FC,Left Winger,22,Australia,11,4,4,8,110,52,2244,8,0,33,17,3,2,2023,2026
+833603,Patrick Wood,5551,Newcastle United Jets,Centre-Forward,24,Australia,8,8,4,10,239,150,5240,34,8,180,83,21,7,2019,2026
+692321,Gabriel Popovic,8054,Sydney FC,Centre-Forward,23,Australia,16,8,7,17,276,111,5331,28,2,26,16,10,8,2018,2026
+1226712,Mathias Macallister,8054,Sydney FC,Centre-Forward,19,Australia,22,4,2,8,142,78,4216,27,2,21,11,6,10,2023,2026
+1179902,Marin France,8054,Sydney FC,Left Winger,19,Australia,33,5,2,6,169,63,3682,12,3,2,1,5,1,2022,2026
+350347,Michael Woud,118373,Auckland FC,Goalkeeper,27,New Zealand,1,12,9,36,532,193,17345,0,1,1,0,11,33,2014,2026
+290838,Oliver Sail,118373,Auckland FC,Goalkeeper,30,New Zealand,20,15,6,19,538,196,17268,0,0,0,0,13,13,2012,2026
+740164,Oscar Mason,118373,Auckland FC,Goalkeeper,22,New Zealand,0,8,5,10,233,150,13480,0,0,0,0,9,1,2019,2026
+1128985,James Hilton,71085,Macarthur FC,Goalkeeper,24,Australia,13,5,3,7,132,90,8115,0,0,0,0,5,0,2022,2026
+867761,Jake Girdwood-Reich,118373,Auckland FC,Centre-Back,21,Australia,3,8,6,18,261,140,8818,4,2,53,15,10,8,2019,2026
+833592,Daniel Hall,118373,Auckland FC,Centre-Back,26,Australia,23,7,3,8,238,147,12113,4,2,37,14,15,0,2020,2026
+887859,Joseph Knowles,118373,Auckland FC,Goalkeeper,22,New Zealand,30,7,6,11,226,75,6780,0,0,0,0,1,1,2020,2026
+207061,Francis de Vries,118373,Auckland FC,Left-Back,32,New Zealand,15,12,8,24,409,286,23379,18,36,39,13,27,23,2011,2026
+482204,Callan Elliot,118373,Auckland FC,Right-Back,27,New Zealand,17,11,6,20,375,186,11709,6,9,46,13,29,33,2016,2026
+83002,Hiroki Sakai,118373,Auckland FC,Right-Back,36,Japan,2,19,6,35,1004,607,48988,22,57,100,36,97,93,2008,2026
+455425,Nando Pijnaker,118373,Auckland FC,Centre-Back,27,New Zealand,4,9,8,29,380,196,15365,6,6,90,24,32,36,2018,2026
+1153793,Luka Vicelich,118373,Auckland FC,Centre-Back,18,New Zealand,25,4,3,12,131,39,2344,2,0,5,3,5,8,2023,2026
 264905,Michael den Heijer,118373,Auckland FC,Centre-Back,29,New Zealand,5,13,8,25,448,225,17111,20,6,0,0,22,7,2012,2025
-627143,Ronan Wynne,118373,Auckland FC,Centre-Back,25,New Zealand,23,9,8,13,131,100,8386,2,2,2,0,11,2,2018,2026
+627143,Ronan Wynne,118373,Auckland FC,Centre-Back,25,New Zealand,23,9,8,13,132,101,8476,2,2,2,0,11,2,2018,2026
 617015,Nathan Lobo,118373,Auckland FC,Left-Back,22,New Zealand,13,8,4,15,275,167,13045,4,6,1,0,11,12,2017,2025
 880131,Adama Coulibaly,118373,Auckland FC,Centre-Back,20,New Zealand,0,6,4,10,239,112,7320,9,0,0,0,7,5,2020,2025
 1092672,Matthew d'Hotman,118373,Auckland FC,Left-Back,19,New Zealand,0,5,4,10,162,79,5308,4,4,1,1,5,6,2022,2026
 1375570,Ryan Mackay,118373,Auckland FC,Centre-Back,18,New Zealand,0,2,2,6,100,19,1594,0,0,0,0,1,0,2024,2025
 561049,Tass Mourdoukoutas,118373,Auckland FC,Centre-Back,26,Australia,3,9,7,16,297,165,12722,4,2,33,6,14,11,2017,2025
 724726,Zac Zoricich,118373,Auckland FC,Right-Back,22,New Zealand,24,6,6,12,231,146,11285,6,7,9,2,14,5,2019,2025
-255162,Aaron Calver,118373,Auckland FC,Centre-Back,30,Australia,28,16,8,15,528,200,13727,9,8,55,23,31,1,2011,2026
-396841,Louis Verstraete,118373,Auckland FC,Central Midfield,26,Belgium,6,12,6,18,424,235,16764,18,15,153,52,69,19,2015,2026
-1109358,Lachlan Bayliss,118373,Auckland FC,Attacking Midfield,24,New Zealand,10,5,4,8,153,111,7479,19,17,133,44,15,11,2022,2026
-337282,Jake Brimmer,118373,Auckland FC,Central Midfield,28,Malta,22,14,5,14,346,230,14237,23,26,228,81,21,9,2013,2026
-172323,Cameron Howieson,118373,Auckland FC,Central Midfield,31,New Zealand,7,17,6,33,635,291,20804,41,41,26,10,40,38,2010,2026
-155054,Luis Felipe Gallegos,118373,Auckland FC,Central Midfield,35,Chile,8,19,9,41,797,454,30493,36,35,153,30,65,3,2008,2026
+255162,Aaron Calver,118373,Auckland FC,Centre-Back,30,Australia,28,16,8,15,529,200,13727,9,8,55,23,31,1,2011,2026
+396841,Louis Verstraete,118373,Auckland FC,Central Midfield,26,Belgium,6,12,6,18,425,235,16764,18,15,153,52,69,19,2015,2026
+1109358,Lachlan Bayliss,118373,Auckland FC,Attacking Midfield,24,New Zealand,10,5,4,8,154,112,7569,21,17,136,47,15,11,2022,2026
+337282,Jake Brimmer,118373,Auckland FC,Central Midfield,28,Malta,22,14,5,14,347,230,14237,23,26,228,81,21,9,2013,2026
+172323,Cameron Howieson,118373,Auckland FC,Central Midfield,32,New Zealand,7,17,6,33,636,292,20880,41,41,26,10,40,38,2010,2026
+155054,Luis Felipe Gallegos,118373,Auckland FC,Central Midfield,35,Chile,8,19,9,41,798,455,30583,36,35,155,31,65,3,2008,2026
 296673,Reid Drake,118373,Auckland FC,Central Midfield,29,New Zealand,17,13,5,13,379,274,19047,62,31,0,0,31,0,2013,2025
-1352333,Daniel Normann,118373,Auckland FC,Defensive Midfield,24,Norway,16,6,4,8,84,59,4694,6,1,0,0,5,0,2021,2026
+1352333,Daniel Normann,118373,Auckland FC,Defensive Midfield,24,Norway,16,6,4,8,85,60,4739,6,1,0,0,5,0,2021,2026
 1122320,Finn McKenlay,118373,Auckland FC,Central Midfield,19,New Zealand,18,4,5,10,187,76,5145,10,1,7,2,26,7,2022,2025
-1010896,Oliver Middleton,118373,Auckland FC,Central Midfield,21,New Zealand,19,6,3,11,220,84,5917,8,1,2,1,4,3,2021,2026
-724770,Matthew Ellis,970,Perth Glory,Attacking Midfield,25,New Zealand,21,8,4,13,267,115,7331,31,8,4,3,8,1,2019,2026
-1289282,Van Fitzharris,118373,Auckland FC,Attacking Midfield,18,New Zealand,57,4,3,11,106,52,2950,6,6,2,0,2,7,2023,2026
-677509,Jesse Randall,118373,Auckland FC,Right Winger,22,New Zealand,21,9,7,23,278,174,11820,70,31,184,73,8,32,2018,2026
+1010896,Oliver Middleton,118373,Auckland FC,Central Midfield,21,New Zealand,19,6,3,11,221,84,5917,8,1,2,1,4,3,2021,2026
+724770,Matthew Ellis,970,Perth Glory,Attacking Midfield,25,New Zealand,21,8,4,13,268,116,7421,31,8,4,3,8,1,2019,2026
+1289282,Van Fitzharris,118373,Auckland FC,Attacking Midfield,18,New Zealand,57,4,3,11,107,52,2950,6,6,2,0,2,7,2023,2026
+677509,Jesse Randall,118373,Auckland FC,Right Winger,22,New Zealand,21,9,7,23,279,175,11910,70,31,189,76,8,32,2018,2026
 951958,James Bayliss,118373,Auckland FC,Defensive Midfield,24,Australia,8,6,4,7,193,104,8002,3,10,12,6,15,0,2020,2025
-479718,Guillermo May,7006,Melbourne Victory,Centre-Forward,28,Uruguay,21,10,9,19,331,231,14955,58,19,223,68,19,0,2017,2026
-507115,Lachlan Brook,118373,Auckland FC,Left Winger,25,Australia,77,10,6,20,341,170,9380,33,9,283,107,15,19,2016,2026
-351691,Sam Cosgrove,118373,Auckland FC,Centre-Forward,30,England,9,13,14,20,562,335,18212,82,24,507,189,55,0,2014,2026
-312317,Logan Rogerson,118373,Auckland FC,Right Winger,28,New Zealand,27,14,11,36,588,306,19290,76,64,106,36,20,57,2013,2026
-878242,Liam Gillion,36100,Western Sydney Wanderers,Left Winger,24,New Zealand,21,7,4,16,255,154,9596,45,15,48,20,1,7,2020,2026
-1016716,Jonty Bidois,118373,Auckland FC,Centre-Forward,22,New Zealand,35,5,4,8,146,61,3644,22,3,12,4,3,0,2022,2026
+479718,Guillermo May,7006,Melbourne Victory,Centre-Forward,28,Uruguay,21,10,9,19,332,232,15045,58,19,225,68,19,0,2017,2026
+507115,Lachlan Brook,118373,Auckland FC,Left Winger,25,Australia,77,10,6,20,342,171,9470,34,9,287,108,15,19,2016,2026
+351691,Sam Cosgrove,118373,Auckland FC,Centre-Forward,30,England,9,13,14,20,563,336,18278,82,24,508,189,55,0,2014,2026
+312317,Logan Rogerson,118373,Auckland FC,Right Winger,28,New Zealand,27,14,11,36,589,307,19335,76,64,106,36,20,57,2013,2026
+878242,Liam Gillion,36100,Western Sydney Wanderers,Left Winger,24,New Zealand,21,7,4,16,256,154,9596,45,15,48,20,1,7,2020,2026
+1016716,Jonty Bidois,118373,Auckland FC,Centre-Forward,22,New Zealand,35,5,4,8,147,62,3689,22,4,13,5,3,0,2022,2026
 801427,Marlee Francois,118373,Auckland FC,Left Winger,22,Australia,11,8,5,12,139,47,2113,3,1,36,12,5,5,2018,2025
-1104291,Isa Prins,118373,Auckland FC,Left Winger,21,New Zealand,21,5,4,11,150,101,6453,38,4,0,0,8,0,2022,2026
+1104291,Isa Prins,118373,Auckland FC,Left Winger,21,New Zealand,21,5,4,11,151,102,6477,38,4,1,0,8,0,2022,2026
 1000925,Ralph Rutherford,118373,Auckland FC,Right Winger,21,New Zealand,37,5,2,3,163,90,5492,11,18,0,0,1,0,2021,2025
 953397,Kian Donkers,118373,Auckland FC,Centre-Forward,20,New Zealand,29,6,4,13,152,76,3633,37,3,1,0,4,11,2020,2025
 166078,Emiliano Tade,118373,Auckland FC,Centre-Forward,37,Argentina,20,16,7,18,501,320,21089,192,71,3,0,33,0,2010,2025
-1291443,Aaron Cartwright,118373,Auckland FC,Right Winger,18,New Zealand,0,4,4,11,63,26,1518,8,5,8,2,2,8,2023,2026
-190687,Joshua Smits,875,Adelaide United,Goalkeeper,34,Netherlands,22,16,9,20,706,243,21923,0,0,0,0,5,0,2011,2026
-745416,Ethan Cox,875,Adelaide United,Goalkeeper,22,Australia,40,8,1,11,244,12,1035,0,0,0,0,0,4,2019,2026
-1001362,Max Vartuli,875,Adelaide United,Goalkeeper,21,Australia,13,6,6,14,175,17,1461,0,0,0,0,1,2,2021,2026
-1099708,Panagiotis Kikianis,875,Adelaide United,Centre-Back,21,Australia,4,5,1,9,126,88,7773,8,2,38,10,17,16,2022,2026
-486972,Dylan Pierias,875,Adelaide United,Right-Back,26,Australia,20,11,5,10,293,171,9282,18,14,217,84,6,4,2016,2026
-296454,Ryan Kitto,875,Adelaide United,Left-Back,32,Australia,7,14,2,7,371,277,19361,23,23,165,45,22,0,2012,2026
-129991,Bart Vriends,875,Adelaide United,Centre-Back,35,Netherlands,3,18,6,17,589,418,35141,24,6,102,33,51,1,2008,2026
-1038443,Panashe Madanha,36100,Western Sydney Wanderers,Right-Back,22,Australia,36,6,2,4,134,51,2234,0,4,14,2,5,4,2021,2026
-1104727,Sotiri Phillis,875,Adelaide United,Centre-Back,20,Australia,52,4,1,8,55,19,1502,0,0,4,0,3,6,2022,2026
-1289687,Harry Crawford,875,Adelaide United,Right-Back,19,Australia,58,4,1,7,71,37,1955,2,3,19,4,3,8,2023,2026
-1104730,Fabian Talladira,875,Adelaide United,Left-Back,20,Australia,62,5,1,12,123,56,3426,0,2,11,2,2,32,2022,2026
-1431808,Vinko Stanisic,875,Adelaide United,Centre-Back,19,Australia,71,3,1,5,44,3,161,0,0,0,0,1,0,2024,2026
+1291443,Aaron Cartwright,118373,Auckland FC,Right Winger,18,New Zealand,0,4,4,11,64,26,1518,8,5,8,2,2,8,2023,2026
+190687,Joshua Smits,875,Adelaide United,Goalkeeper,34,Netherlands,22,16,9,20,707,244,22013,0,0,0,0,5,0,2011,2026
+745416,Ethan Cox,875,Adelaide United,Goalkeeper,22,Australia,40,8,1,11,245,12,1035,0,0,0,0,0,4,2019,2026
+1001362,Max Vartuli,875,Adelaide United,Goalkeeper,21,Australia,13,6,6,14,176,17,1461,0,0,0,0,1,2,2021,2026
+1099708,Panagiotis Kikianis,875,Adelaide United,Centre-Back,21,Australia,4,5,1,9,127,89,7863,8,2,39,11,17,16,2022,2026
+486972,Dylan Pierias,875,Adelaide United,Right-Back,26,Australia,20,11,5,10,294,172,9306,18,14,217,84,6,4,2016,2026
+296454,Ryan Kitto,875,Adelaide United,Left-Back,32,Australia,7,14,2,7,372,278,19427,23,23,165,45,22,0,2012,2026
+129991,Bart Vriends,875,Adelaide United,Centre-Back,35,Netherlands,3,18,7,17,627,419,35231,24,6,102,33,51,1,2008,2026
+1038443,Panashe Madanha,36100,Western Sydney Wanderers,Right-Back,22,Australia,36,6,2,4,135,52,2268,1,4,15,3,6,4,2021,2026
+1104727,Sotiri Phillis,875,Adelaide United,Centre-Back,20,Australia,52,4,1,8,56,19,1502,0,0,4,0,3,6,2022,2026
+1289687,Harry Crawford,875,Adelaide United,Right-Back,19,Australia,58,4,1,7,72,38,2021,2,3,21,5,3,8,2023,2026
+1104730,Fabian Talladira,875,Adelaide United,Left-Back,20,Australia,62,5,1,12,124,57,3450,0,2,11,2,2,32,2022,2026
+1431808,Vinko Stanisic,875,Adelaide United,Centre-Back,19,Australia,71,3,1,5,45,3,161,0,0,0,0,1,0,2024,2026
 1145215,Bailey O'Neil,875,Adelaide United,Left-Back,19,Australia,54,4,2,7,108,11,799,1,0,2,2,2,7,2022,2025
-1464075,Israel Monga,875,Adelaide United,Centre-Back,18,Australia,15,2,1,5,43,0,0,0,0,0,0,0,0,2025,2026
-1273785,Malual Nichola,875,Adelaide United,Centre-Back,18,Australia,0,4,2,8,77,6,300,0,0,0,0,1,4,2023,2026
-1293968,Feyzo Kasumovic,875,Adelaide United,Centre-Back,18,Australia,79,4,1,11,118,6,289,0,0,1,0,0,3,2023,2026
-941357,Ethan Alagich,875,Adelaide United,Central Midfield,22,Australia,55,6,1,8,167,118,8601,11,11,129,24,17,7,2021,2026
-857060,Jonny Yull,875,Adelaide United,Attacking Midfield,21,Australia,12,7,1,9,216,106,5758,7,13,98,35,5,12,2020,2026
-647456,Jay Barnett,875,Adelaide United,Defensive Midfield,25,Australia,14,9,3,9,253,122,7543,4,5,38,15,8,2,2018,2026
-1241886,Ryan White,875,Adelaide United,Central Midfield,21,Australia,44,4,1,6,78,52,2676,3,2,28,9,2,2,2023,2026
-703660,Luke Duzel,875,Adelaide United,Defensive Midfield,24,Australia,23,10,2,10,236,87,4047,3,0,42,12,10,14,2017,2026
-85357,Juan Muñiz,875,Adelaide United,Attacking Midfield,34,Spain,10,18,9,23,738,478,28396,80,70,192,83,113,6,2009,2026
+1464075,Israel Monga,875,Adelaide United,Centre-Back,18,Australia,15,2,1,5,44,0,0,0,0,0,0,0,0,2025,2026
+1273785,Malual Nichola,875,Adelaide United,Centre-Back,18,Australia,0,4,2,8,78,6,300,0,0,0,0,1,4,2023,2026
+1293968,Feyzo Kasumovic,875,Adelaide United,Centre-Back,18,Australia,79,4,1,11,119,6,289,0,0,1,0,0,3,2023,2026
+941357,Ethan Alagich,875,Adelaide United,Central Midfield,23,Australia,55,6,1,8,168,119,8691,11,11,130,24,17,7,2021,2026
+857060,Jonny Yull,875,Adelaide United,Attacking Midfield,21,Australia,12,7,1,9,217,107,5791,7,13,98,35,5,12,2020,2026
+647456,Jay Barnett,875,Adelaide United,Defensive Midfield,25,Australia,14,9,3,9,254,123,7633,4,5,40,15,8,2,2018,2026
+1241886,Ryan White,875,Adelaide United,Central Midfield,21,Australia,44,4,1,6,79,52,2676,3,2,28,9,2,2,2023,2026
+703660,Luke Duzel,875,Adelaide United,Defensive Midfield,24,Australia,23,10,2,10,237,87,4047,3,0,42,12,10,14,2017,2026
+85357,Juan Muñiz,875,Adelaide United,Attacking Midfield,34,Spain,10,18,9,23,739,479,28486,81,70,195,84,113,6,2009,2026
 1038441,Luka Jovanović,875,Adelaide United,Centre-Forward,20,Australia,9,5,3,11,176,118,5927,35,9,168,72,9,23,2021,2025
-114341,Anselmo,875,Adelaide United,Attacking Midfield,37,Brazil,87,19,12,29,832,415,30584,38,18,341,104,120,0,2008,2026
+114341,Anselmo,875,Adelaide United,Attacking Midfield,37,Brazil,87,19,12,29,833,416,30663,38,18,341,104,120,0,2008,2026
 652487,Yaya Dukuly,875,Adelaide United,Right Winger,22,Australia,19,9,4,14,266,143,7761,17,15,99,38,9,15,2018,2026
-214798,Craig Goodwin,875,Adelaide United,Left Winger,35,Australia,11,16,6,18,619,430,31618,101,85,459,190,53,32,2011,2026
-1403601,Brody Burkitt,875,Adelaide United,Centre-Forward,20,Australia,35,2,1,5,38,28,1253,9,3,43,24,4,0,2025,2026
-532107,Ben Folami,875,Adelaide United,Left Winger,27,Australia,17,9,5,18,293,157,8572,14,12,183,71,8,9,2017,2026
+214798,Craig Goodwin,875,Adelaide United,Left Winger,35,Australia,11,16,6,18,620,431,31675,101,85,461,190,53,32,2011,2026
+1403601,Brody Burkitt,875,Adelaide United,Centre-Forward,20,Australia,35,2,1,5,39,28,1253,9,3,43,24,4,0,2025,2026
+532107,Ben Folami,875,Adelaide United,Left Winger,27,Australia,17,9,5,18,294,157,8572,14,12,183,71,8,9,2017,2026
 863564,Austin Ayoubi,875,Adelaide United,Left Winger,23,Lebanon,42,7,3,5,91,43,1389,6,6,3,2,0,1,2020,2026
-1321410,Joey Garuccio,875,Adelaide United,Centre-Forward,20,Australia,65,4,1,5,45,19,572,2,0,10,6,0,0,2023,2026
-1237914,Amlani Tatu,875,Adelaide United,Left Winger,18,Australia,74,4,1,10,94,34,1671,5,2,31,6,2,17,2023,2026
-1029949,Jake Najdovski,875,Adelaide United,Centre-Forward,21,Australia,18,7,2,7,145,25,611,5,1,10,4,2,7,2020,2026
-983840,Ajak Riak,875,Adelaide United,Centre-Forward,26,Southern Sudan,99,6,6,17,185,76,4189,13,6,67,23,4,15,2021,2026
-1110729,Alex Robinson,71085,Macarthur FC,Goalkeeper,21,Australia,1,6,3,12,227,54,4832,0,1,1,0,2,7,2021,2026
+1321410,Joey Garuccio,875,Adelaide United,Centre-Forward,20,Australia,65,4,1,5,46,20,638,2,0,10,6,0,0,2023,2026
+1237914,Amlani Tatu,875,Adelaide United,Left Winger,18,Australia,74,4,1,10,95,35,1682,5,2,32,6,2,17,2023,2026
+1029949,Jake Najdovski,875,Adelaide United,Centre-Forward,21,Australia,18,7,2,7,146,25,611,5,1,10,4,2,7,2020,2026
+983840,Ajak Riak,875,Adelaide United,Centre-Forward,26,Southern Sudan,99,6,6,17,186,77,4213,13,6,69,23,4,15,2021,2026
+1110729,Alex Robinson,71085,Macarthur FC,Goalkeeper,21,Australia,1,6,3,12,228,55,4922,0,1,1,0,2,7,2021,2026
 104376,Filip Kurto,71085,Macarthur FC,Goalkeeper,34,Poland,12,18,11,22,665,368,32481,0,1,0,0,13,11,2008,2025
 1176143,Joshua Lakkis,71085,Macarthur FC,Goalkeeper,20,Lebanon,30,4,2,4,43,1,60,0,0,0,0,0,1,2022,2026
-1118085,Harry Politidis,71085,Macarthur FC,Left-Back,24,Australia,19,5,2,5,112,63,3326,3,6,41,13,5,0,2022,2026
-843401,Callum Talbot,71085,Macarthur FC,Right-Back,25,Australia,25,8,4,13,262,177,13109,4,12,111,32,25,12,2019,2026
-560827,Walter Scott,8445,Wellington Phoenix,Left-Back,27,Australia,5,10,7,9,234,114,7608,1,15,24,9,19,3,2017,2026
-1169747,Will McKay,71085,Macarthur FC,Right-Back,20,Australia,32,4,2,4,50,16,522,0,0,0,0,0,0,2022,2026
-363689,Jonathan Aspropotamitis,71085,Macarthur FC,Centre-Back,30,Australia,5,13,6,10,379,178,14527,4,2,38,7,31,0,2014,2026
+1118085,Harry Politidis,71085,Macarthur FC,Left-Back,24,Australia,19,5,2,5,113,64,3416,3,6,42,13,5,0,2022,2026
+843401,Callum Talbot,71085,Macarthur FC,Right-Back,25,Australia,25,8,4,13,263,178,13199,4,12,115,33,25,12,2019,2026
+560827,Walter Scott,8445,Wellington Phoenix,Left-Back,27,Australia,5,10,7,9,235,114,7608,1,15,24,9,19,3,2017,2026
+1169747,Will McKay,71085,Macarthur FC,Right-Back,20,Australia,32,4,2,4,51,16,522,0,0,0,0,0,0,2022,2026
+363689,Jonathan Aspropotamitis,71085,Macarthur FC,Centre-Back,30,Australia,5,13,6,10,380,179,14617,5,2,39,8,31,0,2014,2026
 1232655,Joshua Damevski,71085,Macarthur FC,Centre-Back,19,Australia,27,3,2,4,71,11,557,0,0,1,0,0,0,2023,2025
 409114,Tomislav Uskok,71085,Macarthur FC,Centre-Back,34,Australia,0,10,4,5,228,182,15516,16,1,106,35,46,0,2015,2025
-57370,Damien Da Silva,71085,Macarthur FC,Centre-Back,37,France,3,21,10,17,1074,567,49251,24,10,193,48,98,1,2006,2026
+57370,Damien Da Silva,71085,Macarthur FC,Centre-Back,37,France,3,21,10,17,1076,567,49251,24,10,193,48,98,1,2006,2026
 68499,Matthew Jurman,71085,Macarthur FC,Centre-Back,35,Australia,5,18,9,24,634,368,28563,7,4,74,12,67,11,2008,2025
-1179903,Sebastian Krslovic,71085,Macarthur FC,Centre-Back,20,Australia,31,4,2,4,55,6,480,0,0,1,0,2,0,2022,2026
-1150897,Harry Menham,71085,Macarthur FC,Left-Back,21,Australia,33,4,2,3,46,29,2318,1,2,0,0,2,0,2022,2026
-226739,Anthony Cáceres,71085,Macarthur FC,Central Midfield,32,Australia,10,15,7,13,491,405,30379,30,44,341,112,41,4,2012,2026
-329834,Liam Rose,71085,Macarthur FC,Defensive Midfield,29,Australia,22,16,6,15,404,244,15738,2,7,49,9,51,1,2011,2026
+1179903,Sebastian Krslovic,71085,Macarthur FC,Centre-Back,20,Australia,31,4,2,4,56,6,480,0,0,1,0,2,0,2022,2026
+1150897,Harry Menham,71085,Macarthur FC,Left-Back,21,Australia,33,4,2,3,47,29,2318,1,2,0,0,2,0,2022,2026
+226739,Anthony Cáceres,71085,Macarthur FC,Central Midfield,32,Australia,10,15,7,13,493,407,30559,30,45,344,113,42,4,2012,2026
+329834,Liam Rose,71085,Macarthur FC,Defensive Midfield,29,Australia,22,16,6,15,405,245,15828,2,7,53,9,51,1,2011,2026
 114365,Luke Brattan,71085,Macarthur FC,Defensive Midfield,35,Australia,26,17,8,19,641,375,30004,18,36,215,48,85,1,2009,2025
-1110867,Oliver Randazzo,71085,Macarthur FC,Central Midfield,20,Australia,17,5,2,9,135,64,2686,1,3,15,4,4,12,2022,2026
+1110867,Oliver Randazzo,71085,Macarthur FC,Central Midfield,20,Australia,17,5,2,9,136,64,2686,1,3,15,4,4,12,2022,2026
 1109957,Frans Deli,71085,Macarthur FC,Central Midfield,19,Australia,23,4,4,9,143,71,3733,0,3,11,2,13,15,2022,2025
-659622,Kristian Popovic,6954,Central Coast Mariners,Defensive Midfield,25,Australia,29,9,7,11,182,50,1974,3,0,12,5,3,2,2018,2026
-1385157,Michael Pratezina,71085,Macarthur FC,Attacking Midfield,18,Australia,14,3,2,7,58,21,974,2,1,1,0,2,3,2024,2026
-552958,Rafael Durán,8445,Wellington Phoenix,Centre-Forward,29,Mexico,9,12,13,26,488,320,17435,95,8,48,22,12,4,2015,2026
-1234443,Luke Vickery,71085,Macarthur FC,Right Winger,21,Indonesia,8,4,2,6,90,60,2696,9,5,49,18,3,8,2023,2026
-257682,Connor Pain,71085,Macarthur FC,Left Winger,33,Australia,7,16,6,13,440,365,26535,30,53,178,68,38,11,2009,2026
-883217,Bernardo Oliveira,71085,Macarthur FC,Right Winger,22,Australia,11,8,2,10,217,86,3584,16,8,80,37,6,11,2019,2026
-1144775,Dean Bosnjak,71085,Macarthur FC,Left Winger,20,Australia,24,6,2,7,117,65,2690,7,2,46,19,8,7,2021,2026
-483593,Harry Sawyer,7006,Melbourne Victory,Centre-Forward,29,Australia,9,10,8,18,293,158,8651,55,18,199,80,25,0,2016,2026
-177775,Mitchell Duke,71085,Macarthur FC,Centre-Forward,34,Australia,15,17,7,24,737,514,30033,101,40,531,183,44,53,2010,2026
-1109825,Ben Gibson,71085,Macarthur FC,Centre-Forward,23,Australia,9,6,4,5,148,114,5816,31,16,86,43,9,2,2021,2026
-248483,Chris Ikonomidis,71085,Macarthur FC,Right Winger,30,Australia,9,15,10,33,599,287,16418,58,25,233,83,28,18,2012,2026
-186647,Sime Grzan,71085,Macarthur FC,Right Winger,31,Croatia,7,17,10,16,615,389,25599,34,30,130,39,38,5,2010,2026
-1173591,Zane Helweh,71085,Macarthur FC,Left Winger,20,Australia,29,5,2,5,60,23,520,2,0,13,3,0,5,2022,2026
-1329718,Henrique Oliveira,71085,Macarthur FC,Right Winger,17,Australia,20,3,1,8,102,21,970,3,2,10,3,0,15,2024,2026
-899867,Jing Reec,71085,Macarthur FC,Centre-Forward,23,Australia,27,7,7,14,242,130,5542,21,5,43,20,5,9,2020,2026
+659622,Kristian Popovic,6954,Central Coast Mariners,Defensive Midfield,25,Australia,29,9,7,11,183,50,1974,3,0,12,5,3,2,2018,2026
+1385157,Michael Pratezina,71085,Macarthur FC,Attacking Midfield,18,Australia,14,3,2,7,59,21,974,2,1,1,0,2,3,2024,2026
+552958,Rafael Durán,8445,Wellington Phoenix,Centre-Forward,29,Mexico,9,12,13,26,489,321,17496,95,8,49,23,12,4,2015,2026
+1234443,Luke Vickery,71085,Macarthur FC,Right Winger,21,Indonesia,8,4,2,6,91,61,2707,9,5,51,20,3,8,2023,2026
+257682,Connor Pain,71085,Macarthur FC,Left Winger,33,Australia,7,16,6,13,441,366,26599,30,53,179,68,38,11,2009,2026
+883217,Bernardo Oliveira,71085,Macarthur FC,Right Winger,22,Australia,11,8,2,10,218,86,3584,16,8,80,37,6,11,2019,2026
+1144775,Dean Bosnjak,71085,Macarthur FC,Left Winger,20,Australia,24,6,2,7,118,65,2690,7,2,46,19,8,7,2021,2026
+483593,Harry Sawyer,7006,Melbourne Victory,Centre-Forward,29,Australia,9,10,8,18,294,158,8651,55,18,199,80,25,0,2016,2026
+177775,Mitchell Duke,71085,Macarthur FC,Centre-Forward,34,Australia,15,17,7,24,738,514,30033,101,40,531,183,44,53,2010,2026
+1109825,Ben Gibson,71085,Macarthur FC,Centre-Forward,23,Australia,9,6,4,5,149,115,5842,31,16,86,43,9,2,2021,2026
+248483,Chris Ikonomidis,71085,Macarthur FC,Right Winger,30,Australia,9,15,10,33,601,287,16418,58,25,233,83,28,18,2012,2026
+186647,Sime Grzan,71085,Macarthur FC,Right Winger,31,Croatia,7,17,10,16,616,390,25689,34,30,130,39,38,5,2010,2026
+1173591,Zane Helweh,71085,Macarthur FC,Left Winger,20,Australia,29,5,2,5,61,23,520,2,0,13,3,0,5,2022,2026
+1329718,Henrique Oliveira,71085,Macarthur FC,Right Winger,17,Australia,20,3,1,8,103,21,970,3,2,10,3,0,15,2024,2026
+899867,Jing Reec,71085,Macarthur FC,Centre-Forward,23,Australia,27,7,7,14,243,131,5606,21,5,46,20,5,9,2020,2026
 164265,Dong-won Ji,71085,Macarthur FC,Centre-Forward,34,"Korea, South",33,17,12,28,813,401,22494,62,38,118,34,38,67,2009,2025
-561484,Matt Sutton,970,Perth Glory,Goalkeeper,26,Australia,1,10,4,5,266,67,6023,0,0,0,0,3,0,2017,2026
+561484,Matt Sutton,970,Perth Glory,Goalkeeper,26,Australia,1,10,4,5,267,67,6023,0,0,0,0,3,0,2017,2026
 794530,Cameron Cook,970,Perth Glory,Goalkeeper,23,Australia,13,6,1,9,169,43,3780,0,0,0,0,3,3,2019,2025
 80702,Mark Birighitti,970,Perth Glory,Goalkeeper,34,Australia,1,19,12,33,647,233,20960,0,2,0,0,19,6,2007,2025
-1118927,Ryan Warner,970,Perth Glory,Goalkeeper,21,Australia,40,4,2,3,66,0,0,0,0,0,0,0,0,2022,2026
-1112869,Charbel Shamoon,970,Perth Glory,Right-Back,22,Iraq,2,5,2,6,91,56,3986,1,2,15,4,2,6,2022,2026
-470986,Sam Sutton,970,Perth Glory,Left-Back,25,New Zealand,3,11,3,10,317,189,13868,7,19,54,15,24,13,2016,2026
-298883,Lachlan Jackson,970,Perth Glory,Centre-Back,31,Australia,5,13,5,10,372,216,16002,8,3,76,25,27,0,2014,2026
-185114,Brian Kaltak,970,Perth Glory,Centre-Back,33,Vanuatu,45,17,9,18,370,270,23247,29,12,64,17,37,45,2010,2026
-965604,Matt Dench,970,Perth Glory,Left-Back,23,Australia,12,7,6,14,137,47,3277,2,6,3,1,2,5,2020,2026
-1104722,Andriano Lebib,970,Perth Glory,Centre-Back,20,Australia,24,6,1,6,105,34,1967,3,1,10,3,10,12,2021,2026
-1285841,Tadiwanashe Kuzamba,970,Perth Glory,Right-Back,19,Australia,30,3,1,2,35,8,636,1,0,0,0,3,0,2023,2026
-1408382,Riley Foxe,970,Perth Glory,Centre-Back,20,Australia,44,2,1,2,30,4,9,0,0,0,0,0,0,2025,2026
-1064380,Kaelan Majekodunmi,970,Perth Glory,Centre-Back,21,Australia,0,5,3,12,148,51,3700,2,0,11,5,11,10,2022,2026
+1118927,Ryan Warner,970,Perth Glory,Goalkeeper,21,Australia,40,4,2,3,67,0,0,0,0,0,0,0,0,2022,2026
+1112869,Charbel Shamoon,970,Perth Glory,Right-Back,22,Iraq,2,5,2,6,92,57,4076,1,2,16,4,3,6,2022,2026
+470986,Sam Sutton,970,Perth Glory,Left-Back,25,New Zealand,3,11,3,10,318,189,13868,7,19,54,15,24,13,2016,2026
+298883,Lachlan Jackson,970,Perth Glory,Centre-Back,31,Australia,5,13,5,10,373,217,16092,8,3,76,25,27,0,2014,2026
+185114,Brian Kaltak,970,Perth Glory,Centre-Back,33,Vanuatu,45,17,9,18,371,270,23247,29,12,64,17,37,45,2010,2026
+965604,Matt Dench,970,Perth Glory,Left-Back,23,Australia,12,7,6,14,138,47,3277,2,6,3,1,2,5,2020,2026
+1104722,Andriano Lebib,970,Perth Glory,Centre-Back,20,Australia,24,6,1,6,106,35,2057,3,1,11,3,10,12,2021,2026
+1285841,Tadiwanashe Kuzamba,970,Perth Glory,Right-Back,19,Australia,30,3,1,2,36,9,726,1,0,0,0,3,0,2023,2026
+1408382,Riley Foxe,970,Perth Glory,Centre-Back,20,Australia,44,2,1,2,31,4,9,0,0,0,0,0,0,2025,2026
+1064380,Kaelan Majekodunmi,970,Perth Glory,Centre-Back,21,Australia,0,5,3,12,149,51,3700,2,0,11,5,11,10,2022,2026
 1195422,Zach Lisolajski,970,Perth Glory,Left-Back,19,Australia,15,3,3,8,115,40,2083,2,0,15,1,4,9,2023,2025
 160614,Josh Risdon,970,Perth Glory,Right-Back,32,Australia,19,17,4,9,543,321,27030,6,33,115,29,90,14,2009,2025
-373898,Nicholas Pennington,970,Perth Glory,Central Midfield,26,Australia,7,13,7,16,408,304,19657,25,24,99,27,53,1,2014,2026
-229970,Tom Lawrence,970,Perth Glory,Attacking Midfield,32,Wales,34,17,14,36,932,465,33328,91,60,445,151,80,40,2010,2026
-1169749,William Freney,970,Perth Glory,Central Midfield,21,Australia,27,5,2,3,74,42,2814,0,1,20,5,6,0,2022,2026
-1404854,Sebastian Despotovski,970,Perth Glory,Centre-Forward,21,Australia,25,3,1,2,36,27,1698,3,2,0,0,5,0,2024,2026
-916461,Rhys Bozinovski,970,Perth Glory,Defensive Midfield,21,Australia,0,7,3,10,186,90,5138,6,4,68,18,12,10,2020,2026
-1145213,Giovanni De Abreu,970,Perth Glory,Central Midfield,19,Australia,39,3,1,4,32,30,1784,1,2,14,6,10,5,2022,2026
-539287,Callum Timmins,970,Perth Glory,Central Midfield,25,England,8,9,3,5,184,136,8206,4,5,88,23,25,0,2017,2026
+373898,Nicholas Pennington,970,Perth Glory,Central Midfield,26,Australia,7,13,7,16,409,305,19729,25,24,100,27,54,1,2014,2026
+229970,Tom Lawrence,970,Perth Glory,Attacking Midfield,32,Wales,34,17,14,36,933,465,33328,91,60,445,151,80,40,2010,2026
+1169749,William Freney,970,Perth Glory,Central Midfield,21,Australia,27,5,2,3,75,43,2899,0,1,20,5,6,0,2022,2026
+1404854,Sebastian Despotovski,970,Perth Glory,Centre-Forward,21,Australia,25,3,1,2,37,28,1788,3,2,0,0,5,0,2024,2026
+916461,Rhys Bozinovski,970,Perth Glory,Defensive Midfield,21,Australia,0,7,3,10,187,90,5138,6,4,68,18,12,10,2020,2026
+1145213,Giovanni De Abreu,970,Perth Glory,Central Midfield,19,Australia,39,3,1,4,33,31,1874,1,2,15,7,10,5,2022,2026
+539287,Callum Timmins,970,Perth Glory,Central Midfield,25,England,8,9,3,5,185,137,8280,4,5,88,23,25,0,2017,2026
 258912,Luke Amos,970,Perth Glory,Central Midfield,28,England,0,15,9,20,714,227,13892,13,1,57,13,45,3,2012,2026
-1050131,Lucas Scicluna,970,Perth Glory,Defensive Midfield,21,Malta,16,6,5,10,174,86,5475,3,2,20,1,12,15,2021,2026
+1050131,Lucas Scicluna,970,Perth Glory,Defensive Midfield,21,Malta,16,6,5,10,175,87,5565,3,2,20,1,12,15,2021,2026
 218371,Brandon O'Neill,970,Perth Glory,Defensive Midfield,31,Australia,0,15,5,10,429,262,19332,12,15,87,19,45,1,2011,2025
 1137438,Adam Bugarija,970,Perth Glory,Attacking Midfield,20,Australia,0,4,5,8,165,76,3416,18,9,42,12,4,9,2022,2025
 1023268,Nathanael Blair,6954,Central Coast Mariners,Centre-Forward,21,Australia,18,6,6,9,202,93,4588,30,5,94,41,5,8,2021,2026
-1415926,Oliver Evans,970,Perth Glory,Attacking Midfield,18,Australia,36,3,1,2,35,1,46,0,0,0,0,0,0,2024,2026
-867754,Jaiden Kucharski,970,Perth Glory,Centre-Forward,24,Australia,9,9,4,8,230,132,5598,25,13,180,65,8,6,2017,2026
-560763,Henry Hore,970,Perth Glory,Left Winger,27,Australia,13,7,4,4,184,122,7986,21,13,146,54,18,0,2020,2026
+1415926,Oliver Evans,970,Perth Glory,Attacking Midfield,18,Australia,36,3,1,2,36,2,76,0,0,0,0,0,0,2024,2026
+867754,Jaiden Kucharski,970,Perth Glory,Right Winger,24,Australia,9,9,4,8,231,132,5598,25,13,180,65,8,6,2017,2026
+560763,Henry Hore,970,Perth Glory,Left Winger,27,Australia,13,7,4,4,185,123,8016,22,13,148,55,19,0,2020,2026
 714272,Stefan Colakovski,970,Perth Glory,Left Winger,26,North Macedonia,7,9,3,5,199,106,3984,14,8,85,42,13,2,2018,2026
 499735,Lachlan Wales,970,Perth Glory,Right Winger,27,Australia,11,10,5,8,268,206,14199,23,35,207,76,21,5,2016,2025
-692320,Trent Ostler,970,Perth Glory,Right Winger,24,Australia,20,9,1,6,212,83,4300,6,5,34,15,5,3,2018,2026
-985797,Luca Tevere,970,Perth Glory,Right Winger,23,Australia,18,6,5,5,168,99,7245,22,20,60,24,9,0,2020,2025
-1273793,Anthony Didulica,970,Perth Glory,Right Winger,18,Australia,23,4,1,6,44,15,609,6,0,5,2,2,9,2023,2026
-1155207,Joel Anasmo,970,Perth Glory,Right Winger,20,Australia,31,4,4,6,89,30,689,1,0,0,0,0,0,2022,2025
-399981,James Delianov,5551,Newcastle United Jets,Goalkeeper,27,Australia,1,13,4,7,300,108,9781,0,0,0,0,2,4,2013,2026
-471494,Noah James,5551,Newcastle United Jets,Goalkeeper,24,Australia,21,9,5,8,244,41,3690,0,0,0,0,2,1,2017,2025
-1336425,Alex Nassiep,5551,Newcastle United Jets,Goalkeeper,20,Australia,20,6,2,6,73,1,90,0,0,0,0,0,1,2021,2026
-813296,Mark Natta,5551,Newcastle United Jets,Centre-Back,22,Australia,33,7,3,9,205,126,10307,4,3,34,11,8,5,2020,2026
-1286282,Jordan Baylis,5551,Newcastle United Jets,Goalkeeper,21,Australia,40,4,1,4,51,0,0,0,0,0,0,0,0,2023,2026
-660145,Daniel Wilmering,5551,Newcastle United Jets,Left-Back,25,Australia,23,9,3,5,234,141,10340,5,19,54,15,10,0,2018,2026
-1105789,Joel Bertolissio,5551,Newcastle United Jets,Right-Back,23,Australia,22,6,4,6,181,95,7705,2,4,30,10,11,0,2021,2026
-652486,Thomas Aquilina,5551,Newcastle United Jets,Right-Back,25,Australia,39,8,4,8,198,138,9881,5,16,96,25,13,3,2019,2026
+692320,Trent Ostler,970,Perth Glory,Right Winger,24,Australia,20,9,1,6,213,84,4305,6,5,34,15,5,3,2018,2026
+985797,Luca Tevere,970,Perth Glory,Right Winger,23,Australia,18,6,5,5,168,100,7335,22,20,60,24,9,0,2020,2025
+1273793,Anthony Didulica,970,Perth Glory,Right Winger,18,Australia,23,4,1,6,45,15,609,6,0,5,2,2,9,2023,2026
+1155207,Joel Anasmo,970,Perth Glory,Right Winger,20,Australia,31,4,4,6,91,31,717,1,0,0,0,0,0,2022,2025
+399981,James Delianov,5551,Newcastle United Jets,Goalkeeper,27,Australia,1,13,4,7,301,109,9871,0,0,0,0,2,4,2013,2026
+471494,Noah James,5551,Newcastle United Jets,Goalkeeper,24,Australia,21,9,5,8,246,43,3870,0,0,0,0,2,1,2017,2025
+1336425,Alex Nassiep,5551,Newcastle United Jets,Goalkeeper,20,Australia,20,6,2,6,74,1,90,0,0,0,0,0,1,2021,2026
+813296,Mark Natta,5551,Newcastle United Jets,Centre-Back,22,Australia,33,7,3,9,206,126,10307,4,3,34,11,8,5,2020,2026
+1286282,Jordan Baylis,5551,Newcastle United Jets,Goalkeeper,21,Australia,40,4,1,4,52,0,0,0,0,0,0,0,0,2023,2026
+660145,Daniel Wilmering,5551,Newcastle United Jets,Left-Back,26,Australia,23,9,3,5,235,142,10430,5,19,54,15,10,0,2018,2026
+1105789,Joel Bertolissio,5551,Newcastle United Jets,Right-Back,23,Australia,22,6,4,6,182,96,7795,2,4,31,10,11,0,2021,2026
+652486,Thomas Aquilina,5551,Newcastle United Jets,Right-Back,25,Australia,39,8,4,8,199,138,9881,5,16,96,25,13,3,2019,2026
 206836,Aleksandar Susnjar,5551,Newcastle United Jets,Centre-Back,29,Australia,0,15,15,28,477,315,25865,14,14,57,19,92,5,2011,2025
-1432453,Max Cooper,5551,Newcastle United Jets,Centre-Back,19,Australia,42,3,1,6,51,16,1284,0,0,0,0,2,2,2024,2026
-119574,Joe Shaughnessy,5551,Newcastle United Jets,Centre-Back,34,Ireland,5,18,9,21,771,495,41246,28,18,135,48,50,10,2009,2026
+1432453,Max Cooper,5551,Newcastle United Jets,Centre-Back,19,Australia,42,3,1,6,52,17,1297,0,0,0,0,2,2,2024,2026
+119574,Joe Shaughnessy,5551,Newcastle United Jets,Centre-Back,34,Ireland,5,18,9,21,772,496,41336,28,18,136,48,50,10,2009,2026
 1145210,Richard Nkomo,5551,Newcastle United Jets,Left-Back,18,Australia,34,4,4,9,110,53,3554,3,3,1,1,4,7,2022,2025
-957230,Alex Badolato,5551,Newcastle United Jets,Attacking Midfield,21,Australia,19,7,4,9,283,121,7124,18,15,128,42,14,28,2020,2026
 1263486,Ben Van Dorssen,5551,Newcastle United Jets,Centre-Back,20,Australia,44,3,2,5,73,8,380,0,0,0,0,0,5,2023,2025
-1299227,Will Dobson,5551,Newcastle United Jets,Central Midfield,19,Australia,28,4,1,6,77,59,2962,7,7,62,25,8,4,2023,2026
-500924,Kosta Grozos,71085,Macarthur FC,Defensive Midfield,26,Australia,23,10,4,4,255,141,8823,6,8,84,31,15,0,2017,2026
-343049,Max Burgess,5551,Newcastle United Jets,Defensive Midfield,31,Australia,14,12,6,11,312,194,11258,16,27,227,70,27,0,2014,2026
-1251566,Alex Nunes,5551,Newcastle United Jets,Attacking Midfield,19,Australia,24,4,1,5,78,18,375,3,2,6,2,0,2,2023,2026
-899856,Eli Adams,5551,Newcastle United Jets,Right Winger,23,Australia,7,7,4,9,185,93,4931,23,9,163,55,8,1,2020,2026
-1109827,Clayton Taylor,5551,Newcastle United Jets,Left Winger,21,Australia,13,7,3,9,155,117,7620,31,18,212,80,2,1,2020,2026
-1286283,Christian Bracco,5551,Newcastle United Jets,Defensive Midfield,21,Australia,45,3,1,3,40,12,325,0,0,0,0,0,0,2023,2025
-840008,Lachlan Rose,5551,Newcastle United Jets,Centre-Forward,26,Australia,9,8,5,7,212,166,8628,37,8,267,107,9,0,2016,2026
-246351,Zach Clough,5551,Newcastle United Jets,Right Winger,31,England,10,15,9,17,616,322,20368,71,47,214,85,18,0,2012,2026
-118302,Nikolaos Vergos,5551,Newcastle United Jets,Centre-Forward,30,Greece,9,17,14,29,725,372,20070,111,17,220,94,29,37,2010,2026
-79419,Kota Mizunuma,5551,Newcastle United Jets,Right Winger,35,Japan,18,21,8,22,956,645,36225,97,113,295,116,32,10,2006,2026
-1432451,Xavier Bertoncello,5551,Newcastle United Jets,Left Winger,21,Australia,43,3,1,4,45,44,2048,10,2,16,6,0,0,2024,2026
-1144781,Oscar Fryer,5551,Newcastle United Jets,Left Winger,20,Australia,25,5,2,5,94,27,1404,8,3,29,8,0,0,2022,2026
-1203231,Ethan Debono,5551,Newcastle United Jets,Right Winger,21,Malta,46,4,3,9,39,12,445,2,0,3,1,1,3,2023,2026
-1489849,Oli Cockle,5551,Newcastle United Jets,Right Winger,18,Australia,37,2,1,3,13,1,45,0,0,0,0,0,0,2025,2026
-1005338,Jack Warshawsky,7006,Melbourne Victory,Goalkeeper,22,Australia,1,7,6,14,266,65,5756,0,0,0,0,0,10,2019,2026
-171382,Jack Duncan,7006,Melbourne Victory,Goalkeeper,33,Australia,25,17,6,14,499,193,17269,0,0,0,0,8,3,2010,2026
+957230,Alex Badolato,5551,Newcastle United Jets,Attacking Midfield,21,Australia,19,7,4,9,284,122,7214,18,15,128,42,14,28,2020,2026
+1299227,Will Dobson,5551,Newcastle United Jets,Central Midfield,19,Australia,28,4,1,6,78,59,2962,7,7,62,25,8,4,2023,2026
+500924,Kosta Grozos,71085,Macarthur FC,Defensive Midfield,26,Australia,23,10,4,4,256,142,8849,6,8,84,31,15,0,2017,2026
+343049,Max Burgess,5551,Newcastle United Jets,Defensive Midfield,31,Australia,14,12,6,11,313,195,11348,16,27,227,70,28,0,2014,2026
+1251566,Alex Nunes,5551,Newcastle United Jets,Attacking Midfield,19,Australia,24,4,1,5,79,18,375,3,2,6,2,0,2,2023,2026
+899856,Eli Adams,5551,Newcastle United Jets,Right Winger,23,Australia,7,7,4,9,186,93,4931,23,9,163,55,8,1,2020,2026
+1109827,Clayton Taylor,5551,Newcastle United Jets,Left Winger,21,Australia,13,7,3,9,156,117,7620,31,18,212,80,2,1,2020,2026
+1286283,Christian Bracco,5551,Newcastle United Jets,Defensive Midfield,21,Australia,45,3,1,3,55,12,325,0,0,0,0,0,0,2023,2025
+840008,Lachlan Rose,5551,Newcastle United Jets,Centre-Forward,26,Australia,9,8,5,7,213,167,8641,37,8,267,107,9,0,2016,2026
+246351,Zach Clough,5551,Newcastle United Jets,Right Winger,31,England,10,15,9,17,617,323,20398,71,47,214,85,18,0,2012,2026
+118302,Nikolaos Vergos,5551,Newcastle United Jets,Centre-Forward,30,Greece,9,17,14,29,726,373,20140,111,17,222,95,30,37,2010,2026
+79419,Kota Mizunuma,5551,Newcastle United Jets,Right Winger,35,Japan,18,21,8,22,957,645,36225,97,113,295,116,32,10,2006,2026
+1432451,Xavier Bertoncello,5551,Newcastle United Jets,Left Winger,21,Australia,43,3,1,4,46,45,2108,11,2,21,8,0,0,2024,2026
+1144781,Oscar Fryer,5551,Newcastle United Jets,Left Winger,20,Australia,25,5,2,5,95,27,1404,8,3,29,8,0,0,2022,2026
+1203231,Ethan Debono,5551,Newcastle United Jets,Right Winger,21,Malta,46,4,3,9,40,13,465,2,0,5,3,1,3,2023,2026
+1489849,Oli Cockle,5551,Newcastle United Jets,Right Winger,18,Australia,37,2,1,3,14,1,45,0,0,0,0,0,0,2025,2026
+1005338,Jack Warshawsky,7006,Melbourne Victory,Goalkeeper,22,Australia,1,7,6,14,267,65,5756,0,0,0,0,0,10,2019,2026
+171382,Jack Duncan,7006,Melbourne Victory,Goalkeeper,33,Australia,25,17,6,14,500,194,17359,0,0,0,0,8,3,2010,2026
 1118086,Sebastian Esposito,7006,Melbourne Victory,Centre-Back,20,Australia,15,5,4,12,193,91,7686,4,2,16,5,15,15,2021,2025
-703658,Joshua Rawlins,7006,Melbourne Victory,Right-Back,21,Australia,22,9,4,15,269,174,12392,5,7,47,13,18,30,2018,2026
-1106575,Daniel Graskoski,7006,Melbourne Victory,Goalkeeper,19,Australia,30,5,3,12,144,15,1254,0,0,0,0,0,5,2022,2026
-152627,Philipp Ziereis,7006,Melbourne Victory,Centre-Back,33,Germany,4,18,8,17,676,363,29402,9,10,89,20,69,0,2009,2026
-87856,Roderick Miranda,7006,Melbourne Victory,Centre-Back,34,Portugal,21,20,11,32,788,407,33946,11,12,101,20,85,45,2007,2026
-1132512,Joshua Inserra,7006,Melbourne Victory,Right-Back,21,Australia,16,5,2,9,144,51,3763,0,2,11,0,7,16,2022,2026
-1144488,Franco Lino,7006,Melbourne Victory,Left-Back,21,Australia,18,5,3,12,150,48,3436,5,2,10,3,5,8,2022,2026
-207742,Tom Lockyer,7006,Melbourne Victory,Centre-Back,32,Wales,15,16,5,22,799,499,41852,14,7,118,34,72,23,2011,2026
-147600,Brendan Hamill,7006,Melbourne Victory,Centre-Back,34,Australia,5,18,7,19,591,277,19434,12,9,67,20,46,4,2009,2026
-137669,Jason Davidson,7006,Melbourne Victory,Centre-Back,35,Australia,3,18,15,44,827,394,32752,16,21,142,36,68,24,2009,2026
+703658,Joshua Rawlins,7006,Melbourne Victory,Right-Back,21,Australia,22,9,4,15,270,175,12482,5,7,49,13,18,30,2018,2026
+1106575,Daniel Graskoski,7006,Melbourne Victory,Goalkeeper,19,Australia,30,5,3,12,145,15,1254,0,0,0,0,0,5,2022,2026
+152627,Philipp Ziereis,7006,Melbourne Victory,Centre-Back,33,Germany,4,18,8,17,677,364,29492,9,10,89,20,69,0,2009,2026
+87856,Roderick Miranda,7006,Melbourne Victory,Centre-Back,34,Portugal,21,20,11,32,789,408,34036,11,12,101,20,85,45,2007,2026
+1132512,Joshua Inserra,7006,Melbourne Victory,Right-Back,21,Australia,16,5,2,9,145,52,3853,0,2,11,0,7,16,2022,2026
+1144488,Franco Lino,7006,Melbourne Victory,Left-Back,21,Australia,18,5,3,12,151,48,3436,5,2,10,3,5,8,2022,2026
+207742,Tom Lockyer,7006,Melbourne Victory,Centre-Back,32,Wales,15,16,5,22,800,499,41852,14,7,118,34,72,23,2011,2026
+147600,Brendan Hamill,7006,Melbourne Victory,Centre-Back,34,Australia,5,18,7,19,592,278,19524,12,9,67,20,46,4,2009,2026
+137669,Jason Davidson,7006,Melbourne Victory,Centre-Back,35,Australia,3,18,15,44,828,395,32842,16,21,142,36,68,24,2009,2026
 1154874,Kayne Razmovski,7006,Melbourne Victory,Right-Back,20,Australia,28,3,3,7,74,29,2002,1,1,0,0,3,4,2022,2025
 70209,Adama Traoré,7006,Melbourne Victory,Left-Back,35,Cote d'Ivoire,3,18,7,23,639,409,32870,8,22,71,22,70,13,2006,2025
-470618,Denis Genreau,7006,Melbourne Victory,Attacking Midfield,27,Australia,10,11,8,25,440,207,11923,13,20,170,42,31,16,2016,2026
-979025,Jordi Valadon,7006,Melbourne Victory,Defensive Midfield,23,Australia,8,6,2,9,162,111,8099,5,12,92,28,11,12,2021,2026
-677510,Keegan Jelacic,7006,Melbourne Victory,Attacking Midfield,24,Australia,23,8,6,13,198,130,8696,18,16,144,52,13,10,2018,2026
-561650,Louis D'Arrigo,7006,Melbourne Victory,Defensive Midfield,25,Australia,6,10,3,13,326,187,11174,12,6,99,29,27,20,2017,2026
-1232652,Xavier Stella,7006,Melbourne Victory,Defensive Midfield,20,Australia,22,6,3,8,70,29,1241,0,0,4,1,0,6,2021,2026
-1356499,Oliver Dragicevic,7006,Melbourne Victory,Central Midfield,19,Australia,19,4,2,7,104,38,1901,3,4,1,0,4,4,2023,2026
-1452115,Emre Saglam,7006,Melbourne Victory,Central Midfield,20,Australia,24,2,3,5,49,0,0,0,0,0,0,0,0,2025,2026
-1373901,Jack Mihailidis,7006,Melbourne Victory,Attacking Midfield,20,Australia,26,3,2,4,41,23,1587,3,3,0,0,2,0,2024,2026
-697520,Santos,7006,Melbourne Victory,Left Winger,25,Brazil,11,8,6,12,244,204,12391,32,17,112,42,19,0,2019,2026
-1127122,Matthew Grimaldi,7006,Melbourne Victory,Right Winger,23,Australia,14,5,2,6,113,107,5178,18,8,53,17,9,6,2022,2026
-265093,Reno Piscopo,7006,Melbourne Victory,Left Winger,27,Australia,7,15,8,20,416,241,13505,24,23,262,87,21,21,2012,2026
-856284,Charles Nduka,7006,Melbourne Victory,Centre-Forward,28,Japan,44,7,4,9,223,172,10136,33,17,157,60,13,0,2020,2026
-1234302,Mikey Ghossaini,7006,Melbourne Victory,Left Winger,19,Australia,29,4,3,6,55,27,648,0,1,9,2,1,3,2023,2026
+470618,Denis Genreau,7006,Melbourne Victory,Attacking Midfield,27,Australia,10,11,8,25,441,208,12013,13,20,172,43,31,16,2016,2026
+979025,Jordi Valadon,7006,Melbourne Victory,Defensive Midfield,23,Australia,8,6,2,9,163,112,8189,5,12,93,28,11,12,2021,2026
+677510,Keegan Jelacic,7006,Melbourne Victory,Attacking Midfield,24,Australia,23,8,6,13,199,131,8771,18,16,144,52,13,10,2018,2026
+561650,Louis D'Arrigo,7006,Melbourne Victory,Defensive Midfield,25,Australia,6,10,3,13,327,187,11174,12,6,99,29,27,20,2017,2026
+1232652,Xavier Stella,7006,Melbourne Victory,Defensive Midfield,20,Australia,22,6,3,8,71,30,1264,0,0,4,1,0,6,2021,2026
+1356499,Oliver Dragicevic,7006,Melbourne Victory,Central Midfield,19,Australia,19,4,2,7,105,38,1901,3,4,1,0,4,4,2023,2026
+1452115,Emre Saglam,7006,Melbourne Victory,Central Midfield,20,Australia,24,2,3,5,50,0,0,0,0,0,0,0,0,2025,2026
+1373901,Jack Mihailidis,7006,Melbourne Victory,Attacking Midfield,20,Australia,26,3,2,4,42,23,1587,3,3,0,0,2,0,2024,2026
+697520,Santos,7006,Melbourne Victory,Left Winger,25,Brazil,11,8,6,12,245,205,12481,32,17,113,42,19,0,2019,2026
+1127122,Matthew Grimaldi,7006,Melbourne Victory,Right Winger,23,Australia,14,5,2,6,114,107,5178,18,8,53,17,9,6,2022,2026
+265093,Reno Piscopo,7006,Melbourne Victory,Left Winger,27,Australia,7,15,8,20,418,241,13505,24,23,262,87,21,21,2012,2026
+856284,Charles Nduka,7006,Melbourne Victory,Centre-Forward,28,Japan,44,7,4,9,224,173,10203,33,17,157,60,14,0,2020,2026
+1234302,Mikey Ghossaini,7006,Melbourne Victory,Left Winger,19,Australia,29,4,3,6,56,28,663,0,1,9,2,1,3,2023,2026
 433164,Joshua Oluwayemi,8445,Wellington Phoenix,Goalkeeper,24,Nigeria,1,11,8,16,315,145,12744,0,0,0,0,7,1,2015,2025
-877280,Alby Kelly-Heald,8445,Wellington Phoenix,Goalkeeper,21,New Zealand,30,7,3,10,226,79,6973,0,0,0,0,2,5,2020,2026
-1079362,Eamonn McCarron,8445,Wellington Phoenix,Goalkeeper,19,New Zealand,40,6,2,9,121,40,3544,0,1,0,0,2,1,2021,2026
+877280,Alby Kelly-Heald,8445,Wellington Phoenix,Goalkeeper,21,New Zealand,30,7,3,10,227,79,6973,0,0,0,0,2,5,2020,2026
+1079362,Eamonn McCarron,8445,Wellington Phoenix,Goalkeeper,19,New Zealand,40,6,2,9,122,40,3544,0,1,0,0,2,1,2021,2026
 1277093,Joseph Chalabi,8445,Wellington Phoenix,Goalkeeper,16,New Zealand,0,4,3,8,114,18,1620,0,0,0,0,0,10,2023,2026
-953953,Isaac Hughes,8445,Wellington Phoenix,Centre-Back,22,New Zealand,15,7,2,10,190,125,9890,5,3,21,8,19,11,2020,2026
-877290,Lukas Kelly-Heald,8445,Wellington Phoenix,Centre-Back,21,New Zealand,18,7,3,14,227,136,8836,1,7,22,5,7,23,2020,2026
-877294,Matthew Sheridan,8445,Wellington Phoenix,Right-Back,22,New Zealand,27,7,3,8,153,119,8781,3,3,14,5,4,6,2020,2026
+953953,Isaac Hughes,8445,Wellington Phoenix,Centre-Back,22,New Zealand,15,7,2,10,191,125,9890,5,3,21,8,19,11,2020,2026
+877290,Lukas Kelly-Heald,8445,Wellington Phoenix,Centre-Back,21,New Zealand,18,7,3,14,228,137,8926,1,7,22,5,7,23,2020,2026
+877294,Matthew Sheridan,8445,Wellington Phoenix,Right-Back,22,New Zealand,27,7,3,8,154,120,8871,3,3,14,5,4,6,2020,2026
 149901,Tim Payne,8445,Wellington Phoenix,Right-Back,31,New Zealand,6,17,9,34,637,370,28544,20,38,60,18,42,71,2009,2025
 222686,Manjrekar James,8445,Wellington Phoenix,Centre-Back,31,Canada,4,14,13,34,544,304,23094,15,7,53,20,74,18,2012,2025
-172333,Bill Tuiloma,8445,Wellington Phoenix,Centre-Back,31,New Zealand,28,17,11,35,792,350,24634,31,9,185,51,44,72,2010,2026
-881221,Tze-Xuan Loke,8445,Wellington Phoenix,Right-Back,21,New Zealand,24,7,4,7,212,71,5490,6,1,7,2,9,6,2020,2026
+172333,Bill Tuiloma,8445,Wellington Phoenix,Centre-Back,31,New Zealand,28,17,11,35,793,351,24724,31,9,188,51,45,72,2010,2026
+881221,Tze-Xuan Loke,8445,Wellington Phoenix,Right-Back,21,New Zealand,24,7,4,7,213,71,5490,6,1,7,2,9,6,2020,2026
 998447,Ryan Lee,8445,Wellington Phoenix,Centre-Back,18,New Zealand,0,6,3,7,170,86,6048,5,1,1,0,11,6,2021,2026
-1183555,Jayden Smith,8445,Wellington Phoenix,Centre-Back,19,New Zealand,39,5,2,7,162,48,3359,2,0,1,0,5,3,2022,2026
+1183555,Jayden Smith,8445,Wellington Phoenix,Centre-Back,19,New Zealand,39,5,2,7,163,48,3359,2,0,1,0,5,3,2022,2026
 1415065,Mac Munro,8445,Wellington Phoenix,Centre-Back,18,New Zealand,0,3,2,5,93,38,2861,2,0,0,0,5,0,2024,2026
-480874,Dan Edwards,8445,Wellington Phoenix,Left-Back,26,New Zealand,12,8,7,9,194,103,8324,5,7,10,5,6,0,2016,2025
-350357,Sarpreet Singh,8445,Wellington Phoenix,Central Midfield,26,New Zealand,9,13,11,27,546,294,19636,46,61,294,104,47,55,2014,2026
-256019,Alex Rufer,8445,Wellington Phoenix,Defensive Midfield,30,New Zealand,14,15,3,16,527,285,20301,14,18,151,24,66,49,2012,2026
+480874,Dan Edwards,8445,Wellington Phoenix,Left-Back,26,New Zealand,12,8,7,9,194,104,8414,5,8,10,5,6,0,2016,2025
+350357,Sarpreet Singh,8445,Wellington Phoenix,Central Midfield,26,New Zealand,9,13,11,27,547,294,19636,46,61,294,104,47,55,2014,2026
 437852,Sander Kartum,8445,Wellington Phoenix,Attacking Midfield,29,Norway,16,15,7,15,349,264,18153,43,36,175,61,45,0,2011,2026
-857968,Fin Roa Conchie,8445,Wellington Phoenix,Defensive Midfield,23,New Zealand,6,7,3,12,217,113,6656,1,7,9,2,14,16,2020,2026
+256019,Alex Rufer,8445,Wellington Phoenix,Defensive Midfield,30,New Zealand,14,15,3,16,528,286,20391,14,18,151,24,67,49,2012,2026
+857968,Fin Roa Conchie,8445,Wellington Phoenix,Defensive Midfield,23,New Zealand,6,7,3,12,218,113,6656,1,7,9,2,14,16,2020,2026
 165783,Hideki Ishige,8445,Wellington Phoenix,Attacking Midfield,30,Japan,0,16,5,11,638,336,20062,35,38,116,33,8,5,2010,2025
-263685,Kazuki Nagasawa,8445,Wellington Phoenix,Left Winger,35,Japan,25,15,8,15,597,375,24273,21,36,149,47,39,1,2012,2026
-1092674,Anaru Cassidy,8445,Wellington Phoenix,Defensive Midfield,20,New Zealand,37,5,2,6,137,65,4563,6,1,2,1,12,5,2022,2026
-257685,Paulo Retre,8445,Wellington Phoenix,Defensive Midfield,32,Australia,8,14,5,12,451,302,17577,8,10,96,16,55,0,2012,2025
-741045,Ifeanyi Eze,8445,Wellington Phoenix,Centre-Forward,26,Nigeria,7,7,6,7,184,128,9840,38,6,62,25,17,0,2019,2026
-888602,Corban Piper,8445,Wellington Phoenix,Centre-Forward,24,New Zealand,99,7,4,10,199,149,10246,22,7,73,35,21,2,2020,2026
-623962,Carlo Armiento,8445,Wellington Phoenix,Left Winger,26,Australia,11,10,6,7,218,106,5132,13,15,151,60,13,0,2017,2026
-448337,Ramy Najjarine,8445,Wellington Phoenix,Right Winger,25,Lebanon,20,11,6,11,316,147,6719,11,12,147,47,8,17,2016,2026
-1200303,Nathan Walker,8445,Wellington Phoenix,Left Winger,20,New Zealand,17,5,2,9,116,73,3424,12,2,16,9,3,12,2022,2026
-1092670,Luke Supyk,8445,Wellington Phoenix,Centre-Forward,19,New Zealand,23,5,4,13,201,89,4922,30,0,15,6,7,15,2022,2026
+263685,Kazuki Nagasawa,8445,Wellington Phoenix,Left Winger,35,Japan,25,15,8,15,598,376,24363,21,36,149,47,39,1,2012,2026
+1092674,Anaru Cassidy,8445,Wellington Phoenix,Defensive Midfield,20,New Zealand,37,5,2,6,138,65,4563,6,1,2,1,12,5,2022,2026
+257685,Paulo Retre,8445,Wellington Phoenix,Defensive Midfield,32,Australia,8,14,5,12,451,304,17698,9,10,96,16,55,0,2012,2025
+741045,Ifeanyi Eze,8445,Wellington Phoenix,Centre-Forward,26,Nigeria,7,7,6,7,185,128,9840,38,6,62,25,17,0,2019,2026
+888602,Corban Piper,8445,Wellington Phoenix,Centre-Forward,24,New Zealand,99,7,4,10,200,150,10336,22,7,76,36,21,2,2020,2026
+623962,Carlo Armiento,8445,Wellington Phoenix,Left Winger,26,Australia,11,10,6,7,219,107,5149,13,15,151,60,13,0,2017,2026
+448337,Ramy Najjarine,8445,Wellington Phoenix,Right Winger,25,Lebanon,20,11,6,11,317,147,6719,11,12,147,47,8,17,2016,2026
+1200303,Nathan Walker,8445,Wellington Phoenix,Left Winger,20,New Zealand,17,5,2,9,117,74,3430,12,2,17,9,3,12,2022,2026
+1092670,Luke Supyk,8445,Wellington Phoenix,Centre-Forward,19,New Zealand,23,5,4,13,202,90,5012,30,1,15,6,7,15,2022,2026
 1092678,Gabriel Sloane-Rodrigues,8445,Wellington Phoenix,Right Winger,17,New Zealand,17,4,2,9,121,54,2934,11,1,8,2,1,14,2022,2025
 285775,Nikola Mileusnic,8445,Wellington Phoenix,Right Winger,31,Australia,10,10,5,7,310,214,12889,31,24,240,89,5,0,2016,2025
-181337,Lawrence Thomas,36100,Western Sydney Wanderers,Goalkeeper,34,Australia,20,17,4,15,544,307,27496,0,0,2,1,14,1,2010,2026
-399158,Jordan Holmes,36100,Western Sydney Wanderers,Goalkeeper,29,Australia,30,12,6,16,248,79,7026,0,0,1,1,6,2,2015,2026
+181337,Lawrence Thomas,36100,Western Sydney Wanderers,Goalkeeper,34,Australia,20,17,4,15,545,307,27496,0,0,2,1,14,1,2010,2026
+399158,Jordan Holmes,36100,Western Sydney Wanderers,Goalkeeper,29,Australia,30,12,6,16,249,80,7116,0,0,1,1,6,2,2015,2026
 1013240,Alex Bonetig,36100,Western Sydney Wanderers,Centre-Back,22,Australia,0,6,3,7,173,85,6860,1,1,28,5,5,0,2019,2025
-1077355,Tristan Vidackovic,36100,Western Sydney Wanderers,Goalkeeper,23,Australia,55,5,4,8,193,54,4832,0,0,0,0,4,0,2022,2026
-949477,Jacob Farrell,8054,Sydney FC,Left-Back,24,Australia,5,7,4,11,230,111,8925,7,15,74,22,36,8,2020,2026
-873755,Anthony Pantazopoulos,36100,Western Sydney Wanderers,Centre-Back,23,Australia,22,7,3,7,194,103,8367,6,7,90,26,33,4,2020,2026
-331017,Alex Gersbach,36100,Western Sydney Wanderers,Left-Back,29,Australia,3,16,12,37,624,274,19086,6,22,36,10,29,18,2011,2026
-716810,Phillip Cancar,36100,Western Sydney Wanderers,Centre-Back,24,Croatia,14,8,5,10,227,91,6197,5,2,25,7,22,0,2019,2026
+1077355,Tristan Vidackovic,36100,Western Sydney Wanderers,Goalkeeper,23,Australia,55,5,4,8,194,54,4832,0,0,0,0,4,0,2022,2026
+949477,Jacob Farrell,8054,Sydney FC,Left-Back,24,Australia,5,7,4,11,231,112,8991,7,15,74,22,37,8,2020,2026
+873755,Anthony Pantazopoulos,36100,Western Sydney Wanderers,Centre-Back,23,Australia,22,7,3,7,195,103,8367,6,7,90,26,33,4,2020,2026
+331017,Alex Gersbach,36100,Western Sydney Wanderers,Left-Back,29,Australia,3,16,12,37,625,275,19176,6,22,36,10,29,18,2011,2026
+716810,Phillip Cancar,36100,Western Sydney Wanderers,Centre-Back,24,Croatia,14,8,5,10,228,91,6197,5,2,25,7,22,0,2019,2026
 867763,Aidan Simmons,36100,Western Sydney Wanderers,Right-Back,22,Australia,31,8,4,11,224,114,7872,7,9,53,15,18,9,2019,2026
-749273,Jarrod Carluccio,36100,Western Sydney Wanderers,Right-Back,25,Australia,17,8,3,6,222,121,6099,7,5,66,23,21,2,2019,2026
-1145212,Nathan Barrie,36100,Western Sydney Wanderers,Centre-Back,20,Australia,24,5,2,6,130,53,3687,0,0,7,2,9,4,2022,2026
+749273,Jarrod Carluccio,36100,Western Sydney Wanderers,Right-Back,25,Australia,17,8,3,6,223,122,6155,7,5,66,23,21,2,2019,2026
+1145212,Nathan Barrie,36100,Western Sydney Wanderers,Centre-Back,20,Australia,24,5,2,6,131,53,3687,0,0,7,2,9,4,2022,2026
 410067,Ruon Tongyik,36100,Western Sydney Wanderers,Centre-Back,28,Australia,19,11,6,8,297,95,7214,2,0,16,4,15,3,2015,2025
 425767,Gabriel Cléùr,36100,Western Sydney Wanderers,Right-Back,27,Australia,0,11,5,18,402,183,12665,3,17,30,8,37,7,2015,2025
-1278592,Ricky Fransen,36100,Western Sydney Wanderers,Centre-Back,19,New Zealand,34,4,2,4,111,62,5324,0,1,0,0,11,1,2023,2026
-1275532,Ben Mewett,36100,Western Sydney Wanderers,Left-Back,19,Australia,0,4,3,3,95,26,1909,0,0,0,0,0,0,2023,2026
-559464,Angus Thurgate,36100,Western Sydney Wanderers,Central Midfield,26,Australia,32,10,3,6,254,221,17212,16,18,191,48,35,4,2017,2026
-293607,Bozhidar Kraev,36100,Western Sydney Wanderers,Attacking Midfield,28,Bulgaria,23,15,8,32,640,393,25487,93,25,298,123,39,54,2012,2026
-576346,Dylan Scicluna,36100,Western Sydney Wanderers,Central Midfield,22,Australia,8,8,4,13,236,108,6521,1,10,49,12,19,8,2017,2026
-262971,Steven Ugarkovic,36100,Western Sydney Wanderers,Defensive Midfield,32,Australia,6,15,6,9,425,352,26260,22,20,251,66,46,5,2012,2026
-732828,Mohamed Al-Taay,36100,Western Sydney Wanderers,Defensive Midfield,25,Iraq,0,8,6,8,226,105,4663,0,2,14,5,14,4,2019,2026
+1278592,Ricky Fransen,36100,Western Sydney Wanderers,Centre-Back,19,New Zealand,34,4,2,4,112,62,5324,0,1,0,0,11,1,2023,2026
+1275532,Ben Mewett,36100,Western Sydney Wanderers,Left-Back,19,Australia,0,4,3,3,96,26,1909,0,0,0,0,0,0,2023,2026
+559464,Angus Thurgate,36100,Western Sydney Wanderers,Central Midfield,26,Australia,32,10,3,6,255,222,17302,16,18,191,48,36,4,2017,2026
+293607,Bozhidar Kraev,36100,Western Sydney Wanderers,Attacking Midfield,28,Bulgaria,23,15,8,32,641,393,25487,93,25,298,123,39,54,2012,2026
+576346,Dylan Scicluna,36100,Western Sydney Wanderers,Central Midfield,22,Australia,8,8,4,13,237,109,6611,1,11,50,12,19,8,2017,2026
+262971,Steven Ugarkovic,36100,Western Sydney Wanderers,Defensive Midfield,32,Australia,6,15,6,9,426,353,26271,22,20,251,66,46,5,2012,2026
+732828,Mohamed Al-Taay,36100,Western Sydney Wanderers,Defensive Midfield,25,Iraq,0,8,6,9,227,105,4663,0,2,14,5,14,4,2019,2026
 171307,Joshua Brillante,36100,Western Sydney Wanderers,Defensive Midfield,32,Australia,0,16,10,22,591,373,29467,13,29,133,41,40,18,2010,2025
-146795,Ryan Fraser,71085,Macarthur FC,Left Winger,32,Scotland,10,17,8,21,816,446,26688,59,70,251,108,31,43,2010,2026
-1419331,Oscar Morrison,36100,Western Sydney Wanderers,Midfield,19,Australia,16,3,2,3,56,34,2627,3,0,0,0,2,0,2024,2026
-293592,Brandon Borrello,36100,Western Sydney Wanderers,Centre-Forward,31,Australia,26,14,8,16,515,289,19235,58,48,371,125,43,17,2013,2026
-1109206,Miguel Di Pizio,36100,Western Sydney Wanderers,Attacking Midfield,20,Australia,10,6,3,11,176,101,5976,18,8,125,43,5,15,2021,2026
-50200,Kosta Barbarouses,36100,Western Sydney Wanderers,Centre-Forward,35,New Zealand,9,20,9,22,762,546,40100,133,65,464,209,46,82,2006,2025
-1121750,Aydan Hammond,36100,Western Sydney Wanderers,Right Winger,22,Australia,7,5,4,7,135,102,5121,23,7,127,54,14,7,2022,2026
+146795,Ryan Fraser,71085,Macarthur FC,Left Winger,32,Scotland,10,17,8,21,817,447,26778,59,72,252,108,31,43,2010,2026
+1419331,Oscar Morrison,36100,Western Sydney Wanderers,Central Midfield,19,Australia,16,3,2,3,57,34,2627,3,0,0,0,2,0,2024,2026
+293592,Brandon Borrello,36100,Western Sydney Wanderers,Centre-Forward,31,Australia,26,14,8,16,516,290,19325,59,49,373,126,43,17,2013,2026
+1109206,Miguel Di Pizio,36100,Western Sydney Wanderers,Attacking Midfield,20,Australia,10,6,3,11,177,102,6066,18,9,129,45,5,15,2021,2026
+50200,Kosta Barbarouses,36100,Western Sydney Wanderers,Centre-Forward,35,New Zealand,9,20,9,22,762,548,40232,135,65,464,209,46,82,2006,2025
+1121750,Aydan Hammond,36100,Western Sydney Wanderers,Right Winger,23,Australia,7,5,4,7,136,103,5177,23,7,128,55,14,7,2022,2026
 748070,Alou Kuol,36100,Western Sydney Wanderers,Centre-Forward,23,Australia,45,7,6,15,283,177,9810,36,8,172,66,28,16,2019,2025
-1226709,Jai Rose,36100,Western Sydney Wanderers,Left Winger,18,Australia,27,4,4,6,119,72,4344,6,3,9,3,8,9,2023,2026
-98074,Hiroshi Ibusuki,36100,Western Sydney Wanderers,Centre-Forward,35,Japan,9,18,14,23,702,460,27078,126,26,323,137,43,2,2008,2026
-1179908,Awan Lual,36100,Western Sydney Wanderers,Centre-Forward,20,Australia,19,5,2,3,126,89,5039,30,8,9,2,6,0,2022,2026
-1373100,Alaat Abdul-Rahman,36100,Western Sydney Wanderers,Centre-Forward,19,Australia,37,3,2,5,102,58,4091,9,3,0,0,7,4,2024,2026
-1361979,Atiya Waraga,36100,Western Sydney Wanderers,Centre-Forward,19,Australia,11,3,3,3,40,20,935,3,3,0,0,0,0,2022,2026
-1413326,Georgio Hassarati,36100,Western Sydney Wanderers,Centre-Forward,17,Australia,29,3,2,8,63,34,1488,20,0,9,6,1,19,2024,2026
-631103,Macklin Freke,25580,Melbourne City FC,Goalkeeper,27,Australia,1,10,2,4,218,78,6976,0,0,0,0,5,0,2017,2026
-50104,Dean Bouzanis,7831,Brisbane Roar,Goalkeeper,36,Australia,1,21,17,27,706,319,27978,0,2,2,0,20,3,2006,2026
-1279984,Lucas Herrington,7831,Brisbane Roar,Centre-Back,17,Australia,0,5,3,15,163,85,6702,3,1,21,8,11,25,2022,2026
-1240369,Oscar Page,7831,Brisbane Roar,Goalkeeper,20,Australia,23,3,2,2,36,0,0,0,0,0,0,0,0,2024,2026
-1056224,Dimitri Valkanis,7831,Brisbane Roar,Centre-Back,21,Australia,3,5,4,7,123,85,7118,4,0,17,4,19,2,2022,2026
+1226709,Jai Rose,36100,Western Sydney Wanderers,Left Winger,19,Australia,27,4,4,6,120,72,4344,6,3,9,3,8,9,2023,2026
+98074,Hiroshi Ibusuki,36100,Western Sydney Wanderers,Centre-Forward,35,Japan,9,18,14,23,703,460,27078,126,26,323,137,43,2,2008,2026
+1179908,Awan Lual,36100,Western Sydney Wanderers,Centre-Forward,20,Australia,19,5,2,3,127,90,5059,30,8,10,3,6,0,2022,2026
+1373100,Alaat Abdul-Rahman,36100,Western Sydney Wanderers,Centre-Forward,19,Australia,37,3,2,5,103,58,4091,9,3,0,0,7,4,2024,2026
+1361979,Atiya Waraga,36100,Western Sydney Wanderers,Centre-Forward,19,Australia,11,3,3,3,41,21,969,3,3,0,0,0,0,2022,2026
+1413326,Georgio Hassarati,36100,Western Sydney Wanderers,Centre-Forward,17,Australia,29,3,2,8,64,34,1488,20,0,9,6,1,19,2024,2026
+631103,Macklin Freke,25580,Melbourne City FC,Goalkeeper,27,Australia,1,10,2,4,219,78,6976,0,0,0,0,5,0,2017,2026
+50104,Dean Bouzanis,7831,Brisbane Roar,Goalkeeper,36,Australia,1,21,17,27,707,319,27978,0,2,2,0,20,3,2006,2026
+1279984,Lucas Herrington,7831,Brisbane Roar,Centre-Back,17,Australia,0,5,3,15,164,87,6759,3,1,21,8,11,25,2022,2026
+1240369,Oscar Page,7831,Brisbane Roar,Goalkeeper,20,Australia,23,3,2,2,37,0,0,0,0,0,0,0,0,2024,2026
+1056224,Dimitri Valkanis,7831,Brisbane Roar,Centre-Back,21,Australia,3,5,4,7,124,85,7118,4,0,17,4,19,2,2022,2026
 223197,Marius Lode,7831,Brisbane Roar,Centre-Back,32,Norway,5,16,7,19,583,434,34683,2,10,27,7,47,3,2011,2026
-345343,James McGarry,8445,Wellington Phoenix,Left-Back,28,New Zealand,23,13,10,25,540,240,16033,24,14,135,40,25,22,2014,2026
-710470,Hosine Bility,7831,Brisbane Roar,Centre-Back,25,Australia,15,8,8,24,347,94,6532,0,0,8,3,17,7,2019,2026
+345343,James McGarry,8445,Wellington Phoenix,Left-Back,28,New Zealand,23,13,10,25,541,241,16123,24,14,138,41,25,22,2014,2026
+710470,Hosine Bility,7831,Brisbane Roar,Centre-Back,25,Australia,15,8,8,24,348,95,6622,0,0,9,3,17,7,2019,2026
 285225,Ben Warland,7831,Brisbane Roar,Centre-Back,28,Australia,4,13,3,5,389,116,8027,4,2,41,12,14,0,2013,2025
-1183452,Austin Ludwik,7831,Brisbane Roar,Centre-Back,28,Australia,6,4,3,3,49,24,1817,2,0,12,2,5,0,2020,2025
+1183452,Austin Ludwik,7831,Brisbane Roar,Centre-Back,28,Australia,6,4,3,3,50,25,1907,2,0,12,2,6,0,2020,2025
 583641,Antonee Burke-Gilroy,7831,Brisbane Roar,Right-Back,27,Australia,21,10,6,9,273,141,9592,4,10,65,18,17,0,2016,2025
 1234224,Mikael Evagorou-Alao,7831,Brisbane Roar,Right-Back,18,Australia,0,2,2,4,27,3,149,0,0,0,0,1,1,2023,2025
 976123,Sam Klein,7831,Brisbane Roar,Central Midfield,21,Australia,8,6,3,6,138,65,4345,9,2,118,41,14,5,2020,2026
 1475753,Jackson O'Reilly,7831,Brisbane Roar,Centre-Back,17,New Zealand,0,2,1,2,5,2,40,0,0,1,0,0,2,2024,2025
-499341,Milorad Stajic,7831,Brisbane Roar,Defensive Midfield,24,Bosnia-Herzegovina,77,10,7,17,272,167,10416,8,2,32,6,41,2,2017,2026
-481692,Georgios Vrakas,7831,Brisbane Roar,Attacking Midfield,24,Greece,10,11,9,18,382,200,9981,18,11,84,30,25,20,2016,2026
+499341,Milorad Stajic,7831,Brisbane Roar,Defensive Midfield,24,Bosnia-Herzegovina,77,10,7,17,273,167,10416,8,2,32,6,41,2,2017,2026
+481692,Georgios Vrakas,7831,Brisbane Roar,Attacking Midfield,24,Greece,10,11,9,18,383,201,10006,18,11,85,30,25,20,2016,2026
 322958,Youstin Salas,7831,Brisbane Roar,Defensive Midfield,29,Costa Rica,2,14,8,23,689,330,22985,13,22,20,4,98,7,2013,2026
-1326936,Noah Maieroni,7831,Brisbane Roar,Defensive Midfield,21,Australia,6,3,2,2,35,29,1906,1,2,15,4,10,0,2023,2026
-1099425,Jordan Lauton,7831,Brisbane Roar,Central Midfield,23,Australia,44,6,2,3,91,46,1202,3,3,8,2,5,0,2021,2026
-1168791,Quinn MacNicol,25580,Melbourne City FC,Attacking Midfield,18,Australia,19,5,2,6,115,44,1781,13,1,47,11,4,16,2022,2026
-68327,Jay O'Shea,970,Perth Glory,Central Midfield,38,Ireland,8,22,13,17,891,672,50062,124,90,459,140,63,7,2005,2026
-1484878,Emmett Shaw,7831,Brisbane Roar,Central Midfield,17,Australia,41,2,1,7,42,16,720,0,1,12,3,0,7,2025,2026
+1326936,Noah Maieroni,7831,Brisbane Roar,Defensive Midfield,21,Australia,6,3,2,2,36,30,1996,1,2,15,4,10,0,2023,2026
+1099425,Jordan Lauton,7831,Brisbane Roar,Central Midfield,23,Australia,44,6,2,3,92,47,1221,3,3,8,2,5,0,2021,2026
+1168791,Quinn MacNicol,25580,Melbourne City FC,Attacking Midfield,18,Australia,19,5,2,6,116,44,1781,13,1,47,11,4,16,2022,2026
+68327,Jay O'Shea,970,Perth Glory,Central Midfield,38,Ireland,8,22,13,17,892,672,50062,124,90,459,140,63,7,2005,2026
+1484878,Emmett Shaw,7831,Brisbane Roar,Central Midfield,17,Australia,41,2,1,7,43,17,727,0,1,15,5,0,7,2025,2026
 399165,Nick D'Agostino,7831,Brisbane Roar,Centre-Forward,27,Australia,25,12,5,19,419,189,8788,45,17,251,93,23,14,2015,2026
-1336426,James Durrington,7831,Brisbane Roar,Attacking Midfield,20,Australia,47,3,1,2,23,3,152,0,0,0,0,0,0,2024,2026
-1116294,Justin Vidic,7831,Brisbane Roar,Centre-Forward,22,Australia,17,5,3,3,117,64,2449,13,3,81,28,10,0,2022,2026
-1158287,Jacob Brazete,875,Adelaide United,Left Winger,20,Australia,21,6,4,5,151,66,2669,2,3,43,17,1,0,2021,2026
-1145209,Nathan Amanatidis,7831,Brisbane Roar,Right Winger,20,Australia,22,5,3,7,120,50,1584,5,3,34,16,4,7,2022,2026
-1326934,Niall Thom,7831,Brisbane Roar,Right Winger,20,Australia,39,4,2,2,27,11,332,1,0,2,0,0,0,2023,2026
+1336426,James Durrington,7831,Brisbane Roar,Attacking Midfield,20,Australia,47,3,1,2,24,3,152,0,0,0,0,0,0,2024,2026
+1116294,Justin Vidic,7831,Brisbane Roar,Centre-Forward,22,Australia,17,5,3,3,118,64,2449,13,3,81,28,10,0,2022,2026
+1158287,Jacob Brazete,875,Adelaide United,Left Winger,20,Australia,21,6,4,5,152,66,2669,2,3,43,17,1,0,2021,2026
+1145209,Nathan Amanatidis,7831,Brisbane Roar,Right Winger,20,Australia,22,5,3,7,121,51,1612,5,3,37,16,4,7,2022,2026
+1326934,Niall Thom,7831,Brisbane Roar,Right Winger,20,Australia,39,4,2,2,28,11,332,1,0,2,0,0,0,2023,2026
 160740,Ben Halloran,7831,Brisbane Roar,Right Winger,33,Australia,27,16,8,16,560,339,23179,51,36,256,88,56,6,2010,2025
 183298,Chris Long,7831,Brisbane Roar,Centre-Forward,30,England,9,16,12,24,668,373,21344,88,23,332,123,40,7,2010,2025
 703624,Michael Ruhs,7831,Brisbane Roar,Centre-Forward,22,Australia,19,8,7,7,192,135,6244,23,8,146,59,29,2,2018,2025
-1110879,Dylan Peraić-Cullen,6954,Central Coast Mariners,Goalkeeper,20,Australia,40,5,2,10,188,52,4665,0,0,0,0,2,3,2022,2026
-51975,Andrew Redmayne,6954,Central Coast Mariners,Goalkeeper,37,Australia,30,20,5,11,630,358,31972,0,0,0,0,12,6,2007,2026
-1254339,Jai Ajanovic,6954,Central Coast Mariners,Goalkeeper,18,Australia,50,4,2,9,152,16,1385,0,0,0,0,0,16,2023,2026
-795253,Lucas Mauragis,6954,Central Coast Mariners,Left-Back,25,Australia,5,8,4,9,212,147,11422,7,15,102,29,17,12,2019,2026
-1001354,Brad Tapp,6954,Central Coast Mariners,Centre-Back,24,Malaysia,26,6,3,10,183,75,5765,3,3,21,5,8,3,2021,2026
-1109823,Nathan Paull,71085,Macarthur FC,Centre-Back,23,Australia,21,5,4,9,156,102,8099,7,2,69,21,10,9,2022,2026
-175699,Storm Roux,6954,Central Coast Mariners,Right-Back,33,New Zealand,15,15,3,16,525,376,28278,10,26,80,22,39,28,2012,2026
-145840,Trent Sainsbury,6954,Central Coast Mariners,Centre-Back,34,Australia,4,17,10,39,700,391,31780,22,11,78,26,78,64,2010,2026
+1110879,Dylan Peraić-Cullen,6954,Central Coast Mariners,Goalkeeper,20,Australia,40,5,2,10,189,52,4665,0,0,0,0,2,3,2022,2026
+51975,Andrew Redmayne,6954,Central Coast Mariners,Goalkeeper,37,Australia,30,20,5,11,631,359,32062,0,0,0,0,12,6,2007,2026
+1254339,Jai Ajanovic,6954,Central Coast Mariners,Goalkeeper,18,Australia,50,4,2,9,153,16,1385,0,0,0,0,0,16,2023,2026
+795253,Lucas Mauragis,6954,Central Coast Mariners,Left-Back,25,Australia,5,8,4,9,213,148,11512,7,16,102,29,17,12,2019,2026
+1001354,Brad Tapp,6954,Central Coast Mariners,Centre-Back,24,Malaysia,26,6,3,10,184,76,5855,3,3,21,5,8,3,2021,2026
+1109823,Nathan Paull,71085,Macarthur FC,Centre-Back,23,Australia,21,5,4,9,157,102,8099,7,2,69,21,10,9,2022,2026
+175699,Storm Roux,6954,Central Coast Mariners,Right-Back,33,New Zealand,15,15,3,16,526,377,28368,10,26,80,22,39,28,2012,2026
+145840,Trent Sainsbury,6954,Central Coast Mariners,Centre-Back,34,Australia,4,17,10,39,701,391,31780,22,11,78,26,78,64,2010,2026
 221713,James Donachie,6954,Central Coast Mariners,Centre-Back,32,Australia,2,15,9,14,463,293,24161,6,5,63,15,55,4,2011,2025
-1043709,Diesel Herrington,6954,Central Coast Mariners,Centre-Back,22,Australia,3,5,4,9,159,48,2994,1,0,3,1,6,2,2022,2026
-1089414,Noah McCann,6954,Central Coast Mariners,Centre-Back,21,Scotland,12,5,6,8,54,31,2554,2,0,2,0,2,2,2022,2026
-1121271,Jacob Nasso,7831,Brisbane Roar,Right-Back,20,Australia,2,4,3,3,31,14,537,1,0,16,6,2,0,2021,2026
-1111966,Will Kennedy,5551,Newcastle United Jets,Left-Back,21,Australia,16,5,4,5,139,50,2725,1,0,0,0,11,0,2022,2026
+1043709,Diesel Herrington,6954,Central Coast Mariners,Centre-Back,22,Australia,3,5,4,9,160,49,3084,1,0,3,1,6,2,2022,2026
+1089414,Noah McCann,6954,Central Coast Mariners,Centre-Back,21,Scotland,12,5,6,8,55,32,2644,3,0,3,1,2,2,2022,2026
+1121271,Jacob Nasso,7831,Brisbane Roar,Right-Back,20,Australia,2,4,3,3,32,14,537,1,0,16,6,2,0,2021,2026
+1111966,Will Kennedy,5551,Newcastle United Jets,Left-Back,21,Australia,16,5,4,5,140,50,2725,1,0,0,0,11,0,2022,2026
 1238274,Michael Paragalli,6954,Central Coast Mariners,Centre-Back,19,Australia,0,3,2,4,86,52,4239,3,1,0,0,7,0,2023,2025
-1385159,Shumba Mutokoyi,6954,Central Coast Mariners,Centre-Back,18,Australia,41,3,2,3,40,24,1429,0,0,0,0,3,0,2024,2026
-1271537,Haine Eames,6954,Central Coast Mariners,Attacking Midfield,18,Australia,6,4,2,9,112,74,4153,2,3,38,9,2,18,2023,2026
-471368,Alfie McCalmont,6954,Central Coast Mariners,Central Midfield,25,Northern Ireland,8,11,8,25,401,224,15755,25,15,187,54,27,27,2016,2026
-703638,Ali Auglah,6954,Central Coast Mariners,Right Winger,24,Iraq,72,9,7,9,174,102,6154,34,8,97,42,19,3,2018,2026
-959614,Harrison Steele,6954,Central Coast Mariners,Defensive Midfield,24,Australia,16,7,1,5,175,131,6596,5,1,26,8,15,0,2020,2026
-961642,Chris Donnell,6954,Central Coast Mariners,Central Midfield,22,Australia,8,6,5,17,146,109,7749,10,11,63,20,9,8,2021,2026
-1373017,Jesse Mantell,6954,Central Coast Mariners,Central Midfield,19,Australia,45,3,2,5,42,37,1378,1,0,4,2,3,5,2024,2026
+1385159,Shumba Mutokoyi,6954,Central Coast Mariners,Centre-Back,18,Australia,41,3,2,3,41,24,1429,0,0,0,0,3,0,2024,2026
+1271537,Haine Eames,6954,Central Coast Mariners,Attacking Midfield,18,Australia,6,4,2,9,113,75,4224,2,4,40,11,2,18,2023,2026
+471368,Alfie McCalmont,6954,Central Coast Mariners,Central Midfield,25,Northern Ireland,8,11,8,25,402,225,15845,25,15,187,54,27,27,2016,2026
+703638,Ali Auglah,6954,Central Coast Mariners,Right Winger,24,Iraq,72,9,7,9,175,103,6225,34,8,102,43,19,3,2018,2026
+959614,Harrison Steele,6954,Central Coast Mariners,Defensive Midfield,24,Australia,16,7,1,5,176,132,6622,5,1,26,8,15,0,2020,2026
+961642,Chris Donnell,6954,Central Coast Mariners,Central Midfield,22,Australia,8,6,5,17,147,110,7839,10,11,63,20,9,8,2021,2026
+1373017,Jesse Mantell,6954,Central Coast Mariners,Central Midfield,19,Australia,45,3,2,5,43,38,1382,1,0,4,2,3,5,2024,2026
 539836,Seth Clark,6954,Central Coast Mariners,Central Midfield,24,New Zealand,21,7,4,7,115,87,6290,8,5,0,0,6,5,2017,2025
 1273789,Alexi Houridis,6954,Central Coast Mariners,Attacking Midfield,17,Australia,0,3,2,4,44,13,513,1,0,0,0,1,3,2023,2025
 1373016,Laurence Taylor,6954,Central Coast Mariners,Central Midfield,18,Australia,42,2,2,3,47,27,1498,2,1,0,0,6,0,2024,2025
-505466,Kaito Taniguchi,6954,Central Coast Mariners,Centre-Forward,29,Japan,17,12,6,6,364,298,18496,87,22,263,88,1,0,2013,2026
-1413345,Oliver O'Carroll,6954,Central Coast Mariners,Central Midfield,17,Australia,44,3,2,7,42,21,1154,2,6,6,3,1,14,2024,2026
-1107973,Sabit Ngor,7831,Brisbane Roar,Right Winger,25,Australia,19,7,5,9,145,116,6901,24,11,78,31,17,0,2020,2026
+505466,Kaito Taniguchi,6954,Central Coast Mariners,Centre-Forward,29,Japan,17,12,6,6,365,299,18541,87,22,263,88,1,0,2013,2026
+1413345,Oliver O'Carroll,6954,Central Coast Mariners,Central Midfield,17,Australia,44,3,2,7,43,22,1218,2,6,6,3,1,14,2024,2026
+1107973,Sabit Ngor,7831,Brisbane Roar,Right Winger,25,Australia,19,7,5,9,146,117,6991,24,11,79,31,18,0,2020,2026
 559806,Ryan Edmondson,6954,Central Coast Mariners,Centre-Forward,24,England,0,9,11,25,381,222,10700,35,10,230,99,17,3,2017,2025
-1110715,Bailey Brandtman,6954,Central Coast Mariners,Left Winger,21,Australia,37,5,2,7,179,101,5260,14,16,85,23,16,1,2022,2026
-1176547,Oliver Lavale,6954,Central Coast Mariners,Centre-Forward,21,Australia,9,5,3,4,91,44,2831,12,0,25,15,3,0,2022,2026
+1110715,Bailey Brandtman,6954,Central Coast Mariners,Left Winger,21,Australia,37,5,2,7,180,102,5346,14,16,89,23,16,1,2022,2026
+1176547,Oliver Lavale,6954,Central Coast Mariners,Centre-Forward,21,Australia,9,5,3,4,92,45,2917,14,0,27,17,3,0,2022,2026
 1110710,Nicholas Duarte,6954,Central Coast Mariners,Centre-Forward,21,Australia,0,6,4,9,193,84,4173,11,5,41,8,17,0,2020,2025
-1238281,Arthur De Lima,6954,Central Coast Mariners,Right Winger,19,Australia,22,4,2,6,123,62,3429,13,1,27,10,2,8,2023,2026
-1110942,Abdul Faisal,6954,Central Coast Mariners,Left Winger,19,Iraq,0,5,5,6,130,88,3843,8,5,31,11,8,7,2022,2026
-1413330,Luke Becvinovski,6954,Central Coast Mariners,Centre-Forward,17,Australia,43,3,3,9,59,33,1541,6,0,14,5,1,20,2024,2026
+1238281,Arthur De Lima,6954,Central Coast Mariners,Right Winger,19,Australia,22,4,2,6,124,63,3448,13,1,27,10,2,8,2023,2026
+1110942,Abdul Faisal,6954,Central Coast Mariners,Left Winger,19,Iraq,0,5,5,7,131,88,3843,8,5,31,11,8,7,2022,2026
+1413330,Luke Becvinovski,6954,Central Coast Mariners,Centre-Forward,17,Australia,43,3,3,9,60,34,1560,6,0,14,5,1,20,2024,2026
 485792,Christian Theoharous,6954,Central Coast Mariners,Left Winger,25,Australia,7,10,5,10,328,167,5392,12,12,96,41,30,2,2016,2025
 1516176,Ben Trenberth,8445,Wellington Phoenix,Attacking Midfield,16,New Zealand,32,2,1,5,45,26,1872,4,0,1,0,3,7,2024,2025
-897282,Everton O'Leary,118373,Auckland FC,Right-Back,22,New Zealand,0,6,4,10,232,128,8977,4,6,0,0,10,10,2020,2025
-1405679,William Gross,118373,Auckland FC,Left-Back,19,New Zealand,0,3,3,4,37,26,1827,0,0,0,0,1,0,2024,2026
-1092671,Marley Leuluai,118373,Auckland FC,Defensive Midfield,20,New Zealand,0,5,7,14,104,40,2030,0,0,2,0,4,4,2022,2026
-1154164,James Overy,8054,Sydney FC,Right-Back,19,Australia,2,3,3,11,121,54,2951,1,6,15,6,2,11,2024,2026
-811400,Jake Hollman,8054,Sydney FC,Attacking Midfield,25,Australia,15,8,4,15,259,141,8179,20,10,179,64,25,12,2019,2026
+897282,Everton O'Leary,118373,Auckland FC,Right-Back,22,New Zealand,0,7,4,10,233,128,8977,4,6,0,0,10,10,2020,2026
+1405679,William Gross,118373,Auckland FC,Left-Back,19,New Zealand,0,3,3,4,39,26,1827,0,0,0,0,1,0,2024,2026
+1092671,Marley Leuluai,118373,Auckland FC,Defensive Midfield,20,New Zealand,0,5,7,14,105,41,2044,0,0,2,0,4,4,2022,2026
+1154164,James Overy,8054,Sydney FC,Right-Back,19,Australia,2,3,3,11,122,54,2951,1,6,15,6,2,11,2024,2026
+811400,Jake Hollman,8054,Sydney FC,Attacking Midfield,25,Australia,15,8,4,15,260,142,8192,20,10,180,64,25,12,2019,2026
 1274989,Sam Lancaster,8054,Sydney FC,Central Midfield,19,Australia,0,4,2,3,87,53,2736,0,1,0,0,3,0,2023,2026
-957466,Oriola Sunday,8054,Sydney FC,Centre-Forward,23,Nigeria,9,6,4,8,214,114,7120,21,12,119,43,13,0,2021,2026
-1575937,Zach Harrison,8054,Sydney FC,Attack,16,Australia,18,2,1,2,8,0,0,0,0,0,0,0,0,2025,2026
+957466,Oriola Sunday,8054,Sydney FC,Centre-Forward,23,Nigeria,9,6,4,8,215,115,7186,21,12,120,43,13,0,2021,2026
+1575937,Zach Harrison,8054,Sydney FC,Attack,16,Australia,18,2,1,2,9,0,0,0,0,0,0,0,0,2025,2026
 1273796,Jonty Benfield,25580,Melbourne City FC,Goalkeeper,18,Australia,0,3,1,5,16,0,0,0,0,0,0,0,0,2023,2026
-445000,Matheus Rossetto,25580,Melbourne City FC,Central Midfield,30,Brazil,5,13,6,22,606,294,17999,12,9,87,27,30,0,2014,2026
-194909,Julio Cascante,25580,Melbourne City FC,Centre-Back,33,Costa Rica,18,14,7,28,729,331,25417,21,10,137,45,60,21,2011,2026
-232964,Emiliano Marcondes,25580,Melbourne City FC,Attacking Midfield,31,Denmark,10,16,9,23,754,371,20666,76,44,259,106,34,30,2011,2026
-255729,Awer Mabil,25580,Melbourne City FC,Left Winger,31,Australia,11,15,11,35,665,419,22497,64,70,345,130,34,44,2012,2026
-1484877,Luka Demuth,25580,Melbourne City FC,Defensive Midfield,16,Australia,0,2,2,6,34,18,953,1,0,1,1,2,12,2025,2026
-1594872,Denver Minster,875,Adelaide United,Left-Back,16,Australia,88,1,1,2,13,0,0,0,0,0,0,0,0,2026,2026
-1594871,Mitchell Smith,875,Adelaide United,Centre-Forward,19,Australia,27,1,1,2,13,8,343,1,0,12,5,0,0,2026,2026
-1279262,Daniel Solsky,970,Perth Glory,Goalkeeper,23,Australia,29,4,4,6,93,53,4770,0,0,0,0,4,0,2023,2026
-734487,Calem Nieuwenhof,970,Perth Glory,Defensive Midfield,25,Australia,28,8,5,16,278,100,6745,9,6,77,25,18,7,2019,2026
-1233818,Cher Deng,970,Perth Glory,Centre-Back,21,Australia,18,4,5,6,61,44,3533,1,0,10,3,5,0,2023,2026
-1603333,Pieter Jacobsz,970,Perth Glory,Centre-Forward,25,Australia,17,1,1,1,7,7,503,0,0,0,0,1,0,2026,2026
-1544725,Sebastian Kukucka,970,Perth Glory,Right Winger,18,Australia,11,2,2,3,38,24,1456,4,2,3,1,0,0,2025,2026
+445000,Matheus Rossetto,25580,Melbourne City FC,Central Midfield,30,Brazil,5,13,6,22,607,295,18088,12,9,87,27,30,0,2014,2026
+194909,Julio Cascante,25580,Melbourne City FC,Centre-Back,33,Costa Rica,18,14,7,28,730,332,25507,21,10,137,45,60,21,2011,2026
+232964,Emiliano Marcondes,25580,Melbourne City FC,Attacking Midfield,31,Denmark,10,16,9,23,755,372,20755,76,44,260,106,34,30,2011,2026
+255729,Awer Mabil,25580,Melbourne City FC,Left Winger,31,Australia,11,15,11,35,666,420,22558,64,70,345,130,34,44,2012,2026
+1484877,Luka Demuth,25580,Melbourne City FC,Defensive Midfield,16,Australia,0,2,2,6,35,18,953,1,0,1,1,2,12,2025,2026
+1594872,Denver Minster,875,Adelaide United,Left-Back,16,Australia,88,1,1,2,14,0,0,0,0,0,0,0,0,2026,2026
+1594871,Mitchell Smith,875,Adelaide United,Centre-Forward,19,Australia,27,1,1,2,14,8,343,1,0,12,5,0,0,2026,2026
+1279262,Daniel Solsky,970,Perth Glory,Goalkeeper,23,Australia,29,4,4,6,94,54,4860,0,0,0,0,4,0,2023,2026
+734487,Calem Nieuwenhof,970,Perth Glory,Defensive Midfield,25,Australia,28,8,5,16,279,100,6745,9,6,77,25,18,7,2019,2026
+1233818,Cher Deng,970,Perth Glory,Centre-Back,21,Australia,18,4,5,6,62,44,3533,1,0,10,3,5,0,2023,2026
+1544725,Sebastian Kukucka,970,Perth Glory,Right Winger,18,Australia,11,2,2,3,39,25,1457,4,2,3,1,0,0,2025,2026
+1603333,Pieter Jacobsz,970,Perth Glory,Centre-Forward,25,Australia,17,1,1,1,8,8,563,0,0,0,0,1,0,2026,2026
 1571708,Louis Sollitt,970,Perth Glory,Centre-Forward,19,Australia,37,1,1,1,2,2,15,0,0,0,0,0,0,2026,2026
-188113,Tatsuki Nara,71085,Macarthur FC,Centre-Back,33,Japan,3,17,8,17,741,375,31974,8,2,54,19,58,3,2010,2026
-718207,Adam Pavlesic,71085,Macarthur FC,Goalkeeper,24,Australia,50,10,6,14,343,104,9244,0,0,0,0,3,8,2017,2026
-1069960,Musa Touré,71085,Macarthur FC,Centre-Forward,21,Australia,99,5,6,15,177,62,2684,13,1,66,25,7,12,2022,2026
-1129403,Dylan Rose,71085,Macarthur FC,Defensive Midfield,20,Australia,18,6,3,6,173,98,6518,1,1,1,1,22,1,2021,2026
-567150,Kai Kennedy,71085,Macarthur FC,Left Winger,24,Scotland,6,10,11,18,327,215,14916,28,45,185,96,27,15,2017,2026
-1249078,Angus Reid,5551,Newcastle United Jets,Centre-Back,19,Australia,61,3,2,3,66,17,404,0,0,0,0,0,0,2023,2026
-1530071,Julian Recchia,5551,Newcastle United Jets,Attacking Midfield,18,Australia,27,2,2,3,32,22,980,0,1,4,0,2,0,2025,2026
-1356496,Nicholas Badolato,5551,Newcastle United Jets,Central Midfield,19,Australia,52,3,2,3,71,30,1885,1,0,1,0,3,0,2023,2026
-1469323,Jesse Hill,5551,Newcastle United Jets,Right Winger,19,Australia,64,2,2,3,16,2,61,0,0,1,0,0,0,2024,2026
-1423160,Oscar Gonzalez,5551,Newcastle United Jets,Centre-Forward,18,Australia,26,3,2,6,52,19,672,6,1,0,0,2,0,2024,2026
-1525648,Jake Goodwin,5551,Newcastle United Jets,Centre-Forward,19,Australia,54,2,1,3,10,0,0,0,0,0,0,0,0,2025,2026
+188113,Tatsuki Nara,71085,Macarthur FC,Centre-Back,33,Japan,3,17,8,17,742,376,32064,8,2,57,19,58,3,2010,2026
+718207,Adam Pavlesic,71085,Macarthur FC,Goalkeeper,24,Australia,50,10,6,14,344,106,9424,0,0,0,0,3,8,2017,2026
+1129403,Dylan Rose,71085,Macarthur FC,Defensive Midfield,20,Australia,18,6,3,6,174,98,6518,1,1,1,1,22,1,2021,2026
+1069960,Musa Touré,71085,Macarthur FC,Centre-Forward,21,Australia,99,5,6,15,178,62,2684,13,1,66,25,7,12,2022,2026
+567150,Kai Kennedy,71085,Macarthur FC,Left Winger,24,Scotland,6,10,11,18,328,216,14995,29,45,188,98,27,15,2017,2026
+877945,Henry Gray,8445,Wellington Phoenix,Goalkeeper,21,New Zealand,13,7,8,19,238,113,10011,0,0,1,1,11,9,2020,2026
+1036209,Dylan Gardiner,8445,Wellington Phoenix,Centre-Back,20,New Zealand,34,6,3,8,162,93,7243,3,0,0,0,14,7,2021,2026
+739675,Bryce Duke,8445,Wellington Phoenix,Right Winger,25,United States,7,8,7,10,292,185,9846,9,21,125,42,19,0,2019,2026
+396561,Max Anderson,8445,Wellington Phoenix,Central Midfield,25,Scotland,8,11,6,15,348,213,13760,17,13,125,47,27,1,2016,2026
+724808,Riley Bidois,8445,Wellington Phoenix,Centre-Forward,24,New Zealand,11,8,6,14,212,136,7568,60,13,84,48,13,3,2019,2026
+1147437,Luke Mitchell,8445,Wellington Phoenix,Right Winger,20,New Zealand,35,5,4,6,115,95,5645,8,0,3,0,7,3,2022,2026
+1413350,Marcus Savic,36100,Western Sydney Wanderers,Centre-Back,17,Australia,35,3,2,8,71,25,1311,1,2,2,0,3,18,2024,2026
+1484876,Emile Katrib,36100,Western Sydney Wanderers,Right-Back,17,Australia,25,2,2,9,63,29,1829,1,7,0,0,2,18,2025,2026
+794777,Nicolas Milanovic,36100,Western Sydney Wanderers,Right Winger,25,Australia,14,7,4,13,226,152,7517,37,15,263,108,25,8,2020,2026
+1387679,Joshua Cetinic,36100,Western Sydney Wanderers,Central Midfield,18,Australia,28,3,2,8,67,22,1527,1,0,0,0,3,2,2024,2026
 1373941,John Radimisis,7006,Melbourne Victory,Defender,19,Australia,0,2,2,4,24,19,1381,0,0,0,0,2,0,2024,2026
-1413324,William Kengni,7006,Melbourne Victory,Left-Back,17,Australia,28,3,1,7,49,9,691,0,0,0,0,0,9,2024,2026
+1413324,William Kengni,7006,Melbourne Victory,Left-Back,17,Australia,28,3,1,7,50,9,691,0,0,0,0,0,9,2024,2026
 1633926,Theodore Limberis,7006,Melbourne Victory,Attack,19,Australia,0,1,1,1,1,1,11,0,0,0,0,0,0,2026,2026
-1373953,Malik Olukhale,7006,Melbourne Victory,Right Winger,17,Australia,24,3,2,8,53,13,341,1,1,0,0,0,6,2024,2026
-877945,Henry Gray,8445,Wellington Phoenix,Goalkeeper,21,New Zealand,13,7,8,19,237,112,9921,0,0,1,1,11,9,2020,2026
-1036209,Dylan Gardiner,8445,Wellington Phoenix,Centre-Back,20,New Zealand,34,6,3,8,161,93,7243,3,0,0,0,14,7,2021,2026
-739675,Bryce Duke,8445,Wellington Phoenix,Right Winger,25,United States,7,8,7,10,291,184,9762,9,21,124,42,19,0,2019,2026
-396561,Max Anderson,8445,Wellington Phoenix,Central Midfield,25,Scotland,8,11,6,15,347,212,13692,17,13,124,47,27,1,2016,2026
-724808,Riley Bidois,8445,Wellington Phoenix,Centre-Forward,24,New Zealand,11,8,6,14,211,135,7539,60,13,84,48,13,3,2019,2026
-1147437,Luke Mitchell,8445,Wellington Phoenix,Right Winger,20,New Zealand,35,5,4,6,114,94,5623,8,0,3,0,7,3,2022,2026
-1484876,Emile Katrib,36100,Western Sydney Wanderers,Defender,17,Australia,25,2,2,9,62,29,1829,1,7,0,0,2,18,2025,2026
-1413350,Marcus Savic,36100,Western Sydney Wanderers,Centre-Back,17,Australia,35,3,2,8,70,24,1232,1,2,2,0,3,18,2024,2026
-794777,Nicolas Milanovic,36100,Western Sydney Wanderers,Right Winger,25,Australia,14,7,4,13,225,151,7447,36,15,260,106,25,8,2020,2026
-1387679,Joshua Cetinic,36100,Western Sydney Wanderers,Central Midfield,18,Australia,28,3,2,8,66,22,1527,1,0,0,0,3,2,2024,2026
-1336427,George Plusnin,7831,Brisbane Roar,Goalkeeper,18,Australia,40,2,1,5,17,10,900,0,1,0,0,0,4,2025,2026
-95076,Tom Aldred,7831,Brisbane Roar,Centre-Back,36,Scotland,5,19,13,20,751,483,41860,24,7,147,40,92,0,2008,2026
-589458,Tate Russell,7831,Brisbane Roar,Right-Back,27,Australia,13,10,4,7,242,142,10345,8,7,75,24,9,4,2017,2026
-118451,Tae-hee Nam,7831,Brisbane Roar,Attacking Midfield,35,"Korea, South",10,18,6,26,827,554,40737,142,107,279,111,34,60,2009,2026
-528888,Tyrese Francois,7831,Brisbane Roar,Central Midfield,26,Australia,8,10,7,19,508,153,11714,6,6,78,14,14,9,2017,2026
-1378246,Archie Mitchell,7831,Brisbane Roar,Left-Back,17,Australia,53,2,1,6,25,11,886,0,2,2,0,1,10,2025,2026
-536519,Virgiliu Postolachi,7831,Brisbane Roar,Centre-Forward,26,Moldova,9,12,12,31,462,287,14273,35,11,198,64,18,42,2015,2026
-595096,Marko Ilic,7831,Brisbane Roar,Left Winger,27,Germany,11,9,4,9,256,203,11830,37,31,13,6,19,0,2018,2026
-1333552,Max Court,7831,Brisbane Roar,Attacking Midfield,17,Australia,21,4,3,11,112,46,1830,8,3,9,2,1,13,2023,2026
-1567445,Taj Sorensen,7831,Brisbane Roar,Attack,17,Australia,38,2,1,2,7,0,0,0,0,0,0,0,0,2025,2026
-1400027,Abubakar Rufai,6954,Central Coast Mariners,Goalkeeper,18,Nigeria,20,3,2,4,24,7,541,0,0,0,0,1,1,2024,2026
-1475754,Will Martin,6954,Central Coast Mariners,Goalkeeper,16,New Zealand,0,3,1,3,22,1,90,0,0,0,0,0,1,2024,2026
-1407158,Callum McCaskey,6954,Central Coast Mariners,Centre-Back,17,Australia,46,3,2,5,14,6,321,0,0,2,0,1,4,2024,2026
-1533960,Stevan Rujak,6954,Central Coast Mariners,Left-Back,17,Australia,47,2,1,3,16,6,327,0,0,0,0,0,6,2025,2026
-1435608,Gabriel Tilo,6954,Central Coast Mariners,Right-Back,18,Australia,49,3,2,6,53,38,2033,3,1,3,1,2,1,2024,2026
-1407114,Ty Mckibbin,6954,Central Coast Mariners,Defensive Midfield,19,Australia,51,2,2,2,29,14,592,0,0,0,0,0,0,2024,2026
-659331,John-Kymani Gordon,6954,Central Coast Mariners,Left Winger,23,England,11,9,10,17,296,188,9079,24,5,180,61,12,1,2018,2026
-732867,Presley Ortiz,6954,Central Coast Mariners,Centre-Forward,23,Australia,17,5,4,7,146,125,8254,59,8,69,31,7,2,2022,2026
-1273794,Alex Bolton,6954,Central Coast Mariners,Left Winger,18,Australia,39,4,1,7,29,18,1152,0,1,3,1,3,13,2023,2026
-1615974,Isaac Kwon,6954,Central Coast Mariners,Left Winger,18,Australia,52,1,1,1,5,2,58,0,0,0,0,0,0,2026,2026
-1510203,Daniel Scarlett,6954,Central Coast Mariners,Attack,19,Jamaica,21,2,2,2,27,17,515,1,0,0,0,0,0,2025,2026
-1370051,Taiyo Hisamatsu,6954,Central Coast Mariners,Left Winger,19,Japan,23,3,2,2,52,40,3183,7,13,0,0,4,0,2024,2026
-1329719,Max Naylor,6954,Central Coast Mariners,Centre-Forward,18,Australia,42,3,1,3,9,2,41,0,0,0,0,0,1,2024,2026
-1570944,Noah Hooper,6954,Central Coast Mariners,Left Winger,16,Australia,48,1,1,1,7,0,0,0,0,0,0,0,0,2026,2026
+1373953,Malik Olukhale,7006,Melbourne Victory,Right Winger,17,Australia,24,3,2,8,54,14,342,1,1,0,0,0,6,2024,2026
+1249078,Angus Reid,5551,Newcastle United Jets,Centre-Back,19,Australia,61,3,2,3,67,17,404,0,0,0,0,0,0,2023,2026
+1530071,Julian Recchia,5551,Newcastle United Jets,Attacking Midfield,18,Australia,27,2,2,3,33,23,1011,0,1,4,0,2,0,2025,2026
+1356496,Nicholas Badolato,5551,Newcastle United Jets,Central Midfield,19,Australia,52,3,2,3,72,30,1885,1,0,1,0,3,0,2023,2026
+1469323,Jesse Hill,5551,Newcastle United Jets,Right Winger,19,Australia,64,2,2,3,17,2,61,0,0,1,0,0,0,2024,2026
+1423160,Oscar Gonzalez,5551,Newcastle United Jets,Centre-Forward,18,Australia,26,3,2,6,53,19,672,6,1,0,0,2,0,2024,2026
+1525648,Jake Goodwin,5551,Newcastle United Jets,Centre-Forward,19,Australia,54,2,1,3,11,0,0,0,0,0,0,0,0,2025,2026
+1336427,George Plusnin,7831,Brisbane Roar,Goalkeeper,18,Australia,40,2,1,5,18,11,990,0,1,0,0,0,4,2025,2026
+589458,Tate Russell,7831,Brisbane Roar,Right-Back,27,Australia,13,10,4,7,243,143,10435,8,7,76,24,9,4,2017,2026
+95076,Tom Aldred,7831,Brisbane Roar,Centre-Back,36,Scotland,5,19,13,20,752,484,41950,24,7,147,40,92,0,2008,2026
+1567444,Nelson Deng,7831,Brisbane Roar,Defender,18,Australia,0,1,1,1,1,0,0,0,0,0,0,0,0,2026,2026
+528888,Tyrese Francois,7831,Brisbane Roar,Central Midfield,26,Australia,8,10,7,19,509,154,11784,6,6,78,14,14,9,2017,2026
+118451,Tae-hee Nam,7831,Brisbane Roar,Attacking Midfield,35,"Korea, South",10,18,6,26,828,555,40820,142,107,280,112,34,60,2009,2026
+1378246,Archie Mitchell,7831,Brisbane Roar,Left-Back,17,Australia,53,2,1,6,26,11,886,0,2,2,0,1,10,2025,2026
+536519,Virgiliu Postolachi,7831,Brisbane Roar,Centre-Forward,26,Moldova,9,12,12,31,463,288,14335,35,11,198,64,18,42,2015,2026
+595096,Marko Ilic,7831,Brisbane Roar,Left Winger,27,Germany,11,9,4,9,257,204,11901,37,31,13,6,20,0,2018,2026
+1333552,Max Court,7831,Brisbane Roar,Attacking Midfield,17,Australia,21,4,3,11,113,46,1830,8,3,9,2,1,13,2023,2026
+1567445,Taj Sorensen,7831,Brisbane Roar,Attack,17,Australia,38,2,1,2,8,0,0,0,0,0,0,0,0,2025,2026
+1400027,Abubakar Rufai,6954,Central Coast Mariners,Goalkeeper,18,Nigeria,20,3,2,4,25,7,541,0,0,0,0,1,1,2024,2026
+1475754,Will Martin,6954,Central Coast Mariners,Goalkeeper,16,New Zealand,0,3,1,3,23,1,90,0,0,0,0,0,1,2024,2026
+1407158,Callum McCaskey,6954,Central Coast Mariners,Centre-Back,17,Australia,46,3,2,5,15,6,321,0,0,2,0,1,4,2024,2026
+1533960,Stevan Rujak,6954,Central Coast Mariners,Left-Back,17,Australia,47,2,1,3,17,6,327,0,0,0,0,0,6,2025,2026
+1435608,Gabriel Tilo,6954,Central Coast Mariners,Right-Back,18,Australia,49,3,2,6,54,38,2033,3,1,3,1,2,1,2024,2026
+1407114,Ty Mckibbin,6954,Central Coast Mariners,Defensive Midfield,19,Australia,51,2,2,2,30,14,592,0,0,0,0,0,0,2024,2026
+659331,John-Kymani Gordon,6954,Central Coast Mariners,Left Winger,23,England,11,9,10,17,297,188,9079,24,5,180,61,12,1,2018,2026
+1273794,Alex Bolton,6954,Central Coast Mariners,Left Winger,18,Australia,39,4,1,7,30,18,1152,0,1,3,1,3,13,2023,2026
+732867,Presley Ortiz,6954,Central Coast Mariners,Centre-Forward,23,Australia,17,5,4,7,147,126,8258,59,8,69,31,7,2,2022,2026
+1615974,Isaac Kwon,6954,Central Coast Mariners,Left Winger,18,Australia,52,1,1,1,6,2,58,0,0,0,0,0,0,2026,2026
+1510203,Daniel Scarlett,6954,Central Coast Mariners,Attack,19,Jamaica,21,2,2,2,28,17,515,1,0,0,0,0,0,2025,2026
+1370051,Taiyo Hisamatsu,6954,Central Coast Mariners,Left Winger,19,Japan,23,3,2,2,53,40,3183,7,13,0,0,4,0,2024,2026
+1329719,Max Naylor,6954,Central Coast Mariners,Centre-Forward,18,Australia,42,3,1,3,10,2,41,0,0,0,0,0,1,2024,2026
+1570944,Noah Hooper,6954,Central Coast Mariners,Left Winger,16,Australia,48,1,1,1,8,0,0,0,0,0,0,0,0,2026,2026

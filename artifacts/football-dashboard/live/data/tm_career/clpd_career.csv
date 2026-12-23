@@ -4,12 +4,6 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 950591,Benjamín Morales,2023,CLIY,13259,False,3,1,0,90,0,0,0,0,0
 950591,Benjamín Morales,2021,CH1C,2433,False,2,0,0,0,0,0,0,0,0
 950591,Benjamín Morales,2020,CLPD,2433,False,1,0,0,0,0,0,0,0,0
-1242977,Martín Ramírez Alfaro,2025,CLPD,14604,False,12,0,0,0,0,0,0,0,0
-1242977,Martín Ramírez Alfaro,2025,CLLC,14604,False,6,0,0,0,0,0,0,0,0
-1242977,Martín Ramírez Alfaro,2025,CH1C,14604,False,3,1,0,1,0,0,0,0,0
-1242977,Martín Ramírez Alfaro,2024,CL2P,14604,False,6,2,0,10,0,0,0,0,0
-1242977,Martín Ramírez Alfaro,2024,CL2B,14604,False,15,0,0,0,0,0,0,0,0
-1242977,Martín Ramírez Alfaro,2024,CH1C,14604,False,1,0,0,0,0,0,0,0,0
 950627,Francisco Rivera,2025,CLPD,2433,False,7,0,0,0,0,0,0,0,0
 950627,Francisco Rivera,2025,CLLC,2433,False,2,0,0,0,0,0,0,0,0
 950627,Francisco Rivera,2025,CL2F,31295,False,12,7,0,306,0,0,0,0,0
@@ -18,6 +12,12 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 950627,Francisco Rivera,2024,CH1C,20514,False,6,0,0,0,0,0,0,0,0
 950627,Francisco Rivera,2023,CLIY,13259,False,3,3,0,216,0,1,0,0,0
 950627,Francisco Rivera,2020,CLPD,2433,False,1,1,0,63,0,0,0,0,0
+1242977,Martín Ramírez Alfaro,2025,CLPD,14604,False,12,0,0,0,0,0,0,0,0
+1242977,Martín Ramírez Alfaro,2025,CLLC,14604,False,6,0,0,0,0,0,0,0,0
+1242977,Martín Ramírez Alfaro,2025,CH1C,14604,False,3,1,0,1,0,0,0,0,0
+1242977,Martín Ramírez Alfaro,2024,CL2P,14604,False,6,2,0,10,0,0,0,0,0
+1242977,Martín Ramírez Alfaro,2024,CL2B,14604,False,15,0,0,0,0,0,0,0,0
+1242977,Martín Ramírez Alfaro,2024,CH1C,14604,False,1,0,0,0,0,0,0,0,0
 1202655,Dilan Acevedo,2025,CL2B,19027,False,30,1,0,24,0,0,0,0,0
 1202655,Dilan Acevedo,2025,CH1C,19027,False,8,1,0,38,0,0,0,0,0
 1202655,Dilan Acevedo,2024,CHI3,39607,False,23,14,0,1000,0,1,0,0,0
@@ -194,7 +194,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 844446,Martín Ballesteros,2025,CS,6363,False,7,0,0,0,0,0,0,0,0
 844446,Martín Ballesteros,2025,CLPD,6363,False,16,0,0,0,0,0,0,0,0
 844446,Martín Ballesteros,2025,CLLC,6363,False,6,0,0,0,0,0,0,0,0
-844446,Martín Ballesteros,2025,CL2F,95713,False,12,6,0,540,0,0,0,0,0
+844446,Martín Ballesteros,2025,CL2F,95713,False,12,7,0,630,0,0,0,0,0
 844446,Martín Ballesteros,2025,CH1C,6363,False,6,0,0,0,0,0,0,0,0
 844446,Martín Ballesteros,2024,CLPD,20514,False,30,0,0,0,0,0,0,0,0
 844446,Martín Ballesteros,2024,CH1C,20514,False,8,0,0,0,0,0,0,0,0
@@ -477,7 +477,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 718213,Lucas Assadi,2018,17WC,48616,True,4,1,0,4,0,0,0,0,0
 1224310,Byron Navarro,2025,CLPD,7020,False,15,3,0,87,0,0,2,0,0
 1224310,Byron Navarro,2025,CLLC,7020,False,6,0,0,0,0,0,0,0,0
-1224310,Byron Navarro,2025,CL2F,95053,False,12,3,0,120,0,0,0,0,0
+1224310,Byron Navarro,2025,CL2F,95053,False,12,4,0,134,0,0,0,0,0
 1224310,Byron Navarro,2025,CH1C,7020,False,6,0,0,0,0,0,0,0,0
 1224310,Byron Navarro,2024,CS,7020,False,1,0,0,0,0,0,0,0,0
 1224310,Byron Navarro,2024,CLPD,7020,False,30,2,0,90,0,0,1,1,0
@@ -489,7 +489,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1037241,Matías Alvarado,2025,CLPD,11004,False,15,0,0,0,0,0,0,0,0
 1037241,Matías Alvarado,2025,CLLC,11004,False,8,0,0,0,0,0,0,0,0
 1037241,Matías Alvarado,2025,CLI,11004,False,6,0,0,0,0,0,0,0,0
-1037241,Matías Alvarado,2025,CL2F,14753,False,12,1,0,60,0,0,0,0,0
+1037241,Matías Alvarado,2025,CL2F,14753,False,12,2,0,123,0,0,0,0,0
 1037241,Matías Alvarado,2025,CH1C,11004,False,5,1,0,6,0,0,0,0,0
 1037241,Matías Alvarado,2024,CLPD,11004,False,30,0,0,0,0,0,0,0,0
 1037241,Matías Alvarado,2024,CH1C,11004,False,10,3,0,101,0,1,1,0,0
@@ -629,7 +629,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1119925,Oliver Ramis,2025,CS,17482,False,1,0,0,0,0,0,0,0,0
 1119925,Oliver Ramis,2025,CLPD,17482,False,20,0,0,0,0,0,0,0,0
 1119925,Oliver Ramis,2025,CLLC,17482,False,6,3,0,106,0,0,0,0,1
-1119925,Oliver Ramis,2025,CL2F,20748,False,11,5,0,184,0,0,0,0,0
+1119925,Oliver Ramis,2025,CL2F,20748,False,11,8,0,378,0,0,0,0,1
 1119925,Oliver Ramis,2025,CH1C,17482,False,6,1,0,90,0,0,0,0,0
 1119925,Oliver Ramis,2024,CLPD,17482,False,19,0,0,0,0,0,0,0,0
 1119925,Oliver Ramis,2024,CH1C,17482,False,3,2,0,82,0,0,0,0,1
@@ -725,7 +725,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1371007,Cristóbal Zambrano,2025,CH1C,14604,False,2,1,0,43,0,0,0,0,0
 1371007,Cristóbal Zambrano,2024,CL2B,5622,False,30,0,0,0,0,0,0,0,0
 1371007,Cristóbal Zambrano,2024,CH1C,5622,False,6,0,0,0,0,0,0,0,0
-549273,Rodrigo Holgado,2026,MYS1,14320,False,2,0,0,0,0,0,0,0,0
+549273,Rodrigo Holgado,2026,MYS1,14320,False,3,0,0,0,0,0,0,0,0
 549273,Rodrigo Holgado,2025,FS,15738,True,2,1,0,82,0,0,0,0,0
 549273,Rodrigo Holgado,2025,COLP,2352,False,4,0,2,0,0,0,0,0,0
 549273,Rodrigo Holgado,2025,CLPD,11004,False,27,3,21,83,0,0,7,2,0
@@ -1277,53 +1277,53 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 950598,Miguel Toledo,2024,CH1C,2433,False,2,0,0,0,0,0,0,0,0
 950598,Miguel Toledo,2023,CLIY,13259,False,3,0,0,0,0,0,0,0,0
 950598,Miguel Toledo,2020,CLPD,2433,False,1,1,0,63,0,0,0,0,0
-538281,Víctor Méndez,2026,FS,3700,True,5,3,0,125,0,0,0,0,0
-538281,Víctor Méndez,2025,FS,3700,True,7,2,0,88,0,1,0,0,0
-538281,Víctor Méndez,2025,CLPD,2433,False,30,28,0,2475,2,6,20,6,3
-538281,Víctor Méndez,2025,CLLC,2433,False,6,5,1,450,0,0,0,0,0
-538281,Víctor Méndez,2025,CH1C,2433,False,13,8,4,608,0,4,1,0,2
-538281,Víctor Méndez,2024,RUP,2696,False,3,3,0,242,0,0,0,0,0
-538281,Víctor Méndez,2024,RUP,2410,False,3,0,1,0,0,0,0,0,0
-538281,Víctor Méndez,2024,RU1,2696,False,11,10,0,579,0,1,1,0,1
-538281,Víctor Méndez,2024,RU1,2410,False,7,0,3,0,0,0,0,0,0
-538281,Víctor Méndez,2024,FS,3700,True,1,0,0,0,0,0,0,0,0
-538281,Víctor Méndez,2024,CSUC,2433,False,1,1,0,45,0,0,0,0,0
-538281,Víctor Méndez,2024,CLPD,2433,False,30,22,1,1149,2,0,9,5,5
-538281,Víctor Méndez,2024,CLI,2433,False,6,3,0,96,0,0,1,1,0
-538281,Víctor Méndez,2024,CH1C,2433,False,6,6,0,245,0,1,0,0,2
-538281,Víctor Méndez,2023,WMQ4,3700,True,18,3,1,175,0,0,1,1,0
-538281,Víctor Méndez,2023,RUSS,2410,False,1,1,0,90,0,0,0,0,0
-538281,Víctor Méndez,2023,RUP,2410,False,12,8,0,700,0,0,0,0,1
-538281,Víctor Méndez,2023,RU1,2410,False,30,24,0,1813,1,0,7,1,1
-538281,Víctor Méndez,2023,FS,3700,True,3,0,0,0,0,0,0,0,0
-538281,Víctor Méndez,2023,COPA,3700,True,3,0,0,0,0,0,0,0,0
-538281,Víctor Méndez,2022,RUP,2410,False,13,12,0,793,0,1,0,0,0
-538281,Víctor Méndez,2022,RU1,2410,False,28,26,1,1903,0,0,15,2,1
-538281,Víctor Méndez,2022,FS,3700,True,8,6,0,373,0,0,1,0,0
-538281,Víctor Méndez,2021,FS,3700,True,4,2,0,156,0,0,0,0,0
-538281,Víctor Méndez,2021,CS,4321,False,2,1,0,82,0,1,0,0,1
-538281,Víctor Méndez,2021,CLPD,4321,False,18,15,0,1350,1,3,17,8,2
-538281,Víctor Méndez,2021,CH1C,4321,False,2,0,0,0,0,0,0,0,0
-538281,Víctor Méndez,2020,WMQ4,3700,True,4,0,0,0,0,0,0,0,0
-538281,Víctor Méndez,2020,FS,3700,True,1,1,0,45,0,1,0,0,0
-538281,Víctor Méndez,2020,CLPD,4321,False,32,29,1,2608,1,5,43,11,4
-538281,Víctor Méndez,2020,CLI,4321,False,2,2,0,135,1,1,1,1,0
-538281,Víctor Méndez,2020,CH1C,4321,False,8,6,0,506,0,0,0,0,0
-538281,Víctor Méndez,2019,CLPD,4321,False,34,32,1,2680,1,4,9,2,6
-538281,Víctor Méndez,2018,FS,23657,True,3,2,0,93,0,0,0,0,0
-538281,Víctor Méndez,2018,CS,4321,False,4,3,0,44,0,0,1,0,2
-538281,Víctor Méndez,2018,CLPD,4321,False,25,18,0,1009,0,0,4,1,1
-538281,Víctor Méndez,2018,CH1C,4321,False,7,6,0,399,0,0,0,0,1
-538281,Víctor Méndez,2018,2SAM,23657,True,4,3,0,270,0,0,0,0,1
-538281,Víctor Méndez,2017,SAM2,23657,True,5,2,0,135,0,0,0,0,0
-538281,Víctor Méndez,2017,FS,23657,True,2,0,0,0,0,0,0,0,0
-538281,Víctor Méndez,2017,CS,4321,False,2,0,0,0,0,0,0,0,0
-538281,Víctor Méndez,2017,CLPD,4321,False,30,19,0,1085,0,1,0,0,0
-538281,Víctor Méndez,2017,CH1C,4321,False,4,2,1,151,0,0,0,0,1
-538281,Víctor Méndez,2016,LCLC,4321,False,2,1,0,20,0,0,0,0,0
-538281,Víctor Méndez,2016,CHL1,4321,False,1,0,0,0,0,0,0,0,0
-538281,Víctor Méndez,2016,CHIÜ,4321,False,15,2,0,23,0,0,0,0,0
-538281,Víctor Méndez,2016,CH1C,4321,False,2,0,0,0,0,0,0,0,0
+538281,Felipe Méndez,2026,FS,3700,True,5,3,0,125,0,0,0,0,0
+538281,Felipe Méndez,2025,FS,3700,True,7,2,0,88,0,1,0,0,0
+538281,Felipe Méndez,2025,CLPD,2433,False,30,28,0,2475,2,6,20,6,3
+538281,Felipe Méndez,2025,CLLC,2433,False,6,5,1,450,0,0,0,0,0
+538281,Felipe Méndez,2025,CH1C,2433,False,13,8,4,608,0,4,1,0,2
+538281,Felipe Méndez,2024,RUP,2696,False,3,3,0,242,0,0,0,0,0
+538281,Felipe Méndez,2024,RUP,2410,False,3,0,1,0,0,0,0,0,0
+538281,Felipe Méndez,2024,RU1,2696,False,11,10,0,579,0,1,1,0,1
+538281,Felipe Méndez,2024,RU1,2410,False,7,0,3,0,0,0,0,0,0
+538281,Felipe Méndez,2024,FS,3700,True,1,0,0,0,0,0,0,0,0
+538281,Felipe Méndez,2024,CSUC,2433,False,1,1,0,45,0,0,0,0,0
+538281,Felipe Méndez,2024,CLPD,2433,False,30,22,1,1149,2,0,9,5,5
+538281,Felipe Méndez,2024,CLI,2433,False,6,3,0,96,0,0,1,1,0
+538281,Felipe Méndez,2024,CH1C,2433,False,6,6,0,245,0,1,0,0,2
+538281,Felipe Méndez,2023,WMQ4,3700,True,18,3,1,175,0,0,1,1,0
+538281,Felipe Méndez,2023,RUSS,2410,False,1,1,0,90,0,0,0,0,0
+538281,Felipe Méndez,2023,RUP,2410,False,12,8,0,700,0,0,0,0,1
+538281,Felipe Méndez,2023,RU1,2410,False,30,24,0,1813,1,0,7,1,1
+538281,Felipe Méndez,2023,FS,3700,True,3,0,0,0,0,0,0,0,0
+538281,Felipe Méndez,2023,COPA,3700,True,3,0,0,0,0,0,0,0,0
+538281,Felipe Méndez,2022,RUP,2410,False,13,12,0,793,0,1,0,0,0
+538281,Felipe Méndez,2022,RU1,2410,False,28,26,1,1903,0,0,15,2,1
+538281,Felipe Méndez,2022,FS,3700,True,8,6,0,373,0,0,1,0,0
+538281,Felipe Méndez,2021,FS,3700,True,4,2,0,156,0,0,0,0,0
+538281,Felipe Méndez,2021,CS,4321,False,2,1,0,82,0,1,0,0,1
+538281,Felipe Méndez,2021,CLPD,4321,False,18,15,0,1350,1,3,17,8,2
+538281,Felipe Méndez,2021,CH1C,4321,False,2,0,0,0,0,0,0,0,0
+538281,Felipe Méndez,2020,WMQ4,3700,True,4,0,0,0,0,0,0,0,0
+538281,Felipe Méndez,2020,FS,3700,True,1,1,0,45,0,1,0,0,0
+538281,Felipe Méndez,2020,CLPD,4321,False,32,29,1,2608,1,5,43,11,4
+538281,Felipe Méndez,2020,CLI,4321,False,2,2,0,135,1,1,1,1,0
+538281,Felipe Méndez,2020,CH1C,4321,False,8,6,0,506,0,0,0,0,0
+538281,Felipe Méndez,2019,CLPD,4321,False,34,32,1,2680,1,4,9,2,6
+538281,Felipe Méndez,2018,FS,23657,True,3,2,0,93,0,0,0,0,0
+538281,Felipe Méndez,2018,CS,4321,False,4,3,0,44,0,0,1,0,2
+538281,Felipe Méndez,2018,CLPD,4321,False,25,18,0,1009,0,0,4,1,1
+538281,Felipe Méndez,2018,CH1C,4321,False,7,6,0,399,0,0,0,0,1
+538281,Felipe Méndez,2018,2SAM,23657,True,4,3,0,270,0,0,0,0,1
+538281,Felipe Méndez,2017,SAM2,23657,True,5,2,0,135,0,0,0,0,0
+538281,Felipe Méndez,2017,FS,23657,True,2,0,0,0,0,0,0,0,0
+538281,Felipe Méndez,2017,CS,4321,False,2,0,0,0,0,0,0,0,0
+538281,Felipe Méndez,2017,CLPD,4321,False,30,19,0,1085,0,1,0,0,0
+538281,Felipe Méndez,2017,CH1C,4321,False,4,2,1,151,0,0,0,0,1
+538281,Felipe Méndez,2016,LCLC,4321,False,2,1,0,20,0,0,0,0,0
+538281,Felipe Méndez,2016,CHL1,4321,False,1,0,0,0,0,0,0,0,0
+538281,Felipe Méndez,2016,CHIÜ,4321,False,15,2,0,23,0,0,0,0,0
+538281,Felipe Méndez,2016,CH1C,4321,False,2,0,0,0,0,0,0,0,0
 1172013,Leandro Hernández,2026,FS,3700,True,3,1,0,32,0,0,1,0,0
 1172013,Leandro Hernández,2025,CLPD,2433,False,30,26,2,1593,7,4,41,16,5
 1172013,Leandro Hernández,2025,CLLC,2433,False,6,6,0,381,2,1,0,0,0
@@ -1402,8 +1402,6 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1005969,Lautaro Pastrán,2021,CLPD,7020,False,30,13,0,526,1,0,15,6,1
 1005969,Lautaro Pastrán,2021,CLI,7020,False,4,0,0,0,0,0,0,0,0
 1005969,Lautaro Pastrán,2021,CH1C,7020,False,2,0,0,0,0,0,0,0,0
-1605663,Gedeón Díaz,2025,CLPD,2433,False,7,5,0,378,0,1,6,2,0
-1605663,Gedeón Díaz,2025,CH1C,2433,False,7,7,0,406,2,2,13,6,0
 454238,Tomás Alarcón,2025,CLPD,2433,False,30,25,2,1597,0,4,15,3,6
 454238,Tomás Alarcón,2025,CLLC,2433,False,6,6,0,373,1,0,0,0,2
 454238,Tomás Alarcón,2025,CH1C,2433,False,13,12,0,748,1,1,3,1,2
@@ -1789,6 +1787,8 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1021162,Felipe Raipán,2025,CLLC,2433,False,1,0,0,0,0,0,0,0,0
 1021162,Felipe Raipán,2025,CH1C,2433,False,13,4,2,58,2,0,0,0,0
 1021162,Felipe Raipán,2025,17WC,48616,True,4,3,0,34,0,0,2,1,0
+1605663,Gedeón Díaz,2025,CLPD,2433,False,7,5,0,378,0,1,6,2,0
+1605663,Gedeón Díaz,2025,CH1C,2433,False,7,7,0,406,2,2,13,6,0
 1177408,Yastin Cuevas,2025,SAM2,23657,True,5,5,0,317,1,1,0,0,1
 1177408,Yastin Cuevas,2025,FS,23657,True,2,1,0,82,0,0,0,0,0
 1177408,Yastin Cuevas,2025,CLPD,2433,False,30,10,0,144,1,1,9,2,0
@@ -1868,7 +1868,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1323615,Vicente Martínez,2025,SAM2,23657,True,5,5,0,370,1,0,0,0,1
 1323615,Vicente Martínez,2025,CLPD,2433,False,30,1,0,9,0,0,0,0,0
 1323615,Vicente Martínez,2025,CLLC,2433,False,6,3,0,76,0,0,0,0,1
-1323615,Vicente Martínez,2025,CH1C,2433,False,11,1,0,90,0,0,0,0,0
+1323615,Vicente Martínez,2025,CH1C,2433,False,13,1,0,90,0,0,0,0,0
 1323615,Vicente Martínez,2023,SA15,49308,True,6,6,0,313,2,0,0,0,0
 1450809,Pierre Allende,2025,CLPD,2433,False,15,0,0,0,0,0,0,0,0
 1450809,Pierre Allende,2025,CH1C,2433,False,8,2,0,56,0,0,0,0,0
@@ -4107,9 +4107,9 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1509832,Matías Riquelme,2025,CLPD,1037,False,25,0,0,0,0,0,0,0,0
 1509832,Matías Riquelme,2025,CLLC,1037,False,6,1,0,20,0,0,0,0,0
 1509832,Matías Riquelme,2025,CH1C,1037,False,13,2,0,23,0,0,1,1,1
-1472985,Jhon Cortés,2025,CLPD,1037,False,19,1,0,26,0,0,0,0,0
+1472985,Jhon Cortés,2025,CLPD,1037,False,24,1,0,26,0,0,0,0,0
 1472985,Jhon Cortés,2025,CLLC,1037,False,6,2,0,66,0,0,0,0,0
-1472985,Jhon Cortés,2025,CH1C,1037,False,9,0,0,0,0,0,0,0,0
+1472985,Jhon Cortés,2025,CH1C,1037,False,13,0,0,0,0,0,0,0,0
 1472985,Jhon Cortés,2024,17WC,48616,True,3,3,0,112,0,0,5,1,0
 1530330,Nicolás Marinetti,2026,FS,49330,True,1,1,0,15,0,0,0,0,0
 1530330,Nicolás Marinetti,2025,SAM7,48616,True,6,6,0,265,0,0,4,1,1
@@ -4941,6 +4941,22 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 194493,Juan Leiva,2011,CHL2,14604,False,19,0,0,0,0,0,0,0,0
 194493,Juan Leiva,2011,CH1C,14604,False,8,0,0,0,0,0,0,0,0
 194493,Juan Leiva,2010,CHL2,14604,False,1,1,0,5,0,0,0,0,0
+1064210,Martín Maturana,2025,CS,11470,False,8,6,0,182,0,0,3,1,0
+1064210,Martín Maturana,2025,CLPD,11470,False,30,18,2,528,1,1,13,3,4
+1064210,Martín Maturana,2025,CLLC,11470,False,9,6,0,352,0,1,0,0,2
+1064210,Martín Maturana,2025,CLI,11470,False,4,0,0,0,0,0,0,0,0
+1064210,Martín Maturana,2025,CH1C,11470,False,12,6,0,368,0,1,0,0,2
+1064210,Martín Maturana,2024,CL2B,20683,False,30,21,0,1044,1,2,0,0,3
+1064210,Martín Maturana,2024,CH1C,20683,False,5,2,0,138,1,0,0,0,0
+1064210,Martín Maturana,2024,CH1C,11470,False,2,0,0,0,0,0,0,0,0
+1064210,Martín Maturana,2023,CLPD,11470,False,30,7,0,155,0,0,3,1,1
+1064210,Martín Maturana,2023,CH1C,11470,False,3,1,0,5,0,0,0,0,0
+1064210,Martín Maturana,2022,FS,23657,True,7,2,0,133,0,0,0,0,0
+1064210,Martín Maturana,2022,CLPD,11470,False,30,10,0,309,0,2,5,1,0
+1064210,Martín Maturana,2022,CLIY,24423,False,3,3,0,261,1,1,0,0,0
+1064210,Martín Maturana,2022,CH1C,11470,False,5,3,0,99,0,0,5,1,0
+1064210,Martín Maturana,2022,2SAM,23657,True,4,4,0,222,0,0,4,1,1
+1064210,Martín Maturana,2021,SAM2,23657,True,3,0,0,0,0,0,0,0,0
 995585,Santiago Toloza,2025,CLPD,11470,False,12,11,0,268,0,4,7,1,3
 995585,Santiago Toloza,2025,CLLC,11470,False,1,1,0,45,0,0,0,0,1
 995585,Santiago Toloza,2025,CH1C,11470,False,7,6,0,348,0,2,2,1,2
@@ -4966,22 +4982,6 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 995585,Santiago Toloza,2021,ARCA,3938,False,6,2,0,50,0,0,1,1,0
 995585,Santiago Toloza,2021,AR1N,3938,False,27,6,0,162,0,0,1,0,2
 995585,Santiago Toloza,2019,CLPI,55574,False,2,0,0,0,0,0,0,0,0
-1064210,Martín Maturana,2025,CS,11470,False,8,6,0,182,0,0,3,1,0
-1064210,Martín Maturana,2025,CLPD,11470,False,30,18,2,528,1,1,13,3,4
-1064210,Martín Maturana,2025,CLLC,11470,False,9,6,0,352,0,1,0,0,2
-1064210,Martín Maturana,2025,CLI,11470,False,4,0,0,0,0,0,0,0,0
-1064210,Martín Maturana,2025,CH1C,11470,False,12,6,0,368,0,1,0,0,2
-1064210,Martín Maturana,2024,CL2B,20683,False,30,21,0,1044,1,2,0,0,3
-1064210,Martín Maturana,2024,CH1C,20683,False,5,2,0,138,1,0,0,0,0
-1064210,Martín Maturana,2024,CH1C,11470,False,2,0,0,0,0,0,0,0,0
-1064210,Martín Maturana,2023,CLPD,11470,False,30,7,0,155,0,0,3,1,1
-1064210,Martín Maturana,2023,CH1C,11470,False,3,1,0,5,0,0,0,0,0
-1064210,Martín Maturana,2022,FS,23657,True,7,2,0,133,0,0,0,0,0
-1064210,Martín Maturana,2022,CLPD,11470,False,30,10,0,309,0,2,5,1,0
-1064210,Martín Maturana,2022,CLIY,24423,False,3,3,0,261,1,1,0,0,0
-1064210,Martín Maturana,2022,CH1C,11470,False,5,3,0,99,0,0,5,1,0
-1064210,Martín Maturana,2022,2SAM,23657,True,4,4,0,222,0,0,4,1,1
-1064210,Martín Maturana,2021,SAM2,23657,True,3,0,0,0,0,0,0,0,0
 1141726,Benjamín Schamine,2025,CS,11470,False,6,2,0,29,0,0,0,0,1
 1141726,Benjamín Schamine,2025,CLPD,11470,False,15,10,2,329,0,0,3,1,1
 1141726,Benjamín Schamine,2025,CLLC,11470,False,6,3,3,109,1,0,0,0,0
@@ -7725,7 +7725,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1540601,Joel Ahumada,2025,CS,6363,False,4,1,0,1,0,0,0,0,0
 1540601,Joel Ahumada,2025,CLPD,6363,False,10,1,0,4,0,0,0,0,0
 1540601,Joel Ahumada,2025,CLLC,6363,False,3,0,0,0,0,0,0,0,0
-1540601,Joel Ahumada,2025,CL2F,95713,False,11,3,0,55,0,0,0,0,1
+1540601,Joel Ahumada,2025,CL2F,95713,False,11,4,0,88,0,0,0,0,1
 1540601,Joel Ahumada,2025,CH1C,6363,False,6,0,0,0,0,0,0,0,0
 103253,Sebastián Pérez,2025,CS,6536,False,7,7,0,630,0,0,0,0,0
 103253,Sebastián Pérez,2025,CLPD,6536,False,30,30,0,2700,0,0,0,0,3
@@ -7801,8 +7801,9 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 844720,Sebastián Salas,2022,CH1C,32073,False,2,2,0,180,0,0,0,0,0
 844720,Sebastián Salas,2021,CL2B,32073,False,32,0,0,0,0,0,0,0,0
 844720,Sebastián Salas,2021,CH1C,32073,False,3,0,0,0,0,0,0,0,0
+1509830,Maximiliano Mateluna,2025,SAM2,23657,True,5,0,0,0,0,0,0,0,0
 1509830,Maximiliano Mateluna,2025,FS,23657,True,2,0,0,0,0,0,0,0,0
-1509830,Maximiliano Mateluna,2025,CLPD,6536,False,9,0,0,0,0,0,0,0,0
+1509830,Maximiliano Mateluna,2025,CLPD,6536,False,16,0,0,0,0,0,0,0,0
 1509830,Maximiliano Mateluna,2025,CH1C,6536,False,6,0,0,0,0,0,0,0,0
 1535163,Renato Canto,2025,CS,6536,False,6,0,0,0,0,0,0,0,0
 1535163,Renato Canto,2025,CLPD,6536,False,14,0,0,0,0,0,0,0,0
@@ -8843,7 +8844,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 908630,Ian Rasso,2025,ARG2,1826,False,20,13,0,973,1,0,0,0,1
 908630,Ian Rasso,2024,ARG2,13339,False,34,22,0,1961,3,0,0,0,7
 908630,Ian Rasso,2024,ARCA,13339,False,1,1,0,90,0,0,0,0,0
-908630,Ian Rasso,2023,AR3C,13339,False,7,3,0,242,0,0,0,0,1
+908630,Ian Rasso,2023,AR3C,13339,False,9,6,0,512,0,0,0,0,1
 908630,Ian Rasso,2023,AR3B,13339,False,2,2,0,180,0,0,0,0,1
 908630,Ian Rasso,2022,ARG2,8057,False,17,4,0,308,0,0,0,0,1
 908630,Ian Rasso,2021,ARG2,12672,False,36,14,0,645,0,1,0,0,2
@@ -8898,7 +8899,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 504397,Andrés Zanini,2021,ARG2,58188,False,36,31,0,2626,1,1,0,0,12
 504397,Andrés Zanini,2021,ARCA,58188,False,1,1,0,90,0,0,0,0,1
 504397,Andrés Zanini,2018,ARCA,12677,False,1,1,0,90,0,0,0,0,1
-504397,Andrés Zanini,2017,ARY3,15953,False,16,16,0,1295,1,0,0,0,0
+504397,Andrés Zanini,2017,ARY3,15953,False,17,17,0,1385,1,0,0,0,0
 504397,Andrés Zanini,2016,ARY3,15953,False,29,14,0,1205,0,0,0,0,0
 504397,Andrés Zanini,2016,AR1N,11831,False,1,0,0,0,0,0,0,0,0
 950629,Matías Pinto,2025,CLPD,5747,False,30,11,0,280,1,2,4,1,1
@@ -9465,7 +9466,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1398551,Gonzalo Figueroa,2024,ARG3,63109,False,16,11,0,691,3,0,0,0,0
 1398551,Gonzalo Figueroa,2024,AR3D,13264,False,19,17,0,1315,4,3,0,0,2
 1398551,Gonzalo Figueroa,2024,AR3B,13264,False,6,6,0,490,0,0,0,0,0
-1398551,Gonzalo Figueroa,2023,AR3C,8356,False,7,1,0,45,0,0,0,0,0
+1398551,Gonzalo Figueroa,2023,AR3C,8356,False,9,4,0,288,0,0,0,0,1
 1415355,Bastián Contreras,2025,CLPD,5747,False,30,6,0,127,0,0,6,3,0
 1415355,Bastián Contreras,2025,CLLC,5747,False,6,1,0,35,0,0,0,0,0
 1415355,Bastián Contreras,2025,CH1C,5747,False,6,2,0,69,0,0,0,0,0
@@ -11686,7 +11687,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1116585,Tomás Roco,2022,CL2B,9103,False,15,0,0,0,0,0,0,0,0
 1116585,Tomás Roco,2022,CH1C,9103,False,3,2,0,17,0,1,0,0,0
 636441,Agustín Urzi,2026,GRP,2672,False,1,1,0,71,2,0,0,0,0
-636441,Agustín Urzi,2026,GR1,2672,False,14,12,0,716,0,0,11,2,0
+636441,Agustín Urzi,2026,GR1,2672,False,15,13,0,794,0,1,12,2,0
 636441,Agustín Urzi,2025,MEX1,49283,False,3,0,0,0,0,0,0,0,0
 636441,Agustín Urzi,2025,CLPD,5622,False,15,14,0,881,1,3,24,6,2
 636441,Agustín Urzi,2025,CLLC,5622,False,6,5,0,276,1,1,0,0,1
@@ -12271,6 +12272,12 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 844438,Alexander Pastene,2021,CH1C,18720,False,1,0,0,0,0,0,0,0,0
 844438,Alexander Pastene,2020,CL2B,18720,False,30,0,0,0,0,0,0,0,0
 844438,Alexander Pastene,2020,CH1C,18720,False,5,0,0,0,0,0,0,0,0
+1238948,Michael Maturana,2025,CLPD,20514,False,30,1,0,45,0,0,1,0,0
+1238948,Michael Maturana,2025,CLLC,20514,False,8,1,0,27,0,0,0,0,0
+1238948,Michael Maturana,2025,CH1C,20514,False,10,6,0,483,0,1,1,1,1
+1238948,Michael Maturana,2024,CLPD,20514,False,30,6,0,430,0,0,0,0,0
+1238948,Michael Maturana,2024,CH1C,20514,False,8,1,0,14,0,0,0,0,0
+1238948,Michael Maturana,2023,CLPD,20514,False,15,3,0,136,0,0,0,0,0
 1290770,Valentino Torrente,2025,CPP1,14836,False,1,0,0,0,0,0,0,0,0
 1290770,Valentino Torrente,2025,CLPI,14836,False,18,2,0,97,0,0,0,0,0
 1290770,Valentino Torrente,2025,CLPF,14836,False,1,0,0,0,0,0,0,0,0
@@ -12290,12 +12297,6 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1290770,Valentino Torrente,2023,ARCA,1286,False,1,0,0,0,0,0,0,0,0
 1290770,Valentino Torrente,2023,AR1N,1286,False,19,0,0,0,0,0,0,0,0
 1290770,Valentino Torrente,2022,CLPF,14836,False,14,10,0,624,0,0,0,0,0
-1238948,Michael Maturana,2025,CLPD,20514,False,30,1,0,45,0,0,1,0,0
-1238948,Michael Maturana,2025,CLLC,20514,False,8,1,0,27,0,0,0,0,0
-1238948,Michael Maturana,2025,CH1C,20514,False,10,6,0,483,0,1,1,1,1
-1238948,Michael Maturana,2024,CLPD,20514,False,30,6,0,430,0,0,0,0,0
-1238948,Michael Maturana,2024,CH1C,20514,False,8,1,0,14,0,0,0,0,0
-1238948,Michael Maturana,2023,CLPD,20514,False,15,3,0,136,0,0,0,0,0
 637902,Juan Manuel Requena,2025,TDeC,6593,False,17,10,0,511,0,0,5,1,3
 637902,Juan Manuel Requena,2025,PERF,6593,False,4,0,0,0,0,0,0,0,0
 637902,Juan Manuel Requena,2025,CLPD,20514,False,15,12,2,1059,0,0,6,1,2
@@ -12804,7 +12805,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1150503,Sebastián Mella,2023,CH1C,6368,False,5,3,0,214,0,0,0,0,0
 1150503,Sebastián Mella,2022,CLIY,24406,False,3,0,0,0,0,0,0,0,0
 188792,Rodrigo Odriozola,2025,CSUC,6368,False,1,1,0,90,0,0,0,0,0
-188792,Rodrigo Odriozola,2025,CLPD,6368,False,30,4,22,360,0,0,0,0,1
+188792,Rodrigo Odriozola,2025,CLPD,6368,False,30,4,25,360,0,0,0,0,1
 188792,Rodrigo Odriozola,2025,CLLC,6368,False,6,0,6,0,0,0,0,0,0
 188792,Rodrigo Odriozola,2025,CLI,6368,False,2,2,0,180,0,0,0,0,0
 188792,Rodrigo Odriozola,2025,CH1C,6368,False,6,0,6,0,0,0,0,0,0
@@ -13304,6 +13305,8 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1369253,Sebastián Melgarejo,2024,FS,39475,True,2,2,0,180,0,0,0,0,0
 1369253,Sebastián Melgarejo,2024,CLPD,6368,False,23,0,0,0,0,0,0,0,0
 1369253,Sebastián Melgarejo,2024,CH1C,6368,False,11,1,0,19,0,0,0,0,0
+1562312,Freddy Alegría,2025,CLPD,6368,False,7,1,0,5,0,0,0,0,0
+1562312,Freddy Alegría,2025,CH1C,6368,False,4,0,0,0,0,0,0,0,0
 965323,Maximiliano Gutiérrez,2026,RUP,121,False,3,3,0,140,0,0,0,0,0
 965323,Maximiliano Gutiérrez,2026,RU1,121,False,10,8,0,244,0,0,7,1,0
 965323,Maximiliano Gutiérrez,2026,FS,3700,True,5,5,0,294,2,0,5,2,0
@@ -13328,8 +13331,6 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 965323,Maximiliano Gutiérrez,2022,CH1C,6368,False,1,0,0,0,0,0,0,0,0
 965323,Maximiliano Gutiérrez,2021,CLPD,6368,False,15,1,0,40,0,0,0,0,0
 965323,Maximiliano Gutiérrez,2021,CH1C,6368,False,7,5,0,207,0,0,0,0,0
-1562312,Freddy Alegría,2025,CLPD,6368,False,7,1,0,5,0,0,0,0,0
-1562312,Freddy Alegría,2025,CH1C,6368,False,4,0,0,0,0,0,0,0,0
 429960,Mario Briceño,2025,CSUC,6368,False,1,0,0,0,0,0,0,0,0
 429960,Mario Briceño,2025,CLPD,6368,False,30,27,0,1844,2,5,39,13,4
 429960,Mario Briceño,2025,CLLC,6368,False,6,5,0,256,1,1,0,0,0
@@ -13796,7 +13797,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 270424,Brayan Véjar,2013,CH1C,6368,False,6,0,0,0,0,0,0,0,0
 270424,Brayan Véjar,2012,CHIÜ,6368,False,4,3,0,67,0,0,0,0,0
 270424,Brayan Véjar,2012,CH1C,6368,False,13,1,0,90,0,0,0,0,0
-534284,Diego Carrasco,2025,CLPD,14604,False,29,13,5,1129,0,0,5,0,2
+534284,Diego Carrasco,2025,CLPD,14604,False,30,13,5,1129,0,0,5,0,2
 534284,Diego Carrasco,2025,CLLC,14604,False,6,4,1,290,0,0,0,0,1
 534284,Diego Carrasco,2025,CH1C,14604,False,10,4,0,230,0,0,1,0,1
 534284,Diego Carrasco,2024,CL2P,14604,False,6,4,2,360,0,0,0,0,3
@@ -14018,7 +14019,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 64080,Cristian Suárez,2006,COPA,3700,True,4,0,0,0,0,0,0,0,0
 64080,Cristian Suárez,2006,2SAM,23657,True,9,9,0,810,0,0,0,0,1
 64080,Cristian Suárez,2006,20WC,23657,True,7,7,0,577,0,0,0,0,1
-697408,Mauricio Vera,2026,IN1L,53944,False,14,9,0,762,0,1,0,0,1
+697408,Mauricio Vera,2026,IN1L,53944,False,15,9,0,762,0,1,0,0,1
 697408,Mauricio Vera,2026,ILC3,53944,False,2,0,0,0,0,0,0,0,0
 697408,Mauricio Vera,2025,URUI,866,False,5,0,0,0,0,0,0,0,0
 697408,Mauricio Vera,2025,URU1,866,False,13,5,0,288,0,0,0,0,1
@@ -14058,7 +14059,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 755771,Ulises Ojeda,2024,CL2P,14604,False,6,4,0,56,0,0,0,0,0
 755771,Ulises Ojeda,2024,CL2B,14604,False,30,28,0,1487,4,2,0,0,5
 755771,Ulises Ojeda,2024,CH1C,14604,False,8,8,0,544,2,0,1,0,3
-755771,Ulises Ojeda,2023,AR3C,14391,False,8,2,0,171,0,0,0,0,0
+755771,Ulises Ojeda,2023,AR3C,14391,False,10,4,0,339,1,0,0,0,1
 755771,Ulises Ojeda,2022,ARG3,19870,False,16,7,0,293,0,0,0,0,1
 755771,Ulises Ojeda,2021,ARG3,13650,False,32,25,0,1526,3,1,0,0,6
 755771,Ulises Ojeda,2019,ARCA,14391,False,1,1,0,69,0,0,0,0,0
@@ -14335,6 +14336,9 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 179790,Mario Sandoval,2010,CHL2,11657,False,19,14,0,757,0,2,0,0,4
 179790,Mario Sandoval,2010,CH2C,11657,False,18,12,0,932,2,0,0,0,6
 179790,Mario Sandoval,2010,CH1C,11657,False,6,0,0,0,0,0,0,0,0
+534301,Fabrizio Manzo,2025,CLPD,14604,False,30,0,12,0,0,0,0,0,0
+534301,Fabrizio Manzo,2025,CLLC,14604,False,6,0,5,0,0,0,0,0,0
+534301,Fabrizio Manzo,2025,CH1C,14604,False,10,0,0,0,0,0,0,0,0
 534301,Fabrizio Manzo,2024,CL2P,14604,False,6,0,6,0,0,0,0,0,0
 534301,Fabrizio Manzo,2024,CL2B,14604,False,30,18,7,767,0,1,0,0,3
 534301,Fabrizio Manzo,2024,CH1C,14604,False,8,7,1,540,0,1,2,1,1
@@ -14433,7 +14437,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1086589,Leenhan Romero,2022,SAM7,41373,True,9,8,0,380,0,1,0,0,1
 1086589,Leenhan Romero,2022,17WC,41373,True,4,3,0,111,2,0,3,2,0
 921606,Ángel Gillard,2026,ROMP,41061,False,4,4,0,225,0,0,0,0,0
-921606,Ángel Gillard,2026,RO1,41061,False,19,19,0,1022,3,4,38,12,1
+921606,Ángel Gillard,2026,RO1,41061,False,20,20,0,1067,3,4,39,12,1
 921606,Ángel Gillard,2025,CLPD,14604,False,15,11,0,265,0,0,6,2,2
 921606,Ángel Gillard,2025,CLLC,14604,False,6,4,0,79,0,0,0,0,0
 921606,Ángel Gillard,2025,CH1C,14604,False,3,0,0,0,0,0,0,0,0
@@ -14543,6 +14547,23 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 533446,Ignacio Mesías,2016,CHL2,15952,False,15,0,0,0,0,0,0,0,0
 533446,Ignacio Mesías,2016,CH1C,15952,False,6,0,0,0,0,0,0,0,0
 533446,Ignacio Mesías,2016,17WC,48616,True,3,2,0,78,0,0,0,0,0
+841844,Aldrix Jara,2025,CLPD,14604,False,30,24,0,1187,3,0,34,11,1
+841844,Aldrix Jara,2025,CLLC,14604,False,6,6,0,365,0,2,0,0,0
+841844,Aldrix Jara,2025,CH1C,14604,False,10,9,0,342,0,2,0,0,0
+841844,Aldrix Jara,2024,CLPD,26697,False,15,8,0,123,0,0,1,1,0
+841844,Aldrix Jara,2024,CL2P,9103,False,6,6,0,540,3,2,0,0,2
+841844,Aldrix Jara,2024,CL2B,9103,False,15,15,0,1305,9,2,0,0,2
+841844,Aldrix Jara,2024,CH1C,26697,False,8,4,0,209,4,0,3,3,0
+841844,Aldrix Jara,2023,CL2P,26697,False,6,5,0,124,1,1,0,0,0
+841844,Aldrix Jara,2023,CL2B,26697,False,30,24,0,412,1,0,0,0,2
+841844,Aldrix Jara,2023,CH1C,26697,False,1,1,0,85,0,0,0,0,0
+841844,Aldrix Jara,2022,CH1C,20748,False,1,1,0,73,0,0,0,0,0
+841844,Aldrix Jara,2021,CL2B,2723,False,18,5,0,137,0,0,0,0,0
+841844,Aldrix Jara,2021,CH1C,2723,False,3,0,0,0,0,0,0,0,0
+841844,Aldrix Jara,2020,CLPD,2723,False,32,29,0,1279,2,1,26,9,0
+841844,Aldrix Jara,2020,CH1C,2723,False,2,2,0,109,0,0,0,0,0
+841844,Aldrix Jara,2019,CLPD,2723,False,14,1,0,28,0,0,0,0,0
+841844,Aldrix Jara,2018,CL2B,2723,False,1,0,0,0,0,0,0,0,0
 661241,Diego Acosta,2025,PR1A,17484,False,22,19,0,853,5,1,23,11,2
 661241,Diego Acosta,2025,CLPD,14604,False,15,6,0,147,0,0,3,0,0
 661241,Diego Acosta,2025,CLI,17484,False,4,4,0,155,1,0,2,1,2
@@ -14566,23 +14587,14 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 661241,Diego Acosta,2019,CLIY,24816,False,5,4,0,177,0,2,0,0,0
 661241,Diego Acosta,2018,SAM7,29419,True,9,5,0,178,0,0,0,0,0
 661241,Diego Acosta,2018,17WC,29419,True,5,3,0,117,0,0,2,1,1
-841844,Aldrix Jara,2025,CLPD,14604,False,30,24,0,1187,3,0,34,11,1
-841844,Aldrix Jara,2025,CLLC,14604,False,6,6,0,365,0,2,0,0,0
-841844,Aldrix Jara,2025,CH1C,14604,False,10,9,0,342,0,2,0,0,0
-841844,Aldrix Jara,2024,CLPD,26697,False,15,8,0,123,0,0,1,1,0
-841844,Aldrix Jara,2024,CL2P,9103,False,6,6,0,540,3,2,0,0,2
-841844,Aldrix Jara,2024,CL2B,9103,False,15,15,0,1305,9,2,0,0,2
-841844,Aldrix Jara,2024,CH1C,26697,False,8,4,0,209,4,0,3,3,0
-841844,Aldrix Jara,2023,CL2P,26697,False,6,5,0,124,1,1,0,0,0
-841844,Aldrix Jara,2023,CL2B,26697,False,30,24,0,412,1,0,0,0,2
-841844,Aldrix Jara,2023,CH1C,26697,False,1,1,0,85,0,0,0,0,0
-841844,Aldrix Jara,2022,CH1C,20748,False,1,1,0,73,0,0,0,0,0
-841844,Aldrix Jara,2021,CL2B,2723,False,18,5,0,137,0,0,0,0,0
-841844,Aldrix Jara,2021,CH1C,2723,False,3,0,0,0,0,0,0,0,0
-841844,Aldrix Jara,2020,CLPD,2723,False,32,29,0,1279,2,1,26,9,0
-841844,Aldrix Jara,2020,CH1C,2723,False,2,2,0,109,0,0,0,0,0
-841844,Aldrix Jara,2019,CLPD,2723,False,14,1,0,28,0,0,0,0,0
-841844,Aldrix Jara,2018,CL2B,2723,False,1,0,0,0,0,0,0,0,0
+1108482,Bastián Escobar,2025,CLPD,14604,False,30,2,0,47,0,0,0,0,1
+1108482,Bastián Escobar,2025,CLLC,14604,False,6,1,0,63,0,0,0,0,0
+1108482,Bastián Escobar,2025,CH1C,14604,False,10,1,0,16,0,0,0,0,0
+1108482,Bastián Escobar,2024,CL2B,13554,False,30,7,0,190,1,0,0,0,2
+1108482,Bastián Escobar,2024,CH1C,13554,False,8,4,0,86,0,0,0,0,0
+1108482,Bastián Escobar,2023,CL2B,13554,False,30,14,0,497,0,0,0,0,2
+1108482,Bastián Escobar,2023,CH1C,13554,False,3,3,0,44,0,0,0,0,0
+1108482,Bastián Escobar,2022,SAM7,48616,True,9,8,1,610,0,0,0,0,1
 549235,Matías Cavalleri,2025,CLPD,14604,False,30,19,0,753,0,2,12,3,1
 549235,Matías Cavalleri,2025,CLLC,14604,False,6,5,0,218,1,0,0,0,1
 549235,Matías Cavalleri,2025,CH1C,14604,False,10,7,0,366,1,0,0,0,1
@@ -14614,14 +14626,6 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 549235,Matías Cavalleri,2017,ARY3,14836,False,10,6,0,205,0,0,0,0,0
 549235,Matías Cavalleri,2016,CHIÜ,19027,False,1,0,0,0,0,0,0,0,0
 549235,Matías Cavalleri,2016,ARY3,14836,False,1,0,0,0,0,0,0,0,0
-1108482,Bastián Escobar,2025,CLPD,14604,False,30,2,0,47,0,0,0,0,1
-1108482,Bastián Escobar,2025,CLLC,14604,False,6,1,0,63,0,0,0,0,0
-1108482,Bastián Escobar,2025,CH1C,14604,False,10,1,0,16,0,0,0,0,0
-1108482,Bastián Escobar,2024,CL2B,13554,False,30,7,0,190,1,0,0,0,2
-1108482,Bastián Escobar,2024,CH1C,13554,False,8,4,0,86,0,0,0,0,0
-1108482,Bastián Escobar,2023,CL2B,13554,False,30,14,0,497,0,0,0,0,2
-1108482,Bastián Escobar,2023,CH1C,13554,False,3,3,0,44,0,0,0,0,0
-1108482,Bastián Escobar,2022,SAM7,48616,True,9,8,1,610,0,0,0,0,1
 172369,Carlos Escobar,2025,CLPD,14604,False,30,15,0,374,0,0,10,4,0
 172369,Carlos Escobar,2025,CLLC,14604,False,6,1,0,29,0,0,0,0,0
 172369,Carlos Escobar,2025,CH1C,14604,False,10,8,0,193,1,0,0,0,1

@@ -2218,6 +2218,7 @@ player_id,player_name,team_id,team_name,season,competition,shirt_number,position
 396294,Pavle Vagic,50973,Liaoning Tieren,2026,CSL,6,Centre-Back,26,Sweden,0,0,0,0
 553727,Saulo Mineiro,3183,Shanghai Shenhua,2026,CSL,11,Centre-Forward,29,Brazil,0,0,0,0
 122721,Nico Yennaris,3183,Shanghai Shenhua,2026,CSL,8,Defensive Midfield,33,China,0,0,0,0
+156057,Peng Lü,98080,Dalian Yingbo,2026,CSL,21,Defensive Midfield,37,China,0,0,0,0
 589614,Zihao Huang,98080,Dalian Yingbo,2025,CSL,26,Goalkeeper,25,China,30,11,0,990
 218209,Weiguo Liu,98080,Dalian Yingbo,2025,CSL,20,Goalkeeper,34,China,30,19,0,1710
 1134834,Peng Ge,98080,Dalian Yingbo,2025,CSL,1,Goalkeeper,26,China,20,0,0,0
@@ -2240,7 +2241,7 @@ player_id,player_name,team_id,team_name,season,competition,shirt_number,position
 258021,Pedro Delgado,98080,Dalian Yingbo,2025,CSL,9,Attacking Midfield,29,Portugal,10,8,1,515
 1235856,Shan Huang,98080,Dalian Yingbo,2025,CSL,23,Left Midfield,20,China,28,14,1,200
 1267468,Yihan Yan,98080,Dalian Yingbo,2025,CSL,0,Attacking Midfield,20,China,10,0,0,0
-156057,Peng Lü,98080,Dalian Yingbo,2025,CSL,21,Defensive Midfield,37,China,30,14,0,411
+156057,Peng Lü,98080,Dalian Yingbo,2025,CSL,0,Defensive Midfield,37,China,30,14,0,411
 1299729,Chengrui Zhang,98080,Dalian Yingbo,2025,CSL,37,Midfield,18,China,12,1,0,10
 22686,Cephas Malele,98080,Dalian Yingbo,2025,CSL,11,Centre-Forward,32,Switzerland,19,18,8,1558
 1125737,Mingrui Yang,98080,Dalian Yingbo,2025,CSL,27,Right Winger,19,China,29,28,2,1511
@@ -2270,7 +2271,6 @@ player_id,player_name,team_id,team_name,season,competition,shirt_number,position
 424938,Huachen Zhang,98080,Dalian Yingbo,2026,CSL,8,Central Midfield,28,China,0,0,0,0
 258021,Pedro Delgado,98080,Dalian Yingbo,2026,CSL,9,Attacking Midfield,29,Portugal,0,0,0,0
 1235856,Shan Huang,98080,Dalian Yingbo,2026,CSL,23,Left Midfield,20,China,0,0,0,0
-156057,Peng Lü,98080,Dalian Yingbo,2026,CSL,21,Defensive Midfield,37,China,0,0,0,0
 1299729,Chengrui Zhang,98080,Dalian Yingbo,2026,CSL,37,Midfield,18,China,0,0,0,0
 22686,Cephas Malele,98080,Dalian Yingbo,2026,CSL,11,Centre-Forward,32,Switzerland,0,0,0,0
 1125737,Mingrui Yang,98080,Dalian Yingbo,2026,CSL,27,Right Winger,19,China,0,0,0,0
@@ -2360,7 +2360,7 @@ player_id,player_name,team_id,team_name,season,competition,shirt_number,position
 1068100,Junjie Zhang,27190,Shanghai Port,2026,CSL,37,Left Winger,20,China,0,0,0,0
 1436253,Juncheng Cui,27190,Shanghai Port,2026,CSL,46,Right Winger,19,China,0,0,0,0
 884833,Jinyong Yu,3182,Shandong Taishan,2025,CSL,1,Goalkeeper,22,China,27,8,0,720
-1242741,Qiwei Liu,3182,Shandong Taishan,2025,CSL,36,Goalkeeper,20,China,29,2,0,180
+1242741,Qiwei Liu,3182,Shandong Taishan,2025,CSL,36,Goalkeeper,21,China,29,2,0,180
 143068,Dalei Wang,3182,Shandong Taishan,2025,CSL,14,Goalkeeper,37,China,21,20,0,1800
 572110,Qihang Sun,3182,Shandong Taishan,2025,CSL,32,Goalkeeper,25,China,13,0,0,0
 375376,Pedro Álvaro,3182,Shandong Taishan,2025,CSL,23,Centre-Back,26,Portugal,22,22,0,1802
@@ -2371,7 +2371,7 @@ player_id,player_name,team_id,team_name,season,competition,shirt_number,position
 994216,Ruiqi Yang,3182,Shandong Taishan,2025,CSL,2,Centre-Back,22,China,21,8,0,388
 185375,Tong Wang,3182,Shandong Taishan,2025,CSL,6,Right-Back,33,China,22,16,0,478
 437943,Jianfei Zhao,3182,Shandong Taishan,2025,CSL,0,Centre-Back,27,China,2,0,0,0
-1242751,Shemshidin Yusupjan,3182,Shandong Taishan,2025,CSL,39,Right-Back,21,China,2,0,0,0
+1242751,Shemshidin Yusupjan,3182,Shandong Taishan,2025,CSL,39,Right-Back,22,China,2,0,0,0
 148011,Zheng Zheng,3182,Shandong Taishan,2025,CSL,5,Left-Back,37,China,25,12,0,479
 1244211,Qiancheng Qi,3182,Shandong Taishan,2025,CSL,44,Centre-Back,20,China,0,0,0,0
 1282892,Fubo Hao,3182,Shandong Taishan,2025,CSL,60,Defender,19,China,1,0,0,0
@@ -2393,10 +2393,10 @@ player_id,player_name,team_id,team_name,season,competition,shirt_number,position
 1244210,Yixiang Peng,3182,Shandong Taishan,2025,CSL,42,Centre-Forward,21,China,24,6,0,82
 218268,Binbin Liu,3182,Shandong Taishan,2025,CSL,0,Left Winger,33,China,14,0,0,0
 1125749,Shuaijun Mei,3182,Shandong Taishan,2025,CSL,40,Centre-Forward,20,China,0,0,0,0
-1242754,Junwei Lu,3182,Shandong Taishan,2025,CSL,41,Centre-Forward,20,China,15,5,0,26
+1242754,Junwei Lu,3182,Shandong Taishan,2025,CSL,41,Centre-Forward,21,China,15,5,0,26
 1282891,Yuxuan Wang,3182,Shandong Taishan,2025,CSL,43,Attack,19,China,0,0,0,0
 884833,Jinyong Yu,3182,Shandong Taishan,2026,CSL,1,Goalkeeper,22,China,0,0,0,0
-1242741,Qiwei Liu,3182,Shandong Taishan,2026,CSL,36,Goalkeeper,20,China,0,0,0,0
+1242741,Qiwei Liu,3182,Shandong Taishan,2026,CSL,36,Goalkeeper,21,China,0,0,0,0
 143068,Dalei Wang,3182,Shandong Taishan,2026,CSL,14,Goalkeeper,37,China,0,0,0,0
 572110,Qihang Sun,3182,Shandong Taishan,2026,CSL,32,Goalkeeper,25,China,0,0,0,0
 375376,Pedro Álvaro,3182,Shandong Taishan,2026,CSL,23,Centre-Back,26,Portugal,0,0,0,0
@@ -2406,7 +2406,7 @@ player_id,player_name,team_id,team_name,season,competition,shirt_number,position
 1127611,Songchen Shi,3182,Shandong Taishan,2026,CSL,15,Centre-Back,20,China,0,0,0,0
 994216,Ruiqi Yang,3182,Shandong Taishan,2026,CSL,2,Centre-Back,22,China,0,0,0,0
 185375,Tong Wang,3182,Shandong Taishan,2026,CSL,6,Right-Back,33,China,0,0,0,0
-1242751,Shemshidin Yusupjan,3182,Shandong Taishan,2026,CSL,39,Right-Back,21,China,0,0,0,0
+1242751,Shemshidin Yusupjan,3182,Shandong Taishan,2026,CSL,39,Right-Back,22,China,0,0,0,0
 148011,Zheng Zheng,3182,Shandong Taishan,2026,CSL,5,Left-Back,37,China,0,0,0,0
 1244211,Qiancheng Qi,3182,Shandong Taishan,2026,CSL,44,Centre-Back,20,China,0,0,0,0
 1282892,Fubo Hao,3182,Shandong Taishan,2026,CSL,60,Defender,19,China,0,0,0,0
@@ -2425,7 +2425,7 @@ player_id,player_name,team_id,team_name,season,competition,shirt_number,position
 1046583,Raphaël Merkies,3182,Shandong Taishan,2026,CSL,17,Left Winger,24,Hongkong,0,0,0,0
 1244210,Yixiang Peng,3182,Shandong Taishan,2026,CSL,42,Centre-Forward,21,China,0,0,0,0
 1125749,Shuaijun Mei,3182,Shandong Taishan,2026,CSL,40,Centre-Forward,20,China,0,0,0,0
-1242754,Junwei Lu,3182,Shandong Taishan,2026,CSL,41,Centre-Forward,20,China,0,0,0,0
+1242754,Junwei Lu,3182,Shandong Taishan,2026,CSL,41,Centre-Forward,21,China,0,0,0,0
 1282891,Yuxuan Wang,3182,Shandong Taishan,2026,CSL,43,Attack,19,China,0,0,0,0
 281719,Bo Zhao,17276,Zhejiang FC,2025,CSL,33,Goalkeeper,33,China,29,24,0,2160
 946751,Shenping Huo,17276,Zhejiang FC,2025,CSL,32,Goalkeeper,23,China,11,0,0,0
@@ -2516,7 +2516,7 @@ player_id,player_name,team_id,team_name,season,competition,shirt_number,position
 132214,João Carlos Teixeira,3183,Shanghai Shenhua,2025,CSL,10,Attacking Midfield,33,Portugal,22,20,5,1416
 655476,Haijian Wang,3183,Shanghai Shenhua,2025,CSL,33,Defensive Midfield,26,China,30,29,1,1978
 527754,Haoyang Xu,3183,Shanghai Shenhua,2025,CSL,21,Left Midfield,27,China,30,25,2,904
-1237518,Haoyu Yang,3183,Shanghai Shenhua,2025,CSL,43,Right Midfield,20,China,20,16,1,499
+1237518,Haoyu Yang,3183,Shanghai Shenhua,2025,CSL,43,Central Midfield,20,China,20,16,1,499
 1125733,Qipeng Wu,3183,Shanghai Shenhua,2025,CSL,38,Defensive Midfield,19,China,23,11,0,463
 1237517,Ming Huang,3183,Shanghai Shenhua,2025,CSL,36,Defensive Midfield,21,China,22,0,0,0
 148891,Xi Wu,3183,Shanghai Shenhua,2025,CSL,15,Central Midfield,37,China,29,29,6,2388
@@ -2552,7 +2552,7 @@ player_id,player_name,team_id,team_name,season,competition,shirt_number,position
 132214,João Carlos Teixeira,3183,Shanghai Shenhua,2026,CSL,10,Attacking Midfield,33,Portugal,0,0,0,0
 655476,Haijian Wang,3183,Shanghai Shenhua,2026,CSL,33,Defensive Midfield,26,China,0,0,0,0
 527754,Haoyang Xu,3183,Shanghai Shenhua,2026,CSL,21,Left Midfield,27,China,0,0,0,0
-1237518,Haoyu Yang,3183,Shanghai Shenhua,2026,CSL,43,Right Midfield,20,China,0,0,0,0
+1237518,Haoyu Yang,3183,Shanghai Shenhua,2026,CSL,43,Central Midfield,20,China,0,0,0,0
 1125733,Qipeng Wu,3183,Shanghai Shenhua,2026,CSL,38,Defensive Midfield,19,China,0,0,0,0
 1237517,Ming Huang,3183,Shanghai Shenhua,2026,CSL,36,Defensive Midfield,21,China,0,0,0,0
 148891,Xi Wu,3183,Shanghai Shenhua,2026,CSL,15,Central Midfield,37,China,0,0,0,0
@@ -2747,7 +2747,7 @@ player_id,player_name,team_id,team_name,season,competition,shirt_number,position
 261342,Yuhao Zhao,93753,Yunnan Yukun,2025,CSL,6,Defensive Midfield,33,China,27,17,0,568
 596689,Oscar Taty Maritu,93753,Yunnan Yukun,2025,CSL,11,Centre-Forward,27,DR Congo,30,30,23,2645
 645600,Cléber,93753,Yunnan Yukun,2025,CSL,9,Centre-Forward,30,Brazil,30,29,14,2140
-1299725,Bunyamin Abdusalam,93753,Yunnan Yukun,2025,CSL,39,Left Winger,18,China,27,21,5,1083
+1299725,Bunyamin Abdusalam,93753,Yunnan Yukun,2025,CSL,39,Right Winger,18,China,27,21,5,1083
 437944,Zichang Huang,93753,Yunnan Yukun,2025,CSL,19,Right Winger,29,China,26,25,2,1131
 811811,Ernanduo Fei,93753,Yunnan Yukun,2025,CSL,36,Centre-Forward,25,China,29,7,0,66
 269271,Chugui Ye,93753,Yunnan Yukun,2025,CSL,7,Second Striker,32,China,28,25,0,1407
@@ -2777,7 +2777,7 @@ player_id,player_name,team_id,team_name,season,competition,shirt_number,position
 261342,Yuhao Zhao,93753,Yunnan Yukun,2026,CSL,6,Defensive Midfield,33,China,0,0,0,0
 596689,Oscar Taty Maritu,93753,Yunnan Yukun,2026,CSL,11,Centre-Forward,27,DR Congo,0,0,0,0
 645600,Cléber,93753,Yunnan Yukun,2026,CSL,9,Centre-Forward,30,Brazil,0,0,0,0
-1299725,Bunyamin Abdusalam,93753,Yunnan Yukun,2026,CSL,39,Left Winger,18,China,0,0,0,0
+1299725,Bunyamin Abdusalam,93753,Yunnan Yukun,2026,CSL,39,Right Winger,18,China,0,0,0,0
 437944,Zichang Huang,93753,Yunnan Yukun,2026,CSL,19,Right Winger,29,China,0,0,0,0
 811811,Ernanduo Fei,93753,Yunnan Yukun,2026,CSL,36,Centre-Forward,25,China,0,0,0,0
 269271,Chugui Ye,93753,Yunnan Yukun,2026,CSL,7,Second Striker,32,China,0,0,0,0
@@ -2868,7 +2868,7 @@ player_id,player_name,team_id,team_name,season,competition,shirt_number,position
 839313,Yujun Ma,99249,Chongqing Tonglianglong,2025,CSL,0,Attacking Midfield,23,China,12,0,0,0
 311489,Landry Dimata,99249,Chongqing Tonglianglong,2025,CSL,11,Centre-Forward,29,Belgium,27,27,8,1918
 687846,Alexandru Cîmpanu,99249,Chongqing Tonglianglong,2025,CSL,9,Right Winger,26,Romania,28,28,7,1965
-1136184,Yuwang Xiang,99249,Chongqing Tonglianglong,2025,CSL,7,Second Striker,22,China,28,27,3,1633
+1136184,Yuwang Xiang,99249,Chongqing Tonglianglong,2025,CSL,7,Second Striker,23,China,28,27,3,1633
 1012801,Yuezheng Du,99249,Chongqing Tonglianglong,2025,CSL,19,Centre-Forward,21,China,29,28,2,848
 491968,Chunxin Chen,99249,Chongqing Tonglianglong,2025,CSL,15,Left Winger,28,China,30,19,3,861
 930159,Yu-Hei Ng,99249,Chongqing Tonglianglong,2025,CSL,17,Left Winger,20,Hongkong,27,17,0,404
@@ -2893,7 +2893,7 @@ player_id,player_name,team_id,team_name,season,competition,shirt_number,position
 1299726,Jiale Liu,99249,Chongqing Tonglianglong,2026,CSL,21,Midfield,18,China,0,0,0,0
 311489,Landry Dimata,99249,Chongqing Tonglianglong,2026,CSL,11,Centre-Forward,29,Belgium,0,0,0,0
 687846,Alexandru Cîmpanu,99249,Chongqing Tonglianglong,2026,CSL,9,Right Winger,26,Romania,0,0,0,0
-1136184,Yuwang Xiang,99249,Chongqing Tonglianglong,2026,CSL,7,Second Striker,22,China,0,0,0,0
+1136184,Yuwang Xiang,99249,Chongqing Tonglianglong,2026,CSL,7,Second Striker,23,China,0,0,0,0
 1012801,Yuezheng Du,99249,Chongqing Tonglianglong,2026,CSL,19,Centre-Forward,21,China,0,0,0,0
 491968,Chunxin Chen,99249,Chongqing Tonglianglong,2026,CSL,15,Left Winger,28,China,0,0,0,0
 930159,Yu-Hei Ng,99249,Chongqing Tonglianglong,2026,CSL,17,Left Winger,20,Hongkong,0,0,0,0
@@ -2914,7 +2914,6 @@ player_id,player_name,team_id,team_name,season,competition,shirt_number,position
 340864,Jaume Grau,3187,Tianjin Jinmen Tiger,2025,CSL,0,Central Midfield,29,Spain,15,15,0,1281
 527716,Jiahui Huang,3187,Tianjin Jinmen Tiger,2025,CSL,14,Defensive Midfield,26,China,28,27,1,1816
 224774,Cristian Salvador,3187,Tianjin Jinmen Tiger,2025,CSL,10,Defensive Midfield,32,Spain,14,14,1,1164
-597584,Shengpan Ji,3187,Tianjin Jinmen Tiger,2025,CSL,20,Right Midfield,27,China,30,26,4,605
 944760,Zhexuan Chen,3187,Tianjin Jinmen Tiger,2025,CSL,24,Central Midfield,23,China,24,20,0,718
 261247,Qiuming Wang,3187,Tianjin Jinmen Tiger,2025,CSL,30,Central Midfield,33,China,30,30,0,1441
 1015929,Yongjia Li,3187,Tianjin Jinmen Tiger,2025,CSL,22,Central Midfield,25,China,27,2,0,8
@@ -2925,6 +2924,7 @@ player_id,player_name,team_id,team_name,season,competition,shirt_number,position
 371245,Guilherme Schettine,3187,Tianjin Jinmen Tiger,2025,CSL,7,Centre-Forward,31,Brazil,24,24,7,1555
 268766,Dun Ba,3187,Tianjin Jinmen Tiger,2025,CSL,29,Right Winger,31,China,29,29,0,2122
 525911,Weijun Xie,3187,Tianjin Jinmen Tiger,2025,CSL,11,Centre-Forward,29,China,26,23,0,1326
+597584,Shengpan Ji,3187,Tianjin Jinmen Tiger,2025,CSL,20,Right Winger,27,China,30,26,4,605
 589604,Junxian Liu,3187,Tianjin Jinmen Tiger,2025,CSL,19,Centre-Forward,25,China,27,10,1,103
 819843,Yan Shi,3187,Tianjin Jinmen Tiger,2025,CSL,40,Left Winger,24,China,24,12,0,152
 625273,Bingliang Yan,3187,Tianjin Jinmen Tiger,2026,CSL,25,Goalkeeper,26,China,0,0,0,0
@@ -2941,7 +2941,6 @@ player_id,player_name,team_id,team_name,season,competition,shirt_number,position
 345345,Xadas,3187,Tianjin Jinmen Tiger,2026,CSL,8,Attacking Midfield,29,Portugal,0,0,0,0
 527716,Jiahui Huang,3187,Tianjin Jinmen Tiger,2026,CSL,14,Defensive Midfield,26,China,0,0,0,0
 224774,Cristian Salvador,3187,Tianjin Jinmen Tiger,2026,CSL,10,Defensive Midfield,32,Spain,0,0,0,0
-597584,Shengpan Ji,3187,Tianjin Jinmen Tiger,2026,CSL,20,Right Midfield,27,China,0,0,0,0
 944760,Zhexuan Chen,3187,Tianjin Jinmen Tiger,2026,CSL,24,Central Midfield,23,China,0,0,0,0
 261247,Qiuming Wang,3187,Tianjin Jinmen Tiger,2026,CSL,30,Central Midfield,33,China,0,0,0,0
 1015929,Yongjia Li,3187,Tianjin Jinmen Tiger,2026,CSL,22,Central Midfield,25,China,0,0,0,0
@@ -2952,6 +2951,7 @@ player_id,player_name,team_id,team_name,season,competition,shirt_number,position
 371245,Guilherme Schettine,3187,Tianjin Jinmen Tiger,2026,CSL,7,Centre-Forward,31,Brazil,0,0,0,0
 268766,Dun Ba,3187,Tianjin Jinmen Tiger,2026,CSL,29,Right Winger,31,China,0,0,0,0
 525911,Weijun Xie,3187,Tianjin Jinmen Tiger,2026,CSL,11,Centre-Forward,29,China,0,0,0,0
+597584,Shengpan Ji,3187,Tianjin Jinmen Tiger,2026,CSL,20,Right Winger,27,China,0,0,0,0
 589604,Junxian Liu,3187,Tianjin Jinmen Tiger,2026,CSL,19,Centre-Forward,25,China,0,0,0,0
 819843,Yan Shi,3187,Tianjin Jinmen Tiger,2026,CSL,40,Left Winger,24,China,0,0,0,0
 448271,Chenglong Shi,9982,Henan FC,2025,CSL,33,Goalkeeper,27,China,30,7,0,630
@@ -2983,8 +2983,8 @@ player_id,player_name,team_id,team_name,season,competition,shirt_number,position
 333913,Gustavo,9982,Henan FC,2025,CSL,9,Centre-Forward,32,Brazil,28,28,15,2387
 331498,Jordi Mboula,9982,Henan FC,2025,CSL,0,Right Winger,27,Congo,11,11,1,709
 317154,Yihao Zhong,9982,Henan FC,2025,CSL,7,Right Winger,30,China,29,29,3,2173
-361752,Changjie Du,9982,Henan FC,2025,CSL,28,Right Winger,28,China,17,1,0,2
-1077608,Xulin Fan,9982,Henan FC,2025,CSL,30,Right Winger,20,China,24,3,0,58
+361752,Changjie Du,9982,Henan FC,2025,CSL,28,Right Winger,29,China,17,1,0,2
+1077608,Xulin Fan,9982,Henan FC,2025,CSL,30,Right Winger,21,China,24,3,0,58
 236686,Dalun Zheng,9982,Henan FC,2025,CSL,29,Right Winger,32,China,22,14,0,403
 1520768,Minghao Ren,9982,Henan FC,2025,CSL,46,Centre-Forward,20,China,0,0,0,0
 448271,Chenglong Shi,9982,Henan FC,2026,CSL,33,Goalkeeper,27,China,0,0,0,0
@@ -3014,8 +3014,8 @@ player_id,player_name,team_id,team_name,season,competition,shirt_number,position
 642591,Maranhão,9982,Henan FC,2026,CSL,8,Right Winger,27,Brazil,0,0,0,0
 333913,Gustavo,9982,Henan FC,2026,CSL,9,Centre-Forward,32,Brazil,0,0,0,0
 317154,Yihao Zhong,9982,Henan FC,2026,CSL,7,Right Winger,30,China,0,0,0,0
-361752,Changjie Du,9982,Henan FC,2026,CSL,28,Right Winger,28,China,0,0,0,0
-1077608,Xulin Fan,9982,Henan FC,2026,CSL,30,Right Winger,20,China,0,0,0,0
+361752,Changjie Du,9982,Henan FC,2026,CSL,28,Right Winger,29,China,0,0,0,0
+1077608,Xulin Fan,9982,Henan FC,2026,CSL,30,Right Winger,21,China,0,0,0,0
 236686,Dalun Zheng,9982,Henan FC,2026,CSL,29,Right Winger,32,China,0,0,0,0
 1520768,Minghao Ren,9982,Henan FC,2026,CSL,46,Centre-Forward,20,China,0,0,0,0
 355783,Yan Zhang,50973,Liaoning Tieren,2025,CSL,29,Goalkeeper,29,China,28,20,0,1800
@@ -3031,7 +3031,7 @@ player_id,player_name,team_id,team_name,season,competition,shirt_number,position
 279520,Jiarun Gao,50973,Liaoning Tieren,2025,CSL,27,Centre-Back,31,China,30,18,0,677
 941410,De'ao Tian,50973,Liaoning Tieren,2025,CSL,36,Centre-Back,25,China,27,13,0,338
 493532,Ziyi Tian,50973,Liaoning Tieren,2025,CSL,0,Centre-Back,25,China,17,1,0,38
-1277332,Shenghan Pang,50973,Liaoning Tieren,2025,CSL,30,Defender,20,China,22,4,0,81
+1277332,Shenghan Pang,50973,Liaoning Tieren,2025,CSL,30,Left-Back,20,China,22,4,0,81
 269730,Ximing Pan,50973,Liaoning Tieren,2025,CSL,3,Centre-Back,33,China,29,21,0,1159
 252182,Dong Xu,50973,Liaoning Tieren,2025,CSL,28,Left-Back,35,China,29,9,0,332
 1478507,Mingyu Wu,50973,Liaoning Tieren,2025,CSL,19,Centre-Back,19,China,6,0,0,0
@@ -3044,7 +3044,7 @@ player_id,player_name,team_id,team_name,season,competition,shirt_number,position
 224160,Yinong Tian,50973,Liaoning Tieren,2025,CSL,33,Defensive Midfield,35,China,29,12,0,344
 884072,Jeffinho,50973,Liaoning Tieren,2025,CSL,47,Left Winger,26,Brazil,28,28,12,2396
 506948,Guy Mbenza,50973,Liaoning Tieren,2025,CSL,9,Centre-Forward,26,Congo,25,25,11,1820
-760711,Ange Kouamé,50973,Liaoning Tieren,2025,CSL,7,Centre-Forward,29,Chinese Taipei,30,30,5,2231
+760711,Ange Kouamé,50973,Liaoning Tieren,2025,CSL,7,Centre-Forward,30,Chinese Taipei,30,30,5,2231
 363791,Binbin Chen,50973,Liaoning Tieren,2025,CSL,11,Left Winger,28,China,30,29,2,1708
 571341,Yuda Tian,50973,Liaoning Tieren,2025,CSL,17,Centre-Forward,25,China,30,14,2,107
 810621,Zihan Gui,50973,Liaoning Tieren,2025,CSL,0,Left Winger,23,China,5,0,0,0
@@ -3060,7 +3060,7 @@ player_id,player_name,team_id,team_name,season,competition,shirt_number,position
 617658,Haoran Li,50973,Liaoning Tieren,2026,CSL,35,Left-Back,27,China,0,0,0,0
 279520,Jiarun Gao,50973,Liaoning Tieren,2026,CSL,27,Centre-Back,31,China,0,0,0,0
 941410,De'ao Tian,50973,Liaoning Tieren,2026,CSL,36,Centre-Back,25,China,0,0,0,0
-1277332,Shenghan Pang,50973,Liaoning Tieren,2026,CSL,30,Defender,20,China,0,0,0,0
+1277332,Shenghan Pang,50973,Liaoning Tieren,2026,CSL,30,Left-Back,20,China,0,0,0,0
 269730,Ximing Pan,50973,Liaoning Tieren,2026,CSL,3,Centre-Back,33,China,0,0,0,0
 252182,Dong Xu,50973,Liaoning Tieren,2026,CSL,28,Left-Back,35,China,0,0,0,0
 1478507,Mingyu Wu,50973,Liaoning Tieren,2026,CSL,19,Centre-Back,19,China,0,0,0,0
@@ -3073,7 +3073,7 @@ player_id,player_name,team_id,team_name,season,competition,shirt_number,position
 224160,Yinong Tian,50973,Liaoning Tieren,2026,CSL,33,Defensive Midfield,35,China,0,0,0,0
 884072,Jeffinho,50973,Liaoning Tieren,2026,CSL,47,Left Winger,26,Brazil,0,0,0,0
 506948,Guy Mbenza,50973,Liaoning Tieren,2026,CSL,9,Centre-Forward,26,Congo,0,0,0,0
-760711,Ange Kouamé,50973,Liaoning Tieren,2026,CSL,7,Centre-Forward,29,Chinese Taipei,0,0,0,0
+760711,Ange Kouamé,50973,Liaoning Tieren,2026,CSL,7,Centre-Forward,30,Chinese Taipei,0,0,0,0
 363791,Binbin Chen,50973,Liaoning Tieren,2026,CSL,11,Left Winger,28,China,0,0,0,0
 571341,Yuda Tian,50973,Liaoning Tieren,2026,CSL,17,Centre-Forward,25,China,0,0,0,0
 224622,Yifeng Zang,50973,Liaoning Tieren,2026,CSL,14,Left Winger,33,China,0,0,0,0
@@ -3223,7 +3223,7 @@ player_id,player_name,team_id,team_name,season,competition,shirt_number,position
 661982,Xingyu Wu,8536,Qingdao Hainiu,2025,CSL,0,Left-Back,26,China,6,0,0,0
 337995,Junshuai Liu,8536,Qingdao Hainiu,2025,CSL,3,Centre-Back,31,China,24,17,0,829
 281516,Qiao Wang,8536,Qingdao Hainiu,2025,CSL,17,Right-Back,31,China,26,11,0,441
-254642,Wei Zhang,8536,Qingdao Hainiu,2025,CSL,0,Left-Back,33,China,5,1,0,19
+254642,Wei Zhang,8536,Qingdao Hainiu,2025,CSL,0,Right-Back,33,China,5,1,0,19
 914500,Mustapa Tash,8536,Qingdao Hainiu,2025,CSL,5,Defender,23,China,1,0,0,0
 231444,Zheng'ao Sun,8536,Qingdao Hainiu,2025,CSL,14,Centre-Back,32,China,29,12,0,453
 337524,Hailong Li,8536,Qingdao Hainiu,2025,CSL,16,Right-Back,30,China,22,16,0,835

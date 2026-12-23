@@ -28,14 +28,6 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 918663,Lucas André,2019,SPjr,14727,False,3,2,0,128,0,0,0,0,0
 918663,Lucas André,2019,CB20,15002,False,3,1,0,35,0,0,0,0,0
 918663,Lucas André,2019,C20P,15002,False,4,3,0,112,0,0,0,0,1
-1088835,David,2024,SPjr,89207,False,4,3,0,68,0,1,0,0,0
-1088835,David,2023,SPjr,89207,False,6,6,0,450,0,0,0,0,1
-1088835,David,2022,SPjr,89207,False,3,2,0,38,0,0,0,0,0
-1088835,David,2022,BRNF,11449,False,1,0,0,0,0,0,0,0,0
-1088835,David,2022,BRNE,11449,False,3,0,0,0,0,0,0,0,0
-1088835,David,2022,BRC,11449,False,4,0,0,0,0,0,0,0,0
-1088835,David,2022,BRAL,11449,False,5,1,0,74,0,0,0,0,0
-1088835,David,2022,BRA2,11449,False,38,0,0,0,0,0,0,0,0
 812937,Ronald Carvalho,2025,BRPR,33003,False,6,5,0,450,0,0,0,0,1
 812937,Ronald Carvalho,2025,BRP1,33003,False,1,0,0,0,0,0,0,0,0
 812937,Ronald Carvalho,2025,BRNE,2029,False,6,0,0,0,0,0,0,0,0
@@ -61,6 +53,14 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 812937,Ronald Carvalho,2019,CB20,14876,False,19,11,0,861,1,0,0,0,4
 812937,Ronald Carvalho,2019,C20P,14876,False,4,4,0,272,0,0,0,0,0
 812937,Ronald Carvalho,2019,BRA1,199,False,1,0,0,0,0,0,0,0,0
+1088835,David,2024,SPjr,89207,False,4,3,0,68,0,1,0,0,0
+1088835,David,2023,SPjr,89207,False,6,6,0,450,0,0,0,0,1
+1088835,David,2022,SPjr,89207,False,3,2,0,38,0,0,0,0,0
+1088835,David,2022,BRNF,11449,False,1,0,0,0,0,0,0,0,0
+1088835,David,2022,BRNE,11449,False,3,0,0,0,0,0,0,0,0
+1088835,David,2022,BRC,11449,False,4,0,0,0,0,0,0,0,0
+1088835,David,2022,BRAL,11449,False,5,1,0,74,0,0,0,0,0
+1088835,David,2022,BRA2,11449,False,38,0,0,0,0,0,0,0,0
 1222492,Kauã Moreira,2025,SPjr,15039,False,3,3,0,193,0,0,0,0,0
 1222492,Kauã Moreira,2024,SPjr,16805,False,5,4,0,272,2,0,0,0,0
 1222492,Kauã Moreira,2023,SPjr,16805,False,4,4,0,140,1,0,0,0,0
@@ -297,7 +297,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 798114,Calebe,2019,BRA1,330,False,38,11,0,388,0,0,11,3,0
 798114,Calebe,2017,CLIY,14708,False,5,0,0,0,0,0,0,0,0
 212216,Jhonatan,2026,POPO,2521,False,1,1,0,120,0,0,0,0,0
-212216,Jhonatan,2026,PO1,2521,False,14,0,0,0,0,0,0,0,0
+212216,Jhonatan,2026,PO1,2521,False,15,0,0,0,0,0,0,0,0
 212216,Jhonatan,2025,BRCM,64918,False,1,0,0,0,0,0,0,0,0
 212216,Jhonatan,2025,BRC,64918,False,5,4,0,360,0,0,0,0,1
 212216,Jhonatan,2025,BRA2,64918,False,18,0,0,0,0,0,0,0,0
@@ -354,9 +354,9 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 212216,Jhonatan,2010,BRSC,3330,False,20,0,0,0,0,0,0,0,0
 212216,Jhonatan,2010,BRA3,3330,False,16,0,0,0,0,0,0,0,0
 212216,Jhonatan,2009,BRA4,3330,False,12,0,0,0,0,0,0,0,0
-1464920,Gabriel Índio,2026,POPO,294,False,1,0,0,0,0,0,0,0,0
+1464920,Gabriel Índio,2026,POPO,294,False,2,0,0,0,0,0,0,0,0
 1464920,Gabriel Índio,2026,POCP,294,False,1,0,0,0,0,0,0,0,0
-1464920,Gabriel Índio,2026,PO2,10330,False,13,10,0,846,0,2,0,0,3
+1464920,Gabriel Índio,2026,PO2,10330,False,14,11,0,874,0,2,0,0,4
 1464920,Gabriel Índio,2026,PO1,294,False,14,0,0,0,0,0,0,0,0
 1464920,Gabriel Índio,2026,ELQ,294,False,5,0,0,0,0,0,0,0,0
 1464920,Gabriel Índio,2026,EL,294,False,6,0,0,0,0,0,0,0,0
@@ -367,7 +367,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1464920,Gabriel Índio,2025,BRA2,64918,False,19,4,0,194,0,0,0,0,0
 1464920,Gabriel Índio,2024,BRA2,64918,False,11,6,0,130,0,0,0,0,0
 1090823,Ruan Assis,2026,POPO,110302,False,3,1,0,45,0,0,0,0,0
-1090823,Ruan Assis,2026,PO2,110302,False,14,3,0,108,0,0,0,0,1
+1090823,Ruan Assis,2026,PO2,110302,False,15,3,0,108,0,0,0,0,1
 1090823,Ruan Assis,2025,BRPR,776,False,1,1,0,11,0,0,0,0,1
 1090823,Ruan Assis,2025,BRCM,64918,False,4,4,0,208,0,0,5,2,2
 1090823,Ruan Assis,2025,BRC,64918,False,5,3,0,199,0,0,0,0,1
@@ -413,7 +413,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 593069,Arthur,2017,BRPR,776,False,7,0,0,0,0,0,0,0,0
 593069,Arthur,2017,BRC,776,False,1,0,0,0,0,0,0,0,0
 593069,Arthur,2017,BRA2,776,False,38,0,0,0,0,0,0,0,0
-710860,Leandro Alves,2026,PT3A,7056,False,12,12,0,593,2,2,0,0,1
+710860,Leandro Alves,2026,PT3A,7056,False,13,13,0,637,2,2,0,0,1
 710860,Leandro Alves,2026,POPO,7056,False,5,5,0,382,2,0,0,0,1
 710860,Leandro Alves,2025,BRCM,64918,False,8,5,0,186,0,0,2,1,3
 710860,Leandro Alves,2025,BRC,64918,False,5,0,0,0,0,0,0,0,0
@@ -424,7 +424,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 710860,Leandro Alves,2024,CHFA,53326,False,2,1,0,45,0,0,0,0,0
 710860,Leandro Alves,2023,POPO,74155,False,2,2,0,96,1,0,0,0,1
 710860,Leandro Alves,2023,CPSP,74155,False,6,6,0,530,0,0,0,0,3
-710860,Leandro Alves,2023,CPSC,74155,False,26,13,0,1000,3,4,0,0,2
+710860,Leandro Alves,2023,CPSC,74155,False,26,19,0,1402,3,6,0,0,2
 710860,Leandro Alves,2022,POPO,74155,False,2,0,0,0,0,0,0,0,0
 710860,Leandro Alves,2022,CPSC,74155,False,26,0,0,0,0,0,0,0,0
 710860,Leandro Alves,2021,PTPR,68110,False,3,0,0,0,0,0,0,0,0
@@ -651,7 +651,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1538199,Italo Gabriel,2025,CB20,28052,False,9,2,0,22,0,0,0,0,0
 1538199,Italo Gabriel,2025,BRA2,2863,False,21,7,0,100,0,0,1,0,0
 371967,Wesley Gasolina,2026,POPO,982,False,1,0,0,0,0,0,0,0,0
-371967,Wesley Gasolina,2026,PO1,982,False,14,9,0,539,1,0,8,1,1
+371967,Wesley Gasolina,2026,PO1,982,False,15,10,0,553,1,0,8,1,1
 371967,Wesley Gasolina,2025,CSUS,2035,False,10,7,0,518,1,0,0,0,3
 371967,Wesley Gasolina,2025,BRP6,2035,False,1,0,0,0,0,0,0,0,0
 371967,Wesley Gasolina,2025,BRC,2035,False,2,0,0,0,0,0,0,0,0
@@ -693,7 +693,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 371967,Wesley Gasolina,2014,FS,48143,True,1,1,0,80,0,0,0,0,0
 339711,Nathan Pelae,2026,THLC,25449,False,1,0,0,0,0,0,0,0,0
 339711,Nathan Pelae,2026,THFA,25449,False,1,0,0,0,0,0,0,0,0
-339711,Nathan Pelae,2026,THA1,25449,False,10,7,0,538,0,0,8,1,0
+339711,Nathan Pelae,2026,THA1,25449,False,11,7,0,538,0,0,8,1,0
 339711,Nathan Pelae,2026,ASCC,25449,False,3,1,0,12,0,0,0,0,0
 339711,Nathan Pelae,2026,ACLE,25449,False,6,4,0,250,0,1,1,0,0
 339711,Nathan Pelae,2025,CSUS,2863,False,6,2,0,148,0,0,0,0,0
@@ -882,7 +882,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 435234,Diego Tavares,2012,BRPR,4568,False,9,8,0,351,1,0,0,0,0
 435234,Diego Tavares,2011,BRPR,12583,False,9,7,0,357,0,0,0,0,0
 1083962,GB,2026,POPO,3325,False,3,0,0,0,0,0,0,0,0
-1083962,GB,2026,PO2,3325,False,14,6,0,117,3,0,0,0,0
+1083962,GB,2026,PO2,3325,False,15,6,0,117,3,0,0,0,0
 1083962,GB,2025,BRNE,10870,False,10,1,0,30,0,0,0,0,0
 1083962,GB,2025,BRCG,978,False,6,4,0,261,0,0,4,0,0
 1083962,GB,2025,BRCE,10870,False,4,1,0,69,0,1,0,0,0
@@ -941,7 +941,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 829968,Imanol Machuca,2019,CDLP,7097,False,6,0,0,0,0,0,0,0,0
 829968,Imanol Machuca,2019,CDCO,7097,False,5,1,0,24,0,0,0,0,0
 829968,Imanol Machuca,2018,ARLC,7097,False,1,0,0,0,0,0,0,0,0
-445000,Matheus Rossetto,2026,AUS1,25580,False,6,3,3,209,1,0,2,1,0
+445000,Matheus Rossetto,2026,AUS1,25580,False,7,4,3,298,1,0,2,1,0
 445000,Matheus Rossetto,2025,FFAC,25580,False,1,0,0,0,0,0,0,0,0
 445000,Matheus Rossetto,2025,BRNE,10870,False,10,2,0,56,0,0,0,0,0
 445000,Matheus Rossetto,2025,BRCE,10870,False,11,2,0,69,0,0,1,0,0
@@ -1284,7 +1284,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 401533,Matheusinho,2015,BRA1,2863,False,38,18,0,998,0,1,11,0,1
 401533,Matheusinho,2014,17WC,23130,True,5,3,0,68,0,0,0,0,0
 700933,Derik Lacerda,2026,JAPC,9598,False,5,2,0,179,0,0,0,0,0
-700933,Derik Lacerda,2026,JAP1,9598,False,19,14,0,951,3,3,32,8,2
+700933,Derik Lacerda,2026,JAP1,9598,False,20,15,0,1016,3,3,35,11,2
 700933,Derik Lacerda,2025,RUP,2741,False,1,0,0,0,0,0,0,0,0
 700933,Derik Lacerda,2025,RU1,2741,False,12,7,0,429,2,0,10,6,0
 700933,Derik Lacerda,2025,JEMP,9598,False,3,3,0,152,0,2,0,0,1
@@ -1399,7 +1399,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 410443,Felipe Augusto,2014,BCP1,20132,False,15,5,0,57,0,0,0,0,0
 410443,Felipe Augusto,2013,BRA3,4907,False,19,18,0,1382,4,0,0,0,3
 842384,Matheus Índio,2026,JAPC,672,False,2,0,0,0,0,0,0,0,0
-842384,Matheus Índio,2026,JAP1,672,False,19,10,7,716,1,0,6,2,2
+842384,Matheus Índio,2026,JAP1,672,False,20,10,8,716,1,0,6,2,2
 842384,Matheus Índio,2025,JEMP,672,False,2,1,0,11,0,0,0,0,0
 842384,Matheus Índio,2025,BRGO,15172,False,9,4,0,252,0,0,0,0,1
 842384,Matheus Índio,2025,BRC4,15172,False,5,2,0,165,0,0,0,0,0
@@ -1429,8 +1429,11 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 842384,Matheus Índio,2020,CPSC,3348,False,22,0,0,0,0,0,0,0,0
 842384,Matheus Índio,2018,BRA4,291,False,6,2,0,94,0,0,0,0,0
 842384,Matheus Índio,2018,BCP1,291,False,12,0,0,0,0,0,0,0,0
+1362100,Kauã Freire,2025,SPjr,16652,False,4,4,0,265,1,0,0,0,1
+1362100,Kauã Freire,2024,SPjr,124967,False,3,3,0,70,0,0,0,0,0
+1362100,Kauã Freire,2024,BRA4,10247,False,3,0,0,0,0,0,0,0,0
 942396,Rodriguinho,2026,INDC,135976,False,5,5,0,382,7,0,0,0,0
-942396,Rodriguinho,2026,IND1,135976,False,8,8,0,699,2,2,15,5,0
+942396,Rodriguinho,2026,IND1,135976,False,10,10,0,879,3,2,23,8,1
 942396,Rodriguinho,2025,ZYP1,4590,False,17,12,0,144,0,0,0,0,1
 942396,Rodriguinho,2025,CPO1,4590,False,2,2,0,78,2,0,0,0,0
 942396,Rodriguinho,2025,BRSE,56341,False,9,9,0,463,4,0,0,0,0
@@ -1490,9 +1493,6 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 747819,Leonai,2019,URUC,6044,False,15,13,0,981,0,3,0,0,2
 747819,Leonai,2019,URU1,6044,False,15,13,0,1056,0,1,0,0,5
 747819,Leonai,2019,CS,6044,False,4,3,0,188,0,0,2,0,0
-1362100,Kauã Freire,2025,SPjr,16652,False,4,4,0,265,1,0,0,0,1
-1362100,Kauã Freire,2024,SPjr,124967,False,3,3,0,70,0,0,0,0,0
-1362100,Kauã Freire,2024,BRA4,10247,False,3,0,0,0,0,0,0,0,0
 555016,Brenno,2025,BRNE,10870,False,10,1,0,90,0,0,0,0,0
 555016,Brenno,2025,BRCE,10870,False,11,11,0,990,0,0,0,0,0
 555016,Brenno,2025,BRC,10870,False,6,3,0,270,0,0,0,0,1
@@ -1549,7 +1549,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 555016,Brenno,2017,BRA1,210,False,31,0,0,0,0,0,0,0,0
 555016,Brenno,2016,BRA1,210,False,1,0,0,0,0,0,0,0,0
 796796,Ian Luccas,2026,POPO,2521,False,1,0,0,0,0,0,0,0,0
-796796,Ian Luccas,2026,PO1,2521,False,14,12,0,891,3,0,13,4,3
+796796,Ian Luccas,2026,PO1,2521,False,15,13,0,981,3,0,16,5,3
 796796,Ian Luccas,2025,BRCM,64918,False,5,5,0,363,0,1,5,1,1
 796796,Ian Luccas,2025,BRCM,609,False,3,0,0,0,0,0,0,0,0
 796796,Ian Luccas,2025,BRC,64918,False,5,5,0,356,2,0,2,2,2
@@ -1689,7 +1689,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 339760,Nilson Castrillón,2013,COPO,9961,False,8,5,0,224,0,0,0,0,0
 339760,Nilson Castrillón,2013,COL1,9961,False,10,2,0,111,0,0,0,0,0
 519879,Guilherme Romão,2026,POPO,2423,False,1,1,0,92,0,0,0,0,0
-519879,Guilherme Romão,2026,PO1,2423,False,14,13,0,1131,0,1,9,1,2
+519879,Guilherme Romão,2026,PO1,2423,False,15,14,0,1221,0,1,10,1,2
 519879,Guilherme Romão,2025,PO1,2423,False,15,12,0,890,0,1,4,1,0
 519879,Guilherme Romão,2025,BRGO,15172,False,6,5,0,265,1,0,0,0,1
 519879,Guilherme Romão,2024,BRGO,15172,False,15,13,0,1095,0,0,0,0,5
@@ -1878,7 +1878,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 346935,Yago Felipe,2012,BRC,4064,False,5,0,0,0,0,0,0,0,0
 346935,Yago Felipe,2012,BRA2,4064,False,38,0,0,0,0,0,0,0,0
 734169,Halls,2026,JAPC,593,False,1,1,0,120,0,0,0,0,0
-734169,Halls,2026,JAP1,593,False,17,14,0,1224,0,1,0,0,0
+734169,Halls,2026,JAP1,593,False,18,15,0,1314,0,1,0,0,0
 734169,Halls,2026,ACLE,593,False,6,4,0,360,0,0,0,0,0
 734169,Halls,2025,JEMP,593,False,3,3,0,270,0,0,0,0,0
 734169,Halls,2025,BRPE,8718,False,10,6,0,540,0,0,0,0,0
@@ -1915,7 +1915,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 734169,Halls,2019,BRC,2646,False,2,0,0,0,0,0,0,0,0
 734169,Halls,2019,BRA2,2646,False,38,2,0,180,0,0,0,0,0
 734169,Halls,2019,BRA1,978,False,5,0,0,0,0,0,0,0,0
-1017824,Luiz Henrique,2026,PT23,143199,False,15,12,0,264,1,0,0,0,1
+1017824,Luiz Henrique,2026,PT23,143199,False,16,12,0,264,1,0,0,0,1
 1017824,Luiz Henrique,2025,CSUS,10492,False,6,5,0,161,0,0,0,0,1
 1017824,Luiz Henrique,2025,BRRS,10492,False,9,0,0,0,0,0,0,0,0
 1017824,Luiz Henrique,2025,BRC,10492,False,5,0,0,0,0,0,0,0,0
@@ -1930,7 +1930,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1017824,Luiz Henrique,2021,SPjr,19325,False,4,0,0,0,0,0,0,0,0
 1017824,Luiz Henrique,2021,CB20,19325,False,9,0,0,0,0,0,0,0,0
 1017824,Luiz Henrique,2019,SPjr,56256,False,1,1,0,1,0,0,0,0,0
-1124986,Samuel Otusanya,2026,IN1L,12971,False,14,11,0,549,2,0,0,0,1
+1124986,Samuel Otusanya,2026,IN1L,12971,False,15,12,0,620,2,0,0,0,1
 1124986,Samuel Otusanya,2026,ILC3,12971,False,2,2,0,85,4,0,0,0,0
 1124986,Samuel Otusanya,2025,BRPE,2646,False,11,5,0,220,1,1,0,0,1
 1124986,Samuel Otusanya,2025,BRC,64918,False,3,1,0,35,0,0,1,0,0
@@ -1994,7 +1994,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1097837,João Vitor,2022,BRCB,2125,False,1,0,0,0,0,0,0,0,0
 1091037,Victor Barbara,2026,PT23,91911,False,1,1,0,45,0,0,0,0,0
 1091037,Victor Barbara,2026,POPO,4294,False,3,1,0,7,0,0,0,0,0
-1091037,Victor Barbara,2026,PO2,4294,False,14,7,0,103,0,0,0,0,0
+1091037,Victor Barbara,2026,PO2,4294,False,15,7,0,103,0,0,0,0,0
 1091037,Victor Barbara,2025,BRMS,28022,False,10,10,0,546,0,0,0,0,1
 1091037,Victor Barbara,2025,BRC4,28022,False,5,3,0,270,1,0,0,0,1
 1091037,Victor Barbara,2025,BRC,28022,False,1,1,0,19,0,0,0,0,0
@@ -2005,7 +2005,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1091037,Victor Barbara,2021,SPjr,42746,False,5,5,0,121,0,0,0,0,1
 1022594,Léo Jacó,2026,PT23,110983,False,7,3,0,206,0,0,0,0,1
 1022594,Léo Jacó,2026,POPO,2423,False,1,1,0,28,0,0,0,0,0
-1022594,Léo Jacó,2026,PO1,2423,False,13,6,0,80,1,0,3,2,0
+1022594,Léo Jacó,2026,PO1,2423,False,14,6,0,80,1,0,3,2,0
 1022594,Léo Jacó,2025,BRGO,15172,False,14,14,0,1090,4,0,0,0,3
 1022594,Léo Jacó,2025,BRC4,15172,False,5,2,0,135,0,0,0,0,0
 1022594,Léo Jacó,2025,BRC,15172,False,5,5,0,222,0,0,0,0,0
@@ -2134,7 +2134,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 627930,Wesley,2018,BRA2,4064,False,36,0,0,0,0,0,0,0,0
 627930,Wesley,2018,BRA1,679,False,5,0,0,0,0,0,0,0,0
 627930,Wesley,2017,BRA2,4064,False,3,0,0,0,0,0,0,0,0
-792343,André Luiz,2026,VIE1,57443,False,11,7,0,572,0,0,0,0,0
+792343,André Luiz,2026,VIE1,57443,False,13,8,0,662,0,0,0,0,0
 792343,André Luiz,2026,ACL2,57443,False,6,4,0,257,0,0,5,0,0
 792343,André Luiz,2025,BRPR,1693,False,12,10,0,810,1,0,0,0,3
 792343,André Luiz,2025,BRC,1693,False,3,2,0,135,0,0,0,0,0
@@ -2189,7 +2189,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 982198,Emiliano Rodríguez,2021,URP1,18074,False,2,1,0,18,0,0,0,0,0
 982198,Emiliano Rodríguez,2021,SAM2,22989,True,5,0,0,0,0,0,0,0,0
 982198,Emiliano Rodríguez,2021,FS,22989,True,1,1,0,80,0,0,0,0,0
-863033,Márcio Silva,2026,ISR1,2785,False,14,12,0,1034,0,0,9,1,3
+863033,Márcio Silva,2026,ISR1,2785,False,15,13,0,1124,0,0,9,1,3
 863033,Márcio Silva,2025,BRPB,17964,False,13,11,0,900,0,0,0,0,1
 863033,Márcio Silva,2025,BRC,17964,False,1,1,0,90,1,0,0,0,0
 863033,Márcio Silva,2025,BRA2,1134,False,21,14,0,1122,0,1,1,0,4
@@ -2210,7 +2210,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 863033,Márcio Silva,2020,BRA2,776,False,36,0,0,0,0,0,0,0,0
 863033,Márcio Silva,2019,SPjr,15539,False,6,6,0,495,0,0,0,0,0
 863033,Márcio Silva,2019,BRA1,776,False,4,1,0,90,0,0,1,0,0
-1012166,Caio Rafael,2026,PT3A,2995,False,12,12,0,451,0,0,0,0,1
+1012166,Caio Rafael,2026,PT3A,2995,False,13,13,0,467,0,0,0,0,1
 1012166,Caio Rafael,2026,POPO,2995,False,1,1,0,76,0,0,0,0,1
 1012166,Caio Rafael,2025,BRA2,1693,False,17,5,0,100,0,0,1,0,0
 1012166,Caio Rafael,2024,BRPR,1693,False,10,5,0,81,0,0,0,0,0
@@ -2240,7 +2240,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1355308,Erick,2025,BRC,8718,False,3,0,0,0,0,0,0,0,0
 1355308,Erick,2025,BRA2,8718,False,21,0,0,0,0,0,0,0,0
 1355308,Erick,2024,SPjr,14727,False,5,4,0,360,0,0,0,0,0
-1206621,Jorge Meurer,2026,IN1L,97916,False,14,12,0,990,0,0,0,0,1
+1206621,Jorge Meurer,2026,IN1L,97916,False,16,13,0,1080,0,0,0,0,1
 1206621,Jorge Meurer,2026,ILC3,97916,False,2,0,0,0,0,0,0,0,0
 1206621,Jorge Meurer,2025,BRRS,210,False,1,0,0,0,0,0,0,0,0
 1206621,Jorge Meurer,2025,BRNE,2029,False,6,0,0,0,0,0,0,0,0
@@ -2302,13 +2302,6 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 609330,Caio Marcelo,2018,SFA1,2557,False,25,5,0,446,1,0,0,0,1
 609330,Caio Marcelo,2018,NEDC,2557,False,1,0,0,0,0,0,0,0,0
 609330,Caio Marcelo,2018,ACL,2557,False,8,1,0,48,0,0,0,0,0
-1219704,Miguel Contiero,2025,SPjr,67024,False,4,3,0,211,0,1,0,0,0
-1219704,Miguel Contiero,2025,CSUS,37474,False,8,8,0,600,0,0,0,0,2
-1219704,Miguel Contiero,2025,BRA2,37474,False,10,0,0,0,0,0,0,0,0
-1219704,Miguel Contiero,2024,SPjr,67024,False,4,2,0,75,0,0,0,0,0
-1219704,Miguel Contiero,2023,SPjr,67024,False,8,8,0,285,0,1,0,0,0
-1219704,Miguel Contiero,2023,BRA2,37474,False,1,0,0,0,0,0,0,0,0
-1219704,Miguel Contiero,2022,SPjr,67024,False,1,1,0,1,0,0,0,0,0
 1500954,Pedro Colen,2025,SPjr,95439,False,4,4,0,333,0,0,0,0,0
 1500954,Pedro Colen,2025,CB20,95439,False,19,17,0,1286,1,0,0,0,3
 1500954,Pedro Colen,2025,BRC4,28022,False,5,2,0,143,0,0,0,0,1
@@ -2351,7 +2344,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1253816,Crysthyan Lucas,2023,CB20,14702,False,13,3,0,95,0,0,0,0,0
 1221793,Murilo Rodrigues,2025,SPjr,15063,False,4,0,0,0,0,0,0,0,0
 1221793,Murilo Rodrigues,2025,CB20,28052,False,19,19,0,1180,0,0,0,0,2
-1221793,Murilo Rodrigues,2025,BRA2,2863,False,15,1,0,3,0,0,0,0,0
+1221793,Murilo Rodrigues,2025,BRA2,2863,False,21,1,0,3,0,0,0,0,0
 1221793,Murilo Rodrigues,2024,SPjr,67024,False,4,0,0,0,0,0,0,0,0
 1221793,Murilo Rodrigues,2023,SPjr,16658,False,8,2,0,63,0,0,0,0,1
 1221793,Murilo Rodrigues,2023,CB20,16658,False,14,8,0,99,0,0,0,0,1
@@ -2511,7 +2504,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 461903,João Silva,2018,FS,16373,True,1,1,0,29,0,0,0,0,0
 461903,João Silva,2017,19YL,45510,False,3,1,0,90,0,0,0,0,0
 887267,Luizão,2026,VPO1,32018,False,1,0,0,0,0,0,0,0,0
-887267,Luizão,2026,VIE1,32018,False,12,10,0,833,5,2,0,0,0
+887267,Luizão,2026,VIE1,32018,False,13,12,0,1013,5,2,0,0,0
 887267,Luizão,2025,BRSC,14390,False,10,9,0,512,2,1,0,0,2
 887267,Luizão,2025,BRP6,14390,False,1,1,0,8,0,0,0,0,0
 887267,Luizão,2025,BRA2,9030,False,20,7,0,338,1,0,5,2,2
@@ -2761,7 +2754,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1222227,Luiz Sá,2023,SPjr,14807,False,3,0,0,0,0,0,0,0,0
 1222227,Luiz Sá,2023,CB20,14807,False,16,0,0,0,0,0,0,0,0
 669535,Caíque,2026,BGDP,65793,False,3,0,0,0,0,0,0,0,0
-669535,Caíque,2026,BGD1,65793,False,7,5,0,401,5,1,0,0,0
+669535,Caíque,2026,BGD1,65793,False,8,6,0,491,6,1,0,0,0
 669535,Caíque,2025,BRPR,16837,False,8,6,0,255,1,0,0,0,1
 669535,Caíque,2025,BRC4,98845,False,5,5,0,250,1,0,0,0,1
 669535,Caíque,2025,BRC,98845,False,2,2,0,170,0,1,0,0,1
@@ -2792,7 +2785,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 669535,Caíque,2018,BRC,10010,False,10,0,0,0,0,0,0,0,0
 669535,Caíque,2018,BRA1,10010,False,38,0,0,0,0,0,0,0,0
 669535,Caíque,2017,BRCB,33050,False,5,1,0,19,0,0,0,0,0
-996242,Marcão,2026,PT3A,2995,False,9,0,0,0,0,0,0,0,0
+996242,Marcão,2026,PT3A,2995,False,10,0,0,0,0,0,0,0,0
 996242,Marcão,2025,BRGO,17568,False,9,2,0,22,0,0,0,0,0
 996242,Marcão,2025,BRGO,15172,False,3,0,0,0,0,0,0,0,0
 996242,Marcão,2025,BRC4,15172,False,5,5,0,450,0,0,0,0,0
@@ -2852,8 +2845,8 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 521074,Igor Henrique,2016,BCP1,4773,False,12,10,0,765,2,2,0,0,2
 521074,Igor Henrique,2015,BRA4,4773,False,12,9,0,662,2,0,0,0,4
 521074,Igor Henrique,2015,BCP1,4773,False,15,8,0,286,1,0,0,0,3
-1116604,Lima,2026,ROMP,37255,False,2,1,0,45,0,0,0,0,0
-1116604,Lima,2026,RO1,37255,False,11,11,0,754,0,1,30,7,0
+1116604,Lima,2026,ROMP,37255,False,2,2,0,118,0,0,0,0,0
+1116604,Lima,2026,RO1,37255,False,12,12,0,838,0,1,31,7,0
 1116604,Lima,2025,BRGO,15172,False,14,8,0,312,0,0,0,0,1
 1116604,Lima,2025,BRC4,15172,False,5,3,0,204,1,0,0,0,1
 1116604,Lima,2025,BRC,15172,False,5,2,0,49,0,0,0,0,0
@@ -2865,7 +2858,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1116604,Lima,2023,C20P,15038,False,2,2,0,67,0,0,0,0,0
 1116604,Lima,2022,CB20,15038,False,9,7,0,296,0,0,0,0,1
 1116604,Lima,2022,C20P,15038,False,2,0,0,0,0,0,0,0,0
-537599,Mateus Santos,2026,GRS2,4585,False,15,11,0,724,0,0,0,0,3
+537599,Mateus Santos,2026,GRS2,4585,False,16,12,0,769,0,0,0,0,3
 537599,Mateus Santos,2025,POPO,7378,False,2,0,0,0,0,0,0,0,0
 537599,Mateus Santos,2025,PO2,7378,False,12,4,0,150,0,0,0,0,0
 537599,Mateus Santos,2025,BRMS,28022,False,10,9,0,544,1,1,0,0,0
@@ -2906,8 +2899,19 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1094128,Cauã Marley,2024,SPjr,104254,False,1,1,0,7,0,0,0,0,0
 1094128,Cauã Marley,2023,SPjr,104254,False,3,3,0,257,0,0,0,0,0
 1094128,Cauã Marley,2022,SPjr,104254,False,4,4,0,350,0,1,0,0,0
+1225124,Thayllon,2025,POUS,51828,False,3,0,0,0,0,0,0,0,0
+1225124,Thayllon,2025,MLS1,51828,False,11,1,0,4,0,0,0,0,0
+1225124,Thayllon,2025,CSUS,2035,False,10,8,0,347,1,1,0,0,0
+1225124,Thayllon,2025,BRSC,2035,False,8,7,0,443,1,1,0,0,0
+1225124,Thayllon,2025,BRP6,2035,False,3,2,0,134,1,1,0,0,0
+1225124,Thayllon,2025,BRC,2035,False,2,2,0,125,2,0,0,0,0
+1225124,Thayllon,2025,BRA2,2035,False,25,24,0,1782,3,3,34,7,3
+1225124,Thayllon,2024,SPjr,17661,False,3,3,0,220,0,1,0,0,0
+1225124,Thayllon,2024,BRSC,2035,False,10,5,0,256,0,1,0,0,0
+1225124,Thayllon,2024,BRA2,2035,False,38,22,0,671,4,2,21,13,1
+1225124,Thayllon,2023,SPjr,58483,False,3,3,0,174,1,1,0,0,0
 980981,Thiago Medeiros,2026,PT23,110983,False,7,3,0,209,1,0,0,0,0
-980981,Thiago Medeiros,2026,CPSD,122445,False,10,6,0,462,0,0,0,0,4
+980981,Thiago Medeiros,2026,CPSD,122445,False,11,8,0,614,0,0,0,0,4
 980981,Thiago Medeiros,2025,BRC,18545,False,1,0,0,0,0,0,0,0,0
 980981,Thiago Medeiros,2025,BRAL,18545,False,9,0,0,0,0,0,0,0,0
 980981,Thiago Medeiros,2025,BRA4,18545,False,10,0,0,0,0,0,0,0,0
@@ -2932,18 +2936,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 980981,Thiago Medeiros,2021,BRGO,15172,False,1,1,0,4,0,0,0,0,0
 980981,Thiago Medeiros,2020,CB20,22158,False,19,11,0,645,1,0,0,0,4
 980981,Thiago Medeiros,2019,SPjr,135128,False,4,3,0,270,0,0,0,0,1
-1225124,Thayllon,2025,POUS,51828,False,3,0,0,0,0,0,0,0,0
-1225124,Thayllon,2025,MLS1,51828,False,11,1,0,4,0,0,0,0,0
-1225124,Thayllon,2025,CSUS,2035,False,10,8,0,347,1,1,0,0,0
-1225124,Thayllon,2025,BRSC,2035,False,8,7,0,443,1,1,0,0,0
-1225124,Thayllon,2025,BRP6,2035,False,3,2,0,134,1,1,0,0,0
-1225124,Thayllon,2025,BRC,2035,False,2,2,0,125,2,0,0,0,0
-1225124,Thayllon,2025,BRA2,2035,False,25,24,0,1782,3,3,34,7,3
-1225124,Thayllon,2024,SPjr,17661,False,3,3,0,220,0,1,0,0,0
-1225124,Thayllon,2024,BRSC,2035,False,10,5,0,256,0,1,0,0,0
-1225124,Thayllon,2024,BRA2,2035,False,38,22,0,671,4,2,21,13,1
-1225124,Thayllon,2023,SPjr,58483,False,3,3,0,174,1,1,0,0,0
-1089706,João Costa,2026,E4G3,11646,False,15,11,0,818,0,0,0,0,5
+1089706,João Costa,2026,E4G3,11646,False,16,11,0,818,0,0,0,0,5
 1089706,João Costa,2025,SPjr,17955,False,2,0,0,0,0,0,0,0,0
 1089706,João Costa,2025,E3PL,11646,False,6,6,0,521,0,0,0,0,1
 1089706,João Costa,2025,E3G2,171,False,4,0,0,0,0,0,0,0,0
@@ -2975,7 +2968,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1085188,Yago Souza,2022,BRA1,2863,False,1,1,0,14,0,0,0,0,0
 1085188,Yago Souza,2021,CB20,28052,False,1,0,0,0,0,0,0,0,0
 1095336,Yago Lincoln,2026,CCB,520,False,2,1,0,90,0,0,0,0,0
-1095336,Yago Lincoln,2026,BE1,520,False,10,3,5,225,0,0,0,0,0
+1095336,Yago Lincoln,2026,BE1,520,False,11,4,5,232,0,0,0,0,0
 1095336,Yago Lincoln,2025,BRPR,1693,False,12,12,0,1080,0,0,0,0,2
 1095336,Yago Lincoln,2025,BRC,1693,False,3,2,0,180,0,0,0,0,0
 1095336,Yago Lincoln,2025,BRA2,1693,False,24,21,0,1845,1,0,16,2,5
@@ -2994,7 +2987,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1095336,Yago Lincoln,2021,SPjr,96939,False,4,0,0,0,0,0,0,0,0
 1095336,Yago Lincoln,2020,CB20,15037,False,6,1,0,12,0,0,0,0,0
 1095336,Yago Lincoln,2020,C20P,15037,False,4,0,0,0,0,0,0,0,0
-1222359,Thalles,2026,PT3A,2829,False,8,1,0,19,0,0,0,0,0
+1222359,Thalles,2026,PT3A,2829,False,9,1,0,19,0,0,0,0,0
 1222359,Thalles,2026,POPO,2829,False,2,0,0,0,0,0,0,0,0
 1222359,Thalles,2025,BRA2,9030,False,26,1,0,31,0,0,0,0,0
 1222359,Thalles,2025,BCP1,9030,False,8,4,0,102,0,0,2,1,0
@@ -3030,7 +3023,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 705489,Thalys,2019,BRC,2863,False,11,0,0,0,0,0,0,0,0
 705489,Thalys,2019,BRA2,2863,False,38,2,0,7,0,0,0,0,0
 705489,Thalys,2018,BRA2,2863,False,17,0,0,0,0,0,0,0,0
-578630,Léo Gomes,2026,VIE1,20830,False,10,5,0,345,0,1,0,0,3
+578630,Léo Gomes,2026,VIE1,20830,False,11,6,0,412,0,1,0,0,3
 578630,Léo Gomes,2026,ASCC,20830,False,4,4,0,268,0,0,0,0,0
 578630,Léo Gomes,2025,BRC,1134,False,2,1,0,31,0,0,0,0,0
 578630,Léo Gomes,2025,BRA2,1134,False,26,12,0,835,1,0,11,2,0
@@ -3147,7 +3140,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 744318,Daniel Baianinho,2016,BRA4,14390,False,8,1,0,14,0,0,0,0,0
 744318,Daniel Baianinho,2015,BRA4,14390,False,2,2,0,60,0,0,0,0,0
 965614,Daniel Lima,2026,QU2L,77100,False,7,7,0,533,1,0,15,2,2
-965614,Daniel Lima,2026,QSCP,77100,False,2,1,0,90,0,0,0,0,0
+965614,Daniel Lima,2026,QSCP,77100,False,3,1,0,90,0,0,0,0,0
 965614,Daniel Lima,2025,UNGP,1391,False,6,6,0,323,2,0,0,0,0
 965614,Daniel Lima,2025,UNG1,1391,False,28,26,0,1042,5,3,30,14,2
 965614,Daniel Lima,2025,BRA2,15172,False,10,0,0,0,0,0,0,0,0
@@ -3315,7 +3308,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 352042,Bruno Sávio,2014,BRA2,2863,False,38,14,0,464,1,3,0,0,2
 352042,Bruno Sávio,2013,BRA2,2863,False,15,0,0,0,0,0,0,0,0
 1156560,João Araújo,2026,POPO,7189,False,1,1,0,82,0,0,0,0,0
-1156560,João Araújo,2026,CPSC,7189,False,7,6,0,343,0,0,0,0,1
+1156560,João Araújo,2026,CPSC,7189,False,8,7,0,433,0,0,0,0,1
 1156560,João Araújo,2025,BRMS,28022,False,10,2,0,34,0,0,0,0,1
 1156560,João Araújo,2025,BRC4,28022,False,5,2,0,172,0,0,0,0,0
 1156560,João Araújo,2025,BRC,28022,False,1,0,0,0,0,0,0,0,0
@@ -3334,7 +3327,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1362096,Vinicius Gugel,2025,BRSC,2035,False,8,4,0,116,0,0,0,0,1
 1362096,Vinicius Gugel,2025,BRP6,2035,False,3,0,0,0,0,0,0,0,0
 1362096,Vinicius Gugel,2025,BRC,2035,False,2,0,0,0,0,0,0,0,0
-1362096,Vinicius Gugel,2025,BRA2,2035,False,32,0,0,0,0,0,0,0,0
+1362096,Vinicius Gugel,2025,BRA2,2035,False,38,0,0,0,0,0,0,0,0
 1362096,Vinicius Gugel,2024,SPjr,124967,False,3,3,0,177,2,0,0,0,1
 1362096,Vinicius Gugel,2024,BRA4,85931,False,1,0,0,0,0,0,0,0,0
 1092744,Caio Garcez,2025,BRA2,16439,False,6,0,0,0,0,0,0,0,0
@@ -4442,7 +4435,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 941369,Igor Bahia,2019,BRAL,19721,False,2,2,0,179,0,0,0,0,0
 941369,Igor Bahia,2018,BRSE,83340,False,15,9,0,336,1,0,0,0,0
 941369,Igor Bahia,2016,BRSE,46952,False,16,15,0,1004,2,0,0,0,4
-941369,Igor Bahia,2015,BRSE,46952,False,1,1,0,90,0,0,0,0,0
+941369,Igor Bahia,2015,BRSE,46952,False,14,11,0,890,1,0,0,0,3
 941369,Igor Bahia,2014,BRSE,46952,False,6,6,0,401,6,0,0,0,1
 941369,Igor Bahia,2014,BRC,46952,False,2,2,0,151,0,0,0,0,0
 752562,Guilherme Portuga,2025,BRC,10247,False,3,3,0,259,0,0,0,0,0
@@ -5903,7 +5896,8 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1097187,Bruninho,2025,BRNE,10870,False,10,1,0,28,0,0,0,0,1
 1097187,Bruninho,2025,BRCE,10870,False,7,1,0,1,0,0,0,0,0
 1097187,Bruninho,2025,BRC,10870,False,7,0,0,0,0,0,0,0,0
-1097187,Bruninho,2025,BRA2,10870,False,26,0,0,0,0,0,0,0,0
+1097187,Bruninho,2025,BRA2,10870,False,38,0,0,0,0,0,0,0,0
+1097187,Bruninho,2025,BR2P,10870,False,2,0,0,0,0,0,0,0,0
 1097187,Bruninho,2024,SPjr,17955,False,5,4,0,345,0,0,0,0,1
 1097187,Bruninho,2024,CLI,10870,False,8,0,0,0,0,0,0,0,0
 1097187,Bruninho,2024,CB20,17955,False,20,8,0,651,1,0,0,0,0
@@ -5945,7 +5939,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 977463,Rodriguinho,2020,CB20,28052,False,19,18,0,1597,3,0,0,0,5
 977463,Rodriguinho,2019,CB20,28052,False,6,3,0,12,0,0,0,0,0
 1219248,Kayke Queiroz,2026,JAPC,9598,False,5,3,2,96,0,1,0,0,0
-1219248,Kayke Queiroz,2026,JAP1,9598,False,19,1,6,14,0,0,0,0,0
+1219248,Kayke Queiroz,2026,JAP1,9598,False,20,1,6,14,0,0,0,0,0
 1219248,Kayke Queiroz,2025,JEMP,9598,False,3,0,0,0,0,0,0,0,0
 1219248,Kayke Queiroz,2025,BRNE,10870,False,10,4,0,38,0,0,0,0,1
 1219248,Kayke Queiroz,2025,BRCE,10870,False,11,6,0,164,1,0,4,3,2
@@ -6978,7 +6972,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1365896,Adriel,2024,BRNE,8718,False,8,0,0,0,0,0,0,0,0
 1365896,Adriel,2024,BRC,8718,False,1,0,0,0,0,0,0,0,0
 1365896,Adriel,2024,BRA1,8718,False,37,5,0,145,0,0,1,0,1
-1355333,Dedé,2026,PT3A,3352,False,12,5,0,261,0,1,0,0,2
+1355333,Dedé,2026,PT3A,3352,False,13,6,0,335,0,1,0,0,2
 1355333,Dedé,2026,POPO,3352,False,3,2,0,54,0,0,0,0,1
 1355333,Dedé,2025,BRPE,8718,False,11,4,0,270,0,0,0,0,2
 1355333,Dedé,2025,BRNE,8718,False,8,2,0,100,0,0,0,0,0
@@ -8018,7 +8012,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 126239,Christian Ortíz,2017,TDeA,11622,False,8,6,0,504,2,5,27,9,1
 126239,Christian Ortíz,2017,RECO,1234,False,2,0,0,0,0,0,0,0,0
 126239,Christian Ortíz,2017,CLI,1234,False,6,0,0,0,0,0,0,0,0
-126239,Christian Ortíz,2017,ARY3,15372,False,5,0,0,0,0,0,0,0,0
+126239,Christian Ortíz,2017,ARY3,15372,False,7,0,0,0,0,0,0,0,0
 126239,Christian Ortíz,2017,AR1N,1234,False,15,0,0,0,0,0,0,0,0
 126239,Christian Ortíz,2016,TDeC,1450,False,15,15,0,1299,5,3,0,0,4
 126239,Christian Ortíz,2016,TDeA,1450,False,15,14,0,1146,2,4,0,0,3
@@ -8110,6 +8104,15 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1500733,Luiz Gabriel,2024,SPjr,96904,False,4,0,0,0,0,0,0,0,0
 1500733,Luiz Gabriel,2023,SPjr,96904,False,4,0,0,0,0,0,0,0,0
 1500733,Luiz Gabriel,2022,SPjr,96904,False,3,0,0,0,0,0,0,0,0
+1219704,Miguel Contiero,2025,SPjr,67024,False,4,3,0,211,0,1,0,0,0
+1219704,Miguel Contiero,2025,CSUS,37474,False,8,8,0,600,0,0,0,0,2
+1219704,Miguel Contiero,2025,BRC,37474,False,3,0,0,0,0,0,0,0,0
+1219704,Miguel Contiero,2025,BRA2,37474,False,38,0,0,0,0,0,0,0,0
+1219704,Miguel Contiero,2025,BCP1,37474,False,7,0,0,0,0,0,0,0,0
+1219704,Miguel Contiero,2024,SPjr,67024,False,4,2,0,75,0,0,0,0,0
+1219704,Miguel Contiero,2023,SPjr,67024,False,8,8,0,285,0,1,0,0,0
+1219704,Miguel Contiero,2023,BRA2,37474,False,1,0,0,0,0,0,0,0,0
+1219704,Miguel Contiero,2022,SPjr,67024,False,1,1,0,1,0,0,0,0,0
 1364072,Reidiney,2025,SPjr,67024,False,4,3,0,225,0,0,0,0,2
 1364072,Reidiney,2025,CSUS,37474,False,5,3,0,270,0,0,0,0,0
 1364072,Reidiney,2025,BRA2,37474,False,34,24,0,1692,1,4,30,10,4
@@ -10499,7 +10502,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1253933,Kaynan,2025,CB20,15069,False,19,10,0,819,1,0,0,0,4
 1253933,Kaynan,2025,BRRS,10492,False,4,0,0,0,0,0,0,0,0
 1253933,Kaynan,2025,BRC,10492,False,7,0,0,0,0,0,0,0,0
-1253933,Kaynan,2025,BRA2,10492,False,25,0,0,0,0,0,0,0,0
+1253933,Kaynan,2025,BRA2,10492,False,38,0,0,0,0,0,0,0,0
 1253933,Kaynan,2024,CB20,15069,False,20,19,0,1339,0,0,0,0,5
 1253933,Kaynan,2023,CB20,16653,False,14,4,0,59,0,0,0,0,0
 1083974,Ray Breno,2025,CSUS,10492,False,6,5,0,306,1,0,0,0,0
@@ -10998,7 +11001,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1096970,Gustavo Martins,2025,BRNE,2029,False,6,0,0,0,0,0,0,0,0
 1096970,Gustavo Martins,2025,BRCE,2029,False,11,1,0,90,0,0,0,0,0
 1096970,Gustavo Martins,2025,BRC,2029,False,5,0,0,0,0,0,0,0,0
-1096970,Gustavo Martins,2025,BRA2,2029,False,32,0,0,0,0,0,0,0,0
+1096970,Gustavo Martins,2025,BRA2,2029,False,38,0,0,0,0,0,0,0,0
 1096970,Gustavo Martins,2024,SPjr,22158,False,3,3,0,270,0,0,0,0,1
 1096970,Gustavo Martins,2024,CB20,22158,False,19,17,0,1530,0,0,0,0,1
 1096970,Gustavo Martins,2023,CB20,22158,False,19,1,0,45,0,0,0,0,0
@@ -11622,7 +11625,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 678853,Matheus Araújo,2019,BRA1,199,False,1,0,0,0,0,0,0,0,0
 678853,Matheus Araújo,2018,17WC,23130,True,7,3,0,48,0,0,0,0,0
 548846,Dieguinho,2026,JAPC,1062,False,2,1,0,6,0,0,0,0,0
-548846,Dieguinho,2026,JAP1,1062,False,19,5,0,296,0,0,0,0,0
+548846,Dieguinho,2026,JAP1,1062,False,20,5,0,296,0,0,0,0,0
 548846,Dieguinho,2025,JEMP,1062,False,3,2,0,121,0,0,0,0,0
 548846,Dieguinho,2025,BRNE,2029,False,6,4,0,237,0,0,0,0,1
 548846,Dieguinho,2025,BRCE,2029,False,11,1,0,45,0,0,0,0,0
@@ -11867,8 +11870,8 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 106281,Vina,2010,BRPR,776,False,22,0,0,0,0,0,0,0,0
 106281,Vina,2010,BRC,776,False,12,0,0,0,0,0,0,0,0
 106281,Vina,2010,BRA1,776,False,38,0,0,0,0,0,0,0,0
-106281,Vina,2009,BRC,309,False,3,1,0,45,0,0,0,0,0
-106281,Vina,2009,BRA2,309,False,15,5,0,265,1,0,0,0,2
+106281,Vina,2009,BRC,309,False,4,1,0,45,0,0,0,0,0
+106281,Vina,2009,BRA2,309,False,38,5,0,265,1,0,0,0,2
 106281,Vina,2008,BRA2,309,False,1,0,0,0,0,0,0,0,0
 145573,Richardson,2025,BRNE,2029,False,6,4,0,117,0,0,0,0,1
 145573,Richardson,2025,BRCE,2029,False,11,6,0,267,0,0,1,0,2
@@ -11924,7 +11927,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 145573,Richardson,2014,BRNE,3280,False,6,5,0,372,0,0,0,0,3
 145573,Richardson,2014,BRC,3280,False,2,2,0,180,0,0,0,0,2
 145573,Richardson,2014,BRA3,3280,False,20,18,0,1620,1,0,0,0,9
-145573,Richardson,2013,BRSE,3280,False,8,0,0,0,0,0,0,0,0
+145573,Richardson,2013,BRSE,3280,False,8,2,0,75,0,0,0,0,0
 145573,Richardson,2013,BRPR,27214,False,17,13,0,1109,1,0,0,0,5
 145573,Richardson,2013,BRA4,3280,False,14,11,0,962,0,0,0,0,6
 145573,Richardson,2012,BRNE,3280,False,6,5,0,445,0,0,0,0,3
@@ -11990,6 +11993,34 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1219011,Caio,2023,CB20,17892,False,13,5,0,224,0,0,0,0,1
 1219011,Caio,2023,BRNE,2029,False,3,0,0,0,0,0,0,0,0
 1219011,Caio,2023,BRCE,2029,False,1,0,0,0,0,0,0,0,0
+865028,Lenny Lobato,2025,S1PO,6418,False,10,9,0,344,1,0,18,6,1
+865028,Lenny Lobato,2025,GR1,6418,False,8,7,0,493,0,0,10,3,1
+865028,Lenny Lobato,2025,BRA2,2029,False,17,9,0,291,1,0,8,3,1
+865028,Lenny Lobato,2025,ARG1,2402,False,1,0,0,0,0,0,0,0,0
+865028,Lenny Lobato,2024,BRPE,8718,False,14,10,0,675,4,3,0,0,1
+865028,Lenny Lobato,2024,BRNE,8718,False,7,6,0,261,2,0,0,0,0
+865028,Lenny Lobato,2024,BRC,8718,False,1,1,0,30,0,0,0,0,0
+865028,Lenny Lobato,2024,BRA1,8718,False,11,7,0,240,0,0,8,1,0
+865028,Lenny Lobato,2024,ARGC,2402,False,16,11,0,432,0,0,8,4,0
+865028,Lenny Lobato,2023,CDLP,1029,False,14,12,0,452,2,0,0,0,1
+865028,Lenny Lobato,2023,CDCA,1029,False,3,3,0,63,0,0,0,0,0
+865028,Lenny Lobato,2023,BRA2,8718,False,25,17,0,598,0,1,19,5,0
+865028,Lenny Lobato,2023,ARCA,1029,False,2,2,0,78,0,0,0,0,0
+865028,Lenny Lobato,2023,AR1N,1029,False,5,2,0,12,0,0,1,0,0
+865028,Lenny Lobato,2022,CDLP,1029,False,14,6,0,71,0,0,0,0,0
+865028,Lenny Lobato,2022,ARCA,1029,False,2,2,0,107,1,0,1,1,0
+865028,Lenny Lobato,2022,AR1N,1029,False,27,14,0,314,0,2,8,0,0
+865028,Lenny Lobato,2021,CLPI,14842,False,14,8,0,609,5,0,0,0,0
+865028,Lenny Lobato,2021,CLI,1029,False,7,2,0,17,0,0,0,0,0
+865028,Lenny Lobato,2021,CDLP,1029,False,12,1,0,20,0,0,0,0,0
+865028,Lenny Lobato,2021,ARCA,1029,False,2,0,0,0,0,0,0,0,0
+865028,Lenny Lobato,2021,AR1N,1029,False,6,0,0,0,0,0,0,0,0
+865028,Lenny Lobato,2020,CLI,1029,False,8,0,0,0,0,0,0,0,0
+865028,Lenny Lobato,2020,CDLP,1029,False,12,0,0,0,0,0,0,0,0
+865028,Lenny Lobato,2020,CDCA,1029,False,1,0,0,0,0,0,0,0,0
+865028,Lenny Lobato,2020,AR1N,1029,False,25,2,0,69,0,0,0,0,0
+865028,Lenny Lobato,2019,CDCA,1029,False,1,0,0,0,0,0,0,0,0
+865028,Lenny Lobato,2019,ARCA,1029,False,2,1,0,7,0,0,0,0,1
 553727,Saulo Mineiro,2025,CSL,3183,False,26,8,7,227,2,0,12,5,1
 553727,Saulo Mineiro,2025,CHFA,3183,False,3,1,0,21,0,0,0,0,0
 553727,Saulo Mineiro,2025,BRA2,2029,False,12,8,0,673,3,0,16,6,2
@@ -12033,34 +12064,6 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 553727,Saulo Mineiro,2017,BRC,8825,False,2,0,0,0,0,0,0,0,0
 553727,Saulo Mineiro,2017,BRA4,8825,False,9,4,0,121,0,0,0,0,0
 553727,Saulo Mineiro,2016,BRCM,8825,False,5,1,0,3,0,0,0,0,0
-865028,Lenny Lobato,2025,S1PO,6418,False,10,9,0,344,1,0,18,6,1
-865028,Lenny Lobato,2025,GR1,6418,False,8,7,0,493,0,0,10,3,1
-865028,Lenny Lobato,2025,BRA2,2029,False,17,9,0,291,1,0,8,3,1
-865028,Lenny Lobato,2025,ARG1,2402,False,1,0,0,0,0,0,0,0,0
-865028,Lenny Lobato,2024,BRPE,8718,False,14,10,0,675,4,3,0,0,1
-865028,Lenny Lobato,2024,BRNE,8718,False,7,6,0,261,2,0,0,0,0
-865028,Lenny Lobato,2024,BRC,8718,False,1,1,0,30,0,0,0,0,0
-865028,Lenny Lobato,2024,BRA1,8718,False,11,7,0,240,0,0,8,1,0
-865028,Lenny Lobato,2024,ARGC,2402,False,16,11,0,432,0,0,8,4,0
-865028,Lenny Lobato,2023,CDLP,1029,False,14,12,0,452,2,0,0,0,1
-865028,Lenny Lobato,2023,CDCA,1029,False,3,3,0,63,0,0,0,0,0
-865028,Lenny Lobato,2023,BRA2,8718,False,25,17,0,598,0,1,19,5,0
-865028,Lenny Lobato,2023,ARCA,1029,False,2,2,0,78,0,0,0,0,0
-865028,Lenny Lobato,2023,AR1N,1029,False,5,2,0,12,0,0,1,0,0
-865028,Lenny Lobato,2022,CDLP,1029,False,14,6,0,71,0,0,0,0,0
-865028,Lenny Lobato,2022,ARCA,1029,False,2,2,0,107,1,0,1,1,0
-865028,Lenny Lobato,2022,AR1N,1029,False,27,14,0,314,0,2,8,0,0
-865028,Lenny Lobato,2021,CLPI,14842,False,14,8,0,609,5,0,0,0,0
-865028,Lenny Lobato,2021,CLI,1029,False,7,2,0,17,0,0,0,0,0
-865028,Lenny Lobato,2021,CDLP,1029,False,12,1,0,20,0,0,0,0,0
-865028,Lenny Lobato,2021,ARCA,1029,False,2,0,0,0,0,0,0,0,0
-865028,Lenny Lobato,2021,AR1N,1029,False,6,0,0,0,0,0,0,0,0
-865028,Lenny Lobato,2020,CLI,1029,False,8,0,0,0,0,0,0,0,0
-865028,Lenny Lobato,2020,CDLP,1029,False,12,0,0,0,0,0,0,0,0
-865028,Lenny Lobato,2020,CDCA,1029,False,1,0,0,0,0,0,0,0,0
-865028,Lenny Lobato,2020,AR1N,1029,False,25,2,0,69,0,0,0,0,0
-865028,Lenny Lobato,2019,CDCA,1029,False,1,0,0,0,0,0,0,0,0
-865028,Lenny Lobato,2019,ARCA,1029,False,2,1,0,7,0,0,0,0,1
 442818,Fernandinho,2025,CLI,3876,False,2,2,0,106,0,0,3,1,0
 442818,Fernandinho,2025,BRNE,2029,False,6,5,0,316,1,0,0,0,1
 442818,Fernandinho,2025,BRCE,2029,False,11,9,0,376,1,0,7,2,1
@@ -12458,7 +12461,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 525510,Elias,2016,BRC,8718,False,4,0,0,0,0,0,0,0,0
 525510,Elias,2016,BRA1,8718,False,3,0,0,0,0,0,0,0,0
 1063246,Pedro Romano,2026,JAPC,9598,False,5,4,0,159,1,1,0,0,0
-1063246,Pedro Romano,2026,JAP1,9598,False,19,16,0,1354,3,0,15,4,3
+1063246,Pedro Romano,2026,JAP1,9598,False,20,17,0,1444,3,0,16,4,3
 1063246,Pedro Romano,2025,JEMP,9598,False,3,2,0,90,0,0,0,0,1
 1063246,Pedro Romano,2025,BRGO,5677,False,12,6,6,473,0,0,0,0,1
 1063246,Pedro Romano,2025,BRC4,5677,False,6,2,0,180,0,0,0,0,1
@@ -12756,7 +12759,8 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1398434,Samuel Lucas,2025,BRA2,5677,False,34,1,0,6,0,0,0,0,0
 1398434,Samuel Lucas,2024,CB20,14708,False,2,0,0,0,0,0,0,0,0
 1390330,Alex,2025,BRC4,5677,False,6,3,0,174,0,0,0,0,0
-1390330,Alex,2025,BRA2,5677,False,22,0,0,0,0,0,0,0,0
+1390330,Alex,2025,BRA2,5677,False,37,0,0,0,0,0,0,0,0
+1390330,Alex,2025,BR2P,5677,False,2,0,0,0,0,0,0,0,0
 1390330,Alex,2024,CB20,14724,False,18,9,0,344,0,2,0,0,1
 922247,Dudu,2025,BRGO,7319,False,12,12,0,1036,0,1,0,0,3
 922247,Dudu,2025,BRC4,5677,False,6,2,0,85,0,0,0,0,1
@@ -12911,24 +12915,6 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 538107,Willian Maranhão,2013,BRCG,11266,False,15,10,0,546,0,0,0,0,1
 538107,Willian Maranhão,2013,BRC,11266,False,2,2,0,180,0,0,0,0,2
 538107,Willian Maranhão,2013,BRA4,11266,False,8,7,0,594,0,0,0,0,2
-1135708,Gustavo Cabral,2026,RO1,37255,False,1,0,0,0,0,0,0,0,0
-1135708,Gustavo Cabral,2025,ROMP,37255,False,1,1,0,59,0,0,0,0,0
-1135708,Gustavo Cabral,2025,RO1R,37255,False,9,7,0,236,1,0,6,2,1
-1135708,Gustavo Cabral,2025,RO1,37255,False,9,5,0,200,0,0,5,0,1
-1135708,Gustavo Cabral,2024,BRNP,18545,False,2,2,0,156,0,1,0,0,0
-1135708,Gustavo Cabral,2024,BRNE,18545,False,9,1,0,2,0,0,0,0,1
-1135708,Gustavo Cabral,2024,BRC,18545,False,6,0,0,0,0,0,0,0,0
-1135708,Gustavo Cabral,2024,BRAL,18545,False,11,9,0,315,0,0,0,0,1
-1135708,Gustavo Cabral,2024,BRA3,18545,False,19,4,0,70,0,0,0,0,0
-1135708,Gustavo Cabral,2023,BRVE,5677,False,3,0,0,0,0,0,0,0,0
-1135708,Gustavo Cabral,2023,BRPE,76156,False,9,4,0,188,0,0,0,0,2
-1135708,Gustavo Cabral,2023,BRC,76156,False,2,1,0,7,0,0,0,0,0
-1135708,Gustavo Cabral,2023,BRA3,18545,False,11,10,0,645,1,0,0,0,2
-1135708,Gustavo Cabral,2023,BRA2,5677,False,9,0,0,0,0,0,0,0,0
-1135708,Gustavo Cabral,2022,BRA3,46022,False,15,14,0,736,2,0,0,0,2
-1135708,Gustavo Cabral,2021,SPjr,18665,False,4,4,0,312,0,1,0,0,0
-1135708,Gustavo Cabral,2020,CB20,14876,False,2,2,0,28,0,0,0,0,0
-1135708,Gustavo Cabral,2019,SPjr,96915,False,4,4,0,282,1,0,0,0,1
 537386,Bruno Xavier,2025,BRGO,5677,False,12,0,0,0,0,0,0,0,0
 537386,Bruno Xavier,2025,BRC4,5677,False,6,3,0,234,0,0,0,0,1
 537386,Bruno Xavier,2025,BRC,5677,False,3,0,0,0,0,0,0,0,0
@@ -12975,6 +12961,24 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 537386,Bruno Xavier,2015,BRC,10247,False,4,1,0,31,0,0,0,0,0
 537386,Bruno Xavier,2015,BRA3,10247,False,18,10,0,696,3,0,0,0,3
 537386,Bruno Xavier,2014,BRA3,10247,False,17,2,0,39,0,0,0,0,0
+1135708,Gustavo Cabral,2026,RO1,37255,False,1,0,0,0,0,0,0,0,0
+1135708,Gustavo Cabral,2025,ROMP,37255,False,1,1,0,59,0,0,0,0,0
+1135708,Gustavo Cabral,2025,RO1R,37255,False,9,7,0,236,1,0,6,2,1
+1135708,Gustavo Cabral,2025,RO1,37255,False,9,5,0,200,0,0,5,0,1
+1135708,Gustavo Cabral,2024,BRNP,18545,False,2,2,0,156,0,1,0,0,0
+1135708,Gustavo Cabral,2024,BRNE,18545,False,9,1,0,2,0,0,0,0,1
+1135708,Gustavo Cabral,2024,BRC,18545,False,6,0,0,0,0,0,0,0,0
+1135708,Gustavo Cabral,2024,BRAL,18545,False,11,9,0,315,0,0,0,0,1
+1135708,Gustavo Cabral,2024,BRA3,18545,False,19,4,0,70,0,0,0,0,0
+1135708,Gustavo Cabral,2023,BRVE,5677,False,3,0,0,0,0,0,0,0,0
+1135708,Gustavo Cabral,2023,BRPE,76156,False,9,4,0,188,0,0,0,0,2
+1135708,Gustavo Cabral,2023,BRC,76156,False,2,1,0,7,0,0,0,0,0
+1135708,Gustavo Cabral,2023,BRA3,18545,False,11,10,0,645,1,0,0,0,2
+1135708,Gustavo Cabral,2023,BRA2,5677,False,9,0,0,0,0,0,0,0,0
+1135708,Gustavo Cabral,2022,BRA3,46022,False,15,14,0,736,2,0,0,0,2
+1135708,Gustavo Cabral,2021,SPjr,18665,False,4,4,0,312,0,1,0,0,0
+1135708,Gustavo Cabral,2020,CB20,14876,False,2,2,0,28,0,0,0,0,0
+1135708,Gustavo Cabral,2019,SPjr,96915,False,4,4,0,282,1,0,0,0,1
 1083674,Enzo,2025,BRGO,5677,False,12,6,0,301,1,0,0,0,2
 1083674,Enzo,2025,BRC4,5677,False,6,3,0,270,2,0,0,0,0
 1083674,Enzo,2025,BRC,5677,False,3,0,0,0,0,0,0,0,0
@@ -13502,7 +13506,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 281837,Dodô,2012,BRA1,330,False,33,2,0,58,0,0,0,0,0
 1082630,Ruan Ribeiro,2026,THFA,27092,False,1,1,0,73,0,0,0,0,0
 1082630,Ruan Ribeiro,2026,THA1,27092,False,10,0,8,0,0,0,0,0,0
-1082630,Ruan Ribeiro,2026,ASCC,27092,False,2,1,0,26,0,0,0,0,0
+1082630,Ruan Ribeiro,2026,ASCC,27092,False,3,1,0,26,0,0,0,0,0
 1082630,Ruan Ribeiro,2026,ACLE,27092,False,6,2,0,68,0,0,2,1,0
 1082630,Ruan Ribeiro,2025,BRGO,5677,False,12,3,0,38,0,0,0,0,0
 1082630,Ruan Ribeiro,2025,BRC4,5677,False,6,3,0,181,1,0,0,0,0
@@ -14637,7 +14641,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 537928,Rodrigo Rodrigues,2017,BCP1,37474,False,12,1,0,45,0,0,0,0,0
 537928,Rodrigo Rodrigues,2016,BCPF,37474,False,2,1,0,12,0,0,0,0,0
 537928,Rodrigo Rodrigues,2016,BCP1,37474,False,12,1,0,90,0,1,0,0,0
-796476,Hernandes,2026,VIE1,57443,False,11,5,0,329,1,0,0,0,0
+796476,Hernandes,2026,VIE1,57443,False,13,6,0,419,2,0,0,0,0
 796476,Hernandes,2026,ACL2,57443,False,6,4,0,101,0,0,6,1,0
 796476,Hernandes,2025,BRMS,28022,False,4,4,0,173,0,0,0,0,0
 796476,Hernandes,2025,BRC4,28022,False,5,0,0,0,0,0,0,0,0
@@ -15677,7 +15681,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 982552,Estêvão,2020,C20P,15083,False,6,6,0,476,1,1,0,0,1
 1401279,Cauã Carvalho,2025,BRNE,11449,False,2,1,0,14,0,0,0,0,0
 1401279,Cauã Carvalho,2025,BRC,11449,False,2,0,0,0,0,0,0,0,0
-1401279,Cauã Carvalho,2025,BRA2,11449,False,19,0,0,0,0,0,0,0,0
+1401279,Cauã Carvalho,2025,BRA2,11449,False,34,0,0,0,0,0,0,0,0
 1401279,Cauã Carvalho,2024,SPjr,15037,False,5,0,0,0,0,0,0,0,0
 1401279,Cauã Carvalho,2024,CB20,15037,False,19,2,0,17,0,0,0,0,0
 1116611,Anderson Dias,2025,BRA4,7535,False,18,16,0,1228,0,0,0,0,2
@@ -15929,23 +15933,6 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 240578,Luiz Phellype,2012,EJPL,3057,False,10,0,0,0,0,0,0,0,0
 240578,Luiz Phellype,2012,CCB,3057,False,1,0,0,0,0,0,0,0,0
 240578,Luiz Phellype,2012,BE1,3057,False,15,3,0,25,0,0,0,0,0
-1088848,Rodriguinho,2025,BRVE,17568,False,2,1,0,24,0,0,0,0,0
-1088848,Rodriguinho,2025,BRC4,17568,False,8,6,0,141,0,0,0,0,0
-1088848,Rodriguinho,2025,BRC,17568,False,1,1,0,24,0,0,0,0,0
-1088848,Rodriguinho,2025,BRAL,11449,False,10,0,0,0,0,0,0,0,0
-1088848,Rodriguinho,2025,BRA3,17568,False,19,10,0,363,0,0,0,0,1
-1088848,Rodriguinho,2025,BRA2,11449,False,13,0,0,0,0,0,0,0,0
-1088848,Rodriguinho,2024,BRNE,11449,False,7,2,0,19,0,0,0,0,1
-1088848,Rodriguinho,2024,BRC,11449,False,4,0,0,0,0,0,0,0,0
-1088848,Rodriguinho,2024,BRAL,11449,False,10,4,0,86,0,0,0,0,1
-1088848,Rodriguinho,2024,BRA2,11449,False,38,4,0,70,0,0,3,0,0
-1088848,Rodriguinho,2023,SPjr,89207,False,6,6,0,498,0,2,0,0,2
-1088848,Rodriguinho,2023,BRNF,11449,False,4,0,0,0,0,0,0,0,0
-1088848,Rodriguinho,2023,BRNE,11449,False,7,0,0,0,0,0,0,0,0
-1088848,Rodriguinho,2023,BRC,11449,False,6,0,0,0,0,0,0,0,0
-1088848,Rodriguinho,2023,BRAL,11449,False,8,3,0,98,0,0,0,0,0
-1088848,Rodriguinho,2023,BRA2,11449,False,38,1,0,45,1,0,1,1,1
-1088848,Rodriguinho,2022,SPjr,89207,False,3,2,0,69,0,0,0,0,0
 742025,Guilherme Pato,2025,BRNE,11449,False,5,5,0,371,1,0,0,0,0
 742025,Guilherme Pato,2025,BRC,11449,False,5,4,0,76,1,0,0,0,0
 742025,Guilherme Pato,2025,BRAL,11449,False,11,6,0,241,0,0,0,0,0
@@ -15975,6 +15962,23 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 742025,Guilherme Pato,2019,BRC,1134,False,3,2,0,40,0,1,0,0,0
 742025,Guilherme Pato,2019,BRA2,1134,False,33,31,0,1198,4,3,25,8,1
 742025,Guilherme Pato,2019,BRA1,6600,False,11,0,0,0,0,0,0,0,0
+1088848,Rodriguinho,2025,BRVE,17568,False,2,1,0,24,0,0,0,0,0
+1088848,Rodriguinho,2025,BRC4,17568,False,8,6,0,141,0,0,0,0,0
+1088848,Rodriguinho,2025,BRC,17568,False,1,1,0,24,0,0,0,0,0
+1088848,Rodriguinho,2025,BRAL,11449,False,10,0,0,0,0,0,0,0,0
+1088848,Rodriguinho,2025,BRA3,17568,False,19,10,0,363,0,0,0,0,1
+1088848,Rodriguinho,2025,BRA2,11449,False,13,0,0,0,0,0,0,0,0
+1088848,Rodriguinho,2024,BRNE,11449,False,7,2,0,19,0,0,0,0,1
+1088848,Rodriguinho,2024,BRC,11449,False,4,0,0,0,0,0,0,0,0
+1088848,Rodriguinho,2024,BRAL,11449,False,10,4,0,86,0,0,0,0,1
+1088848,Rodriguinho,2024,BRA2,11449,False,38,4,0,70,0,0,3,0,0
+1088848,Rodriguinho,2023,SPjr,89207,False,6,6,0,498,0,2,0,0,2
+1088848,Rodriguinho,2023,BRNF,11449,False,4,0,0,0,0,0,0,0,0
+1088848,Rodriguinho,2023,BRNE,11449,False,7,0,0,0,0,0,0,0,0
+1088848,Rodriguinho,2023,BRC,11449,False,6,0,0,0,0,0,0,0,0
+1088848,Rodriguinho,2023,BRAL,11449,False,8,3,0,98,0,0,0,0,0
+1088848,Rodriguinho,2023,BRA2,11449,False,38,1,0,45,1,0,1,1,1
+1088848,Rodriguinho,2022,SPjr,89207,False,3,2,0,69,0,0,0,0,0
 875339,João Neto,2025,PT23,67731,False,1,1,0,90,0,0,0,0,0
 875339,João Neto,2025,POPO,7378,False,2,0,0,0,0,0,0,0,0
 875339,João Neto,2025,PO2,7378,False,15,0,0,0,0,0,0,0,0
@@ -17865,12 +17869,6 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 814268,Cauê,2019,BRA1,199,False,19,0,0,0,0,0,0,0,0
 814268,Cauê,2018,BCPF,37474,False,2,0,0,0,0,0,0,0,0
 814268,Cauê,2018,BCP1,37474,False,12,1,0,14,0,0,0,0,0
-1500575,Bidu,2026,PO2,10949,False,11,7,0,275,1,0,2,0,1
-1500575,Bidu,2025,SPjr,21828,False,3,2,0,174,2,0,0,0,0
-1500575,Bidu,2025,CB20,21828,False,19,16,0,1327,3,0,0,0,4
-1500575,Bidu,2025,BRSC,7178,False,6,1,0,2,0,0,0,0,0
-1500575,Bidu,2025,BRP6,7178,False,5,0,0,0,0,0,0,0,0
-1500575,Bidu,2025,BRA2,7178,False,15,1,0,8,0,0,0,0,0
 267849,Romarinho,2025,BRPE,8718,False,10,0,0,0,0,0,0,0,0
 267849,Romarinho,2025,BRP6,7178,False,2,0,0,0,0,0,0,0,0
 267849,Romarinho,2025,BRA2,7178,False,38,22,0,625,0,3,7,2,4
@@ -18010,6 +18008,12 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 514298,Yuri Tanque,2016,BRA1,1134,False,38,3,0,114,0,0,7,3,0
 514298,Yuri Tanque,2016,BCPF,1134,False,6,1,0,23,0,0,0,0,0
 514298,Yuri Tanque,2016,BCP1,1134,False,12,3,0,110,1,0,0,0,0
+1500575,Bidu,2026,PO2,10949,False,11,7,0,275,1,0,2,0,1
+1500575,Bidu,2025,SPjr,21828,False,3,2,0,174,2,0,0,0,0
+1500575,Bidu,2025,CB20,21828,False,19,16,0,1327,3,0,0,0,4
+1500575,Bidu,2025,BRSC,7178,False,6,1,0,2,0,0,0,0,0
+1500575,Bidu,2025,BRP6,7178,False,5,0,0,0,0,0,0,0,0
+1500575,Bidu,2025,BRA2,7178,False,15,1,0,8,0,0,0,0,0
 405720,Diego Gonçalves,2025,BRSC,7178,False,8,8,0,583,3,1,0,0,2
 405720,Diego Gonçalves,2025,BRP6,7178,False,5,5,0,306,0,0,0,0,0
 405720,Diego Gonçalves,2025,BRA2,7178,False,38,26,0,1050,3,0,28,12,3
@@ -18309,7 +18313,11 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 98930,Vladimir,2009,BRA1,221,False,38,0,0,0,0,0,0,0,0
 98930,Vladimir,2009,BCPF,221,False,4,0,0,0,0,0,0,0,0
 98930,Vladimir,2009,BCP1,221,False,19,0,0,0,0,0,0,0,0
+98930,Vladimir,2008,BRC,221,False,4,0,0,0,0,0,0,0,0
 98930,Vladimir,2008,BRA2,10870,False,17,0,0,0,0,0,0,0,0
+98930,Vladimir,2008,BRA1,221,False,22,0,0,0,0,0,0,0,0
+98930,Vladimir,2008,BCPF,221,False,4,0,0,0,0,0,0,0,0
+98930,Vladimir,2008,BCP1,221,False,19,0,0,0,0,0,0,0,0
 285684,Paulo Henrique,2025,BRGO,17568,False,12,12,0,1080,0,0,0,0,0
 285684,Paulo Henrique,2025,BRC4,15172,False,5,4,0,360,0,0,0,0,0
 285684,Paulo Henrique,2025,BRC,17568,False,2,2,0,180,0,0,0,0,1
@@ -19059,46 +19067,6 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 612340,Gustavo Coutinho,2018,BRC,10870,False,2,0,0,0,0,0,0,0,0
 612340,Gustavo Coutinho,2018,BRA1,10870,False,38,0,0,0,0,0,0,0,0
 612340,Gustavo Coutinho,2018,BCE1,10870,False,4,0,0,0,0,0,0,0,0
-924533,Jader Gentil,2026,PT23,67731,False,3,3,0,237,0,0,0,0,1
-924533,Jader Gentil,2026,POPO,7378,False,3,2,0,70,0,0,0,0,2
-924533,Jader Gentil,2026,PO2,7378,False,14,0,0,0,0,0,0,0,0
-924533,Jader Gentil,2025,BRGO,15172,False,14,7,0,326,0,0,0,0,0
-924533,Jader Gentil,2025,BRC4,15172,False,5,3,0,224,1,0,0,0,0
-924533,Jader Gentil,2025,BRC,15172,False,5,2,0,19,0,0,1,1,0
-924533,Jader Gentil,2025,BRA2,15172,False,17,2,0,22,0,0,2,1,0
-924533,Jader Gentil,2024,CS,3277,False,1,1,0,45,0,0,4,0,0
-924533,Jader Gentil,2024,CLPD,3277,False,14,11,0,734,2,1,16,5,2
-924533,Jader Gentil,2024,CH1C,3277,False,6,5,0,334,1,0,0,0,0
-924533,Jader Gentil,2024,BRA2,28022,False,22,14,0,615,2,0,17,6,3
-924533,Jader Gentil,2023,CS,679,False,8,1,0,24,0,0,0,0,0
-924533,Jader Gentil,2023,CLPD,3277,False,12,8,0,368,1,1,8,2,1
-924533,Jader Gentil,2023,BRPR,679,False,17,9,1,404,2,0,0,0,3
-924533,Jader Gentil,2023,BRC,679,False,2,0,0,0,0,0,0,0,0
-924533,Jader Gentil,2023,BRA1,679,False,18,0,0,0,0,0,0,0,0
-924533,Jader Gentil,2022,SPjr,15038,False,4,0,0,0,0,0,0,0,0
-924533,Jader Gentil,2022,COSP,8172,False,2,1,0,45,0,1,2,0,0
-924533,Jader Gentil,2022,COPO,8172,False,8,3,0,24,0,0,0,0,0
-924533,Jader Gentil,2022,COLP,8172,False,20,14,0,824,1,0,19,7,2
-924533,Jader Gentil,2022,COLO,8172,False,6,2,0,26,1,0,0,0,0
-924533,Jader Gentil,2022,COLF,8172,False,8,3,0,97,0,0,0,0,1
-924533,Jader Gentil,2022,COL1,8172,False,20,10,0,180,2,0,0,0,1
-924533,Jader Gentil,2022,CLI,8172,False,8,4,0,214,0,0,5,2,0
-924533,Jader Gentil,2021,SPjr,15038,False,4,0,0,0,0,0,0,0,0
-924533,Jader Gentil,2021,RECO,679,False,2,0,0,0,0,0,0,0,0
-924533,Jader Gentil,2021,FS,7658,True,2,0,0,0,0,0,0,0,0
-924533,Jader Gentil,2021,CLI,679,False,13,0,0,0,0,0,0,0,0
-924533,Jader Gentil,2021,CB20,15038,False,9,4,0,357,2,0,0,0,1
-924533,Jader Gentil,2021,C20P,15038,False,4,4,0,278,2,0,0,0,1
-924533,Jader Gentil,2021,BRPR,679,False,15,12,0,635,3,1,0,0,2
-924533,Jader Gentil,2021,BRC,679,False,6,0,0,0,0,0,0,0,0
-924533,Jader Gentil,2021,BRA1,679,False,38,0,0,0,0,0,0,0,0
-924533,Jader Gentil,2020,CS,679,False,4,0,0,0,0,0,0,0,0
-924533,Jader Gentil,2020,CB20,15038,False,19,10,0,703,4,1,0,0,4
-924533,Jader Gentil,2020,C20P,15038,False,2,0,0,0,0,0,0,0,0
-924533,Jader Gentil,2020,BRPR,679,False,2,1,0,68,0,0,0,0,1
-924533,Jader Gentil,2020,BRC,679,False,6,4,0,143,0,0,5,3,0
-924533,Jader Gentil,2020,BRA1,679,False,23,13,0,403,0,0,9,2,0
-924533,Jader Gentil,2019,C20P,15038,False,5,0,0,0,0,0,0,0,0
 599879,Marrony,2025,BRPA,10997,False,8,4,0,178,0,0,0,0,0
 599879,Marrony,2025,BRGO,15172,False,3,0,0,0,0,0,0,0,0
 599879,Marrony,2025,BRC4,15172,False,5,0,0,0,0,0,0,0,0
@@ -19204,6 +19172,46 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 311182,Kevin Ramírez,2014,URU1,2403,False,15,10,0,234,1,0,0,0,1
 311182,Kevin Ramírez,2013,URUP,2403,False,3,2,0,79,0,0,0,0,0
 311182,Kevin Ramírez,2013,URUC,2403,False,15,8,0,339,0,1,0,0,1
+924533,Jader Gentil,2026,PT23,67731,False,5,4,0,327,0,0,0,0,2
+924533,Jader Gentil,2026,POPO,7378,False,3,2,0,70,0,0,0,0,2
+924533,Jader Gentil,2026,PO2,7378,False,14,0,0,0,0,0,0,0,0
+924533,Jader Gentil,2025,BRGO,15172,False,14,7,0,326,0,0,0,0,0
+924533,Jader Gentil,2025,BRC4,15172,False,5,3,0,224,1,0,0,0,0
+924533,Jader Gentil,2025,BRC,15172,False,5,2,0,19,0,0,1,1,0
+924533,Jader Gentil,2025,BRA2,15172,False,17,2,0,22,0,0,2,1,0
+924533,Jader Gentil,2024,CS,3277,False,1,1,0,45,0,0,4,0,0
+924533,Jader Gentil,2024,CLPD,3277,False,14,11,0,734,2,1,16,5,2
+924533,Jader Gentil,2024,CH1C,3277,False,6,5,0,334,1,0,0,0,0
+924533,Jader Gentil,2024,BRA2,28022,False,22,14,0,615,2,0,17,6,3
+924533,Jader Gentil,2023,CS,679,False,8,1,0,24,0,0,0,0,0
+924533,Jader Gentil,2023,CLPD,3277,False,12,8,0,368,1,1,8,2,1
+924533,Jader Gentil,2023,BRPR,679,False,17,9,1,404,2,0,0,0,3
+924533,Jader Gentil,2023,BRC,679,False,2,0,0,0,0,0,0,0,0
+924533,Jader Gentil,2023,BRA1,679,False,18,0,0,0,0,0,0,0,0
+924533,Jader Gentil,2022,SPjr,15038,False,4,0,0,0,0,0,0,0,0
+924533,Jader Gentil,2022,COSP,8172,False,2,1,0,45,0,1,2,0,0
+924533,Jader Gentil,2022,COPO,8172,False,8,3,0,24,0,0,0,0,0
+924533,Jader Gentil,2022,COLP,8172,False,20,14,0,824,1,0,19,7,2
+924533,Jader Gentil,2022,COLO,8172,False,6,2,0,26,1,0,0,0,0
+924533,Jader Gentil,2022,COLF,8172,False,8,3,0,97,0,0,0,0,1
+924533,Jader Gentil,2022,COL1,8172,False,20,10,0,180,2,0,0,0,1
+924533,Jader Gentil,2022,CLI,8172,False,8,4,0,214,0,0,5,2,0
+924533,Jader Gentil,2021,SPjr,15038,False,4,0,0,0,0,0,0,0,0
+924533,Jader Gentil,2021,RECO,679,False,2,0,0,0,0,0,0,0,0
+924533,Jader Gentil,2021,FS,7658,True,2,0,0,0,0,0,0,0,0
+924533,Jader Gentil,2021,CLI,679,False,13,0,0,0,0,0,0,0,0
+924533,Jader Gentil,2021,CB20,15038,False,9,4,0,357,2,0,0,0,1
+924533,Jader Gentil,2021,C20P,15038,False,4,4,0,278,2,0,0,0,1
+924533,Jader Gentil,2021,BRPR,679,False,15,12,0,635,3,1,0,0,2
+924533,Jader Gentil,2021,BRC,679,False,6,0,0,0,0,0,0,0,0
+924533,Jader Gentil,2021,BRA1,679,False,38,0,0,0,0,0,0,0,0
+924533,Jader Gentil,2020,CS,679,False,4,0,0,0,0,0,0,0,0
+924533,Jader Gentil,2020,CB20,15038,False,19,10,0,703,4,1,0,0,4
+924533,Jader Gentil,2020,C20P,15038,False,2,0,0,0,0,0,0,0,0
+924533,Jader Gentil,2020,BRPR,679,False,2,1,0,68,0,0,0,0,1
+924533,Jader Gentil,2020,BRC,679,False,6,4,0,143,0,0,5,3,0
+924533,Jader Gentil,2020,BRA1,679,False,23,13,0,403,0,0,9,2,0
+924533,Jader Gentil,2019,C20P,15038,False,5,0,0,0,0,0,0,0,0
 644210,Bruno José,2025,BRGO,15172,False,7,4,0,135,0,0,0,0,0
 644210,Bruno José,2025,BRC4,15172,False,5,1,0,57,0,1,0,0,0
 644210,Bruno José,2025,BRC,15172,False,5,5,0,195,0,0,2,1,1
@@ -19291,7 +19299,8 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 739249,Léo Tocantins,2017,BRA4,37474,False,10,2,0,31,0,0,0,0,0
 1362877,Gabriel Dias,2025,BRC4,15172,False,5,4,0,193,0,0,0,0,1
 1362877,Gabriel Dias,2025,BRC,15172,False,2,0,0,0,0,0,0,0,0
-1362877,Gabriel Dias,2025,BRA2,15172,False,22,3,0,36,0,0,0,0,0
+1362877,Gabriel Dias,2025,BRA2,15172,False,37,3,0,36,0,0,0,0,0
+1362877,Gabriel Dias,2025,BR2P,15172,False,2,0,0,0,0,0,0,0,0
 1362877,Gabriel Dias,2024,SPjr,22158,False,3,2,0,37,0,0,0,0,0
 1362877,Gabriel Dias,2024,CB20,22158,False,7,6,0,240,0,0,0,0,3
 1362877,Gabriel Dias,2024,CB20,16658,False,12,1,0,21,0,0,0,0,0
@@ -19929,6 +19938,16 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 395060,Matheus Trindade,2016,BRA4,16083,False,6,3,0,194,0,0,0,0,1
 395060,Matheus Trindade,2016,BRA1,614,False,1,0,0,0,0,0,0,0,0
 395060,Matheus Trindade,2015,IND1,45321,False,14,13,0,984,0,1,22,1,1
+1091913,Felipe Favero,2026,PT23,67731,False,2,2,0,180,0,0,0,0,0
+1091913,Felipe Favero,2026,POPO,7378,False,3,3,0,270,0,0,0,0,0
+1091913,Felipe Favero,2026,PO2,7378,False,14,7,0,498,0,0,0,0,2
+1091913,Felipe Favero,2025,CSUS,27214,False,6,6,0,357,0,0,0,0,0
+1091913,Felipe Favero,2025,BRC,27214,False,3,0,0,0,0,0,0,0,0
+1091913,Felipe Favero,2025,BRA2,27214,False,17,0,0,0,0,0,0,0,0
+1091913,Felipe Favero,2023,BRSC,46403,False,11,9,0,727,2,0,0,0,1
+1091913,Felipe Favero,2023,BRA2,2035,False,24,0,0,0,0,0,0,0,0
+1091913,Felipe Favero,2022,SPjr,17661,False,5,5,0,404,0,0,0,0,1
+1091913,Felipe Favero,2021,SPjr,17661,False,4,2,0,56,0,0,0,0,0
 262553,Juan Zuluaga,2025,CSUS,27214,False,6,1,0,90,0,0,0,0,0
 262553,Juan Zuluaga,2025,BRPR,27214,False,12,3,0,46,0,0,0,0,0
 262553,Juan Zuluaga,2025,BRC,27214,False,5,0,0,0,0,0,0,0,0
@@ -20044,16 +20063,6 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 594650,Neto Paraíba,2016,BCP1,3876,False,12,3,0,117,0,0,0,0,2
 594650,Neto Paraíba,2013,BCPF,27475,False,2,0,0,0,0,0,0,0,0
 594650,Neto Paraíba,2013,BCP1,27475,False,5,1,0,90,0,0,0,0,0
-1091913,Felipe Favero,2026,PT23,67731,False,2,2,0,180,0,0,0,0,0
-1091913,Felipe Favero,2026,POPO,7378,False,3,3,0,270,0,0,0,0,0
-1091913,Felipe Favero,2026,PO2,7378,False,14,7,0,498,0,0,0,0,2
-1091913,Felipe Favero,2025,CSUS,27214,False,6,6,0,357,0,0,0,0,0
-1091913,Felipe Favero,2025,BRC,27214,False,3,0,0,0,0,0,0,0,0
-1091913,Felipe Favero,2025,BRA2,27214,False,17,0,0,0,0,0,0,0,0
-1091913,Felipe Favero,2023,BRSC,46403,False,11,9,0,727,2,0,0,0,1
-1091913,Felipe Favero,2023,BRA2,2035,False,24,0,0,0,0,0,0,0,0
-1091913,Felipe Favero,2022,SPjr,17661,False,5,5,0,404,0,0,0,0,1
-1091913,Felipe Favero,2021,SPjr,17661,False,4,2,0,56,0,0,0,0,0
 599224,Ángel Torres,2026,ELQ,338,False,4,0,0,0,0,0,0,0,0
 599224,Ángel Torres,2026,ECLQ,338,False,1,0,0,0,0,0,0,0,0
 599224,Ángel Torres,2025,UKRP,338,False,3,0,2,0,0,0,0,0,0
@@ -20121,7 +20130,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 544469,Charles Raphael,2014,BRA2,4906,False,23,0,0,0,0,0,0,0,0
 544469,Charles Raphael,2012,BRA3,4906,False,10,0,0,0,0,0,0,0,0
 593356,Edwin Torres,2025,CSUS,27214,False,6,2,0,109,0,0,0,0,0
-593356,Edwin Torres,2025,COPO,6984,False,7,5,0,158,1,0,0,0,1
+593356,Edwin Torres,2025,COPO,6984,False,8,5,0,158,1,0,0,0,1
 593356,Edwin Torres,2025,COLO,6984,False,6,3,0,85,0,0,2,1,0
 593356,Edwin Torres,2025,COL1,6984,False,19,18,0,428,1,0,12,5,1
 593356,Edwin Torres,2025,BRPR,27214,False,12,8,0,382,1,0,0,0,1
@@ -20246,7 +20255,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 658664,Vinicius Mingotti,2018,BRC,679,False,4,0,0,0,0,0,0,0,0
 658664,Vinicius Mingotti,2018,BRA1,679,False,28,0,0,0,0,0,0,0,0
 745349,Léo Gaúcho,2026,JAPC,22171,False,2,2,0,100,1,0,0,0,0
-745349,Léo Gaúcho,2026,JAP1,22171,False,19,13,0,473,1,0,15,4,2
+745349,Léo Gaúcho,2026,JAP1,22171,False,20,14,0,505,1,0,17,5,2
 745349,Léo Gaúcho,2025,TR1,820,False,5,0,0,0,0,0,0,0,0
 745349,Léo Gaúcho,2025,JEMP,22171,False,3,3,0,93,0,0,0,0,1
 745349,Léo Gaúcho,2025,J1YV,22171,False,12,9,0,237,4,0,11,6,1
@@ -22104,7 +22113,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 207600,Cristiano,2010,BRRS,10492,False,8,7,0,592,2,0,0,0,3
 207600,Cristiano,2010,BRA4,10492,False,10,9,0,809,6,0,0,0,0
 207600,Cristiano,2009,BRA4,4250,False,8,0,0,0,0,0,0,0,0
-207600,Cristiano,2009,BRA3,10492,False,7,7,0,576,1,0,0,0,2
+207600,Cristiano,2009,BRA3,10492,False,8,7,0,576,1,0,0,0,2
 1223054,Kauã Pereira,2025,SPjr,124965,False,3,3,0,257,1,0,0,0,1
 1223054,Kauã Pereira,2025,CSUS,2035,False,10,1,0,90,1,0,0,0,0
 1223054,Kauã Pereira,2025,CB20,17661,False,19,18,0,1418,3,0,0,0,1
@@ -22115,7 +22124,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1223054,Kauã Pereira,2023,SPjr,93845,False,2,2,0,98,0,0,0,0,0
 1031292,Walace França,2026,POPO,2424,False,2,2,0,128,0,0,0,0,0
 1031292,Walace França,2026,POCP,2424,False,1,1,0,27,0,0,1,1,0
-1031292,Walace França,2026,PO1,2424,False,14,8,0,461,4,0,16,7,1
+1031292,Walace França,2026,PO1,2424,False,15,9,0,547,4,0,17,8,1
 1031292,Walace França,2025,SPjr,15038,False,4,0,0,0,0,0,0,0,0
 1031292,Walace França,2025,CSUS,2035,False,10,8,0,632,1,1,0,0,1
 1031292,Walace França,2025,CB20,15038,False,1,0,0,0,0,0,0,0,0
@@ -22155,6 +22164,41 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 997464,Pedro Cuiabá,2021,SPjr,12690,False,5,4,0,348,0,0,0,0,1
 997464,Pedro Cuiabá,2021,CB20,12690,False,9,9,0,798,0,0,0,0,2
 997464,Pedro Cuiabá,2020,CB20,12690,False,10,5,0,279,0,0,0,0,1
+625333,Rafael Bilu,2026,THFA,35387,False,1,1,0,45,0,1,0,0,0
+625333,Rafael Bilu,2026,THA1,35387,False,12,1,11,23,0,0,0,0,0
+625333,Rafael Bilu,2026,ASCC,35387,False,4,3,0,132,0,1,0,0,1
+625333,Rafael Bilu,2026,ACLE,35387,False,6,1,0,55,0,0,1,1,0
+625333,Rafael Bilu,2025,CSUS,2035,False,10,2,0,122,0,0,0,0,0
+625333,Rafael Bilu,2025,BRSC,2035,False,2,0,2,0,0,0,0,0,0
+625333,Rafael Bilu,2025,BRP6,2035,False,3,2,1,98,1,0,0,0,0
+625333,Rafael Bilu,2025,BRC,2035,False,2,2,0,55,1,0,0,0,0
+625333,Rafael Bilu,2025,BRA2,2035,False,18,5,0,210,1,0,1,0,1
+625333,Rafael Bilu,2024,BRA3,1755,False,11,8,0,624,2,2,0,0,2
+625333,Rafael Bilu,2024,BRA1,10492,False,27,15,8,690,1,0,10,4,1
+625333,Rafael Bilu,2024,BCP1,1755,False,12,8,0,420,1,0,7,4,0
+625333,Rafael Bilu,2023,CS,609,False,6,0,6,0,0,0,0,0,0
+625333,Rafael Bilu,2023,BRCM,609,False,12,0,12,0,0,0,0,0,0
+625333,Rafael Bilu,2023,BRC,609,False,1,0,1,0,0,0,0,0,0
+625333,Rafael Bilu,2023,BRC,11449,False,2,0,0,0,0,0,0,0,0
+625333,Rafael Bilu,2023,BRA2,11449,False,21,15,1,461,0,1,11,5,3
+625333,Rafael Bilu,2023,BRA1,609,False,19,0,8,0,0,0,0,0,0
+625333,Rafael Bilu,2022,BRCM,609,False,10,5,0,160,0,0,0,0,2
+625333,Rafael Bilu,2022,BRC,609,False,4,2,2,72,0,0,0,0,0
+625333,Rafael Bilu,2022,BRA1,609,False,38,4,34,84,0,0,4,0,0
+625333,Rafael Bilu,2021,BRC,7178,False,2,2,0,168,0,0,0,0,0
+625333,Rafael Bilu,2021,BRA2,7178,False,38,19,5,1201,1,0,41,13,2
+625333,Rafael Bilu,2020,BRNP,18545,False,2,1,0,57,0,0,0,0,0
+625333,Rafael Bilu,2020,BRC,3876,False,1,0,0,0,0,0,0,0,0
+625333,Rafael Bilu,2020,BRA1,10492,False,17,5,0,45,0,0,0,0,0
+625333,Rafael Bilu,2020,BCPF,3876,False,2,0,0,0,0,0,0,0,0
+625333,Rafael Bilu,2020,BCP1,3876,False,12,1,0,45,0,0,0,0,0
+625333,Rafael Bilu,2019,BRNE,18545,False,8,7,0,507,0,2,0,0,1
+625333,Rafael Bilu,2019,BRC,18545,False,1,1,0,3,0,0,0,0,0
+625333,Rafael Bilu,2019,BRAL,18545,False,9,8,0,467,1,1,0,0,1
+625333,Rafael Bilu,2019,BRA2,18545,False,38,23,1,935,3,2,21,6,4
+625333,Rafael Bilu,2018,BRA2,2863,False,34,10,0,405,1,1,13,4,0
+625333,Rafael Bilu,2017,BRC,199,False,1,0,0,0,0,0,0,0,0
+625333,Rafael Bilu,2017,BRA1,199,False,10,1,0,25,0,0,0,0,0
 216375,Felipe Avenatti,2025,URUI,18074,False,3,1,2,66,0,0,0,0,0
 216375,Felipe Avenatti,2025,URUC,18074,False,15,9,4,158,0,2,0,0,1
 216375,Felipe Avenatti,2025,URP1,18074,False,6,4,0,204,2,0,0,0,1
@@ -22215,41 +22259,6 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 216375,Felipe Avenatti,2012,CS,2419,False,2,0,0,0,0,0,0,0,0
 216375,Felipe Avenatti,2012,20WC,22989,True,7,5,0,293,1,2,0,0,1
 216375,Felipe Avenatti,2011,URUC,2419,False,15,5,0,147,1,0,0,0,0
-625333,Rafael Bilu,2026,THFA,35387,False,1,1,0,45,0,1,0,0,0
-625333,Rafael Bilu,2026,THA1,35387,False,11,1,10,23,0,0,0,0,0
-625333,Rafael Bilu,2026,ASCC,35387,False,4,3,0,132,0,1,0,0,1
-625333,Rafael Bilu,2026,ACLE,35387,False,6,1,0,55,0,0,1,1,0
-625333,Rafael Bilu,2025,CSUS,2035,False,10,2,0,122,0,0,0,0,0
-625333,Rafael Bilu,2025,BRSC,2035,False,2,0,2,0,0,0,0,0,0
-625333,Rafael Bilu,2025,BRP6,2035,False,3,2,1,98,1,0,0,0,0
-625333,Rafael Bilu,2025,BRC,2035,False,2,2,0,55,1,0,0,0,0
-625333,Rafael Bilu,2025,BRA2,2035,False,18,5,0,210,1,0,1,0,1
-625333,Rafael Bilu,2024,BRA3,1755,False,11,8,0,624,2,2,0,0,2
-625333,Rafael Bilu,2024,BRA1,10492,False,27,15,8,690,1,0,10,4,1
-625333,Rafael Bilu,2024,BCP1,1755,False,12,8,0,420,1,0,7,4,0
-625333,Rafael Bilu,2023,CS,609,False,6,0,6,0,0,0,0,0,0
-625333,Rafael Bilu,2023,BRCM,609,False,12,0,12,0,0,0,0,0,0
-625333,Rafael Bilu,2023,BRC,609,False,1,0,1,0,0,0,0,0,0
-625333,Rafael Bilu,2023,BRC,11449,False,2,0,0,0,0,0,0,0,0
-625333,Rafael Bilu,2023,BRA2,11449,False,21,15,1,461,0,1,11,5,3
-625333,Rafael Bilu,2023,BRA1,609,False,19,0,8,0,0,0,0,0,0
-625333,Rafael Bilu,2022,BRCM,609,False,10,5,0,160,0,0,0,0,2
-625333,Rafael Bilu,2022,BRC,609,False,4,2,2,72,0,0,0,0,0
-625333,Rafael Bilu,2022,BRA1,609,False,38,4,34,84,0,0,4,0,0
-625333,Rafael Bilu,2021,BRC,7178,False,2,2,0,168,0,0,0,0,0
-625333,Rafael Bilu,2021,BRA2,7178,False,38,19,5,1201,1,0,41,13,2
-625333,Rafael Bilu,2020,BRNP,18545,False,2,1,0,57,0,0,0,0,0
-625333,Rafael Bilu,2020,BRC,3876,False,1,0,0,0,0,0,0,0,0
-625333,Rafael Bilu,2020,BRA1,10492,False,17,5,0,45,0,0,0,0,0
-625333,Rafael Bilu,2020,BCPF,3876,False,2,0,0,0,0,0,0,0,0
-625333,Rafael Bilu,2020,BCP1,3876,False,12,1,0,45,0,0,0,0,0
-625333,Rafael Bilu,2019,BRNE,18545,False,8,7,0,507,0,2,0,0,1
-625333,Rafael Bilu,2019,BRC,18545,False,1,1,0,3,0,0,0,0,0
-625333,Rafael Bilu,2019,BRAL,18545,False,9,8,0,467,1,1,0,0,1
-625333,Rafael Bilu,2019,BRA2,18545,False,38,23,1,935,3,2,21,6,4
-625333,Rafael Bilu,2018,BRA2,2863,False,34,10,0,405,1,1,13,4,0
-625333,Rafael Bilu,2017,BRC,199,False,1,0,0,0,0,0,0,0,0
-625333,Rafael Bilu,2017,BRA1,199,False,10,1,0,25,0,0,0,0,0
 425462,Felipe Vizeu,2025,TDeC,1450,False,3,0,3,0,0,0,0,0,0
 425462,Felipe Vizeu,2025,TDeA,1450,False,17,11,2,644,5,0,22,9,3
 425462,Felipe Vizeu,2025,CS,1450,False,2,0,2,0,0,0,0,0,0
@@ -24672,29 +24681,6 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 199472,William Pottker,2011,BRA1,4064,False,38,6,0,178,0,1,0,0,0
 199472,William Pottker,2010,BRSC,4064,False,21,0,0,0,0,0,0,0,0
 199472,William Pottker,2010,BRA1,4064,False,38,1,0,5,0,0,0,0,0
-900196,Iago Teles,2026,JAPC,937,False,3,0,0,0,0,0,0,0,0
-900196,Iago Teles,2026,JAP2,937,False,22,17,0,1021,5,0,11,4,3
-900196,Iago Teles,2025,JEMP,937,False,1,0,0,0,0,0,0,0,0
-900196,Iago Teles,2025,BRPR,1693,False,12,12,0,938,4,0,0,0,2
-900196,Iago Teles,2025,BRC,1693,False,3,3,0,117,0,0,0,0,1
-900196,Iago Teles,2025,BRA2,1693,False,16,13,0,1036,3,3,41,16,5
-900196,Iago Teles,2024,BRPR,1693,False,15,14,0,1223,8,0,0,0,2
-900196,Iago Teles,2024,BRA3,1693,False,27,25,0,2162,8,3,0,0,8
-900196,Iago Teles,2023,BRA3,1693,False,25,23,0,1852,3,0,0,0,6
-900196,Iago Teles,2023,BCP1,1755,False,12,2,0,25,0,0,0,0,0
-900196,Iago Teles,2022,BRNE,18545,False,2,0,0,0,0,0,0,0,0
-900196,Iago Teles,2022,BRC,18545,False,3,2,0,140,0,0,0,0,0
-900196,Iago Teles,2022,BRA3,18545,False,19,17,1,1214,1,1,0,0,5
-900196,Iago Teles,2022,BRA2,1755,False,12,8,0,220,1,0,12,2,0
-900196,Iago Teles,2022,BCP1,308,False,12,11,0,701,1,0,29,10,1
-900196,Iago Teles,2021,BRA3,17964,False,5,3,0,219,1,0,0,0,2
-900196,Iago Teles,2021,BRA2,4773,False,14,4,0,39,0,0,1,0,1
-900196,Iago Teles,2021,BCPF,4773,False,1,1,0,28,0,0,2,1,0
-900196,Iago Teles,2021,BCP2,4773,False,2,1,0,27,0,0,0,0,0
-900196,Iago Teles,2021,BCP1,4773,False,12,4,0,76,1,1,4,1,1
-900196,Iago Teles,2020,BRC,8793,False,1,0,0,0,0,0,0,0,0
-900196,Iago Teles,2020,BRA3,4773,False,20,15,0,416,0,0,0,0,1
-900196,Iago Teles,2019,SPjr,46485,False,6,3,0,145,1,0,0,0,0
 871427,Bruno Santos,2025,CLI,3876,False,2,2,0,93,0,0,1,0,0
 871427,Bruno Santos,2025,BRPR,1693,False,12,12,0,943,5,0,0,0,0
 871427,Bruno Santos,2025,BRC,3876,False,2,2,0,180,1,0,4,2,1
@@ -24724,6 +24710,29 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 871427,Bruno Santos,2018,BRMT,7096,False,5,4,0,192,1,0,0,0,0
 871427,Bruno Santos,2018,BRCG,9138,False,11,1,0,27,0,0,0,0,0
 871427,Bruno Santos,2018,BRA4,57532,False,6,5,0,162,2,0,0,0,2
+900196,Iago Teles,2026,JAPC,937,False,3,0,0,0,0,0,0,0,0
+900196,Iago Teles,2026,JAP2,937,False,22,17,0,1021,5,0,11,4,3
+900196,Iago Teles,2025,JEMP,937,False,1,0,0,0,0,0,0,0,0
+900196,Iago Teles,2025,BRPR,1693,False,12,12,0,938,4,0,0,0,2
+900196,Iago Teles,2025,BRC,1693,False,3,3,0,117,0,0,0,0,1
+900196,Iago Teles,2025,BRA2,1693,False,16,13,0,1036,3,3,41,16,5
+900196,Iago Teles,2024,BRPR,1693,False,15,14,0,1223,8,0,0,0,2
+900196,Iago Teles,2024,BRA3,1693,False,27,25,0,2162,8,3,0,0,8
+900196,Iago Teles,2023,BRA3,1693,False,25,23,0,1852,3,0,0,0,6
+900196,Iago Teles,2023,BCP1,1755,False,12,2,0,25,0,0,0,0,0
+900196,Iago Teles,2022,BRNE,18545,False,2,0,0,0,0,0,0,0,0
+900196,Iago Teles,2022,BRC,18545,False,3,2,0,140,0,0,0,0,0
+900196,Iago Teles,2022,BRA3,18545,False,19,17,1,1214,1,1,0,0,5
+900196,Iago Teles,2022,BRA2,1755,False,12,8,0,220,1,0,12,2,0
+900196,Iago Teles,2022,BCP1,308,False,12,11,0,701,1,0,29,10,1
+900196,Iago Teles,2021,BRA3,17964,False,5,3,0,219,1,0,0,0,2
+900196,Iago Teles,2021,BRA2,4773,False,14,4,0,39,0,0,1,0,1
+900196,Iago Teles,2021,BCPF,4773,False,1,1,0,28,0,0,2,1,0
+900196,Iago Teles,2021,BCP2,4773,False,2,1,0,27,0,0,0,0,0
+900196,Iago Teles,2021,BCP1,4773,False,12,4,0,76,1,1,4,1,1
+900196,Iago Teles,2020,BRC,8793,False,1,0,0,0,0,0,0,0,0
+900196,Iago Teles,2020,BRA3,4773,False,20,15,0,416,0,0,0,0,1
+900196,Iago Teles,2019,SPjr,46485,False,6,3,0,145,1,0,0,0,0
 164013,Gilberto,2025,BRPR,1693,False,9,6,3,122,0,0,0,0,0
 164013,Gilberto,2025,BRC,1693,False,3,3,0,176,0,0,0,0,1
 164013,Gilberto,2025,BRA2,1693,False,38,15,0,492,2,0,21,4,3
@@ -25148,8 +25157,21 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1082692,Paulinho,2021,SPjr,28052,False,8,1,0,7,0,0,0,0,0
 1082692,Paulinho,2021,CB20,28052,False,9,9,0,765,1,0,0,0,1
 1082692,Paulinho,2021,C20P,28052,False,2,2,0,180,0,0,0,0,0
+1091606,Italo Brito,2025,SPjr,28052,False,5,4,0,360,0,0,0,0,0
+1091606,Italo Brito,2025,CSUS,2863,False,6,0,0,0,0,0,0,0,0
+1091606,Italo Brito,2025,CB20,28052,False,19,14,0,1260,1,0,0,0,3
+1091606,Italo Brito,2025,BRCM,2863,False,4,0,0,0,0,0,0,0,0
+1091606,Italo Brito,2025,BRC,2863,False,2,0,0,0,0,0,0,0,0
+1091606,Italo Brito,2025,BRA2,2863,False,38,0,0,0,0,0,0,0,0
+1091606,Italo Brito,2024,SPjr,16658,False,7,0,0,0,0,0,0,0,0
+1091606,Italo Brito,2024,CB20,28052,False,2,0,0,0,0,0,0,0,0
+1091606,Italo Brito,2024,CB20,16658,False,17,0,0,0,0,0,0,0,0
+1091606,Italo Brito,2023,SPjr,16658,False,9,0,0,0,0,0,0,0,0
+1091606,Italo Brito,2023,CB20,16658,False,19,0,0,0,0,0,0,0,0
+1091606,Italo Brito,2023,C20P,16658,False,4,0,0,0,0,0,0,0,0
+1091606,Italo Brito,2022,CB20,16658,False,5,1,0,90,0,0,0,0,0
 864733,Léo Alaba,2026,POPO,3325,False,3,3,0,300,0,0,0,0,2
-864733,Léo Alaba,2026,PO2,3325,False,14,13,0,1040,0,0,0,0,5
+864733,Léo Alaba,2026,PO2,3325,False,15,14,0,1130,0,0,0,0,6
 864733,Léo Alaba,2025,CSUS,2863,False,6,3,0,186,0,0,0,0,1
 864733,Léo Alaba,2025,BRCM,2863,False,10,8,0,612,0,0,3,1,0
 864733,Léo Alaba,2025,BRC,2863,False,2,1,0,11,0,0,0,0,0
@@ -25215,19 +25237,6 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 421718,Luca Sosa,2013,ARCA,2063,False,6,2,0,31,0,0,0,0,0
 421718,Luca Sosa,2013,AR2T,2063,False,20,0,0,0,0,0,0,0,0
 421718,Luca Sosa,2013,A2TP,2063,False,1,0,0,0,0,0,0,0,0
-1091606,Italo Brito,2025,SPjr,28052,False,5,4,0,360,0,0,0,0,0
-1091606,Italo Brito,2025,CSUS,2863,False,6,0,0,0,0,0,0,0,0
-1091606,Italo Brito,2025,CB20,28052,False,19,14,0,1260,1,0,0,0,3
-1091606,Italo Brito,2025,BRCM,2863,False,4,0,0,0,0,0,0,0,0
-1091606,Italo Brito,2025,BRC,2863,False,2,0,0,0,0,0,0,0,0
-1091606,Italo Brito,2025,BRA2,2863,False,38,0,0,0,0,0,0,0,0
-1091606,Italo Brito,2024,SPjr,16658,False,7,0,0,0,0,0,0,0,0
-1091606,Italo Brito,2024,CB20,28052,False,2,0,0,0,0,0,0,0,0
-1091606,Italo Brito,2024,CB20,16658,False,17,0,0,0,0,0,0,0,0
-1091606,Italo Brito,2023,SPjr,16658,False,9,0,0,0,0,0,0,0,0
-1091606,Italo Brito,2023,CB20,16658,False,19,0,0,0,0,0,0,0,0
-1091606,Italo Brito,2023,C20P,16658,False,4,0,0,0,0,0,0,0,0
-1091606,Italo Brito,2022,CB20,16658,False,5,1,0,90,0,0,0,0,0
 495109,Tobias Ostchega,2025,BRA2,2863,False,23,18,0,1319,1,1,17,4,2
 495109,Tobias Ostchega,2025,ARG1,14602,False,16,11,0,797,0,0,11,2,2
 495109,Tobias Ostchega,2025,ARCA,14602,False,1,1,0,90,0,0,0,0,0
@@ -25882,7 +25891,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1497420,Gabriel Santos,2025,SPjr,96188,False,4,4,0,360,0,0,0,0,2
 1497420,Gabriel Santos,2025,CSUS,2863,False,4,0,0,0,0,0,0,0,0
 1497420,Gabriel Santos,2025,CB20,28052,False,19,14,0,677,0,0,0,0,2
-1497420,Gabriel Santos,2025,BRA2,2863,False,21,0,0,0,0,0,0,0,0
+1497420,Gabriel Santos,2025,BRA2,2863,False,35,0,0,0,0,0,0,0,0
 1115724,Jhonatan Lima,2025,CSUS,2863,False,6,5,0,149,1,0,0,0,1
 1115724,Jhonatan Lima,2025,BRCM,2863,False,10,4,0,126,0,0,1,0,0
 1115724,Jhonatan Lima,2025,BRC,2863,False,2,1,0,45,0,0,0,0,0
@@ -26231,10 +26240,10 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1355395,Kaique Zizero,2025,CB20,28052,False,19,7,0,466,0,0,0,0,1
 1355395,Kaique Zizero,2025,BRCM,2863,False,5,0,0,0,0,0,0,0,0
 1355395,Kaique Zizero,2025,BRC,2863,False,2,0,0,0,0,0,0,0,0
-1355395,Kaique Zizero,2025,BRA2,2863,False,30,2,0,51,0,0,0,0,0
+1355395,Kaique Zizero,2025,BRA2,2863,False,38,2,0,51,0,0,0,0,0
 1355395,Kaique Zizero,2024,SPjr,28052,False,4,4,0,308,1,0,0,0,0
 1355395,Kaique Zizero,2024,CB20,28052,False,19,16,0,945,5,0,0,0,1
-1355449,Enrico,2026,PT23,91911,False,11,9,0,533,0,0,0,0,1
+1355449,Enrico,2026,PT23,91911,False,12,10,0,623,0,0,0,0,1
 1355449,Enrico,2025,SPjr,96939,False,8,8,0,566,2,4,0,0,2
 1355449,Enrico,2025,CSUS,2863,False,2,1,0,77,0,0,0,0,0
 1355449,Enrico,2025,CB20,28052,False,16,14,0,725,3,1,0,0,1
@@ -26633,7 +26642,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 550891,Wanderson,2022,BRC,6347,False,2,1,0,45,0,0,0,0,0
 550891,Wanderson,2022,BRA3,6347,False,25,20,1,1461,1,0,0,0,6
 550891,Wanderson,2021,BRVE,27242,False,2,2,0,180,0,0,0,0,0
-550891,Wanderson,2021,BRTO,27242,False,9,0,0,0,0,0,0,0,0
+550891,Wanderson,2021,BRTO,27242,False,9,1,0,90,0,0,0,0,0
 550891,Wanderson,2021,BRNP,12009,False,4,0,0,0,0,0,0,0,0
 550891,Wanderson,2021,BRC,27242,False,4,4,0,360,0,0,0,0,0
 550891,Wanderson,2021,BRA4,27242,False,20,19,0,1577,1,0,0,0,4
@@ -26889,7 +26898,8 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1363042,Juan Rikelme,2025,BRA2,2646,False,23,1,0,3,0,0,0,0,0
 1363042,Juan Rikelme,2024,SPjr,15039,False,4,1,0,25,0,0,0,0,0
 1072630,Vitinho,2026,POPO,2423,False,1,1,0,46,0,0,0,0,0
-1072630,Vitinho,2026,PO1,2423,False,14,5,0,64,0,0,0,0,0
+1072630,Vitinho,2026,PO1,2423,False,15,5,0,64,0,0,0,0,0
+1072630,Vitinho,2026,CPSD,122445,False,2,2,0,141,0,0,0,0,2
 1072630,Vitinho,2025,BRPE,2646,False,2,0,0,0,0,0,0,0,0
 1072630,Vitinho,2025,BRCM,609,False,10,2,0,36,0,0,0,0,0
 1072630,Vitinho,2025,BRA2,2646,False,15,5,0,182,0,0,1,1,0
@@ -27583,7 +27593,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 53019,Paulo Sérgio,2006,BRA1,614,False,38,18,0,651,3,1,0,0,4
 1501868,Rosa,2025,BRPE,2646,False,11,4,0,84,1,0,0,0,0
 1501868,Rosa,2025,BRA2,2646,False,38,3,0,27,0,0,0,0,0
-1365173,Kevyn,2026,PT3A,3348,False,12,7,0,310,2,0,0,0,0
+1365173,Kevyn,2026,PT3A,3348,False,13,8,0,393,2,0,0,0,0
 1365173,Kevyn,2026,POPO,3348,False,1,1,0,12,0,0,0,0,0
 1365173,Kevyn,2025,SPjr,15039,False,3,3,0,229,0,0,0,0,0
 1365173,Kevyn,2025,BRPE,2646,False,6,1,0,10,0,0,0,0,0
@@ -27828,8 +27838,12 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1032891,Kevyson,2021,CB20,9540,False,9,4,0,334,0,0,0,0,0
 1032891,Kevyson,2021,BRC,221,False,1,0,0,0,0,0,0,0,0
 1032891,Kevyson,2021,BRA1,221,False,22,0,0,0,0,0,0,0,0
+1497361,Júlio,2025,SPjr,16805,False,3,2,0,172,0,1,0,0,0
+1497361,Júlio,2025,BRC,1134,False,2,0,0,0,0,0,0,0,0
+1497361,Júlio,2025,BRA2,1134,False,38,18,0,1135,0,0,5,2,4
+1497361,Júlio,2025,BCP1,1134,False,8,5,0,120,0,0,1,0,0
 668262,Weverton,2026,JAPC,593,False,1,0,0,0,0,0,0,0,0
-668262,Weverton,2026,JAP1,593,False,18,8,0,565,0,0,3,1,3
+668262,Weverton,2026,JAP1,593,False,19,8,0,565,0,0,3,1,3
 668262,Weverton,2026,ACLE,593,False,6,4,0,286,0,0,2,0,0
 668262,Weverton,2025,JEMP,593,False,3,0,0,0,0,0,0,0,0
 668262,Weverton,2025,BRGO,5677,False,12,5,0,323,0,0,0,0,1
@@ -27862,10 +27876,6 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 668262,Weverton,2020,BRA2,609,False,8,3,0,119,0,0,1,0,0
 668262,Weverton,2019,CB20,16658,False,19,2,0,180,0,0,0,0,1
 668262,Weverton,2018,FS,65623,True,7,6,0,454,0,0,0,0,0
-1497361,Júlio,2025,SPjr,16805,False,3,2,0,172,0,1,0,0,0
-1497361,Júlio,2025,BRC,1134,False,2,0,0,0,0,0,0,0,0
-1497361,Júlio,2025,BRA2,1134,False,38,18,0,1135,0,0,5,2,4
-1497361,Júlio,2025,BCP1,1134,False,8,5,0,120,0,0,1,0,0
 896860,Diego Porfírio,2025,BRCM,73407,False,6,3,0,75,0,0,0,0,0
 896860,Diego Porfírio,2025,BRC,1134,False,2,1,0,16,0,0,0,0,0
 896860,Diego Porfírio,2025,BRA2,1134,False,38,17,0,1031,0,0,6,1,2
@@ -28367,7 +28377,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 673830,Luis Phelipe,2026,MO1N,2481,False,4,0,0,0,0,0,0,0,0
 673830,Luis Phelipe,2026,HLC2,61336,False,2,2,0,122,1,0,0,0,1
 673830,Luis Phelipe,2026,HKSC,61336,False,2,1,0,87,0,0,0,0,1
-673830,Luis Phelipe,2026,HGKG,61336,False,9,8,0,444,1,1,0,0,1
+673830,Luis Phelipe,2026,HGKG,61336,False,10,9,0,513,1,1,0,0,1
 673830,Luis Phelipe,2026,ELQ,2481,False,4,0,0,0,0,0,0,0,0
 673830,Luis Phelipe,2025,MWP1,2481,False,1,1,0,45,1,1,0,0,1
 673830,Luis Phelipe,2025,MO1N,2481,False,21,9,8,374,0,1,0,0,2

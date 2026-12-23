@@ -45,7 +45,6 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1074499,Isaac Sánchez,2022,FS,29809,True,3,3,0,172,0,0,0,0,0
 1074499,Isaac Sánchez,2022,EL1S,17584,False,1,1,0,58,0,0,0,0,0
 1074499,Isaac Sánchez,2022,17WC,29809,True,4,4,0,127,0,0,2,1,1
-1491824,Dayer Shimpiukat,2024,ECP2,17426,False,1,0,0,0,0,0,0,0,0
 893651,Randy Meneses,2025,ECUP,98899,False,1,0,0,0,0,0,0,0,0
 893651,Randy Meneses,2025,EC1N,36020,False,6,0,0,0,0,0,0,0,0
 893651,Randy Meneses,2025,CS,36020,False,1,0,0,0,0,0,0,0,0
@@ -59,12 +58,21 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 893651,Randy Meneses,2021,FS,31463,True,3,2,0,113,0,0,0,0,0
 893651,Randy Meneses,2021,CLIY,21812,False,3,0,0,0,0,0,0,0,0
 893651,Randy Meneses,2018,FS,51509,True,3,2,0,160,0,0,0,0,0
+1491824,Dayer Shimpiukat,2024,ECP2,17426,False,1,0,0,0,0,0,0,0,0
 1280275,Wagner Bardales,2024,ECUP,87068,False,1,0,0,0,0,0,0,0,0
 1280275,Wagner Bardales,2024,ECP1,87068,False,10,0,0,0,0,0,0,0,0
 1280275,Wagner Bardales,2024,EC1N,87068,False,30,10,1,418,0,1,2,0,1
 1280275,Wagner Bardales,2023,EL1S,87068,False,15,9,0,276,0,0,1,0,2
 1280275,Wagner Bardales,2023,ECUP,87068,False,3,0,0,0,0,0,0,0,0
 1280275,Wagner Bardales,2023,ECUP,104034,False,1,1,0,22,0,0,0,0,0
+491621,Cesar Parra,2023,ECUP,25958,False,1,0,0,0,0,0,0,0,0
+491621,Cesar Parra,2023,ECUP,25569,False,4,0,0,0,0,0,0,0,0
+491621,Cesar Parra,2023,EC2L,25958,False,17,0,0,0,0,0,0,0,0
+491621,Cesar Parra,2023,EC2L,25569,False,19,1,0,90,0,0,0,0,0
+491621,Cesar Parra,2022,EC2L,19101,False,36,4,0,40,0,0,0,0,0
+491621,Cesar Parra,2021,ECUP,18099,False,3,0,0,0,0,0,0,0,0
+491621,Cesar Parra,2021,EC2L,18099,False,36,5,0,104,0,0,0,0,1
+491621,Cesar Parra,2016,SAM7,29809,True,9,8,0,615,0,1,0,0,1
 1017549,Bruno Pachito,2024,ECUP,87068,False,1,0,0,0,0,0,0,0,0
 1017549,Bruno Pachito,2024,ECP1,87068,False,10,2,0,10,0,0,0,0,0
 1017549,Bruno Pachito,2024,EC1N,87068,False,30,1,0,1,0,0,0,0,0
@@ -74,14 +82,6 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1017549,Bruno Pachito,2021,EL1A,19101,False,2,0,0,0,0,0,0,0,0
 1017549,Bruno Pachito,2021,ECUP,19101,False,10,0,0,0,0,0,0,0,0
 1017549,Bruno Pachito,2021,CS,19101,False,2,0,0,0,0,0,0,0,0
-491621,Cesar Parra,2023,ECUP,25958,False,1,0,0,0,0,0,0,0,0
-491621,Cesar Parra,2023,ECUP,25569,False,4,0,0,0,0,0,0,0,0
-491621,Cesar Parra,2023,EC2L,25958,False,17,0,0,0,0,0,0,0,0
-491621,Cesar Parra,2023,EC2L,25569,False,19,1,0,90,0,0,0,0,0
-491621,Cesar Parra,2022,EC2L,19101,False,36,4,0,40,0,0,0,0,0
-491621,Cesar Parra,2021,ECUP,18099,False,3,0,0,0,0,0,0,0,0
-491621,Cesar Parra,2021,EC2L,18099,False,36,5,0,104,0,0,0,0,1
-491621,Cesar Parra,2016,SAM7,29809,True,9,8,0,615,0,1,0,0,1
 1267418,Maikel Caicedo,2025,MNPP,103649,False,1,1,0,90,0,0,0,0,0
 1267418,Maikel Caicedo,2025,MNP3,103649,False,10,9,0,672,0,1,0,0,3
 1267418,Maikel Caicedo,2025,ECY2,145734,False,5,1,0,90,0,0,0,0,0
@@ -404,7 +404,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1113772,Eduardo Bores,2021,EC2L,87068,False,36,17,0,1530,0,0,0,0,1
 1337038,Snayder Porozo,2026,FS,5750,True,2,0,0,0,0,0,0,0,0
 1337038,Snayder Porozo,2026,CCB,1096,False,2,2,0,129,0,0,0,0,0
-1337038,Snayder Porozo,2026,BE1,1096,False,14,12,0,565,4,0,20,7,4
+1337038,Snayder Porozo,2026,BE1,1096,False,15,13,0,638,4,0,21,7,4
 1337038,Snayder Porozo,2025,ECY1,145753,False,3,3,0,225,1,0,0,0,2
 1337038,Snayder Porozo,2025,ECUP,6362,False,1,1,0,77,1,0,0,0,0
 1337038,Snayder Porozo,2025,EC1N,6362,False,23,19,0,919,3,2,22,9,2
@@ -583,24 +583,8 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1107048,Jefferson Valverde,2021,ECUP,57613,False,2,0,0,0,0,0,0,0,0
 1107048,Jefferson Valverde,2021,EC2L,57613,False,25,12,0,624,0,0,0,0,1
 1107048,Jefferson Valverde,2020,EC2L,45503,False,36,0,0,0,0,0,0,0,0
-658056,Martín Cháves,2026,ILI2,35114,False,13,13,0,1052,3,2,0,0,1
-658056,Martín Cháves,2026,ILC3,35114,False,2,1,0,23,0,0,0,0,0
-658056,Martín Cháves,2025,ECUP,19104,False,1,0,0,0,0,0,0,0,0
-658056,Martín Cháves,2025,EC1N,19104,False,23,11,0,263,0,1,4,0,2
-658056,Martín Cháves,2024,INSC,63432,False,1,1,0,45,0,0,0,0,1
-658056,Martín Cháves,2024,INIL,63432,False,22,19,0,1148,2,4,0,0,4
-658056,Martín Cháves,2023,INIL,14084,False,24,22,0,1700,5,6,0,0,4
-658056,Martín Cháves,2022,ISCC,14084,False,1,1,0,90,1,1,0,0,0
-658056,Martín Cháves,2022,INSC,14084,False,3,3,0,270,1,0,0,0,1
-658056,Martín Cháves,2022,INIL,84412,False,11,9,0,810,2,4,0,0,3
-658056,Martín Cháves,2022,INIL,14084,False,11,8,1,586,2,2,0,0,1
-658056,Martín Cháves,2022,INDC,84412,False,5,4,0,247,1,0,0,0,0
-658056,Martín Cháves,2021,GRS2,5573,False,32,22,3,1521,0,1,0,0,8
-658056,Martín Cháves,2019,IND1,45276,False,18,18,0,1423,3,3,38,14,3
-658056,Martín Cháves,2018,URUI,17428,False,6,0,0,0,0,0,0,0,0
-658056,Martín Cháves,2018,URU1,17428,False,15,0,0,0,0,0,0,0,0
 1050373,Allen Obando,2026,POPO,982,False,1,1,0,23,0,0,0,0,0
-1050373,Allen Obando,2026,PO1,982,False,13,10,0,271,0,0,6,3,0
+1050373,Allen Obando,2026,PO1,982,False,14,11,0,292,1,0,8,5,0
 1050373,Allen Obando,2025,USMX,69261,False,2,0,0,0,0,0,0,0,0
 1050373,Allen Obando,2025,MLS1,69261,False,3,0,0,0,0,0,0,0,0
 1050373,Allen Obando,2025,KR1,999,False,14,6,0,180,0,0,4,1,1
@@ -659,7 +643,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 801881,Sergio Núñez,2019,URU1,861,False,12,4,0,52,0,0,0,0,0
 801881,Sergio Núñez,2019,CS,861,False,2,0,0,0,0,0,0,0,0
 801881,Sergio Núñez,2019,CLI,861,False,4,0,0,0,0,0,0,0,0
-1295763,Darwin Guagua,2026,E3G1,46854,False,16,11,0,280,1,1,5,3,0
+1295763,Darwin Guagua,2026,E3G1,46854,False,17,12,0,355,1,1,6,3,0
 1295763,Darwin Guagua,2025,FS,5750,True,7,1,2,45,0,0,0,0,0
 1295763,Darwin Guagua,2025,ECUP,19309,False,2,1,0,71,0,1,0,0,0
 1295763,Darwin Guagua,2025,ECSC,19309,False,1,0,0,0,0,0,0,0,0
@@ -671,7 +655,6 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1295763,Darwin Guagua,2024,CS,19309,False,8,8,0,573,0,0,13,6,1
 1295763,Darwin Guagua,2024,CLIY,39908,False,3,3,0,142,0,0,0,0,0
 1295763,Darwin Guagua,2024,CLI,19309,False,6,0,0,0,0,0,0,0,0
-1295763,Darwin Guagua,2024,2SAM,31463,True,4,0,0,0,0,0,0,0,0
 1295763,Darwin Guagua,2023,WMQ4,5750,True,6,1,0,60,0,0,1,0,0
 1295763,Darwin Guagua,2023,LPPL,19309,False,2,0,0,0,0,0,0,0,0
 1295763,Darwin Guagua,2023,FS,31463,True,2,2,0,36,0,0,0,0,0
@@ -715,6 +698,22 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 653429,Jhon Sánchez,2018,CS,19309,False,11,11,0,646,3,2,14,5,0
 653429,Jhon Sánchez,2017,CLIY,39908,False,3,2,0,30,0,0,0,0,0
 653429,Jhon Sánchez,2014,EC2L,18099,False,44,0,0,0,0,0,0,0,0
+658056,Martín Cháves,2026,ILI2,35114,False,14,14,0,1142,4,2,0,0,1
+658056,Martín Cháves,2026,ILC3,35114,False,2,1,0,23,0,0,0,0,0
+658056,Martín Cháves,2025,ECUP,19104,False,1,0,0,0,0,0,0,0,0
+658056,Martín Cháves,2025,EC1N,19104,False,23,11,0,263,0,1,4,0,2
+658056,Martín Cháves,2024,INSC,63432,False,1,1,0,45,0,0,0,0,1
+658056,Martín Cháves,2024,INIL,63432,False,22,19,0,1148,2,4,0,0,4
+658056,Martín Cháves,2023,INIL,14084,False,24,22,0,1700,5,6,0,0,4
+658056,Martín Cháves,2022,ISCC,14084,False,1,1,0,90,1,1,0,0,0
+658056,Martín Cháves,2022,INSC,14084,False,3,3,0,270,1,0,0,0,1
+658056,Martín Cháves,2022,INIL,84412,False,11,9,0,810,2,4,0,0,3
+658056,Martín Cháves,2022,INIL,14084,False,11,8,1,586,2,2,0,0,1
+658056,Martín Cháves,2022,INDC,84412,False,5,4,0,247,1,0,0,0,0
+658056,Martín Cháves,2021,GRS2,5573,False,32,22,3,1521,0,1,0,0,8
+658056,Martín Cháves,2019,IND1,45276,False,18,18,0,1423,3,3,38,14,3
+658056,Martín Cháves,2018,URUI,17428,False,6,0,0,0,0,0,0,0,0
+658056,Martín Cháves,2018,URU1,17428,False,15,0,0,0,0,0,0,0,0
 556725,Diego Armas,2025,ECUP,36020,False,1,0,0,0,0,0,0,0,0
 556725,Diego Armas,2025,ECP3,19104,False,10,10,0,847,1,2,19,6,3
 556725,Diego Armas,2025,EC1N,36020,False,24,12,0,349,0,1,3,1,1
@@ -884,7 +883,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1270939,Juan José Ortíz,2024,EC1N,18099,False,5,0,0,0,0,0,0,0,0
 1270939,Juan José Ortíz,2023,ECUP,18099,False,2,0,0,0,0,0,0,0,0
 1270939,Juan José Ortíz,2023,EC2L,18099,False,36,0,0,0,0,0,0,0,0
-406629,Iván Molinas,2026,GRS2,4585,False,15,4,0,103,0,0,0,0,1
+406629,Iván Molinas,2026,GRS2,4585,False,16,4,0,103,0,0,0,0,1
 406629,Iván Molinas,2025,ECUP,19304,False,1,1,0,82,1,0,0,0,0
 406629,Iván Molinas,2025,EC1N,19304,False,25,8,0,339,0,0,7,3,2
 406629,Iván Molinas,2024,ARG2,10534,False,34,28,0,1648,2,4,0,0,5
@@ -900,7 +899,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 406629,Iván Molinas,2020,AR2T,12563,False,7,6,0,321,0,0,0,0,0
 406629,Iván Molinas,2019,ARCA,26157,False,2,0,0,0,0,0,0,0,0
 406629,Iván Molinas,2019,ARCA,12563,False,1,1,0,34,0,0,0,0,0
-406629,Iván Molinas,2018,ARG3,26157,False,16,12,0,481,2,0,0,0,1
+406629,Iván Molinas,2018,ARG3,26157,False,16,13,0,571,2,0,0,0,1
 406629,Iván Molinas,2018,ARCA,26157,False,4,0,0,0,0,0,0,0,0
 406629,Iván Molinas,2017,ARCA,26157,False,4,0,0,0,0,0,0,0,0
 406629,Iván Molinas,2016,ARG2,26157,False,44,8,0,579,0,0,0,0,0
@@ -1061,11 +1060,11 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 55167,Damián Díaz,2006,ARG1,1418,False,1,1,0,12,0,0,0,0,0
 1257410,Juan Riquelme Angulo,2026,PLIC,9264,False,2,0,0,0,0,0,0,0,0
 1257410,Juan Riquelme Angulo,2026,GBFL,9264,False,3,0,0,0,0,0,0,0,0
-1257410,Juan Riquelme Angulo,2026,GB21,9264,False,5,3,0,152,0,0,0,0,0
-1257410,Juan Riquelme Angulo,2026,GB1,289,False,10,1,0,9,0,0,0,0,0
+1257410,Juan Riquelme Angulo,2026,GB21,9264,False,6,3,0,152,0,0,0,0,0
+1257410,Juan Riquelme Angulo,2026,GB1,289,False,11,2,0,10,0,0,0,0,0
 1257410,Juan Riquelme Angulo,2026,FS,5750,True,5,3,0,91,1,0,2,2,0
 1257410,Juan Riquelme Angulo,2026,EL,289,False,5,0,0,0,0,0,0,0,0
-1257410,Juan Riquelme Angulo,2026,CGB,289,False,1,0,0,0,0,0,0,0,0
+1257410,Juan Riquelme Angulo,2026,CGB,289,False,2,0,0,0,0,0,0,0,0
 1257410,Juan Riquelme Angulo,2025,ECUP,19309,False,2,2,0,115,1,0,0,0,0
 1257410,Juan Riquelme Angulo,2025,ECSC,19309,False,1,1,0,6,0,0,0,0,0
 1257410,Juan Riquelme Angulo,2025,EC1N,19309,False,27,15,0,688,6,3,19,9,2
@@ -1708,9 +1707,9 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1257398,Deinner Ordóñez,2025,ECY3,145765,False,3,2,0,143,0,0,0,0,0
 1257398,Deinner Ordóñez,2025,ECY2,145765,False,22,11,0,837,1,0,0,0,5
 1257398,Deinner Ordóñez,2025,ECY1,145765,False,12,3,0,210,1,0,0,0,0
-1257398,Deinner Ordóñez,2025,ECUP,19309,False,5,0,0,0,0,0,0,0,0
+1257398,Deinner Ordóñez,2025,ECUP,19309,False,6,0,0,0,0,0,0,0,0
 1257398,Deinner Ordóñez,2025,ECSC,19309,False,1,0,0,0,0,0,0,0,0
-1257398,Deinner Ordóñez,2025,ECP1,19309,False,8,0,0,0,0,0,0,0,0
+1257398,Deinner Ordóñez,2025,ECP1,19309,False,10,0,0,0,0,0,0,0,0
 1257398,Deinner Ordóñez,2025,EC1N,19309,False,27,0,0,0,0,0,0,0,0
 1257398,Deinner Ordóñez,2025,CLI,19309,False,10,0,0,0,0,0,0,0,0
 1257398,Deinner Ordóñez,2024,SAM7,29809,True,6,5,1,450,0,0,0,0,3
@@ -1719,8 +1718,9 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1257398,Deinner Ordóñez,2024,CLIY,39908,False,3,1,0,90,0,0,0,0,1
 1257398,Deinner Ordóñez,2024,2SAM,31463,True,4,4,0,315,0,0,0,0,1
 1257398,Deinner Ordóñez,2023,SA15,51509,True,6,6,0,466,0,0,0,0,1
-1185507,Justin Lerma,2026,PLIC,17,False,1,1,0,63,1,0,0,0,0
-1185507,Justin Lerma,2026,L1,16,False,13,0,13,0,0,0,0,0,0
+1185507,Justin Lerma,2026,RLW3,17,False,17,0,17,0,0,0,0,0,0
+1185507,Justin Lerma,2026,PLIC,17,False,2,2,0,92,1,0,0,0,0
+1185507,Justin Lerma,2026,L1,16,False,14,0,13,0,0,0,0,0,0
 1185507,Justin Lerma,2026,DFL,16,False,1,0,0,0,0,0,0,0,0
 1185507,Justin Lerma,2026,DFB,16,False,3,0,3,0,0,0,0,0,0
 1185507,Justin Lerma,2026,CL,16,False,6,0,6,0,0,0,0,0,0
@@ -2600,7 +2600,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 819709,Kleber Pinargote,2019,EL1A,19309,False,1,0,0,0,0,0,0,0,0
 819709,Kleber Pinargote,2019,CLI,19309,False,4,0,0,0,0,0,0,0,0
 875118,Álex Rangel,2025,ECUP,3523,False,2,1,0,90,0,0,0,0,0
-875118,Álex Rangel,2025,ECP1,3523,False,10,4,0,360,0,0,3,1,1
+875118,Álex Rangel,2025,ECP1,3523,False,10,4,1,360,0,0,3,1,1
 875118,Álex Rangel,2025,EC1N,3523,False,30,19,0,1710,0,0,2,0,4
 875118,Álex Rangel,2025,CLI,3523,False,10,8,0,720,0,0,3,0,4
 875118,Álex Rangel,2024,ECUP,3523,False,1,1,0,90,0,0,0,0,0
@@ -3054,6 +3054,12 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1521838,Brian Quintero,2025,EC1N,3523,False,26,0,0,0,0,0,0,0,0
 1521838,Brian Quintero,2025,CLI,3523,False,6,0,0,0,0,0,0,0,0
 1521838,Brian Quintero,2024,ECUP,68058,False,1,0,0,0,0,0,0,0,0
+1543681,Carlos Medina,2025,ECY1,22587,False,12,8,0,715,0,0,0,0,3
+1543681,Carlos Medina,2025,ECUP,3523,False,2,0,0,0,0,0,0,0,0
+1543681,Carlos Medina,2025,ECP1,3523,False,10,2,0,160,0,0,0,0,0
+1543681,Carlos Medina,2025,EC1N,3523,False,19,0,0,0,0,0,0,0,0
+1543681,Carlos Medina,2025,CLI,3523,False,3,0,0,0,0,0,0,0,0
+1543681,Carlos Medina,2025,17WC,29809,True,4,4,0,360,1,0,2,2,0
 310639,Jefferson Intriago,2025,MEXA,82696,False,17,1,0,16,0,0,0,0,0
 310639,Jefferson Intriago,2025,MEX1,82696,False,11,1,0,45,0,0,0,0,0
 310639,Jefferson Intriago,2025,ECUP,3523,False,2,1,0,18,0,0,0,0,0
@@ -3104,12 +3110,6 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 310639,Jefferson Intriago,2013,FS,31463,True,2,2,0,180,0,0,0,0,0
 310639,Jefferson Intriago,2013,ECSE,9855,False,22,19,2,1539,0,1,0,0,1
 310639,Jefferson Intriago,2013,ECPE,9855,False,22,14,2,928,0,0,0,0,5
-1543681,Carlos Medina,2025,ECY1,22587,False,12,8,0,715,0,0,0,0,3
-1543681,Carlos Medina,2025,ECUP,3523,False,2,0,0,0,0,0,0,0,0
-1543681,Carlos Medina,2025,ECP1,3523,False,10,2,0,160,0,0,0,0,0
-1543681,Carlos Medina,2025,EC1N,3523,False,19,0,0,0,0,0,0,0,0
-1543681,Carlos Medina,2025,CLI,3523,False,3,0,0,0,0,0,0,0,0
-1543681,Carlos Medina,2025,17WC,29809,True,4,4,0,360,1,0,2,2,0
 909738,Matías Lugo,2025,ECUP,3523,False,2,2,0,180,0,0,0,0,0
 909738,Matías Lugo,2025,ECP1,3523,False,10,10,0,861,0,0,3,1,3
 909738,Matías Lugo,2025,EC1N,3523,False,30,29,0,2539,0,1,10,0,4
@@ -3328,7 +3328,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1241107,Jandry Gómez,2023,CS,3523,False,2,0,0,0,0,0,0,0,0
 1241107,Jandry Gómez,2023,CLI,3523,False,5,0,0,0,0,0,0,0,0
 1257416,Johan García,2025,ECUP,3523,False,2,0,1,0,0,0,0,0,0
-1257416,Johan García,2025,ECP1,3523,False,10,7,0,344,0,0,1,0,1
+1257416,Johan García,2025,ECP1,3523,False,10,7,2,344,0,0,1,0,1
 1257416,Johan García,2025,EC1N,3523,False,30,7,14,136,0,0,4,1,0
 1257416,Johan García,2025,CLI,3523,False,10,1,8,28,0,0,2,0,0
 1257416,Johan García,2024,SAM7,29809,True,6,4,0,137,0,1,0,0,2
@@ -3948,7 +3948,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 491612,Alexis Villa,2019,CLIY,39908,False,5,1,0,90,0,0,0,0,0
 491612,Alexis Villa,2016,SAM7,29809,True,9,0,0,0,0,0,0,0,0
 491690,Marcelo Weigandt,2025,ECUP,9855,False,3,2,0,180,1,1,0,0,1
-491690,Marcelo Weigandt,2025,ECP1,9855,False,10,9,0,800,0,0,6,2,3
+491690,Marcelo Weigandt,2025,ECP1,9855,False,10,9,1,800,0,0,6,2,3
 491690,Marcelo Weigandt,2025,EC1N,9855,False,5,3,0,197,0,0,3,0,2
 491690,Marcelo Weigandt,2025,CS,189,False,4,0,0,0,0,0,0,0,0
 491690,Marcelo Weigandt,2025,CLI,9855,False,2,2,0,170,0,0,1,0,0
@@ -4209,7 +4209,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 729032,José Carabalí,2018,EC2L,57613,False,36,0,0,0,0,0,0,0,0
 729032,José Carabalí,2017,EC2L,57613,False,44,0,0,0,0,0,0,0,0
 981484,Daniel de la Cruz,2026,POPO,982,False,1,0,0,0,0,0,0,0,0
-981484,Daniel de la Cruz,2026,PO1,982,False,14,5,0,143,0,0,2,0,0
+981484,Daniel de la Cruz,2026,PO1,982,False,15,5,0,143,0,0,2,0,0
 981484,Daniel de la Cruz,2025,EC1N,9855,False,17,4,0,330,0,0,3,0,0
 981484,Daniel de la Cruz,2025,CLI,9855,False,6,0,0,0,0,0,0,0,0
 981484,Daniel de la Cruz,2024,ECUP,9855,False,6,2,0,91,0,0,0,0,0
@@ -4378,7 +4378,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 738573,Josué Cuero,2019,SCBR,679,False,1,0,0,0,0,0,0,0,0
 738573,Josué Cuero,2019,CLI,679,False,2,0,0,0,0,0,0,0,0
 738573,Josué Cuero,2019,BRPR,679,False,12,0,0,0,0,0,0,0,0
-1517466,Josué Caicedo,2026,E4G2,2464,False,15,5,9,324,0,0,0,0,0
+1517466,Josué Caicedo,2026,E4G2,2464,False,16,5,9,324,0,0,0,0,0
 1517466,Josué Caicedo,2025,ECUP,9855,False,1,0,0,0,0,0,0,0,0
 1517466,Josué Caicedo,2025,EC1N,9855,False,18,7,2,314,0,0,2,1,1
 1517466,Josué Caicedo,2025,CLIY,21812,False,2,2,0,180,0,1,0,0,0
@@ -4885,7 +4885,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1484853,Andrés Gómez,2025,ECY2,145734,False,22,6,0,485,1,0,0,0,4
 1484853,Andrés Gómez,2025,ECY1,145734,False,12,3,0,119,1,0,0,0,0
 1484853,Andrés Gómez,2025,ECUP,9855,False,5,0,0,0,0,0,0,0,0
-1484853,Andrés Gómez,2025,ECP1,9855,False,8,0,0,0,0,0,0,0,0
+1484853,Andrés Gómez,2025,ECP1,9855,False,10,0,0,0,0,0,0,0,0
 1484853,Andrés Gómez,2025,EC1N,9855,False,21,3,0,130,0,0,1,0,0
 1484853,Andrés Gómez,2025,CLIY,21812,False,1,1,0,89,0,0,0,0,0
 1484853,Andrés Gómez,2025,CLI,9855,False,8,0,0,0,0,0,0,0,0
@@ -4948,7 +4948,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 379838,Alexander Alvarado,2014,ECSE,944,False,22,1,0,34,0,0,0,0,0
 379838,Alexander Alvarado,2014,ECPE,944,False,3,0,0,0,0,0,0,0,0
 670764,Yerlin Quiñónez,2025,ECUP,9855,False,5,5,0,405,0,0,0,0,0
-670764,Yerlin Quiñónez,2025,ECP1,9855,False,10,10,0,838,1,3,8,3,3
+670764,Yerlin Quiñónez,2025,ECP1,9855,False,10,10,0,838,1,4,8,3,3
 670764,Yerlin Quiñónez,2025,EC1N,9855,False,30,26,0,1747,3,3,27,5,4
 670764,Yerlin Quiñónez,2025,CLI,9855,False,10,9,0,734,2,0,11,3,4
 670764,Yerlin Quiñónez,2024,ECUP,87068,False,1,0,0,0,0,0,0,0,0
@@ -5024,53 +5024,6 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 265481,Michael Estrada,2014,EC2L,17426,False,44,0,0,0,0,0,0,0,0
 265481,Michael Estrada,2012,ECSE,17426,False,22,0,0,0,0,0,0,0,0
 265481,Michael Estrada,2012,ECPE,17426,False,20,6,0,339,0,0,0,0,1
-570520,Jeison Medina,2025,ECUP,9855,False,1,1,0,13,0,0,0,0,0
-570520,Jeison Medina,2025,EC1N,9855,False,18,14,0,442,0,0,12,3,1
-570520,Jeison Medina,2025,CS,10093,False,2,2,0,110,0,1,2,0,0
-570520,Jeison Medina,2025,COPO,10093,False,2,1,0,70,0,0,0,0,0
-570520,Jeison Medina,2025,COLO,10093,False,6,5,0,388,2,0,10,3,0
-570520,Jeison Medina,2025,COL1,10093,False,19,15,0,1037,4,1,21,12,2
-570520,Jeison Medina,2025,CLI,9855,False,6,4,0,188,0,1,0,0,1
-570520,Jeison Medina,2024,ECUP,9855,False,6,5,0,359,2,1,0,0,1
-570520,Jeison Medina,2024,ECP1,9855,False,10,10,0,555,1,0,17,7,1
-570520,Jeison Medina,2024,EC1N,9855,False,13,10,1,441,2,0,7,4,3
-570520,Jeison Medina,2024,EC1N,19309,False,17,12,1,496,3,0,17,8,3
-570520,Jeison Medina,2024,CLI,9855,False,6,6,0,430,1,0,11,2,0
-570520,Jeison Medina,2024,CLI,19309,False,6,6,0,221,0,0,5,0,0
-570520,Jeison Medina,2023,LPPL,19309,False,2,2,0,180,0,0,1,0,0
-570520,Jeison Medina,2023,EL1S,19309,False,15,15,0,1094,9,1,32,20,1
-570520,Jeison Medina,2023,EL1A,6362,False,15,15,0,1096,11,1,38,22,3
-570520,Jeison Medina,2023,ECUP,19309,False,6,5,0,387,1,0,0,0,0
-570520,Jeison Medina,2023,CS,19309,False,2,2,0,97,0,0,2,0,0
-570520,Jeison Medina,2023,CLI,6362,False,2,2,0,180,1,0,6,2,0
-570520,Jeison Medina,2022,S1PO,3999,False,7,6,0,434,1,0,7,2,2
-570520,Jeison Medina,2022,GRP,3999,False,2,2,0,107,0,0,0,0,0
-570520,Jeison Medina,2022,GR1,3999,False,4,2,0,22,0,0,0,0,0
-570520,Jeison Medina,2022,EL1S,6362,False,15,15,0,1074,8,3,25,12,4
-570520,Jeison Medina,2021,QSL,10775,False,22,17,0,1063,8,4,34,17,1
-570520,Jeison Medina,2021,QSCP,10775,False,8,5,0,392,3,0,6,3,1
-570520,Jeison Medina,2021,QEC1,10775,False,1,0,0,0,0,0,0,0,0
-570520,Jeison Medina,2021,COLO,10090,False,6,6,0,522,0,1,0,0,1
-570520,Jeison Medina,2021,COL1,10090,False,20,16,0,1316,4,3,0,0,3
-570520,Jeison Medina,2020,CS,10090,False,2,1,1,90,1,0,0,0,1
-570520,Jeison Medina,2020,COLP,10090,False,18,12,6,729,3,0,18,7,0
-570520,Jeison Medina,2020,COL1,10090,False,3,1,2,15,0,0,0,0,0
-570520,Jeison Medina,2019,CS,10090,False,2,1,1,10,0,0,0,0,0
-570520,Jeison Medina,2019,COPO,10090,False,3,2,0,86,0,0,0,0,0
-570520,Jeison Medina,2019,COLP,10090,False,20,15,4,883,4,4,23,8,1
-570520,Jeison Medina,2019,COLF,10090,False,2,2,0,143,1,0,6,2,1
-570520,Jeison Medina,2018,ES2,142,False,19,2,0,16,0,0,0,0,0
-570520,Jeison Medina,2018,COPO,2352,False,8,5,1,353,1,0,0,0,0
-570520,Jeison Medina,2018,COLP,2352,False,20,7,11,171,2,0,8,3,1
-570520,Jeison Medina,2018,COLO,2352,False,8,1,0,11,0,0,0,0,0
-570520,Jeison Medina,2018,COLF,2352,False,6,5,0,187,1,0,5,1,1
-570520,Jeison Medina,2018,COL1,2352,False,20,12,5,445,2,0,4,1,0
-570520,Jeison Medina,2018,CDR,142,False,2,1,0,90,0,0,0,0,0
-570520,Jeison Medina,2017,COPO,10136,False,2,1,0,90,0,0,0,0,0
-570520,Jeison Medina,2017,COLP,10136,False,19,18,0,1459,2,1,28,14,0
-570520,Jeison Medina,2016,COPO,10136,False,5,1,0,14,0,0,0,0,0
-570520,Jeison Medina,2016,CO2T,10136,False,11,1,0,90,1,0,0,0,0
-570520,Jeison Medina,2016,CO22,10136,False,13,2,0,180,1,0,0,0,1
 421698,Janner Corozo,2025,FS,5750,True,6,0,0,0,0,0,0,0,0
 421698,Janner Corozo,2025,ECUP,9855,False,5,5,0,358,1,2,0,0,0
 421698,Janner Corozo,2025,ECP1,9855,False,10,7,0,412,0,0,8,4,0
@@ -5123,6 +5076,53 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 421698,Janner Corozo,2014,M20C,23166,False,1,0,0,0,0,0,0,0,0
 421698,Janner Corozo,2014,M20A,23166,False,10,2,0,102,0,0,0,0,1
 421698,Janner Corozo,2014,EC2L,17426,False,44,0,0,0,0,0,0,0,0
+570520,Jeison Medina,2025,ECUP,9855,False,1,1,0,13,0,0,0,0,0
+570520,Jeison Medina,2025,EC1N,9855,False,18,14,0,442,0,0,12,3,1
+570520,Jeison Medina,2025,CS,10093,False,2,2,0,110,0,1,2,0,0
+570520,Jeison Medina,2025,COPO,10093,False,2,1,0,70,0,0,0,0,0
+570520,Jeison Medina,2025,COLO,10093,False,6,5,0,388,2,0,10,3,0
+570520,Jeison Medina,2025,COL1,10093,False,19,15,0,1037,4,1,21,12,2
+570520,Jeison Medina,2025,CLI,9855,False,6,4,0,188,0,1,0,0,1
+570520,Jeison Medina,2024,ECUP,9855,False,6,5,0,359,2,1,0,0,1
+570520,Jeison Medina,2024,ECP1,9855,False,10,10,0,555,1,0,17,7,1
+570520,Jeison Medina,2024,EC1N,9855,False,13,10,1,441,2,0,7,4,3
+570520,Jeison Medina,2024,EC1N,19309,False,17,12,1,496,3,0,17,8,3
+570520,Jeison Medina,2024,CLI,9855,False,6,6,0,430,1,0,11,2,0
+570520,Jeison Medina,2024,CLI,19309,False,6,6,0,221,0,0,5,0,0
+570520,Jeison Medina,2023,LPPL,19309,False,2,2,0,180,0,0,1,0,0
+570520,Jeison Medina,2023,EL1S,19309,False,15,15,0,1094,9,1,32,20,1
+570520,Jeison Medina,2023,EL1A,6362,False,15,15,0,1096,11,1,38,22,3
+570520,Jeison Medina,2023,ECUP,19309,False,6,5,0,387,1,0,0,0,0
+570520,Jeison Medina,2023,CS,19309,False,2,2,0,97,0,0,2,0,0
+570520,Jeison Medina,2023,CLI,6362,False,2,2,0,180,1,0,6,2,0
+570520,Jeison Medina,2022,S1PO,3999,False,7,6,0,434,1,0,7,2,2
+570520,Jeison Medina,2022,GRP,3999,False,2,2,0,107,0,0,0,0,0
+570520,Jeison Medina,2022,GR1,3999,False,4,2,0,22,0,0,0,0,0
+570520,Jeison Medina,2022,EL1S,6362,False,15,15,0,1074,8,3,25,12,4
+570520,Jeison Medina,2021,QSL,10775,False,22,17,0,1063,8,4,34,17,1
+570520,Jeison Medina,2021,QSCP,10775,False,8,5,0,392,3,0,6,3,1
+570520,Jeison Medina,2021,QEC1,10775,False,1,0,0,0,0,0,0,0,0
+570520,Jeison Medina,2021,COLO,10090,False,6,6,0,522,0,1,0,0,1
+570520,Jeison Medina,2021,COL1,10090,False,20,16,0,1316,4,3,0,0,3
+570520,Jeison Medina,2020,CS,10090,False,2,1,1,90,1,0,0,0,1
+570520,Jeison Medina,2020,COLP,10090,False,18,12,6,729,3,0,18,7,0
+570520,Jeison Medina,2020,COL1,10090,False,3,1,2,15,0,0,0,0,0
+570520,Jeison Medina,2019,CS,10090,False,2,1,1,10,0,0,0,0,0
+570520,Jeison Medina,2019,COPO,10090,False,3,2,0,86,0,0,0,0,0
+570520,Jeison Medina,2019,COLP,10090,False,20,15,4,883,4,4,23,8,1
+570520,Jeison Medina,2019,COLF,10090,False,2,2,0,143,1,0,6,2,1
+570520,Jeison Medina,2018,ES2,142,False,19,2,0,16,0,0,0,0,0
+570520,Jeison Medina,2018,COPO,2352,False,8,5,1,353,1,0,0,0,0
+570520,Jeison Medina,2018,COLP,2352,False,20,7,11,171,2,0,8,3,1
+570520,Jeison Medina,2018,COLO,2352,False,8,1,0,11,0,0,0,0,0
+570520,Jeison Medina,2018,COLF,2352,False,6,5,0,187,1,0,5,1,1
+570520,Jeison Medina,2018,COL1,2352,False,20,12,5,445,2,0,4,1,0
+570520,Jeison Medina,2018,CDR,142,False,2,1,0,90,0,0,0,0,0
+570520,Jeison Medina,2017,COPO,10136,False,2,1,0,90,0,0,0,0,0
+570520,Jeison Medina,2017,COLP,10136,False,19,18,0,1459,2,1,28,14,0
+570520,Jeison Medina,2016,COPO,10136,False,5,1,0,14,0,0,0,0,0
+570520,Jeison Medina,2016,CO2T,10136,False,11,1,0,90,1,0,0,0,0
+570520,Jeison Medina,2016,CO22,10136,False,13,2,0,180,1,0,0,0,1
 243541,Deyverson,2025,ECUP,9855,False,5,3,0,111,1,1,0,0,1
 243541,Deyverson,2025,ECP1,9855,False,10,9,1,319,1,0,8,2,1
 243541,Deyverson,2025,EC1N,9855,False,30,27,0,1556,5,3,57,19,3
@@ -7257,7 +7257,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1239330,Jefferson Cabezas,2024,EC1N,6362,False,2,1,0,1,0,0,0,0,0
 1239330,Jefferson Cabezas,2023,CLIY,25539,False,5,5,0,450,0,0,0,0,0
 1284964,Robiño Quiñónez,2025,ECUP,6362,False,3,3,0,249,0,1,0,0,0
-1284964,Robiño Quiñónez,2025,ECP1,6362,False,10,8,1,678,0,1,13,3,1
+1284964,Robiño Quiñónez,2025,ECP1,6362,False,10,8,2,678,0,1,13,3,1
 1284964,Robiño Quiñónez,2025,EC1N,6362,False,30,26,0,2142,4,1,40,15,3
 1284964,Robiño Quiñónez,2024,ECUP,6362,False,2,0,0,0,0,0,0,0,0
 1284964,Robiño Quiñónez,2024,ECP2,6362,False,10,9,0,313,1,0,8,2,1
@@ -7637,7 +7637,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 732443,Rafael Monti,2024,EC1N,25958,False,30,30,0,2231,15,3,66,33,4
 732443,Rafael Monti,2023,ECUP,25958,False,2,2,0,112,0,0,0,0,0
 732443,Rafael Monti,2023,EC2L,25958,False,19,17,0,896,12,1,0,0,3
-732443,Rafael Monti,2023,AR3C,18087,False,8,3,0,270,0,0,0,0,0
+732443,Rafael Monti,2023,AR3C,18087,False,10,5,0,450,0,0,0,0,0
 732443,Rafael Monti,2018,ARCA,12677,False,1,1,0,16,0,0,0,0,0
 690439,Brian Oyola,2025,ECUP,6362,False,2,2,0,117,0,0,0,0,0
 690439,Brian Oyola,2025,ECP1,6362,False,10,5,0,214,1,0,2,1,0
@@ -7837,7 +7837,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1452355,Maverick Vera,2024,ECUP,6362,False,1,0,0,0,0,0,0,0,0
 1452355,Maverick Vera,2024,ECP2,6362,False,10,2,0,60,0,0,2,2,0
 1452355,Maverick Vera,2024,EC1N,6362,False,4,0,0,0,0,0,0,0,0
-574927,Erick Japa,2026,GUPA,13047,False,2,2,0,19,0,0,0,0,0
+574927,Erick Japa,2026,GUPA,13047,False,4,2,0,19,0,0,0,0,0
 574927,Erick Japa,2026,GU1A,13047,False,22,11,9,347,0,1,0,0,1
 574927,Erick Japa,2026,CCAC,13047,False,4,3,0,53,0,0,0,0,0
 574927,Erick Japa,2025,FS,15232,True,5,4,0,93,1,0,1,0,1
@@ -8157,19 +8157,6 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 674639,Denilson Bolaños,2019,EL1A,8781,False,15,12,0,1022,0,1,1,0,4
 674639,Denilson Bolaños,2018,ECUP,8781,False,4,4,0,272,0,0,0,0,0
 674639,Denilson Bolaños,2018,EC1N,8781,False,19,14,0,1087,0,1,2,0,3
-1048909,Toño Espinoza,2025,ECUP,17426,False,2,0,0,0,0,0,0,0,0
-1048909,Toño Espinoza,2025,ECP1,17426,False,10,3,0,36,0,0,0,0,0
-1048909,Toño Espinoza,2025,EC1N,17426,False,30,10,0,370,0,0,3,0,0
-1048909,Toño Espinoza,2025,CS,17426,False,9,4,0,181,0,0,4,1,1
-1048909,Toño Espinoza,2024,ECUP,17426,False,1,0,0,0,0,0,0,0,0
-1048909,Toño Espinoza,2024,ECP2,17426,False,10,9,0,807,0,1,5,3,0
-1048909,Toño Espinoza,2024,EC1N,17426,False,30,29,1,1978,0,1,17,1,6
-1048909,Toño Espinoza,2023,EL1S,17476,False,15,14,1,1126,0,2,10,2,1
-1048909,Toño Espinoza,2023,EL1A,17476,False,15,14,0,1166,0,1,32,8,2
-1048909,Toño Espinoza,2023,ECUP,17476,False,1,1,0,90,0,0,0,0,1
-1048909,Toño Espinoza,2022,EC2L,17476,False,36,34,1,2748,3,0,0,0,10
-1048909,Toño Espinoza,2021,ECUP,17476,False,5,4,0,247,0,2,0,0,0
-1048909,Toño Espinoza,2021,EC2L,17476,False,36,24,0,1489,1,0,0,0,5
 502487,Santiago Etchebarne,2025,ECUP,17426,False,2,2,0,180,0,0,0,0,0
 502487,Santiago Etchebarne,2025,ECP1,17426,False,10,6,0,474,0,0,2,0,1
 502487,Santiago Etchebarne,2025,EC1N,17426,False,30,24,1,2077,2,0,4,3,7
@@ -8202,6 +8189,19 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 502487,Santiago Etchebarne,2017,URU1,37535,False,14,2,0,180,0,0,0,0,0
 502487,Santiago Etchebarne,2016,URU2,39782,False,28,25,0,2220,1,0,0,0,7
 502487,Santiago Etchebarne,2013,IT4I,22346,False,17,0,0,0,0,0,0,0,0
+1048909,Toño Espinoza,2025,ECUP,17426,False,2,0,0,0,0,0,0,0,0
+1048909,Toño Espinoza,2025,ECP1,17426,False,10,3,0,36,0,0,0,0,0
+1048909,Toño Espinoza,2025,EC1N,17426,False,30,10,0,370,0,0,3,0,0
+1048909,Toño Espinoza,2025,CS,17426,False,9,4,0,181,0,0,4,1,1
+1048909,Toño Espinoza,2024,ECUP,17426,False,1,0,0,0,0,0,0,0,0
+1048909,Toño Espinoza,2024,ECP2,17426,False,10,9,0,807,0,1,5,3,0
+1048909,Toño Espinoza,2024,EC1N,17426,False,30,29,1,1978,0,1,17,1,6
+1048909,Toño Espinoza,2023,EL1S,17476,False,15,14,1,1126,0,2,10,2,1
+1048909,Toño Espinoza,2023,EL1A,17476,False,15,14,0,1166,0,1,32,8,2
+1048909,Toño Espinoza,2023,ECUP,17476,False,1,1,0,90,0,0,0,0,1
+1048909,Toño Espinoza,2022,EC2L,17476,False,36,34,1,2748,3,0,0,0,10
+1048909,Toño Espinoza,2021,ECUP,17476,False,5,4,0,247,0,2,0,0,0
+1048909,Toño Espinoza,2021,EC2L,17476,False,36,24,0,1489,1,0,0,0,5
 242270,Luis Ayala,2025,ECUP,17426,False,2,2,0,102,0,0,0,0,1
 242270,Luis Ayala,2025,ECP1,17426,False,10,6,0,59,0,0,0,0,0
 242270,Luis Ayala,2025,EC1N,17426,False,30,25,1,1819,0,2,8,3,5
@@ -9054,10 +9054,10 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 123475,Gabriel Achilier,2007,FS,5750,True,2,1,0,59,0,0,0,0,0
 1466673,Eddie Hernández,2025,ECY1,145716,False,12,10,0,673,0,0,0,0,3
 1466673,Eddie Hernández,2025,ECUP,36020,False,1,0,0,0,0,0,0,0,0
-1466673,Eddie Hernández,2025,ECP3,36020,False,3,0,0,0,0,0,0,0,0
+1466673,Eddie Hernández,2025,ECP3,36020,False,10,0,0,0,0,0,0,0,0
 1466673,Eddie Hernández,2025,EC1N,36020,False,30,1,0,4,0,0,0,0,0
 1466673,Eddie Hernández,2025,CS,36020,False,1,0,0,0,0,0,0,0,0
-1466673,Eddie Hernández,2024,ECP1,36020,False,9,0,0,0,0,0,0,0,0
+1466673,Eddie Hernández,2024,ECP1,36020,False,10,0,0,0,0,0,0,0,0
 1466673,Eddie Hernández,2024,EC1N,36020,False,1,0,0,0,0,0,0,0,0
 1527931,Sleyder Mairongo,2025,ECY1,145716,False,12,10,0,855,1,0,0,0,3
 1527931,Sleyder Mairongo,2025,ECUP,36020,False,1,0,0,0,0,0,0,0,0
@@ -9222,7 +9222,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1000705,David Quintero,2023,EC2L,25569,False,19,4,0,75,0,0,0,0,0
 1000705,David Quintero,2021,COPO,22902,False,2,2,0,20,0,0,0,0,0
 1000705,David Quintero,2021,COLP,22902,False,1,0,0,0,0,0,0,0,0
-1257424,Cristhian Ortiz,2025,ECY1,145716,False,12,8,0,512,0,0,0,0,0
+1257424,Cristhian Ortiz,2025,ECY1,145716,False,10,8,0,512,0,0,0,0,0
 1257424,Cristhian Ortiz,2025,ECUP,36020,False,1,0,0,0,0,0,0,0,0
 1257424,Cristhian Ortiz,2025,ECP3,36020,False,10,5,0,207,0,0,4,1,0
 1257424,Cristhian Ortiz,2025,EC1N,36020,False,30,5,0,218,1,0,4,2,1
@@ -9230,13 +9230,14 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1257424,Cristhian Ortiz,2024,SAM7,29809,True,6,6,0,293,0,0,0,0,1
 1257424,Cristhian Ortiz,2024,ECUP,36020,False,1,0,0,0,0,0,0,0,0
 1257424,Cristhian Ortiz,2024,ECP1,36020,False,10,4,0,207,0,0,2,0,1
-1257424,Cristhian Ortiz,2024,EC1N,36020,False,22,2,0,8,0,0,1,1,0
+1257424,Cristhian Ortiz,2024,EC1N,36020,False,30,2,0,8,0,0,1,1,0
+1257424,Cristhian Ortiz,2024,CS,36020,False,1,0,0,0,0,0,0,0,0
 1527029,Anderson Córdova,2025,ECY1,145716,False,12,11,0,877,1,0,0,0,7
 1527029,Anderson Córdova,2025,ECUP,36020,False,1,0,0,0,0,0,0,0,0
 1527029,Anderson Córdova,2025,ECP3,36020,False,3,0,0,0,0,0,0,0,0
 1527029,Anderson Córdova,2025,EC1N,36020,False,26,0,0,0,0,0,0,0,0
 1563242,Jostin Hurtado,2025,ECY1,145716,False,12,12,0,883,1,0,0,0,1
-1563242,Jostin Hurtado,2025,ECP3,36020,False,7,0,0,0,0,0,0,0,0
+1563242,Jostin Hurtado,2025,ECP3,36020,False,10,0,0,0,0,0,0,0,0
 1563242,Jostin Hurtado,2025,EC1N,36020,False,15,1,0,19,0,0,0,0,0
 872775,Agustín Herrera,2025,ECUP,36020,False,1,1,0,90,0,0,0,0,0
 872775,Agustín Herrera,2025,ECP3,36020,False,10,10,0,875,5,3,32,16,1
@@ -10182,7 +10183,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 256975,Carlos Arboleda,2012,ECSE,9855,False,22,10,0,641,0,0,0,0,3
 256975,Carlos Arboleda,2012,ECPE,9855,False,22,14,0,646,0,2,0,0,1
 256975,Carlos Arboleda,2012,CLI,9855,False,2,1,0,19,0,0,0,0,0
-1387027,Cristhian Benalcazar,2025,ECUP,63039,False,1,0,0,0,0,0,0,0,0
+1387027,Cristhian Benalcazar,2025,ECUP,63039,False,1,1,0,90,2,0,0,0,0
 1387027,Cristhian Benalcazar,2025,ECP3,8781,False,10,10,0,646,3,2,11,6,2
 1387027,Cristhian Benalcazar,2025,EC1N,8781,False,7,7,0,432,1,0,10,2,1
 1387027,Cristhian Benalcazar,2024,ECUP,17476,False,2,1,0,32,0,0,0,0,0
@@ -10226,6 +10227,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 437962,Nicolás Leguizamón,2018,ARCA,1070,False,4,2,0,156,1,1,4,3,1
 437962,Nicolás Leguizamón,2018,AR1N,1070,False,25,10,0,513,1,2,13,5,1
 437962,Nicolás Leguizamón,2017,CS,1070,False,6,2,0,130,0,0,1,1,0
+437962,Nicolás Leguizamón,2017,ARY3,15944,False,1,1,0,90,1,0,0,0,0
 437962,Nicolás Leguizamón,2017,ARCA,1070,False,2,1,0,90,1,0,1,1,0
 437962,Nicolás Leguizamón,2017,AR1N,1070,False,27,13,0,659,1,1,10,4,3
 437962,Nicolás Leguizamón,2016,ARY3,15944,False,6,3,0,265,3,0,0,0,0
@@ -11192,7 +11194,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 993654,Brian Kreiman,2024,AR3D,15378,False,20,17,0,1530,1,0,0,0,4
 993654,Brian Kreiman,2024,AR3C,15378,False,20,16,0,1398,0,0,0,0,4
 993654,Brian Kreiman,2024,AR3B,15378,False,2,2,0,180,0,0,0,0,0
-993654,Brian Kreiman,2023,AR3C,15378,False,8,3,0,270,0,0,0,0,1
+993654,Brian Kreiman,2023,AR3C,15378,False,10,5,0,450,0,0,0,0,1
 993654,Brian Kreiman,2021,ARG2,12100,False,32,1,0,22,0,0,0,0,0
 1051822,Miguel Caicedo,2025,ECUP,70466,False,2,1,0,68,0,1,0,0,1
 1051822,Miguel Caicedo,2025,ECP2,70466,False,6,2,0,10,0,0,0,0,0
@@ -11363,7 +11365,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1108128,Martin Caramuto,2024,EC2L,70466,False,22,20,0,1487,4,2,0,0,5
 1108128,Martin Caramuto,2023,ECUP,70466,False,1,1,0,53,0,0,0,0,0
 1108128,Martin Caramuto,2023,EC2L,70466,False,18,16,0,1091,3,0,0,0,4
-1108128,Martin Caramuto,2023,AR3C,17486,False,8,3,0,267,0,0,0,0,2
+1108128,Martin Caramuto,2023,AR3C,17486,False,9,4,0,324,0,0,0,0,2
 1108128,Martin Caramuto,2022,ARG2,8356,False,34,23,0,888,1,1,0,0,5
 1108128,Martin Caramuto,2021,AR3B,18087,False,1,1,0,78,0,0,0,0,0
 1174879,Ronny Borja,2025,ECUP,70466,False,2,0,0,0,0,0,0,0,0
@@ -12380,26 +12382,6 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 367407,Kevin Peralta,2016,CLI,1143,False,1,0,0,0,0,0,0,0,0
 367407,Kevin Peralta,2014,ECSE,1143,False,22,0,0,0,0,0,0,0,0
 367407,Kevin Peralta,2014,ECPE,1143,False,14,1,0,45,0,0,0,0,0
-741682,Brian Negro,2025,ECUP,25576,False,1,1,0,90,0,0,0,0,0
-741682,Brian Negro,2025,EC1N,25576,False,16,9,4,647,0,0,5,0,1
-741682,Brian Negro,2025,ARG2,14977,False,18,12,0,968,0,0,0,0,3
-741682,Brian Negro,2024,ARG2,1070,False,34,20,0,1656,1,0,0,0,4
-741682,Brian Negro,2024,ARCA,1070,False,1,1,0,90,0,0,0,0,1
-741682,Brian Negro,2023,ARG2,1771,False,38,32,0,2357,1,0,0,0,9
-741682,Brian Negro,2022,AR3B,12677,False,2,2,0,180,0,0,0,0,0
-741682,Brian Negro,2021,ARCA,12677,False,1,0,0,0,0,0,0,0,0
-741682,Brian Negro,2021,AR3B,12677,False,2,1,0,14,0,0,0,0,0
-741682,Brian Negro,2020,CDLP,19806,False,6,0,0,0,0,0,0,0,0
-741682,Brian Negro,2020,ARG3,30838,False,28,20,0,1634,0,0,0,0,3
-741682,Brian Negro,2019,CLPI,86651,False,2,1,0,90,0,0,0,0,0
-741682,Brian Negro,2019,CDLP,19806,False,6,3,0,270,0,0,0,0,2
-741682,Brian Negro,2019,CDCO,19806,False,5,2,0,166,0,0,0,0,1
-741682,Brian Negro,2019,ARLC,19806,False,1,0,0,0,0,0,0,0,0
-741682,Brian Negro,2019,ARCA,19806,False,1,0,0,0,0,0,0,0,0
-741682,Brian Negro,2019,AR1N,19806,False,7,0,0,0,0,0,0,0,0
-741682,Brian Negro,2018,ARG3,26491,False,16,14,0,1212,1,0,0,0,3
-741682,Brian Negro,2017,ARY3,86651,False,17,9,0,738,0,0,0,0,0
-741682,Brian Negro,2016,ARY3,86651,False,15,7,0,630,0,0,0,0,0
 354640,José Hernández,2025,ECUP,25576,False,1,1,0,90,0,0,0,0,0
 354640,José Hernández,2025,ECP3,25576,False,10,8,0,675,0,1,2,0,2
 354640,José Hernández,2025,EC1N,25576,False,30,27,0,2366,0,1,9,1,3
@@ -12432,6 +12414,26 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 354640,José Hernández,2014,ECPE,17584,False,20,6,0,416,0,0,0,0,1
 354640,José Hernández,2014,CS,17584,False,2,0,0,0,0,0,0,0,0
 354640,José Hernández,2012,TDV,25953,False,3,1,0,20,0,0,0,0,0
+741682,Brian Negro,2025,ECUP,25576,False,1,1,0,90,0,0,0,0,0
+741682,Brian Negro,2025,EC1N,25576,False,16,9,4,647,0,0,5,0,1
+741682,Brian Negro,2025,ARG2,14977,False,18,12,0,968,0,0,0,0,3
+741682,Brian Negro,2024,ARG2,1070,False,34,20,0,1656,1,0,0,0,4
+741682,Brian Negro,2024,ARCA,1070,False,1,1,0,90,0,0,0,0,1
+741682,Brian Negro,2023,ARG2,1771,False,38,32,0,2357,1,0,0,0,9
+741682,Brian Negro,2022,AR3B,12677,False,2,2,0,180,0,0,0,0,0
+741682,Brian Negro,2021,ARCA,12677,False,1,0,0,0,0,0,0,0,0
+741682,Brian Negro,2021,AR3B,12677,False,2,1,0,14,0,0,0,0,0
+741682,Brian Negro,2020,CDLP,19806,False,6,0,0,0,0,0,0,0,0
+741682,Brian Negro,2020,ARG3,30838,False,28,20,0,1634,0,0,0,0,3
+741682,Brian Negro,2019,CLPI,86651,False,2,1,0,90,0,0,0,0,0
+741682,Brian Negro,2019,CDLP,19806,False,6,3,0,270,0,0,0,0,2
+741682,Brian Negro,2019,CDCO,19806,False,5,2,0,166,0,0,0,0,1
+741682,Brian Negro,2019,ARLC,19806,False,1,0,0,0,0,0,0,0,0
+741682,Brian Negro,2019,ARCA,19806,False,1,0,0,0,0,0,0,0,0
+741682,Brian Negro,2019,AR1N,19806,False,7,0,0,0,0,0,0,0,0
+741682,Brian Negro,2018,ARG3,26491,False,16,14,0,1212,1,0,0,0,3
+741682,Brian Negro,2017,ARY3,86651,False,17,9,0,738,0,0,0,0,0
+741682,Brian Negro,2016,ARY3,86651,False,15,7,0,630,0,0,0,0,0
 605357,Manuel Gamboa,2026,HO1A,122142,False,16,11,0,987,0,0,0,0,4
 605357,Manuel Gamboa,2025,ECUP,25576,False,1,0,0,0,0,0,0,0,0
 605357,Manuel Gamboa,2025,EC1N,25576,False,16,6,2,372,1,0,1,1,1
@@ -12844,7 +12846,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 555846,Nazareno Bazán,2017,ARY3,14842,False,8,3,0,270,0,0,0,0,0
 555846,Nazareno Bazán,2017,ARCA,1029,False,1,1,0,22,0,0,0,0,0
 555846,Nazareno Bazán,2017,AR1N,1029,False,16,2,0,23,0,0,0,0,0
-294626,Nicolás Dibble,2026,HOAP,2720,False,2,0,0,0,0,0,0,0,0
+294626,Nicolás Dibble,2026,HOAP,2720,False,4,1,0,57,0,0,0,0,0
 294626,Nicolás Dibble,2026,HO1A,2720,False,16,10,0,463,6,0,0,0,4
 294626,Nicolás Dibble,2026,CCAC,2720,False,8,6,0,286,1,0,0,0,2
 294626,Nicolás Dibble,2025,HOSC,2720,False,1,1,0,70,0,0,0,0,1
@@ -13306,7 +13308,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1535934,Iván Molano,2025,ECY2,25798,False,22,12,0,603,2,0,0,0,0
 1535934,Iván Molano,2025,ECY1,25798,False,12,7,0,168,2,0,0,0,1
 1535934,Iván Molano,2025,ECUP,19304,False,5,0,0,0,0,0,0,0,0
-1535934,Iván Molano,2025,ECP3,19304,False,9,0,0,0,0,0,0,0,0
+1535934,Iván Molano,2025,ECP3,19304,False,10,0,0,0,0,0,0,0,0
 1535934,Iván Molano,2025,EC1N,19304,False,23,0,0,0,0,0,0,0,0
 1569822,Carlos Banguera,2025,ECUP,19304,False,4,2,0,46,0,0,0,0,0
 1569822,Carlos Banguera,2025,ECP3,19304,False,10,0,0,0,0,0,0,0,0
@@ -14167,7 +14169,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 655430,Johan Montes,2018,CO22,17467,False,15,4,0,226,1,0,0,0,0
 655430,Johan Montes,2018,C2P2,17467,False,6,2,0,180,1,0,0,0,1
 901006,Lucas Fernández,2025,VZP3,29750,False,2,0,0,0,0,0,0,0,0
-901006,Lucas Fernández,2025,VN2A,29750,False,11,9,0,430,2,0,0,0,0
+901006,Lucas Fernández,2025,VN2A,29750,False,11,10,0,513,2,0,0,0,0
 901006,Lucas Fernández,2025,VEC1,29750,False,4,2,2,96,0,0,0,0,1
 901006,Lucas Fernández,2025,ECUP,19104,False,1,1,0,45,0,0,0,0,1
 901006,Lucas Fernández,2025,EC1N,19104,False,22,13,0,313,0,0,7,2,1
@@ -14313,10 +14315,10 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 555674,Dagner Quintero,2017,ECPE,25569,False,18,0,0,0,0,0,0,0,0
 555674,Dagner Quintero,2016,ECSE,25569,False,2,1,0,90,0,0,0,0,0
 1002665,Octavio Moscarelli,2025,ECUP,18099,False,2,1,0,90,0,0,0,0,0
-1002665,Octavio Moscarelli,2025,ECP3,18099,False,10,8,0,684,0,0,1,0,2
+1002665,Octavio Moscarelli,2025,ECP3,18099,False,10,8,2,684,0,0,1,0,2
 1002665,Octavio Moscarelli,2025,EC1N,18099,False,30,28,2,2509,1,0,19,3,10
 1002665,Octavio Moscarelli,2024,ARG2,30038,False,34,23,0,1966,0,1,0,0,7
-1002665,Octavio Moscarelli,2023,AR3C,17486,False,8,1,0,76,0,0,0,0,0
+1002665,Octavio Moscarelli,2023,AR3C,17486,False,10,1,0,76,0,0,0,0,0
 1002665,Octavio Moscarelli,2023,AR3B,17486,False,2,2,0,66,0,0,0,0,1
 1002665,Octavio Moscarelli,2022,ARG3,13549,False,32,24,0,1545,1,0,0,0,3
 1002665,Octavio Moscarelli,2022,AR3P,13549,False,1,1,0,90,0,0,0,0,1
@@ -14392,7 +14394,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 488017,José Monaga,2016,ECPE,1143,False,22,1,0,5,0,0,0,0,0
 488017,José Monaga,2016,CLI,1143,False,1,0,0,0,0,0,0,0,0
 653778,Glendys Mina,2025,ECUP,18099,False,2,1,0,90,0,0,0,0,0
-653778,Glendys Mina,2025,ECP3,18099,False,10,6,1,373,0,0,3,0,2
+653778,Glendys Mina,2025,ECP3,18099,False,10,6,3,373,0,0,3,0,2
 653778,Glendys Mina,2025,EC1N,18099,False,30,23,0,1725,0,0,5,1,3
 653778,Glendys Mina,2024,ECUP,25576,False,1,1,0,90,0,0,0,0,0
 653778,Glendys Mina,2024,ECP3,25576,False,6,6,0,523,0,0,0,0,2
@@ -14567,6 +14569,16 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 847201,Jefferson Troya,2020,CLI,9855,False,6,0,0,0,0,0,0,0,0
 847201,Jefferson Troya,2019,LPPL,9855,False,2,0,0,0,0,0,0,0,0
 847201,Jefferson Troya,2019,EL1S,9855,False,1,1,0,29,0,0,0,0,0
+1277642,Alejandro Rialpe,2025,ECY2,25563,False,22,10,0,875,1,0,0,0,5
+1277642,Alejandro Rialpe,2025,ECY1,25563,False,11,1,0,90,0,0,0,0,0
+1277642,Alejandro Rialpe,2025,ECUP,18099,False,2,2,0,180,0,0,0,0,2
+1277642,Alejandro Rialpe,2025,ECP3,18099,False,10,2,0,90,0,0,0,0,2
+1277642,Alejandro Rialpe,2025,EC1N,18099,False,30,9,1,178,0,0,1,0,1
+1277642,Alejandro Rialpe,2024,ECUP,18099,False,1,1,0,13,0,0,0,0,0
+1277642,Alejandro Rialpe,2024,ECP3,18099,False,6,0,0,0,0,0,0,0,0
+1277642,Alejandro Rialpe,2024,EC1N,18099,False,6,0,0,0,0,0,0,0,0
+1277642,Alejandro Rialpe,2023,ECUP,18099,False,2,0,0,0,0,0,0,0,0
+1277642,Alejandro Rialpe,2023,EC2L,18099,False,19,0,0,0,0,0,0,0,0
 248339,Joaquín Vergés,2025,NCP2,15758,False,4,4,0,230,0,2,0,0,1
 248339,Joaquín Vergés,2025,NC1C,15758,False,18,14,0,877,3,3,0,0,4
 248339,Joaquín Vergés,2025,ECUP,18099,False,1,1,0,1,0,0,0,0,0
@@ -14620,16 +14632,6 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 248339,Joaquín Vergés,2013,URU2,17494,False,26,24,0,1719,3,0,0,0,5
 248339,Joaquín Vergés,2012,URU3,17494,False,4,3,0,135,0,0,0,0,1
 248339,Joaquín Vergés,2012,URU2,17494,False,26,26,0,1276,2,0,0,0,3
-1277642,Alejandro Rialpe,2025,ECY2,25563,False,22,10,0,875,1,0,0,0,5
-1277642,Alejandro Rialpe,2025,ECY1,25563,False,11,1,0,90,0,0,0,0,0
-1277642,Alejandro Rialpe,2025,ECUP,18099,False,2,2,0,180,0,0,0,0,2
-1277642,Alejandro Rialpe,2025,ECP3,18099,False,10,2,0,90,0,0,0,0,2
-1277642,Alejandro Rialpe,2025,EC1N,18099,False,30,9,1,178,0,0,1,0,1
-1277642,Alejandro Rialpe,2024,ECUP,18099,False,1,1,0,13,0,0,0,0,0
-1277642,Alejandro Rialpe,2024,ECP3,18099,False,6,0,0,0,0,0,0,0,0
-1277642,Alejandro Rialpe,2024,EC1N,18099,False,6,0,0,0,0,0,0,0,0
-1277642,Alejandro Rialpe,2023,ECUP,18099,False,2,0,0,0,0,0,0,0,0
-1277642,Alejandro Rialpe,2023,EC2L,18099,False,19,0,0,0,0,0,0,0,0
 1536863,Samy Burbano,2025,ECY2,25563,False,22,13,0,1066,4,0,0,0,1
 1536863,Samy Burbano,2025,ECY1,25563,False,12,5,0,385,2,0,0,0,1
 1536863,Samy Burbano,2025,ECUP,18099,False,2,1,0,74,0,0,0,0,0
@@ -14731,7 +14733,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 439695,Jostin Alman,2015,ECSE,19304,False,22,2,0,16,0,0,0,0,0
 439695,Jostin Alman,2015,ECPE,19304,False,22,3,0,124,1,0,0,0,0
 395164,José Angulo,2025,ECUP,18099,False,2,1,0,80,0,0,0,0,0
-395164,José Angulo,2025,ECP3,18099,False,10,9,0,565,5,1,23,7,1
+395164,José Angulo,2025,ECP3,18099,False,10,9,1,565,5,1,23,7,1
 395164,José Angulo,2025,EC1N,18099,False,30,27,1,1178,4,0,34,14,5
 395164,José Angulo,2024,ECUP,4561,False,5,3,0,156,0,0,0,0,1
 395164,José Angulo,2024,ECP2,4561,False,10,8,0,262,1,0,9,4,0

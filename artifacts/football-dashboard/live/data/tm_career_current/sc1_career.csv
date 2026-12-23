@@ -75,8 +75,8 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 746997,Aidan Denholm,2026,SFA,1241,False,1,1,0,24,0,0,0,0,0
 746997,Aidan Denholm,2026,SCP,1241,False,4,3,0,91,1,0,2,2,1
 746997,Aidan Denholm,2026,SC2,1241,False,19,9,0,311,0,0,3,1,1
-446712,Lewis Smith,2026,SCP,370,False,7,6,0,225,1,0,0,0,0
-446712,Lewis Smith,2026,SC1,370,False,19,14,0,532,0,1,0,0,1
+446712,Lewis Smith,2026,SCP,370,False,7,6,0,225,1,0,2,2,0
+446712,Lewis Smith,2026,SC1,370,False,19,14,0,532,0,1,14,1,1
 87667,Cristian Montano,2026,SSC,1241,False,2,0,0,0,0,0,0,0,0
 87667,Cristian Montano,2026,SFA,1241,False,1,1,0,74,0,0,0,0,0
 87667,Cristian Montano,2026,SCP,1241,False,4,2,0,113,0,1,2,2,0
@@ -296,7 +296,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 942497,Jahmai Simpson-Pusey,2026,FS,9565,True,2,2,0,54,0,0,0,0,0
 942497,Jahmai Simpson-Pusey,2026,DFB,3,False,3,3,0,270,0,0,0,0,0
 341049,Cameron Carter-Vickers,2026,SCP,371,False,2,2,0,180,0,0,0,0,1
-341049,Cameron Carter-Vickers,2026,SC1,371,False,18,13,0,1097,0,0,0,0,1
+341049,Cameron Carter-Vickers,2026,SC1,371,False,18,13,0,1097,0,0,5,0,1
 341049,Cameron Carter-Vickers,2026,EL,371,False,6,4,0,303,0,0,0,0,0
 341049,Cameron Carter-Vickers,2026,CLQ,371,False,2,2,0,181,0,0,0,0,0
 637446,Alistair Johnston,2026,SCP,371,False,2,0,2,0,0,0,0,0,0
@@ -313,11 +313,11 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 389253,Auston Trusty,2026,EL,371,False,6,2,0,101,0,0,0,0,0
 389253,Auston Trusty,2026,CNNF,3505,True,2,2,0,180,1,0,1,1,1
 389253,Auston Trusty,2026,CLQ,371,False,2,2,0,210,0,0,1,0,0
-300716,Kieran Tierney,2026,UNLB,3380,True,6,2,0,180,0,0,0,0,0
+300716,Kieran Tierney,2026,UNLB,3380,True,6,2,0,180,0,0,1,0,0
 300716,Kieran Tierney,2026,SCP,371,False,2,1,0,80,0,0,0,0,0
-300716,Kieran Tierney,2026,SC1,371,False,18,16,0,1202,1,5,0,0,2
-300716,Kieran Tierney,2026,EL,371,False,6,6,0,529,0,2,0,0,0
-300716,Kieran Tierney,2026,CLQ,371,False,2,2,0,147,0,0,0,0,0
+300716,Kieran Tierney,2026,SC1,371,False,18,16,0,1202,1,5,14,6,2
+300716,Kieran Tierney,2026,EL,371,False,6,6,0,529,0,2,7,1,0
+300716,Kieran Tierney,2026,CLQ,371,False,2,2,0,147,0,0,2,0,0
 439497,Liam Scales,2026,UNLB,3509,True,6,5,0,376,0,0,3,0,2
 439497,Liam Scales,2026,SCP,371,False,2,2,0,180,0,0,0,0,0
 439497,Liam Scales,2026,SC1,371,False,18,16,0,1436,4,1,19,7,3
@@ -325,19 +325,19 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 439497,Liam Scales,2026,CLQ,371,False,2,2,0,63,0,0,2,0,0
 1208182,Colby Donovan,2026,UNLB,3380,True,1,0,0,0,0,0,0,0,0
 1208182,Colby Donovan,2026,SCP,371,False,2,2,0,180,0,0,0,0,1
-1208182,Colby Donovan,2026,SC1,371,False,18,16,0,1252,0,0,0,0,5
-1208182,Colby Donovan,2026,EL,371,False,6,6,0,456,0,0,0,0,1
+1208182,Colby Donovan,2026,SC1,371,False,18,16,0,1252,0,0,14,4,5
+1208182,Colby Donovan,2026,EL,371,False,6,6,0,456,0,0,2,2,1
 1208182,Colby Donovan,2026,CLQ,371,False,2,2,0,157,0,0,0,0,0
 403568,Stephen Welsh,2026,UNLB,3380,True,4,4,0,323,0,0,2,0,1
 403568,Stephen Welsh,2026,GB2,2288,False,22,21,0,1648,0,1,6,1,1
 403568,Stephen Welsh,2026,CGB,2288,False,1,0,0,0,0,0,0,0,0
 388171,Anthony Ralston,2026,SCP,371,False,2,0,0,0,0,0,0,0,0
-388171,Anthony Ralston,2026,SC1,371,False,18,3,0,199,0,0,0,0,0
+388171,Anthony Ralston,2026,SC1,371,False,18,3,0,199,0,0,2,1,0
 388171,Anthony Ralston,2026,EL,371,False,6,1,0,10,0,0,0,0,0
 388171,Anthony Ralston,2026,CLQ,371,False,2,2,0,36,0,0,0,0,0
 1144158,Benjamin Arthur,2026,GB2,1020,False,22,6,0,447,0,0,2,0,0
 662932,Dane Murray,2026,SCP,371,False,2,1,0,23,0,0,0,0,0
-662932,Dane Murray,2026,SC1,371,False,18,9,0,532,0,1,0,0,0
+662932,Dane Murray,2026,SC1,371,False,18,9,0,532,0,1,3,1,0
 662932,Dane Murray,2026,EL,371,False,6,4,0,237,0,0,0,0,0
 662932,Dane Murray,2026,CLQ,371,False,2,1,0,46,0,0,0,0,0
 1143410,Hayato Inamura,2026,JAPC,6631,False,2,1,0,90,0,0,0,0,0
@@ -354,10 +354,10 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 496656,Reo Hatate,2026,SC1,371,False,3,0,0,0,0,0,0,0,0
 496656,Reo Hatate,2026,GB2,1132,False,19,18,0,1108,2,3,12,2,3
 496656,Reo Hatate,2026,CLQ,371,False,2,2,0,82,0,0,0,0,0
-120977,Callum McGregor,2026,SCP,371,False,2,2,0,180,0,0,0,0,0
-120977,Callum McGregor,2026,SC1,371,False,18,16,0,1410,2,0,0,0,3
-120977,Callum McGregor,2026,EL,371,False,6,6,0,540,0,1,0,0,0
-120977,Callum McGregor,2026,CLQ,371,False,2,2,0,210,1,0,0,0,0
+120977,Callum McGregor,2026,SCP,371,False,2,2,0,180,0,0,1,0,0
+120977,Callum McGregor,2026,SC1,371,False,18,16,0,1410,2,0,25,7,3
+120977,Callum McGregor,2026,EL,371,False,6,6,0,540,0,1,2,1,0
+120977,Callum McGregor,2026,CLQ,371,False,2,2,0,210,1,0,3,2,0
 468264,Luke McCowan,2026,SCP,371,False,2,1,0,23,0,0,0,0,0
 468264,Luke McCowan,2026,SC1,371,False,18,11,0,380,3,0,14,5,1
 468264,Luke McCowan,2026,EL,371,False,6,3,0,125,0,0,5,1,0
@@ -367,9 +367,9 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 143424,Alex Oxlade-Chamberlain,2026,EL,371,False,6,3,0,160,0,0,3,0,0
 143424,Alex Oxlade-Chamberlain,2026,CLQ,371,False,2,0,1,0,0,0,0,0,0
 853110,Hyun-jun Yang,2026,SCP,371,False,2,0,1,0,0,0,0,0,0
-853110,Hyun-jun Yang,2026,SC1,371,False,18,11,2,811,2,2,0,0,1
-853110,Hyun-jun Yang,2026,EL,371,False,6,2,1,172,1,0,0,0,0
-853110,Hyun-jun Yang,2026,CLQ,371,False,2,2,0,139,0,1,0,0,0
+853110,Hyun-jun Yang,2026,SC1,371,False,18,11,2,811,2,2,23,6,1
+853110,Hyun-jun Yang,2026,EL,371,False,6,2,1,172,1,0,6,2,0
+853110,Hyun-jun Yang,2026,CLQ,371,False,2,2,0,139,0,1,1,0,0
 434223,Adam Idah,2026,UNLB,3509,True,6,6,0,369,1,1,14,3,1
 434223,Adam Idah,2026,GB2,2288,False,22,16,4,897,4,1,30,11,1
 434223,Adam Idah,2026,CGB,2288,False,1,1,0,63,0,0,2,1,0
@@ -379,8 +379,8 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 539677,Sebastian Tounekti,2026,CLQ,371,False,2,2,0,71,0,0,1,0,0
 539677,Sebastian Tounekti,2026,AFCQ,3670,True,2,2,0,76,0,0,1,1,0
 329812,Jota,2026,SCP,371,False,2,0,2,0,0,0,0,0,0
-329812,Jota,2026,SC1,371,False,18,8,7,347,0,1,0,0,1
-329812,Jota,2026,EL,371,False,6,2,1,141,0,0,0,0,1
+329812,Jota,2026,SC1,371,False,18,8,7,347,0,1,14,3,1
+329812,Jota,2026,EL,371,False,6,2,1,141,0,0,5,4,1
 329812,Jota,2026,CLQ,371,False,2,0,2,0,0,0,0,0,0
 875208,Johnny Kenny,2026,SCP,371,False,1,0,0,0,0,0,0,0,0
 875208,Johnny Kenny,2026,SC1,371,False,3,0,0,0,0,0,0,0,0
@@ -403,8 +403,8 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 295330,Kelechi Iheanacho,2026,FS,3444,True,1,1,0,45,1,0,0,0,0
 295330,Kelechi Iheanacho,2026,AFCQ,3444,True,2,0,0,0,0,0,0,0,0
 883540,Callum Osmand,2026,SCP,371,False,2,0,0,0,0,0,0,0,0
-883540,Callum Osmand,2026,SC1,371,False,18,8,0,265,2,0,0,0,0
-883540,Callum Osmand,2026,EL,371,False,6,3,0,132,1,1,0,0,0
+883540,Callum Osmand,2026,SC1,371,False,18,8,0,265,2,0,10,4,0
+883540,Callum Osmand,2026,EL,371,False,6,3,0,132,1,1,5,1,0
 883540,Callum Osmand,2026,CLQ,371,False,2,0,0,0,0,0,0,0,0
 128899,Jack Butland,2026,GB1,3008,False,16,0,9,0,0,0,0,0,0
 128899,Jack Butland,2026,CGB,3008,False,2,0,2,0,0,0,0,0,0
@@ -1002,7 +1002,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1143638,Rodrigo Vitols,2026,SC1,370,False,1,0,0,0,0,0,0,0,0
 808452,Jack Milne,2026,SSC,6199,False,1,1,0,90,0,1,0,0,0
 808452,Jack Milne,2026,SCP,370,False,7,5,0,284,0,0,0,0,0
-808452,Jack Milne,2026,SC1,370,False,19,15,0,1082,0,0,0,0,2
+808452,Jack Milne,2026,SC1,370,False,19,15,0,1082,0,0,10,3,2
 503865,Alexander Jensen,2026,SEC,1101,False,1,1,0,20,0,0,0,0,0
 567114,Liam Morrison,2026,GB2,1039,False,22,5,0,408,0,0,1,1,0
 567114,Liam Morrison,2026,CGB,1039,False,1,0,0,0,0,0,0,0,0
@@ -1028,7 +1028,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 924858,Dylan Lobban,2026,SC1,370,False,2,0,0,0,0,0,0,0,0
 148215,Nicky Devlin,2026,SSC,6199,False,3,2,0,135,0,0,0,0,0
 148215,Nicky Devlin,2026,SCP,370,False,7,2,0,120,0,0,0,0,1
-148215,Nicky Devlin,2026,SC1,370,False,19,8,0,670,0,1,0,0,0
+148215,Nicky Devlin,2026,SC1,370,False,19,8,0,670,0,1,4,1,0
 796216,Emmanuel Gyamfi,2026,SSC,6199,False,3,3,0,203,1,0,1,1,1
 796216,Emmanuel Gyamfi,2026,SCP,370,False,7,1,0,14,0,0,0,0,0
 796216,Emmanuel Gyamfi,2026,SC1,370,False,19,1,0,14,0,0,0,0,0
@@ -1046,9 +1046,9 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 470606,Leighton Clarkson,2026,GB3,1181,False,19,16,0,768,1,1,12,6,1
 470606,Leighton Clarkson,2026,FAC,1181,False,2,2,0,52,0,0,0,0,0
 470606,Leighton Clarkson,2026,CGB,1181,False,2,2,0,98,1,0,2,1,0
-371003,Ante Palaversa,2026,SSC,6199,False,2,2,0,180,0,1,0,0,0
+371003,Ante Palaversa,2026,SSC,6199,False,2,2,0,180,0,1,1,0,0
 371003,Ante Palaversa,2026,SCP,370,False,7,0,0,0,0,0,0,0,0
-371003,Ante Palaversa,2026,SC1,370,False,19,5,0,278,1,0,0,0,0
+371003,Ante Palaversa,2026,SC1,370,False,19,5,0,278,1,0,6,2,0
 562409,Afeez Aremu,2026,SCP,370,False,7,6,0,481,0,0,5,2,2
 562409,Afeez Aremu,2026,SC1,370,False,19,18,0,1024,0,1,8,0,4
 1147385,Fletcher Boyd,2026,U19Q,17622,True,6,3,0,161,0,0,0,0,1
@@ -1063,8 +1063,8 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1025974,Findlay Marshall,2026,SCP,370,False,7,4,0,51,0,0,2,1,0
 1025974,Findlay Marshall,2026,SC1,370,False,19,14,0,776,2,1,21,7,2
 1025974,Findlay Marshall,2026,FS,16868,True,2,2,0,34,0,0,0,0,0
-130765,Stuart Armstrong,2026,SCP,370,False,7,5,0,303,0,0,0,0,0
-130765,Stuart Armstrong,2026,SC1,370,False,19,18,0,832,0,0,0,0,2
+130765,Stuart Armstrong,2026,SCP,370,False,7,5,0,303,0,0,6,1,0
+130765,Stuart Armstrong,2026,SC1,370,False,19,18,0,832,0,0,5,2,2
 180167,Sivert Heltne Nilsen,2026,NOPO,2761,False,3,3,0,177,0,0,0,0,1
 95950,Graeme Shinnie,2026,SSC,2451,False,2,0,0,0,0,0,0,0,0
 95950,Graeme Shinnie,2026,SFA,2451,False,1,1,0,90,0,0,0,0,0
@@ -1084,8 +1084,8 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 646189,Topi Keskinen,2026,UNLC,3443,True,6,5,0,339,0,0,6,0,0
 646189,Topi Keskinen,2026,DKP,173,False,3,3,0,156,1,2,0,0,0
 646189,Topi Keskinen,2026,DK1,173,False,17,17,0,1290,2,5,39,14,2
-360661,Kevin Nisbet,2026,SCP,370,False,7,7,0,589,9,2,0,0,0
-360661,Kevin Nisbet,2026,SC1,370,False,19,19,0,1438,8,2,0,0,2
+360661,Kevin Nisbet,2026,SCP,370,False,7,7,0,589,9,2,29,12,0
+360661,Kevin Nisbet,2026,SC1,370,False,19,19,0,1438,8,2,53,20,2
 727023,Shayden Morris,2026,GBFL,1031,False,3,0,0,0,0,0,0,0,0
 727023,Shayden Morris,2026,GB3,1031,False,19,2,0,42,0,0,4,0,0
 727023,Shayden Morris,2026,FAC,1031,False,2,0,0,0,0,0,0,0,0
@@ -1409,8 +1409,8 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1043706,Corey Armour,2026,SFA,6567,False,1,0,0,0,0,0,0,0,0
 1043706,Corey Armour,2026,SC5L,6567,False,12,5,0,450,0,0,0,0,0
 1043706,Corey Armour,2026,SC1,2553,False,2,0,0,0,0,0,0,0,0
-403569,Lewis Mayo,2026,SCP,370,False,7,6,0,570,0,0,0,0,0
-403569,Lewis Mayo,2026,SC1,370,False,19,7,0,560,0,1,0,0,5
+403569,Lewis Mayo,2026,SCP,370,False,7,6,0,570,0,0,3,1,0
+403569,Lewis Mayo,2026,SC1,370,False,19,7,0,560,0,1,4,1,5
 368984,Michael Schjönning-Larsen,2026,UNLC,6133,True,6,6,0,479,0,0,1,0,2
 368984,Michael Schjönning-Larsen,2026,SCP,2553,False,6,6,0,564,1,0,5,3,1
 368984,Michael Schjönning-Larsen,2026,SC1,2553,False,19,17,0,1340,1,1,11,6,2
@@ -1731,11 +1731,11 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 371013,Ivor Pandur,2026,SC1,124,False,18,18,0,1620,0,0,0,0,0
 371013,Ivor Pandur,2026,ELQ,124,False,2,2,0,180,0,0,0,0,0
 371013,Ivor Pandur,2026,ECLQ,124,False,2,2,0,210,0,0,0,0,0
-542877,Kasper Høgh,2026,UNLA,3436,True,4,4,0,24,0,0,0,0,0
-542877,Kasper Høgh,2026,SCP,371,False,2,2,0,131,0,0,0,0,0
-542877,Kasper Høgh,2026,SC1,371,False,18,11,3,632,3,3,0,0,2
-542877,Kasper Høgh,2026,EL,371,False,6,6,0,251,1,0,0,0,0
-542877,Kasper Høgh,2026,CLQ,371,False,2,2,0,210,0,0,0,0,0
+542877,Kasper Høgh,2026,UNLA,3436,True,4,4,0,24,0,0,1,1,0
+542877,Kasper Høgh,2026,SCP,371,False,2,2,0,131,0,0,2,1,0
+542877,Kasper Høgh,2026,SC1,371,False,18,11,3,632,3,3,28,8,2
+542877,Kasper Høgh,2026,EL,371,False,6,6,0,251,1,0,5,2,0
+542877,Kasper Høgh,2026,CLQ,371,False,2,2,0,210,0,0,3,2,0
 1335501,Rydnn McGuire,2026,U19Q,17622,True,6,6,0,540,0,0,0,0,0
 1335501,Rydnn McGuire,2026,SSC,12573,False,5,3,0,270,0,0,0,0,0
 1335501,Rydnn McGuire,2026,SCP,124,False,3,0,0,0,0,0,0,0,0
@@ -1995,31 +1995,31 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 500782,Willy Vogt,2026,ECLQ,987,False,6,6,0,261,0,0,0,0,0
 636908,Nesta Guinness-Walker,2026,SCP,370,False,7,7,0,563,0,0,4,2,0
 636908,Nesta Guinness-Walker,2026,SC1,370,False,19,18,0,1552,1,1,9,3,2
-491174,Dan Happe,2026,SCP,370,False,7,5,0,407,1,0,0,0,2
-491174,Dan Happe,2026,SC1,370,False,19,8,0,538,0,0,0,0,3
+491174,Dan Happe,2026,SCP,370,False,7,5,0,407,1,0,1,1,2
+491174,Dan Happe,2026,SC1,370,False,19,8,0,538,0,0,6,2,3
 531634,Alexander Briedl,2026,SCP,370,False,7,4,0,175,0,0,2,0,0
 531634,Alexander Briedl,2026,SC1,370,False,19,12,0,665,0,3,7,0,1
-337787,Connor Ronan,2026,SCP,370,False,7,7,0,510,0,5,0,0,0
-337787,Connor Ronan,2026,SC1,370,False,19,9,7,597,2,2,0,0,1
+337787,Connor Ronan,2026,SCP,370,False,7,7,0,510,0,5,5,3,0
+337787,Connor Ronan,2026,SC1,370,False,19,9,7,597,2,2,12,2,1
 1186471,Cooper Masson,2026,U19Q,17622,True,6,5,0,377,0,1,0,0,2
 1186471,Cooper Masson,2026,SSC,6199,False,7,5,0,448,1,0,3,2,0
 1186471,Cooper Masson,2026,SCP,370,False,3,0,0,0,0,0,0,0,0
 1186471,Cooper Masson,2026,SC1,370,False,17,1,0,14,0,0,0,0,0
 1186471,Cooper Masson,2026,FS,30136,True,2,0,0,0,0,0,0,0,0
 1186471,Cooper Masson,2026,FS,17622,True,3,2,0,113,0,0,0,0,0
-344610,Hicham Mahou,2026,SSC,6199,False,1,1,0,73,0,0,0,0,0
+344610,Hicham Mahou,2026,SSC,6199,False,1,1,0,73,0,0,3,1,0
 344610,Hicham Mahou,2026,SCP,370,False,2,0,0,0,0,0,0,0,0
-344610,Hicham Mahou,2026,SC1,370,False,14,11,0,638,1,0,0,0,1
-844300,Ayoub Mouloua,2026,SSC,6199,False,1,1,0,45,2,0,0,0,0
-844300,Ayoub Mouloua,2026,SCP,370,False,7,7,0,145,0,0,0,0,0
-844300,Ayoub Mouloua,2026,SC1,370,False,19,18,0,782,3,1,0,0,3
+344610,Hicham Mahou,2026,SC1,370,False,14,11,0,638,1,0,17,5,1
+844300,Ayoub Mouloua,2026,SSC,6199,False,1,1,0,45,2,0,3,3,0
+844300,Ayoub Mouloua,2026,SCP,370,False,7,7,0,145,0,0,1,1,0
+844300,Ayoub Mouloua,2026,SC1,370,False,19,18,0,782,3,1,20,12,3
 706860,Mitchy Ntelo,2026,SCP,370,False,3,3,0,147,1,0,1,1,0
 706860,Mitchy Ntelo,2026,SC1,370,False,18,4,0,182,0,0,1,1,0
 706860,Mitchy Ntelo,2026,C2,322,False,3,0,0,0,0,0,0,0,0
 1514048,Andrew Fasanya,2026,U17Q,25791,True,3,3,0,182,0,1,0,0,1
-1514048,Andrew Fasanya,2026,SSC,6199,False,7,5,0,435,2,1,0,0,2
+1514048,Andrew Fasanya,2026,SSC,6199,False,7,5,0,435,2,1,12,7,2
 1514048,Andrew Fasanya,2026,SCP,370,False,4,1,0,16,0,0,0,0,0
-1514048,Andrew Fasanya,2026,SC1,370,False,19,6,0,130,0,0,0,0,0
+1514048,Andrew Fasanya,2026,SC1,370,False,19,6,0,130,0,0,5,1,0
 1514048,Andrew Fasanya,2026,FS,30136,True,2,0,0,0,0,0,0,0,0
 1514048,Andrew Fasanya,2026,FS,25791,True,2,2,0,135,1,0,0,0,0
 633652,Calvin Ramsay,2026,SC1,465,False,17,17,0,1465,1,1,19,5,4

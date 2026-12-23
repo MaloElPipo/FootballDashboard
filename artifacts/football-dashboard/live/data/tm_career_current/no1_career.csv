@@ -27,11 +27,11 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 542762,Anders Klynge,2026,PL1,2300,False,17,16,0,922,0,0,12,4,1
 542762,Anders Klynge,2026,ELQ,2300,False,4,4,0,284,1,1,1,1,1
 542762,Anders Klynge,2026,EL,2300,False,6,6,0,453,0,1,4,0,0
-542877,Kasper Høgh,2026,UNLA,3436,True,4,4,0,24,0,0,0,0,0
-542877,Kasper Høgh,2026,SCP,371,False,2,2,0,131,0,0,0,0,0
-542877,Kasper Høgh,2026,SC1,371,False,18,11,3,632,3,3,0,0,2
-542877,Kasper Høgh,2026,EL,371,False,6,6,0,251,1,0,0,0,0
-542877,Kasper Høgh,2026,CLQ,371,False,2,2,0,210,0,0,0,0,0
+542877,Kasper Høgh,2026,UNLA,3436,True,4,4,0,24,0,0,1,1,0
+542877,Kasper Høgh,2026,SCP,371,False,2,2,0,131,0,0,2,1,0
+542877,Kasper Høgh,2026,SC1,371,False,18,11,3,632,3,3,28,8,2
+542877,Kasper Høgh,2026,EL,371,False,6,6,0,251,1,0,5,2,0
+542877,Kasper Høgh,2026,CLQ,371,False,2,2,0,210,0,0,3,2,0
 746604,Isak Helstad Amundsen,2026,NOPO,3837,False,3,2,0,98,0,0,0,0,0
 890617,Tobias Guddal,2026,TSP,197,False,2,1,0,90,0,0,0,0,0
 890617,Tobias Guddal,2026,TS1,197,False,16,16,0,1440,1,0,14,1,2
@@ -242,8 +242,8 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 502558,Odin Bjørtuft,2026,CLQ,501,False,4,4,0,380,1,0,4,1,0
 502558,Odin Bjørtuft,2026,CL,501,False,6,5,1,447,0,0,6,1,1
 364938,Fredrik Bjørkan,2026,NOPO,501,False,2,1,0,90,0,0,0,0,0
-364938,Fredrik Bjørkan,2026,CLQ,501,False,4,4,0,321,1,0,0,0,0
-364938,Fredrik Bjørkan,2026,CL,501,False,6,6,0,514,0,1,0,0,0
+364938,Fredrik Bjørkan,2026,CLQ,501,False,4,4,0,321,1,0,1,1,0
+364938,Fredrik Bjørkan,2026,CL,501,False,6,6,0,514,0,1,1,0,0
 953067,Villads Nielsen,2026,NOPO,501,False,2,0,0,0,0,0,0,0,0
 953067,Villads Nielsen,2026,CLQ,501,False,4,3,0,92,0,0,0,0,0
 953067,Villads Nielsen,2026,CL,501,False,6,1,0,90,0,0,0,0,0
@@ -260,10 +260,10 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1213616,Kasper Solhaug,2026,CLQ,501,False,4,1,0,10,0,0,1,0,0
 1213616,Kasper Solhaug,2026,CL,501,False,6,0,0,0,0,0,0,0,0
 1213616,Kasper Solhaug,2026,19YL,134069,False,4,4,0,360,0,0,0,0,2
-308439,Patrick Berg,2026,UNLA,3440,True,6,5,0,326,0,1,0,0,0
+308439,Patrick Berg,2026,UNLA,3440,True,6,5,0,326,0,1,5,2,0
 308439,Patrick Berg,2026,NOPO,501,False,2,0,0,0,0,0,0,0,0
-308439,Patrick Berg,2026,CLQ,501,False,4,4,0,390,1,2,0,0,0
-308439,Patrick Berg,2026,CL,501,False,6,6,0,540,0,0,0,0,0
+308439,Patrick Berg,2026,CLQ,501,False,4,4,0,390,1,2,11,5,0
+308439,Patrick Berg,2026,CL,501,False,6,6,0,540,0,0,9,3,0
 394688,Håkon Evjen,2026,NOPO,501,False,2,0,2,0,0,0,0,0,0
 394688,Håkon Evjen,2026,CLQ,501,False,4,0,4,0,0,0,0,0,0
 394688,Håkon Evjen,2026,CL,501,False,6,0,6,0,0,0,0,0,0
@@ -293,11 +293,11 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 644607,Ole Didrik Blomberg,2026,CLQ,501,False,4,4,0,376,2,1,4,2,0
 644607,Ole Didrik Blomberg,2026,CL,501,False,6,6,0,534,0,0,5,1,0
 499759,Ola Brynhildsen,2026,NOPO,501,False,2,2,0,161,3,2,0,0,0
-499759,Ola Brynhildsen,2026,CLQ,501,False,4,4,0,191,0,1,0,0,1
-499759,Ola Brynhildsen,2026,CL,501,False,6,6,0,193,0,0,0,0,0
+499759,Ola Brynhildsen,2026,CLQ,501,False,4,4,0,191,0,1,1,0,1
+499759,Ola Brynhildsen,2026,CL,501,False,6,6,0,193,0,0,4,1,0
 333012,Andreas Helmersen,2026,NOPO,501,False,2,0,0,0,0,0,0,0,0
-333012,Andreas Helmersen,2026,CLQ,501,False,4,4,0,265,2,1,0,0,0
-333012,Andreas Helmersen,2026,CL,501,False,6,6,0,359,2,0,0,0,0
+333012,Andreas Helmersen,2026,CLQ,501,False,4,4,0,265,2,1,10,6,0
+333012,Andreas Helmersen,2026,CL,501,False,6,6,0,359,2,0,7,2,0
 579296,Samuel Burakovsky,2026,SEC,1236,False,1,0,0,0,0,0,0,0,0
 579296,Samuel Burakovsky,2026,CL,501,False,1,0,0,0,0,0,0,0,0
 700078,Joel Mvuka,2026,NOPO,501,False,2,2,0,176,3,3,0,0,0

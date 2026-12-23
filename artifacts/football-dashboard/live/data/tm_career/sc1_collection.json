@@ -6,14 +6,27 @@
   "last_success": {
     "completed_at": "2026-12-21T09:40:42.803447+00:00",
     "sha256": {
-      "summary": "e04a1273301ace3c56224596017cdecbeb714653eaf1e79c495889251af72205",
-      "career": "3dc97685494ee228345190e52aab6611261f1a803a700594ce12077db72e7176",
-      "matches": "7ae25ce557daa4be5b8e673bbd34a2ad2c7d2377629f77239d5441b09409182f",
+      "summary": "2711bf44c9238c0a9ca03cf996d40bc55dd9c8c2d6b7be4ff9a5b13ed41bed7e",
+      "career": "b87e500a2717104694f92722cc6599bedc8a6d696b876c3d3c1fab17d3d4786a",
+      "matches": "29aafe10bee6380b612a31fdc643df17cceb24ab4cf9cc39064ac449e4b9e05a",
       "competitions_seen": "02988c3c1fefba41205c1eec0e540d3a2c535bee33e496762af42969a6cc267a"
     },
     "campaign": "run-50771597962-sc1",
     "response_version": 1,
     "collected_from": "2026-12-21T09:40:42.803447+00:00",
-    "collected_through": "2026-12-21T14:10:55.388839+00:00"
+    "collected_through": "2026-12-21T14:10:55.388839+00:00",
+    "shots_repair": {
+      "at": "2026-12-23T10:37:52.320566+00:00",
+      "reference": "344ec7a947fc9bf805621cc27aa8baf75567dc8f",
+      "suspects": 22,
+      "recovered": 22,
+      "carried": 0,
+      "unresolved": 0,
+      "rejected": 0,
+      "carried_ids": [],
+      "unresolved_ids": [],
+      "rejected_ids": [],
+      "changed_players": 22
+    }
   }
 }

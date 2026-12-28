@@ -16,6 +16,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 640432,Xavier Mbuyamba,2026,A1,413,False,16,15,1,1284,3,0,17,6,5
 541020,Yannick Leliendal,2026,NL2,724,False,4,0,0,0,0,0,0,0,0
 541020,Yannick Leliendal,2026,ISR1,1017,False,14,11,2,913,1,4,6,3,4
+541020,Yannick Leliendal,2026,ISPO,1017,False,1,1,0,59,0,0,0,0,1
 541020,Yannick Leliendal,2026,CNLA,15359,True,4,3,0,196,0,0,0,0,0
 891835,Nick Verschuren,2026,NLP,468,False,1,1,0,120,0,0,0,0,1
 891835,Nick Verschuren,2026,NL1,468,False,16,14,2,901,1,0,7,1,1
@@ -30,7 +31,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 710999,Silvinho Esajas,2026,NL2,724,False,4,0,0,0,0,0,0,0,0
 1175045,Luca Blondeau,2026,NLP,724,False,1,1,0,90,0,0,2,0,0
 1175045,Luca Blondeau,2026,NL2,724,False,20,20,0,1114,1,0,7,1,2
-348863,Juninho Bacuna,2026,TRP,2832,False,2,2,0,152,0,2,0,0,1
+348863,Juninho Bacuna,2026,TRP,2832,False,3,3,0,242,1,3,0,0,2
 348863,Juninho Bacuna,2026,TR1,2832,False,16,9,2,421,0,2,8,2,2
 348863,Juninho Bacuna,2026,CNNF,32364,True,2,2,0,180,0,0,0,0,0
 348863,Juninho Bacuna,2026,CNLA,32364,True,4,4,0,315,2,3,0,0,1
@@ -40,7 +41,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 747017,Dave Kwakman,2026,EL,1090,False,6,6,0,408,0,1,6,3,0
 1175048,Robin van Cruijsen,2026,NLP,468,False,1,1,0,69,0,0,0,0,0
 1175048,Robin van Cruijsen,2026,NL1,468,False,16,13,1,601,1,0,15,5,0
-559325,Gibson Yah,2026,GB2,698,False,22,15,0,592,0,0,9,1,1
+559325,Gibson Yah,2026,GB2,698,False,23,16,0,665,0,0,10,1,1
 559325,Gibson Yah,2026,CGB,698,False,1,0,0,0,0,0,0,0,0
 940095,Nordin Bukala,2026,NLP,724,False,1,1,0,74,0,0,1,0,0
 940095,Nordin Bukala,2026,NL2,724,False,20,20,0,1697,1,1,8,3,4
@@ -52,7 +53,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 410719,Alex Plat,2026,NL2,724,False,20,20,0,1490,3,1,14,6,1
 954125,Kiano Dyer,2026,GBFL,9250,False,1,1,0,90,0,0,0,0,0
 954125,Kiano Dyer,2026,GBFL,1219,False,4,4,0,281,0,1,6,1,1
-954125,Kiano Dyer,2026,GB4,1219,False,17,12,0,161,0,1,4,0,0
+954125,Kiano Dyer,2026,GB4,1219,False,18,13,0,183,0,1,5,0,1
 954125,Kiano Dyer,2026,GB21,9250,False,2,0,0,0,0,0,0,0,0
 954125,Kiano Dyer,2026,FAC,1219,False,2,2,0,173,0,2,3,0,0
 1196804,Anass Bouziane,2026,NLP,306,False,2,0,0,0,0,0,0,0,0
@@ -65,7 +66,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1104143,Benjamin Pauwels,2026,POPO,3268,False,2,2,0,118,0,0,0,0,0
 1104143,Benjamin Pauwels,2026,PO1,3268,False,12,11,0,541,1,0,9,4,0
 1104143,Benjamin Pauwels,2026,ES2,1244,False,2,0,0,0,0,0,0,0,0
-241324,Bilal Ould-Chikh,2026,MAR1,2068,False,9,2,0,122,0,0,0,0,0
+241324,Bilal Ould-Chikh,2026,MAR1,2068,False,11,2,0,122,0,0,0,0,0
 241324,Bilal Ould-Chikh,2026,CAFC,2068,False,5,1,0,22,0,0,0,0,0
 565434,Anthony Descotte,2026,NLP,385,False,2,2,0,164,1,0,3,2,0
 565434,Anthony Descotte,2026,NL1,385,False,17,16,1,1153,6,0,29,13,1
@@ -75,8 +76,8 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 760508,Joel Ideho,2026,NL1,468,False,16,9,0,227,1,2,4,2,0
 271743,Henk Veerman,2026,NLP,724,False,1,0,0,0,0,0,0,0,0
 271743,Henk Veerman,2026,NL2,724,False,20,20,0,1663,16,3,58,26,0
-232219,Brandley Kuwas,2026,SA2L,68748,False,11,10,0,602,1,2,13,4,0
-935250,Mauro Zijlstra,2026,IN1L,12971,False,15,12,0,184,2,0,0,0,3
+232219,Brandley Kuwas,2026,SA2L,68748,False,12,11,0,665,1,2,14,4,0
+935250,Mauro Zijlstra,2026,IN1L,12971,False,17,13,0,191,2,0,0,0,3
 935250,Mauro Zijlstra,2026,ILC3,12971,False,2,2,0,121,0,0,0,0,0
 1055235,Key-Shawn Wong-A-Soij,2026,NLBP,20299,False,2,2,0,152,0,0,0,0,0
 1055235,Key-Shawn Wong-A-Soij,2026,212F,20299,False,14,11,0,846,8,0,0,0,3
@@ -84,7 +85,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1055233,Jesper Tielemans,2026,NLBP,20299,False,1,0,0,0,0,0,0,0,0
 1055233,Jesper Tielemans,2026,NL2,724,False,20,3,0,22,0,0,0,0,0
 1055233,Jesper Tielemans,2026,212F,20299,False,9,5,0,445,2,0,0,0,0
-463233,Daniel Bielica,2026,GB2,1020,False,22,4,0,360,0,0,0,0,0
+463233,Daniel Bielica,2026,GB2,1020,False,23,5,0,405,0,0,0,0,0
 463233,Daniel Bielica,2026,CGB,1020,False,1,0,0,0,0,0,0,0,0
 195546,Roy Kortsmit,2026,NLP,132,False,2,2,0,180,0,0,0,0,0
 195546,Roy Kortsmit,2026,NL2,132,False,20,0,0,0,0,0,0,0,0
@@ -96,7 +97,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1346738,Thomas Goos,2026,212F,8523,False,11,8,0,720,0,0,0,0,0
 434110,Leo Greiml,2026,NLP,132,False,2,1,0,34,0,0,0,0,0
 434110,Leo Greiml,2026,NL2,132,False,20,16,0,1150,0,0,15,1,2
-428502,Boy Kemper,2026,GB2,1039,False,22,14,0,845,0,2,3,1,3
+428502,Boy Kemper,2026,GB2,1039,False,23,15,0,854,0,2,3,1,3
 428502,Boy Kemper,2026,CGB,1039,False,1,1,0,90,0,0,1,1,0
 559334,Rio Hillen,2026,NLP,132,False,2,1,0,90,0,1,0,0,0
 559334,Rio Hillen,2026,NL2,132,False,20,19,0,1658,1,0,15,4,3
@@ -140,7 +141,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1053240,Moussa Soumano,2026,NLP,132,False,2,0,0,0,0,0,0,0,0
 1053240,Moussa Soumano,2026,NL2,132,False,20,19,0,1438,12,2,76,32,0
 741587,Juho Talvitie,2026,CCB,5026,False,2,1,0,90,0,0,0,0,0
-741587,Juho Talvitie,2026,BE1,5026,False,15,12,2,842,1,3,22,6,1
+741587,Juho Talvitie,2026,BE1,5026,False,16,12,2,842,1,3,22,6,1
 595028,Charles-Andreas Brym,2026,NLP,132,False,2,1,0,67,0,1,5,2,0
 595028,Charles-Andreas Brym,2026,NL2,132,False,20,17,0,1212,9,1,40,17,2
 595028,Charles-Andreas Brym,2026,FS,3510,True,3,0,0,0,0,0,0,0,0
@@ -179,7 +180,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 405892,Alec Van Hoorenbeeck,2026,ELQ,447,False,4,4,0,390,1,0,0,0,1
 405892,Alec Van Hoorenbeeck,2026,ECLQ,447,False,4,3,0,86,0,0,1,0,0
 482838,Ivan Mesik,2026,UNLC,3503,True,6,4,0,297,0,1,5,2,1
-482838,Ivan Mesik,2026,GB2,358,False,22,18,0,1145,2,0,10,3,3
+482838,Ivan Mesik,2026,GB2,358,False,23,19,0,1151,2,0,10,3,3
 482838,Ivan Mesik,2026,CGB,358,False,2,2,0,110,0,0,0,0,0
 591880,Mimeirhel Benita,2026,NLP,1304,False,1,1,0,30,0,0,0,0,0
 591880,Mimeirhel Benita,2026,NL2,1304,False,20,8,0,294,0,1,4,0,1
@@ -207,12 +208,12 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 326300,Jeff Reine-Adélaïde,2026,NL2,1304,False,20,11,4,255,0,0,6,3,1
 618083,Sem Scheperman,2026,NLP,1304,False,1,0,0,0,0,0,0,0,0
 618083,Sem Scheperman,2026,NL2,1304,False,20,20,0,1695,4,5,29,11,4
-265625,Ajdin Hrustic,2026,UALC,5432,False,4,1,0,90,1,0,0,0,0
+265625,Ajdin Hrustic,2026,UALC,5432,False,4,4,0,306,2,0,0,0,0
 265625,Ajdin Hrustic,2026,UAEP,5432,False,1,1,0,77,0,0,0,0,0
-265625,Ajdin Hrustic,2026,UAE1,5432,False,10,9,0,774,2,0,21,8,0
+265625,Ajdin Hrustic,2026,UAE1,5432,False,11,10,0,864,3,0,27,10,0
 597104,Walid Ould-Chikh,2026,NL2,1304,False,6,0,0,0,0,0,0,0,0
 597104,Walid Ould-Chikh,2026,AFCP,15481,False,3,2,0,180,1,0,0,0,0
-501049,Erik Ahlstrand,2026,RLN3,225,False,10,3,0,260,2,0,0,0,0
+501049,Erik Ahlstrand,2026,RLN3,225,False,9,3,0,260,2,0,0,0,0
 501049,Erik Ahlstrand,2026,L2,35,False,16,6,0,331,1,0,2,2,1
 501049,Erik Ahlstrand,2026,DFB,35,False,1,1,0,13,0,0,0,0,0
 487924,Jan Žambůrek,2026,NLP,1268,False,1,1,0,65,0,1,2,1,0
@@ -287,7 +288,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1130803,Eser Gürbüz,2026,NL1,403,False,17,13,0,625,0,0,11,1,1
 1130803,Eser Gürbüz,2026,211F,9005,False,1,1,0,60,0,0,0,0,0
 608407,Derensili Sanches Fernandes,2026,GBFL,1110,False,4,0,0,0,0,0,0,0,0
-608407,Derensili Sanches Fernandes,2026,GB3,1110,False,20,19,0,1562,7,7,39,19,1
+608407,Derensili Sanches Fernandes,2026,GB3,1110,False,21,20,0,1652,8,7,44,20,1
 608407,Derensili Sanches Fernandes,2026,FAC,1110,False,1,0,0,0,0,0,0,0,0
 608407,Derensili Sanches Fernandes,2026,CGB,1110,False,1,1,0,71,0,0,0,0,0
 608407,Derensili Sanches Fernandes,2026,AFCQ,4311,True,2,1,0,14,1,0,1,1,0
@@ -301,7 +302,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 710886,Leo Sauer,2026,CL,79,False,6,4,1,61,0,0,2,0,0
 1141074,Siegert Baartmans,2026,NLP,3892,False,2,2,0,180,2,0,9,5,0
 1141074,Siegert Baartmans,2026,NL2,3892,False,20,20,0,1601,4,1,34,15,1
-479643,Alexandre Penetra,2026,TRP,37951,False,1,1,0,45,0,0,0,0,0
+479643,Alexandre Penetra,2026,TRP,37951,False,2,2,0,165,0,0,0,0,1
 479643,Alexandre Penetra,2026,TR1,37951,False,16,13,0,990,0,0,4,0,0
 479643,Alexandre Penetra,2026,NLSC,1090,False,1,0,0,0,0,0,0,0,0
 738479,Rafik El Arguioui,2026,NLP,133,False,2,1,1,90,1,0,2,1,1
@@ -309,8 +310,8 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 738479,Rafik El Arguioui,2026,FS,34903,True,1,0,0,0,0,0,0,0,0
 485587,Dirk Proper,2026,NLP,306,False,2,2,0,116,0,0,1,0,0
 485587,Dirk Proper,2026,NL1,306,False,17,11,5,597,1,1,5,2,2
-738516,Mike Kleijn,2026,NLP,724,False,1,0,0,0,0,0,0,0,0
-738516,Mike Kleijn,2026,NL2,724,False,20,9,0,672,0,1,2,0,3
+738516,Mike Kleijn,2026,NLP,724,False,1,0,1,0,0,0,0,0,0
+738516,Mike Kleijn,2026,NL2,724,False,20,9,10,672,0,1,2,0,3
 333640,Joël Drommel,2026,UCOL,317,False,6,6,0,540,0,0,0,0,0
 333640,Joël Drommel,2026,NLSC,383,False,1,0,0,0,0,0,0,0,0
 333640,Joël Drommel,2026,NLP,317,False,1,1,0,90,0,0,0,0,0
@@ -334,8 +335,9 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1015401,Paul Reverson,2026,211F,17668,False,1,1,0,90,0,0,0,0,0
 442885,Kay Tejan,2026,NL1,1434,False,1,0,0,0,0,0,0,0,0
 442885,Kay Tejan,2026,MYSP,15831,False,6,5,0,212,1,0,0,0,1
-442885,Kay Tejan,2026,MYS1,15831,False,10,8,0,355,2,3,0,0,0
+442885,Kay Tejan,2026,MYS1,15831,False,11,9,0,400,2,3,0,0,0
 371001,Josip Sutalo,2026,UNLA,3556,True,4,3,0,194,0,0,0,0,0
+371001,Josip Sutalo,2026,SCI,398,False,1,0,1,0,0,0,0,0,0
 371001,Josip Sutalo,2026,NL1,610,False,2,0,2,0,0,0,0,0,0
 371001,Josip Sutalo,2026,IT1,398,False,16,8,6,597,0,0,1,1,0
 371001,Josip Sutalo,2026,ECLQ,610,False,5,0,4,0,0,0,0,0,0
@@ -354,7 +356,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 981693,Don-Angelo Konadu,2026,NL1,610,False,2,0,0,0,0,0,0,0,0
 981693,Don-Angelo Konadu,2026,ECLQ,610,False,5,1,0,18,0,0,0,0,0
 981693,Don-Angelo Konadu,2026,CCB,5026,False,2,2,0,175,0,0,0,0,0
-981693,Don-Angelo Konadu,2026,BE1,5026,False,13,13,0,1098,8,1,30,14,1
+981693,Don-Angelo Konadu,2026,BE1,5026,False,14,14,0,1188,9,1,33,15,1
 987357,Valentijn van der Velde,2026,U19Q,16341,True,3,0,0,0,0,0,0,0,0
 987357,Valentijn van der Velde,2026,NL2,8817,False,20,0,0,0,0,0,0,0,0
 1233650,Marvyn Muzungu,2026,U19Q,23101,True,3,0,0,0,0,0,0,0,0
@@ -364,7 +366,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1025412,Ryan van de Pavert,2026,NL2,8817,False,17,13,1,1008,0,1,5,0,5
 1025412,Ryan van de Pavert,2026,NL1,133,False,3,1,0,45,0,0,0,0,0
 377468,Anel Ahmedhodzic,2026,NL1,234,False,2,0,1,0,0,0,0,0,0
-377468,Anel Ahmedhodzic,2026,GB2,1132,False,21,11,0,900,0,1,5,0,1
+377468,Anel Ahmedhodzic,2026,GB2,1132,False,22,12,0,990,0,1,5,0,1
 377468,Anel Ahmedhodzic,2026,CGB,1132,False,1,1,0,90,0,0,1,0,0
 388220,Sayfallah Ltaief,2026,POPU,5689,False,1,1,0,81,0,0,0,0,0
 388220,Sayfallah Ltaief,2026,PL1,5689,False,14,11,0,484,0,1,12,4,2
@@ -376,7 +378,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1112524,Emeka Adiele,2026,NL2,17596,False,1,1,0,58,0,0,0,0,1
 1112524,Emeka Adiele,2026,NL1,200,False,2,0,0,0,0,0,0,0,0
 1112524,Emeka Adiele,2026,GBFL,2963,False,3,3,0,270,1,0,3,1,1
-1112524,Emeka Adiele,2026,GB3,2963,False,19,11,0,598,3,1,6,3,0
+1112524,Emeka Adiele,2026,GB3,2963,False,20,12,0,688,3,1,8,4,0
 1112524,Emeka Adiele,2026,FAC,2963,False,2,2,0,180,1,0,1,1,0
 848755,Sven Bouland,2026,NLP,384,False,1,1,0,90,0,0,0,0,0
 848755,Sven Bouland,2026,NL2,384,False,18,18,0,1482,0,0,4,0,2
@@ -385,14 +387,14 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 793099,Stije Resink,2026,NL1,202,False,2,0,2,0,0,0,0,0,0
 793099,Stije Resink,2026,NL1,1090,False,15,0,15,0,0,0,0,0,0
 793099,Stije Resink,2026,EL,1090,False,6,0,6,0,0,0,0,0,0
-503640,Neraysho Kasanwirjo,2026,UCOL,1100,False,6,5,1,383,0,0,1,0,2
-503640,Neraysho Kasanwirjo,2026,NOPO,1100,False,2,2,0,102,0,0,0,0,0
-503640,Neraysho Kasanwirjo,2026,NL1,234,False,3,0,0,0,0,0,0,0,0
 593837,Couhaib Driouech,2026,NLSC,383,False,1,0,1,0,0,0,0,0,0
 593837,Couhaib Driouech,2026,NL1,383,False,3,0,2,0,0,0,0,0,0
 593837,Couhaib Driouech,2026,ES1,940,False,16,10,0,312,0,0,5,1,1
 593837,Couhaib Driouech,2026,EL,940,False,6,4,0,170,0,0,11,1,0
 593837,Couhaib Driouech,2026,CDR,940,False,2,1,0,12,0,0,0,0,0
+503640,Neraysho Kasanwirjo,2026,UCOL,1100,False,6,5,1,383,0,0,1,0,2
+503640,Neraysho Kasanwirjo,2026,NOPO,1100,False,2,2,0,102,0,0,0,0,0
+503640,Neraysho Kasanwirjo,2026,NL1,234,False,3,0,0,0,0,0,0,0,0
 562702,Mees Hilgers,2026,NLP,306,False,2,2,0,33,0,0,0,0,1
 562702,Mees Hilgers,2026,NL1,317,False,3,0,0,0,0,0,0,0,0
 562702,Mees Hilgers,2026,NL1,306,False,13,6,3,361,0,0,3,1,0
@@ -433,7 +435,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 250591,Arno Verschueren,2026,ELQ,317,False,2,0,0,0,0,0,0,0,0
 250591,Arno Verschueren,2026,ECLQ,317,False,4,0,0,0,0,0,0,0,0
 250591,Arno Verschueren,2026,CCB,28643,False,2,2,0,180,2,0,0,0,0
-250591,Arno Verschueren,2026,BE1,28643,False,11,10,1,602,1,4,14,3,0
+250591,Arno Verschueren,2026,BE1,28643,False,12,11,1,692,1,4,15,3,0
 513963,Taylor Booth,2026,NL1,317,False,3,0,0,0,0,0,0,0,0
 513963,Taylor Booth,2026,ELQ,317,False,2,0,0,0,0,0,0,0,0
 513963,Taylor Booth,2026,ECLQ,317,False,4,0,0,0,0,0,0,0,0
@@ -478,7 +480,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 895334,Yarek Gasiorowski,2026,NLSC,383,False,1,1,0,90,0,0,0,0,0
 895334,Yarek Gasiorowski,2026,NLP,383,False,1,1,0,19,0,0,0,0,0
 895334,Yarek Gasiorowski,2026,NL2,9715,False,1,1,0,90,0,0,1,0,0
-895334,Yarek Gasiorowski,2026,NL1,383,False,17,6,0,303,0,0,0,0,0
+895334,Yarek Gasiorowski,2026,NL1,383,False,17,6,1,303,0,0,0,0,0
 895334,Yarek Gasiorowski,2026,FS,9567,True,2,2,0,99,0,0,0,0,0
 895334,Yarek Gasiorowski,2026,CL,383,False,6,4,0,173,0,0,1,0,0
 485584,Anass Salah-Eddine,2026,UCOL,265,False,6,0,6,0,0,0,0,0,0
@@ -517,6 +519,9 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1135623,Fabian Merién,2026,CL,383,False,6,0,0,0,0,0,0,0,0
 942070,Wessel Kuhn,2026,PLIC,9715,False,3,0,3,0,0,0,0,0,0
 942070,Wessel Kuhn,2026,NL2,9715,False,20,0,20,0,0,0,0,0,0
+921306,Eus Waayers,2026,NLP,1435,False,2,0,0,0,0,0,0,0,0
+921306,Eus Waayers,2026,NL1,1435,False,17,3,1,72,0,0,0,0,0
+921306,Eus Waayers,2026,211F,18179,False,4,4,0,298,1,0,0,0,0
 702869,Ismael Saibari,2026,L1,27,False,14,8,6,362,2,3,22,9,0
 702869,Ismael Saibari,2026,FS,3575,True,1,1,0,65,0,0,1,1,0
 702869,Ismael Saibari,2026,DFL,27,False,1,1,0,9,0,0,1,1,0
@@ -530,9 +535,6 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 408574,Joey Veerman,2026,DFL,16,False,1,1,0,27,0,0,0,0,0
 408574,Joey Veerman,2026,DFB,16,False,3,3,0,251,0,1,4,0,1
 408574,Joey Veerman,2026,CL,16,False,6,6,0,510,0,1,5,2,2
-921306,Eus Waayers,2026,NLP,1435,False,2,0,0,0,0,0,0,0,0
-921306,Eus Waayers,2026,NL1,1435,False,17,3,1,72,0,0,0,0,0
-921306,Eus Waayers,2026,211F,18179,False,4,4,0,298,1,0,0,0,0
 900909,Paul Wanner,2026,UNLB,3383,True,2,2,0,113,0,2,2,1,0
 900909,Paul Wanner,2026,NLSC,383,False,1,1,0,27,0,0,0,0,0
 900909,Paul Wanner,2026,NLP,383,False,1,1,0,66,0,0,1,0,0
@@ -559,7 +561,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 987376,Joël van den Berg,2026,U19Q,16341,True,3,0,0,0,0,0,0,0,0
 987376,Joël van den Berg,2026,SSC,9043,False,1,1,0,72,0,0,1,0,0
 987376,Joël van den Berg,2026,SCP,371,False,1,0,0,0,0,0,0,0,0
-987376,Joël van den Berg,2026,SC1,371,False,15,4,0,230,1,0,2,1,0
+987376,Joël van den Berg,2026,SC1,371,False,16,5,0,301,1,0,3,2,0
 987376,Joël van den Berg,2026,PLIC,9715,False,1,0,0,0,0,0,0,0,0
 987376,Joël van den Berg,2026,NLSC,383,False,1,0,0,0,0,0,0,0,0
 987376,Joël van den Berg,2026,NL2,9715,False,3,3,0,264,2,0,8,3,1
@@ -591,13 +593,13 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 397486,Dennis Man,2026,NLP,383,False,1,1,0,24,0,0,0,0,0
 397486,Dennis Man,2026,NL1,383,False,17,6,2,109,0,0,7,2,1
 397486,Dennis Man,2026,CL,383,False,6,1,0,9,0,0,1,0,0
-925862,Esmir Bajraktarevic,2026,UNLB,3446,True,6,6,0,421,1,2,7,3,0
-925862,Esmir Bajraktarevic,2026,NLSC,383,False,1,1,0,14,0,0,2,1,0
-925862,Esmir Bajraktarevic,2026,NLP,383,False,1,1,0,66,0,2,1,0,0
-925862,Esmir Bajraktarevic,2026,NL2,9715,False,1,1,0,90,0,0,1,0,0
-925862,Esmir Bajraktarevic,2026,NL1,383,False,17,13,0,684,1,6,23,6,1
-925862,Esmir Bajraktarevic,2026,CL,383,False,6,4,0,144,0,0,6,2,0
-412932,Myron Boadu,2026,GB2,1010,False,19,11,0,562,3,1,11,4,1
+925862,Esmir Bajraktarević,2026,UNLB,3446,True,6,6,0,421,1,2,7,3,0
+925862,Esmir Bajraktarević,2026,NLSC,383,False,1,1,0,14,0,0,2,1,0
+925862,Esmir Bajraktarević,2026,NLP,383,False,1,1,0,66,0,2,1,0,0
+925862,Esmir Bajraktarević,2026,NL2,9715,False,1,1,0,90,0,0,1,0,0
+925862,Esmir Bajraktarević,2026,NL1,383,False,17,13,0,684,1,6,23,6,1
+925862,Esmir Bajraktarević,2026,CL,383,False,6,4,0,144,0,0,6,2,0
+412932,Myron Boadu,2026,GB2,1010,False,20,12,0,633,4,1,15,6,2
 167329,Alassane Pléa,2026,NLSC,383,False,1,0,0,0,0,0,0,0,0
 167329,Alassane Pléa,2026,NLP,383,False,1,0,1,0,0,0,0,0,0
 167329,Alassane Pléa,2026,NL1,383,False,17,1,16,22,0,1,0,0,0
@@ -605,12 +607,12 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 921345,Tay Abed,2026,ES2,366,False,16,11,0,612,2,1,24,11,1
 921345,Tay Abed,2026,ES1,3368,False,3,0,0,0,0,0,0,0,0
 921345,Tay Abed,2026,CDR,366,False,2,2,0,52,0,0,0,0,0
-42460,Ivan Perisic,2026,UNLA,3556,True,6,5,1,421,2,2,9,4,1
-42460,Ivan Perisic,2026,NLSC,383,False,1,1,0,27,0,0,0,0,1
-42460,Ivan Perisic,2026,NLP,383,False,1,0,1,0,0,0,0,0,0
-42460,Ivan Perisic,2026,NL1,383,False,17,12,4,807,3,1,20,7,2
-42460,Ivan Perisic,2026,CL,383,False,6,6,0,481,1,0,8,2,0
-486604,Vítězslav Jaroš,2026,GB1,31,False,16,0,16,0,0,0,0,0,0
+42460,Ivan Perišić,2026,UNLA,3556,True,6,5,1,421,2,2,9,4,1
+42460,Ivan Perišić,2026,NLSC,383,False,1,1,0,27,0,0,0,0,1
+42460,Ivan Perišić,2026,NLP,383,False,1,0,1,0,0,0,0,0,0
+42460,Ivan Perišić,2026,NL1,383,False,17,12,4,807,3,1,20,7,2
+42460,Ivan Perišić,2026,CL,383,False,6,6,0,481,1,0,8,2,0
+486604,Vítězslav Jaroš,2026,GB1,31,False,17,0,17,0,0,0,0,0,0
 486604,Vítězslav Jaroš,2026,CL,31,False,6,0,6,0,0,0,0,0,0
 486604,Vítězslav Jaroš,2026,CGB,31,False,3,0,3,0,0,0,0,0,0
 990010,Robin van Duiven,2026,ES2,366,False,19,9,0,311,0,0,1,1,0
@@ -630,7 +632,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1012732,Aymean El Hani,2026,NL1,610,False,9,0,0,0,0,0,0,0,0
 559327,Youri Baas,2026,UCOL,610,False,6,6,0,445,0,1,3,1,0
 559327,Youri Baas,2026,NLP,610,False,1,0,0,0,0,0,0,0,0
-559327,Youri Baas,2026,NL1,610,False,17,15,0,1255,1,1,12,1,3
+559327,Youri Baas,2026,NL1,610,False,17,15,1,1255,1,1,12,1,3
 559327,Youri Baas,2026,ECLQ,610,False,6,3,0,225,1,0,2,2,0
 987366,Aaron Bouwman,2026,UCOL,610,False,6,4,0,282,1,0,2,1,0
 987366,Aaron Bouwman,2026,U19Q,16341,True,3,0,0,0,0,0,0,0,0
@@ -646,19 +648,19 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 468309,Lucas Rosa,2026,NLP,610,False,1,0,0,0,0,0,0,0,0
 468309,Lucas Rosa,2026,NL1,610,False,17,13,0,1125,0,2,10,2,4
 468309,Lucas Rosa,2026,ECLQ,610,False,6,4,0,282,0,1,1,0,1
-331560,Takehiro Tomiyasu,2026,GB1,873,False,16,4,5,190,0,0,0,0,0
+331560,Takehiro Tomiyasu,2026,GB1,873,False,17,4,5,190,0,0,0,0,0
 331560,Takehiro Tomiyasu,2026,EL,873,False,6,1,3,58,0,0,0,0,0
 331560,Takehiro Tomiyasu,2026,CGB,873,False,3,1,1,90,0,0,0,0,0
-355816,Ko Itakura,2026,NL1,610,False,2,0,1,0,0,0,0,0,0
-355816,Ko Itakura,2026,L1,18,False,14,8,4,467,0,0,6,2,1
-355816,Ko Itakura,2026,FS,3435,True,6,4,2,244,0,0,0,0,0
-355816,Ko Itakura,2026,ECLQ,610,False,4,0,4,0,0,0,0,0,0
-355816,Ko Itakura,2026,DFB,18,False,3,3,0,136,1,0,3,2,0
 701055,Anton Gaaei,2026,UNLA,3436,True,4,1,0,14,0,0,0,0,0
 701055,Anton Gaaei,2026,UCOL,610,False,6,3,3,133,0,0,2,0,1
 701055,Anton Gaaei,2026,NLP,610,False,1,1,0,90,1,1,3,1,0
 701055,Anton Gaaei,2026,NL1,610,False,17,7,5,564,0,0,14,2,3
 701055,Anton Gaaei,2026,ECLQ,610,False,6,3,0,258,1,0,4,1,1
+355816,Ko Itakura,2026,NL1,610,False,2,0,1,0,0,0,0,0,0
+355816,Ko Itakura,2026,L1,18,False,14,8,4,467,0,0,6,2,1
+355816,Ko Itakura,2026,FS,3435,True,6,4,2,244,0,0,0,0,0
+355816,Ko Itakura,2026,ECLQ,610,False,4,0,4,0,0,0,0,0,0
+355816,Ko Itakura,2026,DFB,18,False,3,3,0,136,1,0,3,2,0
 339328,Owen Wijndal,2026,UCOL,610,False,6,3,2,233,1,1,3,2,0
 339328,Owen Wijndal,2026,NLP,610,False,1,0,1,0,0,0,0,0,0
 339328,Owen Wijndal,2026,NL1,610,False,17,9,3,675,0,1,3,0,1
@@ -666,12 +668,13 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 987355,Lucas Jetten,2026,U19Q,16341,True,3,0,0,0,0,0,0,0,0
 987355,Lucas Jetten,2026,NLP,133,False,2,2,0,128,0,0,3,0,0
 987355,Lucas Jetten,2026,NL1,133,False,17,6,0,350,0,0,2,0,1
-987355,Lucas Jetten,2026,211F,20303,False,5,2,0,150,0,0,0,0,0
+987355,Lucas Jetten,2026,211F,20303,False,7,3,0,240,0,0,0,0,0
 470394,Kenneth Taylor,2026,UNLA,3379,True,4,1,0,23,0,0,1,0,0
+470394,Kenneth Taylor,2026,SCI,398,False,1,1,0,69,0,0,0,0,0
 470394,Kenneth Taylor,2026,IT1,398,False,16,13,2,1034,2,3,13,4,2
 470394,Kenneth Taylor,2026,CIT,398,False,1,1,0,90,0,0,4,1,0
 1111063,Sean Steur,2026,U19Q,16341,True,3,0,0,0,0,0,0,0,0
-1111063,Sean Steur,2026,GB1,762,False,16,9,0,375,0,0,1,0,0
+1111063,Sean Steur,2026,GB1,762,False,17,9,0,375,0,0,1,0,0
 1111063,Sean Steur,2026,CGB,762,False,3,3,0,75,0,0,0,0,1
 1070408,Mylo van der Lans,2026,U19Q,16341,True,3,0,0,0,0,0,0,0,0
 1070408,Mylo van der Lans,2026,NL2,8817,False,20,14,0,880,0,0,2,1,1
@@ -685,6 +688,10 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 930571,Oscar Gloukh,2026,NLP,610,False,1,0,0,0,0,0,0,0,0
 930571,Oscar Gloukh,2026,NL1,610,False,17,17,0,1122,1,9,44,15,3
 930571,Oscar Gloukh,2026,ECLQ,610,False,6,5,0,303,4,0,11,6,0
+559324,Youri Regeer,2026,NL1,610,False,3,2,1,151,0,0,2,1,1
+559324,Youri Regeer,2026,L1,86,False,13,12,1,975,0,0,8,3,2
+559324,Youri Regeer,2026,ECLQ,610,False,6,6,0,428,0,1,3,2,1
+559324,Youri Regeer,2026,DFB,86,False,1,1,0,90,0,1,2,1,0
 1194905,Abdellah Ouazane,2026,UCOL,610,False,6,6,0,347,1,2,13,6,1
 1194905,Abdellah Ouazane,2026,NLP,610,False,1,1,0,71,0,0,3,0,0
 1194905,Abdellah Ouazane,2026,NL2,8817,False,20,0,0,0,0,0,0,0,0
@@ -692,10 +699,6 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1194905,Abdellah Ouazane,2026,FS,3575,True,1,0,0,0,0,0,0,0,0
 1194905,Abdellah Ouazane,2026,ECLQ,610,False,6,5,0,175,0,3,5,3,0
 1194905,Abdellah Ouazane,2026,AFCQ,3575,True,4,3,0,81,1,0,2,2,0
-559324,Youri Regeer,2026,NL1,610,False,3,2,1,151,0,0,2,1,1
-559324,Youri Regeer,2026,L1,86,False,13,12,1,975,0,0,8,3,2
-559324,Youri Regeer,2026,ECLQ,610,False,6,6,0,428,0,1,3,2,1
-559324,Youri Regeer,2026,DFB,86,False,1,1,0,90,0,1,2,1,0
 203938,Branco van den Boomen,2026,U17Q,10933,True,3,0,0,0,0,0,0,0,0
 203938,Branco van den Boomen,2026,FS,10933,True,4,0,0,0,0,0,0,0,0
 203938,Branco van den Boomen,2026,FRC,1420,False,1,1,0,28,0,0,0,0,0
@@ -713,7 +716,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1242209,Mohamed Abdalla,2026,ECLQ,610,False,6,1,0,1,1,0,1,1,0
 845289,James McConnell,2026,GBFL,9252,False,3,3,0,236,0,0,5,2,1
 845289,James McConnell,2026,GB21,9252,False,2,1,0,61,0,0,0,0,1
-845289,James McConnell,2026,GB1,31,False,16,2,0,2,0,0,0,0,0
+845289,James McConnell,2026,GB1,31,False,17,2,0,2,0,0,0,0,0
 845289,James McConnell,2026,CL,31,False,6,1,0,9,0,0,0,0,0
 845289,James McConnell,2026,CGB,31,False,3,3,0,197,1,1,2,1,2
 182932,Davy Klaassen,2026,UCOL,610,False,6,5,0,310,2,0,11,4,1
@@ -726,7 +729,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1088697,Jinairo Johnson,2026,NL2,8817,False,20,12,0,349,0,0,12,3,1
 1025408,Tijn Peters,2026,NL2,8817,False,20,17,0,999,0,1,7,3,1
 473169,Brian Brobbey,2026,UNLA,3379,True,1,1,0,35,0,0,0,0,0
-473169,Brian Brobbey,2026,GB1,289,False,16,9,7,668,3,1,17,7,2
+473169,Brian Brobbey,2026,GB1,289,False,17,9,8,668,3,1,17,7,2
 473169,Brian Brobbey,2026,EL,289,False,6,2,3,49,0,0,2,1,0
 473169,Brian Brobbey,2026,CGB,289,False,3,1,0,20,0,0,0,0,0
 748804,Mika Godts,2026,UNLA,3382,True,6,6,0,280,1,0,7,2,0
@@ -745,15 +748,15 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1162160,Maher Carrizo,2026,DK1,190,False,13,4,1,93,1,0,4,1,0
 624942,Raúl Moro,2026,ES1,331,False,17,14,1,696,0,2,16,4,1
 624942,Raúl Moro,2026,CDR,331,False,3,2,0,99,0,2,2,0,0
-131996,Bertrand Traoré,2026,GB2,543,False,17,4,0,50,0,0,4,2,0
+131996,Bertrand Traoré,2026,GB2,543,False,18,4,0,50,0,0,4,2,0
 131996,Bertrand Traoré,2026,CGB,543,False,1,1,0,16,0,0,0,0,0
 283196,Kasper Dolberg,2026,UCOL,610,False,6,0,6,0,0,0,0,0,0
 283196,Kasper Dolberg,2026,NLP,610,False,1,0,1,0,0,0,0,0,0
 283196,Kasper Dolberg,2026,NL1,610,False,17,6,10,329,2,3,16,3,0
 283196,Kasper Dolberg,2026,ECLQ,610,False,6,3,0,194,1,0,8,5,0
-374326,Oliver Edvardsen,2026,UCOL,610,False,6,2,2,77,0,1,2,1,0
+374326,Oliver Edvardsen,2026,UCOL,610,False,6,2,3,77,0,1,2,1,0
 374326,Oliver Edvardsen,2026,NLP,610,False,1,0,0,0,0,0,0,0,0
-374326,Oliver Edvardsen,2026,NL1,610,False,17,7,3,185,1,0,2,1,0
+374326,Oliver Edvardsen,2026,NL1,610,False,17,7,4,185,1,0,2,1,0
 374326,Oliver Edvardsen,2026,ECLQ,610,False,6,4,0,188,1,1,4,2,0
 129554,Steven Berghuis,2026,UCOL,610,False,6,1,4,31,1,0,1,1,0
 129554,Steven Berghuis,2026,NLP,610,False,1,1,0,61,1,1,3,2,0
@@ -772,7 +775,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1155804,Emre Ünüvar,2026,U19Q,16341,True,3,2,0,132,1,0,0,0,0
 1155804,Emre Ünüvar,2026,NL2,8817,False,20,18,0,1369,11,1,48,23,1
 1155804,Emre Ünüvar,2026,FS,16341,True,4,1,0,80,1,0,0,0,0
-381469,Steven Benda,2026,GB1,703,False,16,0,0,0,0,0,0,0,0
+381469,Steven Benda,2026,GB1,703,False,17,0,0,0,0,0,0,0,0
 381469,Steven Benda,2026,CGB,703,False,1,0,0,0,0,0,0,0,0
 196829,Timon Wellenreuther,2026,L2,82,False,16,9,7,810,0,0,0,0,2
 196829,Timon Wellenreuther,2026,DFB,82,False,2,1,1,90,0,1,0,0,0
@@ -811,7 +814,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 593862,Thomas Beelen,2026,NL1,234,False,17,0,17,0,0,0,0,0,0
 593862,Thomas Beelen,2026,CL,234,False,6,0,6,0,0,0,0,0,0
 313094,Jordan Lotomba,2026,SCP,371,False,1,1,0,10,0,0,0,0,0
-313094,Jordan Lotomba,2026,SC1,371,False,15,1,0,8,0,0,0,0,1
+313094,Jordan Lotomba,2026,SC1,371,False,16,1,0,8,0,0,0,0,1
 313094,Jordan Lotomba,2026,NL1,234,False,4,2,0,34,0,1,0,0,0
 313094,Jordan Lotomba,2026,EL,371,False,6,2,0,74,0,0,1,0,0
 369554,Mats Deijl,2026,NLP,234,False,1,1,0,14,0,0,0,0,0
@@ -826,10 +829,10 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 257987,Bart Nieuwkoop,2026,NLP,234,False,1,0,1,0,0,0,0,0,0
 257987,Bart Nieuwkoop,2026,NL1,234,False,17,0,17,0,0,0,0,0,0
 257987,Bart Nieuwkoop,2026,CL,234,False,6,0,6,0,0,0,0,0,0
-737254,Hakeem Agboluaje,2026,211F,24366,False,14,6,0,306,0,0,0,0,0
+737254,Hakeem Agboluaje,2026,211F,24366,False,14,7,0,373,0,0,0,0,0
 737254,Hakeem Agboluaje,2026,19YL,62101,False,2,2,0,97,0,0,0,0,1
 420213,Quinten Timber,2026,UNLA,3379,True,6,5,0,183,0,0,2,0,1
-420213,Quinten Timber,2026,GB1,873,False,14,10,0,601,0,2,9,2,0
+420213,Quinten Timber,2026,GB1,873,False,15,10,0,601,0,2,9,2,0
 420213,Quinten Timber,2026,FR1,244,False,2,1,1,45,0,0,0,0,0
 420213,Quinten Timber,2026,EL,873,False,6,5,0,369,0,1,3,1,1
 420213,Quinten Timber,2026,CGB,873,False,3,2,0,144,1,0,1,1,1
@@ -850,7 +853,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 365394,In-beom Hwang,2026,POSU,720,False,1,1,0,17,0,0,1,1,0
 365394,In-beom Hwang,2026,POPO,720,False,2,2,0,155,0,2,0,0,0
 365394,In-beom Hwang,2026,POCP,720,False,1,1,0,90,0,0,1,1,0
-365394,In-beom Hwang,2026,PO1,720,False,14,10,0,368,1,1,3,1,3
+365394,In-beom Hwang,2026,PO1,720,False,15,10,0,368,1,1,3,1,3
 365394,In-beom Hwang,2026,FS,3589,True,6,4,0,291,0,0,3,2,1
 365394,In-beom Hwang,2026,CL,720,False,6,5,0,115,0,1,1,0,0
 384461,Jakub Moder,2026,NLP,234,False,1,0,0,0,0,0,0,0,0
@@ -871,9 +874,9 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 595247,Shiloh 't Zand,2026,CNLA,15359,True,4,3,0,254,0,0,0,0,0
 1208996,Arman Nahany,2026,U19Q,16341,True,6,5,0,292,0,0,0,0,1
 1208996,Arman Nahany,2026,FS,16341,True,4,4,0,264,0,0,0,0,0
-1208996,Arman Nahany,2026,211F,24366,False,14,13,0,1065,3,3,0,0,1
+1208996,Arman Nahany,2026,211F,24366,False,14,14,0,1145,3,3,0,0,1
 1208996,Arman Nahany,2026,19YL,62101,False,6,5,0,389,0,0,0,0,1
-1379545,Ilai Grootfaam,2026,U17Q,10933,True,3,3,0,135,2,1,13,3,0
+1379545,Ilai Grootfaam,2026,U17Q,10933,True,3,3,0,135,2,0,13,3,0
 1379545,Ilai Grootfaam,2026,NLJV,2862,False,14,14,0,1088,8,7,0,0,0
 1379545,Ilai Grootfaam,2026,FS,10933,True,4,3,0,163,2,0,1,0,0
 1379545,Ilai Grootfaam,2026,19YL,62101,False,6,4,0,191,0,1,2,1,0
@@ -893,7 +896,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 464598,Casper Tengstedt,2026,NL1,234,False,4,0,0,0,0,0,0,0,0
 464598,Casper Tengstedt,2026,FRC,415,False,1,1,0,90,0,0,0,0,0
 464598,Casper Tengstedt,2026,FR1,415,False,12,12,0,945,6,2,38,15,0
-343463,Cyle Larin,2026,GB2,180,False,22,18,4,1231,11,0,51,19,4
+343463,Cyle Larin,2026,GB2,180,False,23,19,4,1321,11,1,59,21,4
 343463,Cyle Larin,2026,FS,3510,True,2,1,0,76,0,1,4,1,1
 343463,Cyle Larin,2026,CGB,180,False,2,2,0,39,1,0,3,2,0
 479649,Gonçalo Borges,2026,NLP,234,False,1,1,0,51,1,0,3,3,0
@@ -965,7 +968,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 936294,Rion Ichihara,2026,NLP,1090,False,1,1,0,90,0,0,1,1,0
 936294,Rion Ichihara,2026,NL2,11368,False,18,7,0,585,0,0,1,0,0
 936294,Rion Ichihara,2026,NL1,1090,False,17,2,0,69,0,0,0,0,0
-936294,Rion Ichihara,2026,FS,29810,True,2,2,0,135,0,0,0,0,0
+936294,Rion Ichihara,2026,FS,29810,True,3,2,0,135,0,0,0,0,0
 936294,Rion Ichihara,2026,EL,1090,False,6,2,0,13,0,0,0,0,0
 1008564,Billy van Duijl,2026,NLSC,1090,False,1,1,0,45,0,0,0,0,0
 1008564,Billy van Duijl,2026,NLP,133,False,2,1,0,90,0,0,1,0,0
@@ -997,6 +1000,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 104223,Jordy Clasie,2026,NL1,1090,False,17,13,2,689,2,0,6,2,1
 104223,Jordy Clasie,2026,EL,1090,False,6,3,1,193,0,0,3,0,0
 929133,Rio Robbemond,2026,NL2,11368,False,20,18,0,1379,3,1,22,9,4
+718303,Ernest Poku,2026,TRP,114,False,1,1,0,90,0,0,0,0,0
 718303,Ernest Poku,2026,TR1,114,False,14,9,1,309,1,1,5,3,0
 718303,Ernest Poku,2026,ELQ,114,False,1,0,1,0,0,0,0,0,0
 718303,Ernest Poku,2026,EL,114,False,6,4,0,178,1,1,3,2,0
@@ -1004,7 +1008,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 552655,Troy Parrott,2026,UNLB,3509,True,6,6,0,501,6,0,21,13,0
 552655,Troy Parrott,2026,NLSC,1090,False,1,1,0,45,0,0,2,0,0
 552655,Troy Parrott,2026,NL1,1090,False,2,1,1,33,0,0,1,0,0
-552655,Troy Parrott,2026,ES1,150,False,16,13,1,473,2,1,13,4,0
+552655,Troy Parrott,2026,ES1,150,False,17,14,1,491,2,1,14,4,0
 552655,Troy Parrott,2026,CL,150,False,6,6,0,398,1,0,9,2,0
 552655,Troy Parrott,2026,CDR,150,False,3,2,0,134,0,1,4,1,0
 702447,Nick Twisk,2026,ELQ,920,False,2,2,0,71,0,0,0,0,0
@@ -1199,9 +1203,9 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 942063,Justin Eversen,2026,NL2,17596,False,20,0,0,0,0,0,0,0,0
 541134,Souffian El Karouani,2026,SAKC,26069,False,1,0,1,0,0,0,0,0,0
 541134,Souffian El Karouani,2026,SA1,26069,False,4,0,4,0,0,0,0,0,0
-541134,Souffian El Karouani,2026,POPO,294,False,2,1,0,90,0,0,2,2,0
+541134,Souffian El Karouani,2026,POPO,294,False,2,1,0,90,0,1,2,2,0
 541134,Souffian El Karouani,2026,POCP,294,False,1,1,0,90,0,0,2,2,0
-541134,Souffian El Karouani,2026,PO1,294,False,11,2,0,17,0,0,0,0,0
+541134,Souffian El Karouani,2026,PO1,294,False,12,2,0,17,0,0,0,0,0
 541134,Souffian El Karouani,2026,FS,3575,True,1,0,0,0,0,0,0,0,0
 541134,Souffian El Karouani,2026,EL,294,False,6,6,0,401,0,1,5,2,2
 541134,Souffian El Karouani,2026,AFCQ,3575,True,4,2,0,111,0,0,0,0,0
@@ -1211,8 +1215,8 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 314915,Siebe Horemans,2026,NL1,200,False,17,16,0,1183,0,0,9,1,2
 482141,Mike Eerdhuijzen,2026,NL1,200,False,2,2,0,135,0,0,3,1,0
 482141,Mike Eerdhuijzen,2026,CCB,354,False,2,1,1,74,0,0,0,0,1
-482141,Mike Eerdhuijzen,2026,BE1,354,False,13,10,1,776,0,0,9,2,2
-457341,Derry Murkin,2026,GB2,22,False,22,0,22,0,0,0,0,0,0
+482141,Mike Eerdhuijzen,2026,BE1,354,False,14,11,1,777,0,0,9,2,2
+457341,Derry Murkin,2026,GB2,22,False,23,0,23,0,0,0,0,0,0
 457341,Derry Murkin,2026,CGB,22,False,1,0,1,0,0,0,0,0,0
 422932,Niklas Vesterlund,2026,NLP,200,False,2,2,0,171,0,0,0,0,0
 422932,Niklas Vesterlund,2026,NL1,200,False,17,14,1,1010,0,2,3,2,0
@@ -1242,9 +1246,9 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 400548,Victor Jensen,2026,NL1,200,False,17,0,16,0,0,0,0,0,0
 361066,Davy van den Berg,2026,NLP,200,False,2,1,0,45,0,0,1,0,0
 361066,Davy van den Berg,2026,NL1,200,False,17,15,0,825,0,2,9,2,2
-406609,Can Bozdogan,2026,TRP,126,False,1,0,1,0,0,0,0,0,0
+406609,Can Bozdogan,2026,TRP,126,False,2,0,2,0,0,0,0,0,0
 406609,Can Bozdogan,2026,TR1,126,False,13,3,8,51,0,1,0,0,0
-686845,Zidane Iqbal,2026,SC1,1519,False,13,13,0,1072,2,0,17,7,4
+686845,Zidane Iqbal,2026,SC1,1519,False,14,14,0,1140,2,0,18,7,4
 686845,Zidane Iqbal,2026,NL1,200,False,4,2,0,57,0,0,0,0,0
 686845,Zidane Iqbal,2026,FS,3560,True,2,2,0,117,0,0,0,0,0
 738475,Oualid Agougil,2026,NLP,200,False,2,2,0,126,0,1,2,0,0
@@ -1305,7 +1309,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 340460,Philippe Sandler,2026,EL,467,False,6,2,4,88,0,0,0,0,0
 340460,Philippe Sandler,2026,CLQ,467,False,4,2,2,108,0,0,0,0,0
 620317,Brayann Pereira,2026,NL1,467,False,3,3,0,190,0,0,3,0,1
-620317,Brayann Pereira,2026,GB2,984,False,19,12,0,960,0,0,3,0,4
+620317,Brayann Pereira,2026,GB2,984,False,20,12,0,960,0,0,3,0,4
 620317,Brayann Pereira,2026,CLQ,467,False,4,4,0,264,0,0,0,0,2
 241477,Thomas Ouwejan,2026,NL1,467,False,3,0,0,0,0,0,0,0,0
 241477,Thomas Ouwejan,2026,JAPC,23568,False,3,2,0,124,0,0,0,0,0
@@ -1313,7 +1317,8 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 241477,Thomas Ouwejan,2026,CLQ,467,False,4,0,0,0,0,0,0,0,0
 241477,Thomas Ouwejan,2026,ACL2,23568,False,6,2,0,92,0,0,2,0,0
 163847,Eli Dasa,2026,UNLB,5547,True,6,6,0,183,0,1,1,0,1
-163847,Eli Dasa,2026,ISR1,1064,False,9,8,0,470,0,1,2,0,2
+163847,Eli Dasa,2026,ISR1,1064,False,10,8,0,470,0,1,2,0,2
+163847,Eli Dasa,2026,ISPO,1064,False,1,1,0,45,0,0,0,0,0
 104597,Bram Nuytinck,2026,NLP,467,False,1,0,1,0,0,0,0,0,0
 104597,Bram Nuytinck,2026,NL1,467,False,17,5,11,251,0,0,1,0,0
 104597,Bram Nuytinck,2026,EL,467,False,6,1,5,11,0,0,0,0,0
@@ -1332,31 +1337,31 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 926389,Noé Lebreton,2026,FS,9323,True,2,1,0,74,0,0,2,1,0
 926389,Noé Lebreton,2026,EL,467,False,6,6,0,528,1,0,14,5,3
 926389,Noé Lebreton,2026,CLQ,467,False,4,4,0,375,0,0,7,1,1
-526566,Darko Nejašmić,2026,NLP,467,False,1,0,0,0,0,0,0,0,0
-526566,Darko Nejašmić,2026,NL1,467,False,17,14,2,1157,1,1,11,5,0
+526566,Darko Nejašmić,2026,NLP,467,False,1,0,1,0,0,0,0,0,0
+526566,Darko Nejašmić,2026,NL1,467,False,17,14,3,1157,1,1,11,5,0
 526566,Darko Nejašmić,2026,EL,467,False,6,5,0,450,0,1,3,1,0
 526566,Darko Nejašmić,2026,CLQ,467,False,4,4,0,345,0,0,1,0,0
 670116,Isak Hansen-Aarøen,2026,NLP,467,False,1,1,0,18,0,0,0,0,0
 670116,Isak Hansen-Aarøen,2026,NL1,467,False,17,3,0,156,0,0,0,0,1
 670116,Isak Hansen-Aarøen,2026,EL,467,False,6,0,6,0,0,0,0,0,0
 670116,Isak Hansen-Aarøen,2026,CLQ,467,False,4,2,0,44,0,0,0,0,0
-455127,Willum Thór Willumsson,2026,NLP,467,False,1,1,0,90,1,1,2,1,0
-455127,Willum Thór Willumsson,2026,NL1,467,False,17,11,0,264,1,1,5,2,1
-455127,Willum Thór Willumsson,2026,EL,467,False,6,5,0,259,0,0,5,0,1
-455127,Willum Thór Willumsson,2026,CLQ,467,False,4,2,0,29,0,0,1,0,1
+455127,Willum Þór Willumsson,2026,NLP,467,False,1,1,0,90,1,1,2,1,0
+455127,Willum Þór Willumsson,2026,NL1,467,False,17,11,0,264,1,1,5,2,1
+455127,Willum Þór Willumsson,2026,EL,467,False,6,5,0,259,0,0,5,0,1
+455127,Willum Þór Willumsson,2026,CLQ,467,False,4,2,0,29,0,0,1,0,1
 76326,Tjaronn Chery,2026,NLP,467,False,1,0,1,0,0,0,0,0,0
 76326,Tjaronn Chery,2026,NL1,467,False,17,12,2,1024,4,2,35,14,0
 76326,Tjaronn Chery,2026,EL,467,False,6,6,0,478,3,2,18,7,0
 76326,Tjaronn Chery,2026,CLQ,467,False,4,4,0,337,0,0,13,5,0
 814533,Argyris Darelas,2026,GRS2,5572,False,16,0,16,0,0,0,0,0,0
-814533,Argyris Darelas,2026,GRP,5572,False,5,0,4,0,0,0,0,0,0
+814533,Argyris Darelas,2026,GRP,5572,False,6,0,5,0,0,0,0,0,0
 775984,Merijn van de Wiel,2026,NLP,467,False,1,0,0,0,0,0,0,0,0
 775984,Merijn van de Wiel,2026,NLBP,11154,False,2,2,0,180,0,0,0,0,0
 775984,Merijn van de Wiel,2026,NL1,467,False,17,0,0,0,0,0,0,0,0
 775984,Merijn van de Wiel,2026,EL,467,False,6,0,0,0,0,0,0,0,0
 775984,Merijn van de Wiel,2026,CLQ,467,False,4,0,0,0,0,0,0,0,0
 864112,Başar Önal,2026,FRC,1082,False,1,1,0,20,0,0,2,0,0
-864112,Başar Önal,2026,FR5D,12765,False,1,1,0,62,0,0,0,0,0
+864112,Başar Önal,2026,FR5D,12765,False,5,2,0,152,1,0,0,0,0
 864112,Başar Önal,2026,FR1,1082,False,14,5,0,230,0,0,2,1,1
 864112,Başar Önal,2026,CL,1082,False,6,3,0,30,0,0,1,0,0
 1052803,Sam de Laat,2026,NLP,467,False,1,0,0,0,0,0,0,0,0
@@ -1366,7 +1371,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1052803,Sam de Laat,2026,CLQ,467,False,4,0,0,0,0,0,0,0,0
 1144627,Kento Shiogai,2026,L2,82,False,16,11,4,320,1,0,11,5,2
 1144627,Kento Shiogai,2026,FS,3435,True,4,3,0,23,1,0,0,0,0
-1144627,Kento Shiogai,2026,FS,29810,True,2,2,0,168,0,0,3,2,0
+1144627,Kento Shiogai,2026,FS,29810,True,3,2,1,168,0,0,3,2,0
 1144627,Kento Shiogai,2026,DFB,82,False,2,2,0,188,2,0,7,4,1
 747016,Sami Ouaissa,2026,NLP,383,False,1,0,1,0,0,0,0,0,0
 747016,Sami Ouaissa,2026,NL2,9715,False,1,1,0,45,0,0,0,0,0
@@ -1374,7 +1379,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 747016,Sami Ouaissa,2026,NL1,383,False,13,0,13,0,0,0,0,0,0
 747016,Sami Ouaissa,2026,CLQ,467,False,4,2,2,100,0,0,2,1,0
 747016,Sami Ouaissa,2026,CL,383,False,6,0,5,0,0,0,0,0,0
-485582,Sontje Hansen,2026,TRP,2832,False,2,1,1,70,1,0,0,0,0
+485582,Sontje Hansen,2026,TRP,2832,False,3,2,1,134,2,2,0,0,1
 485582,Sontje Hansen,2026,TR1,2832,False,15,10,4,234,1,0,4,2,3
 485582,Sontje Hansen,2026,GB2,641,False,1,0,0,0,0,0,0,0,0
 485582,Sontje Hansen,2026,CGB,641,False,1,0,0,0,0,0,0,0,0
@@ -1472,7 +1477,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1275103,Kirayno Schaken,2026,NL1,306,False,7,0,0,0,0,0,0,0,0
 1466250,Clayton Bonevacia,2026,NLBP,24368,False,1,1,0,76,2,0,0,0,0
 387197,Etienne Vaessen,2026,NLP,202,False,1,1,0,90,0,0,0,0,0
-387197,Etienne Vaessen,2026,NL1,202,False,17,15,1,1348,0,2,0,0,2
+387197,Etienne Vaessen,2026,NL1,202,False,17,15,2,1348,0,2,0,0,2
 387197,Etienne Vaessen,2026,CNLA,15359,True,4,4,0,360,0,0,0,0,0
 215551,Hidde Jurjus,2026,NLP,724,False,1,0,0,0,0,0,0,0,0
 215551,Hidde Jurjus,2026,NL2,724,False,20,12,0,1050,0,0,0,0,0
@@ -1526,7 +1531,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1030009,Yénio Holder,2026,NLBP,14725,False,1,1,0,49,0,0,0,0,1
 1030009,Yénio Holder,2026,211F,14725,False,14,13,0,811,4,0,0,0,1
 671737,David van der Werff,2026,NLP,202,False,1,1,0,90,0,0,0,0,1
-671737,David van der Werff,2026,NL1,202,False,17,13,2,998,2,3,29,12,3
+671737,David van der Werff,2026,NL1,202,False,17,13,4,998,2,3,29,12,3
 464444,Brynjólfur Willumsson,2026,UNLC,3574,True,6,4,0,174,1,0,8,3,0
 464444,Brynjólfur Willumsson,2026,NLP,202,False,1,1,0,90,0,0,4,1,0
 464444,Brynjólfur Willumsson,2026,NL1,202,False,17,17,0,1374,12,1,48,25,1
@@ -1561,11 +1566,12 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1255744,Lushendry Martes,2026,NLP,468,False,1,1,0,46,0,0,0,0,0
 1255744,Lushendry Martes,2026,NL1,468,False,16,15,0,1189,2,0,12,6,4
 1255744,Lushendry Martes,2026,FS,16341,True,4,3,0,202,0,0,0,0,1
-412937,Shurandy Sambo,2026,GB2,1132,False,22,0,0,0,0,0,0,0,0
+412937,Shurandy Sambo,2026,GB21,24214,False,2,1,0,45,0,0,0,0,0
+412937,Shurandy Sambo,2026,GB2,1132,False,23,0,0,0,0,0,0,0,0
 412937,Shurandy Sambo,2026,CNNF,32364,True,2,2,0,180,0,0,0,0,0
 412937,Shurandy Sambo,2026,CNLA,32364,True,4,4,0,303,0,0,0,0,0
 412937,Shurandy Sambo,2026,CGB,1132,False,2,0,0,0,0,0,0,0,0
-412937,Shurandy Sambo,2026,21PL,24214,False,1,1,0,45,0,0,1,0,0
+412937,Shurandy Sambo,2026,21PL,24214,False,2,1,0,45,0,0,1,0,0
 627069,Teo Quintero,2026,NLP,468,False,1,1,0,90,0,0,3,0,0
 627069,Teo Quintero,2026,NL1,468,False,16,9,4,247,0,0,5,1,0
 627069,Teo Quintero,2026,FS,3504,True,4,1,1,90,0,0,1,1,0
@@ -1609,17 +1615,17 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 134999,Jens Toornstra,2026,NL1,468,False,16,11,0,578,2,1,9,5,1
 1024693,Younes Jaber el Meftahi,2026,NTD,8621,False,3,2,0,180,0,1,0,0,0
 1024693,Younes Jaber el Meftahi,2026,NLP,724,False,1,1,0,16,0,0,2,1,0
-1024693,Younes Jaber el Meftahi,2026,NL2,724,False,16,11,0,796,3,5,25,7,0
+1024693,Younes Jaber el Meftahi,2026,NL2,724,False,16,11,4,796,3,5,25,7,0
 1024693,Younes Jaber el Meftahi,2026,NL1,468,False,4,0,0,0,0,0,0,0,0
-272206,Tobias Lauritsen,2026,IT2,1038,False,18,11,6,480,0,2,14,8,0
+272206,Tobias Lauritsen,2026,IT2,1038,False,19,12,6,485,0,2,14,8,0
 272206,Tobias Lauritsen,2026,CIT,1038,False,1,1,0,61,0,0,0,0,0
 679597,Casper Terho,2026,NLP,468,False,1,1,0,74,0,0,0,0,0
 679597,Casper Terho,2026,NL1,468,False,16,10,0,442,1,0,13,4,1
 818445,Milan Zonneveld,2026,NLP,468,False,1,1,0,120,2,0,7,3,0
 818445,Milan Zonneveld,2026,NL1,468,False,16,16,0,1140,9,2,41,16,2
-381349,Nökkvi Thórisson,2026,NLP,1434,False,1,1,0,90,0,0,4,1,0
-381349,Nökkvi Thórisson,2026,NL1,468,False,3,3,0,209,1,1,8,4,0
-381349,Nökkvi Thórisson,2026,NL1,1434,False,15,12,1,724,1,1,22,9,1
+381349,Nökkvi Þórisson,2026,NLP,1434,False,1,1,0,90,0,0,4,1,0
+381349,Nökkvi Þórisson,2026,NL1,468,False,3,3,0,209,1,1,8,4,0
+381349,Nökkvi Þórisson,2026,NL1,1434,False,15,12,1,724,1,1,22,9,1
 943592,Jelani Seedorf,2026,NLP,1434,False,1,1,0,12,0,0,1,0,0
 943592,Jelani Seedorf,2026,NL1,1434,False,17,11,4,507,0,0,12,1,1
 361082,Jasper Schendelaar,2026,NLP,1269,False,1,0,0,0,0,0,0,0,0
@@ -1631,7 +1637,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 933570,Duke Verduin,2026,NL1,1269,False,17,0,0,0,0,0,0,0,0
 933570,Duke Verduin,2026,211F,20300,False,9,3,0,270,0,0,0,0,1
 938377,Len Bakker,2026,NLBP,20300,False,2,0,0,0,0,0,0,0,0
-938377,Len Bakker,2026,NL1,1269,False,3,0,0,0,0,0,0,0,0
+938377,Len Bakker,2026,NL1,1269,False,4,0,0,0,0,0,0,0,0
 938377,Len Bakker,2026,211F,20300,False,14,8,0,720,0,0,0,0,0
 1270654,Nick Dobben,2026,NLJV,15587,False,14,3,0,270,0,0,0,0,0
 1270654,Nick Dobben,2026,NLJB,15587,False,1,1,0,90,0,0,0,0,0
@@ -1643,14 +1649,14 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 542858,Simon Graves,2026,NL1,1269,False,17,15,0,1338,0,1,8,0,1
 656800,Tristan Gooijer,2026,NL2,8817,False,3,0,0,0,0,0,0,0,0
 656800,Tristan Gooijer,2026,CCB,5026,False,2,2,0,50,0,0,0,0,0
-656800,Tristan Gooijer,2026,BE1,5026,False,12,10,0,402,0,0,2,0,1
+656800,Tristan Gooijer,2026,BE1,5026,False,13,11,0,492,0,0,2,0,2
 315211,Sherel Floranus,2026,NLP,1269,False,1,0,1,0,0,0,0,0,0
 315211,Sherel Floranus,2026,NL1,1269,False,17,9,6,595,0,0,2,0,4
 315211,Sherel Floranus,2026,CNNF,32364,True,2,0,1,0,0,0,0,0,0
 315211,Sherel Floranus,2026,CNLA,32364,True,4,4,0,360,0,0,0,0,1
 720791,Olivier Aertssen,2026,NLP,1269,False,1,1,0,86,0,0,1,0,0
 720791,Olivier Aertssen,2026,NL1,1269,False,17,17,0,1392,0,0,8,0,2
-538057,Eliano Reijnders,2026,IN1L,14105,False,14,12,0,1021,0,1,0,0,0
+538057,Eliano Reijnders,2026,IN1L,14105,False,16,14,0,1201,0,1,0,0,0
 538057,Eliano Reijnders,2026,ASCC,14105,False,4,3,0,270,0,0,0,0,0
 538057,Eliano Reijnders,2026,ACL2,14105,False,6,5,0,450,0,0,2,2,0
 538057,Eliano Reijnders,2026,AC2Q,14105,False,1,1,0,90,0,0,0,0,0
@@ -1700,7 +1706,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1146453,Givaro Rahajaän,2026,211F,20300,False,3,3,0,244,0,0,0,0,1
 1177914,Corean Drost,2026,NLBP,20300,False,2,0,0,0,0,0,0,0,0
 1177914,Corean Drost,2026,211F,20300,False,14,5,0,273,1,0,0,0,1
-640026,Shola Shoretire,2026,GRP,1091,False,4,2,1,80,1,0,0,0,0
+640026,Shola Shoretire,2026,GRP,1091,False,5,3,1,141,1,0,0,0,1
 640026,Shola Shoretire,2026,GR1,1091,False,15,7,2,288,2,0,5,3,2
 640026,Shola Shoretire,2026,ELQ,1091,False,4,0,2,0,0,0,0,0,0
 640026,Shola Shoretire,2026,ECLQ,1091,False,2,2,0,70,0,0,0,0,0
@@ -1786,9 +1792,9 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 703772,Milan Smit,2026,L2,105,False,15,14,1,1235,5,1,25,11,6
 703772,Milan Smit,2026,DFB,105,False,3,3,0,252,3,1,6,4,1
 703772,Milan Smit,2026,CGB,512,False,1,0,0,0,0,0,0,0,0
-464454,Stefán Ingi Sigurdarson,2026,UNLC,3574,True,6,0,0,0,0,0,0,0,0
-464454,Stefán Ingi Sigurdarson,2026,NLP,1435,False,2,2,0,63,0,0,4,2,0
-464454,Stefán Ingi Sigurdarson,2026,NL1,1435,False,17,15,1,792,4,1,37,9,0
+464454,Stefán Ingi Sigurðarson,2026,UNLC,3574,True,6,0,0,0,0,0,0,0,0
+464454,Stefán Ingi Sigurðarson,2026,NLP,1435,False,2,2,0,63,0,0,4,2,0
+464454,Stefán Ingi Sigurðarson,2026,NL1,1435,False,17,15,1,792,4,1,37,9,0
 541601,Søren Tengstedt,2026,NLP,1435,False,2,2,0,105,1,0,4,2,0
 541601,Søren Tengstedt,2026,NL1,1435,False,17,17,0,1400,9,3,51,23,1
 465326,Richonell Margaret,2026,NLP,1435,False,2,0,1,0,0,0,0,0,0
@@ -1830,13 +1836,13 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1003716,Per van Loon,2026,NLP,403,False,2,1,0,7,0,0,0,0,0
 1003716,Per van Loon,2026,NLBP,9005,False,1,0,0,0,0,0,0,0,0
 1003716,Per van Loon,2026,NL1,403,False,17,9,0,402,0,0,4,1,1
-1003716,Per van Loon,2026,211F,9005,False,8,3,0,265,1,0,0,0,0
+1003716,Per van Loon,2026,211F,9005,False,9,3,0,265,1,0,0,0,0
 1175838,Jens Mathijsen,2026,NLP,403,False,2,0,0,0,0,0,0,0,0
 1175838,Jens Mathijsen,2026,NLBP,9005,False,1,0,0,0,0,0,0,0,0
 1175838,Jens Mathijsen,2026,NL1,403,False,17,0,0,0,0,0,0,0,0
-1175838,Jens Mathijsen,2026,211F,9005,False,11,7,0,615,0,0,0,0,2
+1175838,Jens Mathijsen,2026,211F,9005,False,12,8,0,705,1,0,0,0,2
 1175830,Kayen Scheepens,2026,NLBP,9005,False,1,1,0,120,0,0,0,0,0
-1175830,Kayen Scheepens,2026,211F,9005,False,14,13,0,1066,2,0,0,0,2
+1175830,Kayen Scheepens,2026,211F,9005,False,14,14,0,1156,3,0,0,0,2
 1052795,Uriël van Aalst,2026,NLP,403,False,2,0,1,0,0,0,0,0,0
 1052795,Uriël van Aalst,2026,NL1,403,False,17,13,4,1113,2,2,20,5,1
 264857,Jari Schuurman,2026,U17Q,10933,True,3,0,0,0,0,0,0,0,0
@@ -1880,7 +1886,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 596178,Rick Meissen,2026,NLP,798,False,2,1,0,90,0,1,0,0,0
 596178,Rick Meissen,2026,NL1,798,False,16,16,0,1379,1,0,6,2,1
 491292,Ilias Bronkhorst,2026,GBFL,1110,False,4,0,0,0,0,0,0,0,0
-491292,Ilias Bronkhorst,2026,GB3,1110,False,20,18,0,1597,3,0,24,4,1
+491292,Ilias Bronkhorst,2026,GB3,1110,False,21,18,0,1597,3,0,24,4,1
 491292,Ilias Bronkhorst,2026,FAC,1110,False,1,0,0,0,0,0,0,0,0
 491292,Ilias Bronkhorst,2026,CGB,1110,False,1,0,0,0,0,0,0,0,0
 457092,Simon Janssen,2026,NLP,798,False,2,1,0,90,0,0,0,0,0
@@ -1893,7 +1899,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 675981,Stan Henderikx,2026,NL1,798,False,3,0,0,0,0,0,0,0,0
 1175060,Guilliano Cairo,2026,NLP,798,False,2,1,0,30,0,0,0,0,0
 1175060,Guilliano Cairo,2026,NL1,798,False,16,3,0,36,0,0,0,0,0
-1175060,Guilliano Cairo,2026,212F,18333,False,3,2,0,146,0,0,0,0,0
+1175060,Guilliano Cairo,2026,212F,18333,False,6,3,0,236,0,0,0,0,0
 1142630,Gijs van den Berg,2026,NLBP,18333,False,1,0,0,0,0,0,0,0,0
 1142630,Gijs van den Berg,2026,212F,18333,False,14,0,0,0,0,0,0,0,0
 806245,Irakli Yegoian,2026,UNLB,3669,True,6,5,0,81,0,0,0,0,1
@@ -1933,7 +1939,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1142631,Jerolldino Bergraaf,2026,CNNF,32364,True,2,1,0,62,0,0,0,0,0
 775044,Nesto Groen,2026,NLP,798,False,2,1,0,67,0,0,1,0,0
 775044,Nesto Groen,2026,NL1,798,False,16,10,2,224,1,0,9,5,1
-775044,Nesto Groen,2026,212F,18333,False,1,1,0,45,0,0,0,0,1
+775044,Nesto Groen,2026,212F,18333,False,6,2,0,115,2,0,0,0,1
 183397,Mike van Duinen,2026,NTD,9933,False,16,13,0,1035,3,2,0,0,1
 183397,Mike van Duinen,2026,NLP,9933,False,1,1,0,120,1,0,0,0,0
 559319,Kilian Nikièma,2026,NLP,1268,False,1,0,0,0,0,0,0,0,0
@@ -1943,7 +1949,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 289583,Antoine Lejoly,2026,BE2,1245,False,14,5,0,450,0,0,0,0,0
 989995,Caleb Kramer,2026,NLP,1268,False,1,0,0,0,0,0,0,0,0
 989995,Caleb Kramer,2026,NL1,1268,False,16,0,0,0,0,0,0,0,0
-989995,Caleb Kramer,2026,212F,17775,False,8,4,0,315,0,0,0,0,0
+989995,Caleb Kramer,2026,212F,17775,False,12,4,0,315,0,0,0,0,0
 595240,Milan Hokke,2026,NLP,1268,False,1,1,0,65,0,0,2,1,0
 595240,Milan Hokke,2026,NL1,1268,False,16,15,1,1183,0,1,11,2,2
 719382,Matteo Waem,2026,NLP,1268,False,1,1,0,55,0,0,0,0,0
@@ -1956,11 +1962,11 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 354476,Diogo Tomas,2026,SEC,272,False,1,0,0,0,0,0,0,0,0
 1104230,Sanyika Bergtop,2026,NLP,1268,False,1,0,0,0,0,0,0,0,0
 1104230,Sanyika Bergtop,2026,NL1,1268,False,16,0,0,0,0,0,0,0,0
-1104230,Sanyika Bergtop,2026,212F,17775,False,7,4,0,326,0,0,0,0,0
-548937,Evan Rottier,2026,NLP,1268,False,1,1,0,30,0,0,2,0,0
-548937,Evan Rottier,2026,NL1,1268,False,16,16,0,1334,3,5,25,7,2
+1104230,Sanyika Bergtop,2026,212F,17775,False,9,5,0,416,0,0,0,0,0
 538642,Juho Kilo,2026,NLP,1268,False,1,1,0,55,0,0,1,0,1
 538642,Juho Kilo,2026,NL1,1268,False,16,16,0,1386,2,3,11,7,2
+548937,Evan Rottier,2026,NLP,1268,False,1,1,0,30,0,0,2,0,0
+548937,Evan Rottier,2026,NL1,1268,False,16,16,0,1334,3,5,25,7,2
 374213,Jari Vlak,2026,ES2,2502,False,19,9,3,147,0,0,3,2,1
 374213,Jari Vlak,2026,CDR,2502,False,3,3,0,270,0,0,0,0,0
 617754,Mylian Jiménez,2026,NLP,1268,False,1,1,0,90,0,0,2,0,0
@@ -2008,7 +2014,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 678641,Justin Hubner,2026,NLP,385,False,2,2,0,210,0,0,0,0,2
 678641,Justin Hubner,2026,NL1,385,False,17,15,2,1350,1,0,11,4,3
 358021,Shawn Adewoye,2026,CCB,5026,False,2,2,0,130,0,0,0,0,1
-358021,Shawn Adewoye,2026,BE1,5026,False,15,15,0,1118,0,0,5,1,4
+358021,Shawn Adewoye,2026,BE1,5026,False,16,15,0,1118,0,0,5,1,4
 442552,Houboulang Mendes,2026,SCC,61,False,3,2,0,180,0,1,0,0,0
 442552,Houboulang Mendes,2026,C1,61,False,18,17,1,1006,1,2,10,2,4
 485586,Syb van Ottele,2026,NLP,385,False,2,2,0,139,0,1,2,1,0
@@ -2032,7 +2038,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 620832,Ryan Fosso,2026,ofb,122,False,1,1,0,90,1,0,0,0,0
 620832,Ryan Fosso,2026,CLQ,122,False,4,4,0,110,0,0,1,0,1
 620832,Ryan Fosso,2026,CCB,3057,False,2,1,0,120,0,0,0,0,0
-620832,Ryan Fosso,2026,BE1,3057,False,14,12,0,567,0,0,6,1,1
+620832,Ryan Fosso,2026,BE1,3057,False,15,13,0,652,0,0,6,1,1
 620832,Ryan Fosso,2026,AFCQ,3434,True,4,4,0,117,1,0,2,1,0
 620832,Ryan Fosso,2026,A1,122,False,2,1,0,90,0,0,0,0,1
 900072,Philip Brittijn,2026,NLP,385,False,2,1,1,120,0,0,0,0,0
@@ -2054,17 +2060,17 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1491843,Gani Büyükhan,2026,NLP,385,False,2,1,0,15,0,0,0,0,0
 1491843,Gani Büyükhan,2026,NLBP,18338,False,1,1,0,90,0,0,0,0,0
 1491843,Gani Büyükhan,2026,NL1,385,False,17,2,0,10,0,0,0,0,0
-1491843,Gani Büyükhan,2026,212F,18338,False,14,4,0,360,2,0,0,0,0
+1491843,Gani Büyükhan,2026,212F,18338,False,14,6,0,540,6,0,0,0,0
 835546,Hasip Korkmazyürek,2026,TRP,55705,False,2,1,0,90,0,0,0,0,1
 835546,Hasip Korkmazyürek,2026,TR3A,55705,False,17,8,0,302,1,1,0,0,0
 949904,Wassim Elasri,2026,VFVB,6344,False,16,12,0,646,1,0,0,0,0
 949904,Wassim Elasri,2026,NLBP,18338,False,1,0,0,0,0,0,0,0,0
 1073562,Amin Laoukili,2026,NLBP,18338,False,1,1,0,90,0,0,0,0,0
-1073562,Amin Laoukili,2026,212F,18338,False,14,8,0,687,2,0,0,0,0
+1073562,Amin Laoukili,2026,212F,18338,False,14,11,0,947,2,0,0,0,1
 1406857,Alhaji Bah,2026,NLP,385,False,2,0,0,0,0,0,0,0,0
 1406857,Alhaji Bah,2026,NLJB,10710,False,1,1,0,90,0,0,0,0,0
 1406857,Alhaji Bah,2026,NL1,385,False,14,0,0,0,0,0,0,0,0
-1406857,Alhaji Bah,2026,212F,18338,False,7,2,0,84,0,0,0,0,0
+1406857,Alhaji Bah,2026,212F,18338,False,14,3,0,174,0,0,0,0,0
 315283,Kaj Sierhuis,2026,NLP,467,False,1,1,0,90,0,0,4,2,0
 315283,Kaj Sierhuis,2026,NL1,467,False,17,10,2,434,2,0,23,5,0
 315283,Kaj Sierhuis,2026,EL,467,False,6,4,0,43,1,0,4,2,0
@@ -2078,14 +2084,14 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 180843,Paul Gladon,2026,NLP,132,False,2,2,0,124,3,0,9,4,0
 180843,Paul Gladon,2026,NL2,132,False,20,15,0,407,4,0,28,6,1
 1190921,Owen Johnson,2026,NLBP,18338,False,1,1,0,90,0,0,0,0,0
-1190921,Owen Johnson,2026,212F,18338,False,11,2,0,180,0,0,0,0,0
+1190921,Owen Johnson,2026,212F,18338,False,12,3,0,240,0,0,0,0,0
 514287,Thijs Jansen,2026,NLP,133,False,2,0,0,0,0,0,0,0,0
 514287,Thijs Jansen,2026,NL1,133,False,17,17,0,1530,0,0,0,0,1
 704252,Jasper Meijster,2026,NLP,133,False,2,0,2,0,0,0,0,0,0
 704252,Jasper Meijster,2026,NL1,133,False,17,0,8,0,0,0,0,0,0
 1197636,Matthijs Kalisvaart,2026,NLP,133,False,2,0,0,0,0,0,0,0,0
 1197636,Matthijs Kalisvaart,2026,NL1,133,False,17,0,0,0,0,0,0,0,0
-1197636,Matthijs Kalisvaart,2026,211F,20303,False,8,6,0,540,0,0,0,0,0
+1197636,Matthijs Kalisvaart,2026,211F,20303,False,13,8,0,720,0,0,0,0,0
 961050,Ismaël Baouf,2026,NLP,133,False,2,2,0,180,0,0,2,1,1
 961050,Ismaël Baouf,2026,NL1,133,False,17,16,1,1386,2,0,15,8,2
 961050,Ismaël Baouf,2026,FS,34903,True,3,2,1,167,0,1,0,0,0
@@ -2099,7 +2105,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 595937,Jorn Berkhout,2026,NL1,133,False,17,3,3,108,0,0,0,0,0
 1149884,Wiebe Kooistra,2026,NLP,133,False,2,1,0,45,0,0,0,0,1
 1149884,Wiebe Kooistra,2026,NL1,133,False,17,7,1,203,0,1,1,1,2
-1149884,Wiebe Kooistra,2026,211F,20303,False,5,2,0,180,1,0,0,0,0
+1149884,Wiebe Kooistra,2026,211F,20303,False,7,3,0,270,1,0,0,0,0
 749618,Diyae Jermoumi,2026,NTD,8621,False,17,5,0,179,0,1,0,0,0
 187507,Mark Diemers,2026,NLP,642,False,1,1,0,19,0,0,1,0,0
 187507,Mark Diemers,2026,NL2,642,False,13,13,0,1076,0,5,27,6,1
@@ -2109,17 +2115,17 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 364246,Nicky Souren,2026,CNLA,32364,True,4,3,0,47,0,0,0,0,0
 1178714,Ethan Apkakou,2026,NLP,133,False,2,2,0,106,0,0,4,0,1
 1178714,Ethan Apkakou,2026,NL1,133,False,17,8,0,216,0,0,2,0,0
-1178714,Ethan Apkakou,2026,211F,20303,False,1,1,0,90,0,0,0,0,0
+1178714,Ethan Apkakou,2026,211F,20303,False,7,2,0,161,0,0,0,0,0
 963511,Daan Visser,2026,NLP,133,False,2,0,0,0,0,0,0,0,0
 963511,Daan Visser,2026,NL1,133,False,17,5,9,217,0,0,3,0,1
 963511,Daan Visser,2026,211F,20303,False,7,3,0,167,0,0,0,0,0
 648540,Bram Marsman,2026,NLP,192,False,2,2,0,170,0,0,2,0,0
 648540,Bram Marsman,2026,NL2,192,False,20,18,1,515,1,1,6,3,2
-1083024,Ichem Ferrah,2026,IT2,4172,False,18,3,0,56,0,0,2,2,0
+1083024,Ichem Ferrah,2026,IT2,4172,False,19,3,0,56,0,0,2,2,0
 1083024,Ichem Ferrah,2026,CIT,4172,False,2,1,0,90,0,0,0,0,0
-412940,Remco Balk,2026,IN1L,49425,False,15,15,0,910,1,2,0,0,2
+412940,Remco Balk,2026,IN1L,49425,False,17,17,0,1008,2,2,0,0,2
 412940,Remco Balk,2026,ILC3,49425,False,2,0,0,0,0,0,0,0,0
-330909,Jort van der Sande,2026,IN1L,49425,False,15,8,7,494,3,3,0,0,1
+330909,Jort van der Sande,2026,IN1L,49425,False,17,10,7,661,3,3,0,0,2
 330909,Jort van der Sande,2026,ILC3,49425,False,2,0,2,0,0,0,0,0,0
 1242714,Fabian Kvam,2026,NLP,133,False,2,2,0,105,0,0,1,0,1
 1242714,Fabian Kvam,2026,NL1,133,False,17,11,0,422,1,0,6,4,0
@@ -2137,7 +2143,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 663961,Tyrick Bodak,2026,NL2,499,False,20,0,0,0,0,0,0,0,0
 663961,Tyrick Bodak,2026,CNNF,32364,True,2,0,0,0,0,0,0,0,0
 663961,Tyrick Bodak,2026,CNLA,32364,True,4,0,0,0,0,0,0,0,0
-663961,Tyrick Bodak,2026,212F,36892,False,8,4,0,360,0,0,0,0,0
+663961,Tyrick Bodak,2026,212F,36892,False,10,5,0,450,0,0,0,0,0
 1146456,Finn Mulder,2026,U19Q,16341,True,3,0,0,0,0,0,0,0,0
 1146456,Finn Mulder,2026,NLP,1434,False,1,0,0,0,0,0,0,0,0
 1146456,Finn Mulder,2026,NL1,1434,False,17,0,0,0,0,0,0,0,0
@@ -2155,7 +2161,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1006923,Adil Lechkar,2026,NL2,1455,False,20,17,0,1021,0,1,9,0,5
 399350,Nigel Ogidi Nwankwo,2026,NLP,1434,False,1,0,0,0,0,0,0,0,0
 399350,Nigel Ogidi Nwankwo,2026,NL1,1434,False,17,0,0,0,0,0,0,0,0
-992161,Jaylan van Schooneveld,2026,GI1,38200,False,14,13,0,1123,2,2,0,0,3
+992161,Jaylan van Schooneveld,2026,GI1,38200,False,14,14,0,1213,2,3,0,0,3
 1146467,Amin Bouchouari,2026,NLBP,18342,False,2,0,0,0,0,0,0,0,0
 1086915,Abdelraffie Benzzine,2026,NLP,1434,False,1,0,0,0,0,0,0,0,0
 1086915,Abdelraffie Benzzine,2026,NLBP,18342,False,2,2,0,166,1,0,0,0,0
@@ -2170,7 +2176,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 865281,Jochem Ritmeester van de Kamp,2026,NLP,723,False,2,2,0,94,2,0,5,3,0
 865281,Jochem Ritmeester van de Kamp,2026,NL2,723,False,20,12,8,639,0,2,14,6,1
 708005,Tyrese Noslin,2026,GBFL,349,False,3,1,0,90,0,0,1,1,0
-708005,Tyrese Noslin,2026,GB3,349,False,20,16,0,967,0,0,30,3,3
+708005,Tyrese Noslin,2026,GB3,349,False,21,16,0,967,0,0,30,3,3
 708005,Tyrese Noslin,2026,FAC,349,False,2,1,0,14,0,0,0,0,0
 708005,Tyrese Noslin,2026,CNLA,32364,True,4,1,0,45,0,0,0,0,0
 708005,Tyrese Noslin,2026,CGB,349,False,3,2,0,175,1,0,4,1,0
@@ -2182,12 +2188,12 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 461644,Tyrone Owusu,2026,NL1,1434,False,17,13,4,1113,5,1,22,7,1
 263555,Jeff Hardeveld,2026,NLP,1434,False,1,1,0,12,0,0,0,0,0
 263555,Jeff Hardeveld,2026,NL1,1434,False,17,14,0,835,0,0,6,2,0
-322616,Dylan Mertens,2026,AZ1,37246,False,15,13,0,780,0,0,0,0,1
+322616,Dylan Mertens,2026,AZ1,37246,False,16,14,0,800,0,0,0,0,1
 322616,Dylan Mertens,2026,ASPK,37246,False,2,2,0,69,0,0,0,0,0
 806463,Remi van Ekeris,2026,NLP,2821,False,1,0,0,0,0,0,0,0,0
 806463,Remi van Ekeris,2026,511,2821,False,17,17,0,1481,8,2,0,0,3
 779752,Soufiane Hetli,2026,NL1,1434,False,2,2,0,153,0,0,5,1,0
-779752,Soufiane Hetli,2026,MAR1,6603,False,9,0,9,0,0,0,0,0,0
+779752,Soufiane Hetli,2026,MAR1,6603,False,11,0,11,0,0,0,0,0,0
 804906,Sebastiaan Hagedoorn,2026,NTD,20298,False,17,6,0,346,7,0,0,0,1
 804906,Sebastiaan Hagedoorn,2026,NL2,723,False,2,1,0,22,0,0,2,2,0
 272698,Mohamed Hamdaoui,2026,NLP,2821,False,1,0,0,0,0,0,0,0,0
@@ -2196,10 +2202,10 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 420210,Lutsharel Geertruida,2026,NLP,383,False,1,0,0,0,0,0,0,0,0
 420210,Lutsharel Geertruida,2026,NL1,383,False,15,13,0,1064,1,2,11,3,1
 420210,Lutsharel Geertruida,2026,CL,383,False,6,6,0,527,0,0,2,0,1
-161011,Filip Kostic,2026,UNLA,3438,True,4,4,0,198,0,0,2,2,0
-161011,Filip Kostic,2026,NLP,383,False,1,1,0,90,0,0,1,0,0
-161011,Filip Kostic,2026,NL1,383,False,17,11,2,710,2,1,6,4,4
-161011,Filip Kostic,2026,CL,383,False,6,6,0,411,0,0,5,1,1
+161011,Filip Kostić,2026,UNLA,3438,True,4,4,0,198,0,0,2,2,0
+161011,Filip Kostić,2026,NLP,383,False,1,1,0,90,0,0,1,0,0
+161011,Filip Kostić,2026,NL1,383,False,17,11,2,710,2,1,6,4,4
+161011,Filip Kostić,2026,CL,383,False,6,6,0,411,0,0,5,1,1
 1146761,Khadim Ngom,2026,PLIC,9715,False,3,0,0,0,0,0,0,0,0
 1146761,Khadim Ngom,2026,NLP,383,False,1,0,0,0,0,0,0,0,0
 1146761,Khadim Ngom,2026,NL2,9715,False,20,6,0,540,0,0,0,0,0
@@ -2304,7 +2310,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 255294,Florian Kastenmeier,2026,NL1,234,False,13,4,0,360,0,0,0,0,0
 255294,Florian Kastenmeier,2026,CL,234,False,6,2,0,180,0,0,1,0,0
 745622,Tim Haksteeg,2026,NL1,234,False,1,0,0,0,0,0,0,0,0
-745622,Tim Haksteeg,2026,211F,24366,False,14,2,0,180,0,0,0,0,0
+745622,Tim Haksteeg,2026,211F,24366,False,14,3,0,270,0,0,0,0,0
 568158,Javi López,2026,NLP,234,False,1,1,0,76,0,0,2,1,0
 568158,Javi López,2026,NL1,234,False,15,12,0,715,1,0,10,1,2
 568158,Javi López,2026,CL,234,False,6,6,0,461,0,0,7,0,0
@@ -2325,7 +2331,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1186028,Dani Slory,2026,NL1,234,False,10,0,0,0,0,0,0,0,0
 1186028,Dani Slory,2026,FS,16341,True,4,4,0,225,0,0,0,0,1
 1186028,Dani Slory,2026,CL,234,False,5,0,0,0,0,0,0,0,0
-1186028,Dani Slory,2026,211F,24366,False,14,10,1,749,0,1,0,0,5
+1186028,Dani Slory,2026,211F,24366,False,14,11,1,839,0,1,0,0,6
 1186028,Dani Slory,2026,19YL,62101,False,5,4,0,258,0,0,0,0,3
 340325,Reiss Nelson,2026,NLP,234,False,1,0,1,0,0,0,0,0,0
 340325,Reiss Nelson,2026,NL1,234,False,13,4,8,126,0,0,3,1,0
@@ -2338,12 +2344,12 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1075551,Theodoros Delianidis,2026,NLP,234,False,1,0,0,0,0,0,0,0,0
 1075551,Theodoros Delianidis,2026,NL1,234,False,10,1,0,4,0,0,0,0,0
 1075551,Theodoros Delianidis,2026,CL,234,False,5,0,5,0,0,0,0,0,0
-1075551,Theodoros Delianidis,2026,211F,24366,False,14,9,0,726,4,1,0,0,3
+1075551,Theodoros Delianidis,2026,211F,24366,False,14,10,0,806,5,1,0,0,3
 886363,Sam de Grand,2026,NLSC,1090,False,1,0,0,0,0,0,0,0,0
 886363,Sam de Grand,2026,NL2,11368,False,4,3,0,223,0,0,0,0,0
 886363,Sam de Grand,2026,NL1,1090,False,4,0,0,0,0,0,0,0,0
 886363,Sam de Grand,2026,CCB,5026,False,2,0,2,0,0,0,0,0,0
-886363,Sam de Grand,2026,BE1,5026,False,11,2,9,116,0,0,1,0,0
+886363,Sam de Grand,2026,BE1,5026,False,12,2,10,116,0,0,1,0,0
 253765,Wesley Hoedt,2026,NLP,1090,False,1,0,0,0,0,0,0,0,0
 253765,Wesley Hoedt,2026,NL1,1090,False,13,8,0,636,0,0,3,0,1
 253765,Wesley Hoedt,2026,EL,1090,False,6,5,0,417,0,0,3,1,2
@@ -2413,11 +2419,11 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1096744,Lanroy Machine,2026,NL1,306,False,17,6,0,103,0,0,3,0,0
 1024703,Jonas Veltman,2026,NLBP,24368,False,1,0,0,0,0,0,0,0,0
 1024703,Jonas Veltman,2026,NL1,306,False,1,0,0,0,0,0,0,0,0
-342152,Roberts Uldriķis,2026,UNLC,3555,True,6,6,0,305,0,0,10,1,0
-342152,Roberts Uldriķis,2026,NLP,306,False,2,1,0,30,0,0,1,1,0
-342152,Roberts Uldriķis,2026,NL1,306,False,13,8,0,118,0,0,9,2,0
-342152,Roberts Uldriķis,2026,L2,10,False,3,2,0,34,0,0,0,0,0
-342152,Roberts Uldriķis,2026,DFB,10,False,1,1,0,15,0,0,0,0,0
+342152,Roberts Uldrikis,2026,UNLC,3555,True,6,6,0,305,0,0,10,1,0
+342152,Roberts Uldrikis,2026,NLP,306,False,2,1,0,30,0,0,1,1,0
+342152,Roberts Uldrikis,2026,NL1,306,False,13,8,0,118,0,0,9,2,0
+342152,Roberts Uldrikis,2026,L2,10,False,3,2,0,34,0,0,0,0,0
+342152,Roberts Uldrikis,2026,DFB,10,False,1,1,0,15,0,0,0,0,0
 488063,Nikolas Polster,2026,ofb,4441,False,1,0,0,0,0,0,0,0,0
 488063,Nikolas Polster,2026,NLP,467,False,1,1,0,90,0,0,0,0,0
 488063,Nikolas Polster,2026,NL1,467,False,16,3,0,225,0,0,0,0,0
@@ -2437,17 +2443,17 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 884820,Almugera Kabar,2026,NL1,467,False,16,5,0,231,0,0,1,0,2
 884820,Almugera Kabar,2026,EL,467,False,6,3,0,76,0,0,2,1,0
 884820,Almugera Kabar,2026,CLQ,467,False,2,2,0,53,0,0,0,0,0
-670715,Gabriel Brás,2026,PO2,10331,False,1,0,0,0,0,0,0,0,0
-670715,Gabriel Brás,2026,NLP,467,False,1,1,0,78,0,0,1,1,0
-670715,Gabriel Brás,2026,NL1,467,False,16,7,0,454,0,0,3,1,1
-670715,Gabriel Brás,2026,FS,16374,True,2,2,0,81,0,0,0,0,0
-670715,Gabriel Brás,2026,EL,467,False,6,5,0,307,0,0,2,0,0
-670715,Gabriel Brás,2026,CLQ,467,False,2,0,0,0,0,0,0,0,0
 361065,Mitchel Bakker,2026,NLP,467,False,1,1,0,71,0,0,0,0,0
 361065,Mitchel Bakker,2026,NL1,467,False,10,9,0,618,0,1,4,2,3
 361065,Mitchel Bakker,2026,IT1,800,False,2,0,0,0,0,0,0,0,0
 361065,Mitchel Bakker,2026,EL,467,False,5,0,5,0,0,0,0,0,0
 361065,Mitchel Bakker,2026,ECLQ,800,False,2,0,0,0,0,0,0,0,0
+670715,Gabriel Brás,2026,PO2,10331,False,1,0,0,0,0,0,0,0,0
+670715,Gabriel Brás,2026,NLP,467,False,1,1,0,78,0,0,1,1,0
+670715,Gabriel Brás,2026,NL1,467,False,16,7,0,454,0,0,3,1,1
+670715,Gabriel Brás,2026,FS,16374,True,2,1,0,73,0,0,0,0,0
+670715,Gabriel Brás,2026,EL,467,False,6,5,0,307,0,0,2,0,0
+670715,Gabriel Brás,2026,CLQ,467,False,2,0,0,0,0,0,0,0,0
 418543,Perr Schuurs,2026,NLP,467,False,1,0,1,0,0,0,0,0,0
 418543,Perr Schuurs,2026,NL1,467,False,17,8,8,306,2,2,8,4,0
 418543,Perr Schuurs,2026,EL,467,False,6,4,2,194,0,0,0,0,0
@@ -2481,37 +2487,6 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 283223,Emre Mor,2026,NL1,467,False,13,4,9,73,0,1,4,0,0
 283223,Emre Mor,2026,EL,467,False,4,0,4,0,0,0,0,0,0
 283223,Emre Mor,2026,CLQ,467,False,4,3,1,163,1,0,4,2,0
-79573,Sergio Padt,2026,NLP,200,False,2,1,0,90,0,0,0,0,0
-79573,Sergio Padt,2026,NL1,200,False,12,3,0,270,0,0,0,0,0
-79573,Sergio Padt,2026,ECLQ,31614,False,2,0,0,0,0,0,0,0,0
-79573,Sergio Padt,2026,BU1,31614,False,8,0,0,0,0,0,0,0,0
-562665,Nikolas Panagiotou,2026,ZYP1,829,False,1,1,0,29,0,0,0,0,0
-562665,Nikolas Panagiotou,2026,UNLC,3668,True,6,4,0,360,0,0,0,0,0
-562665,Nikolas Panagiotou,2026,NLP,200,False,2,2,0,180,1,0,1,1,0
-562665,Nikolas Panagiotou,2026,NL1,200,False,13,13,0,1138,0,0,3,1,3
-562665,Nikolas Panagiotou,2026,ELQ,829,False,4,4,0,360,1,0,1,1,0
-562665,Nikolas Panagiotou,2026,CLQ,829,False,2,2,0,210,0,0,0,0,0
-488755,Jakov Medić,2026,NLP,200,False,2,0,0,0,0,0,0,0,0
-488755,Jakov Medić,2026,NL1,200,False,13,6,0,232,0,0,0,0,0
-488755,Jakov Medić,2026,GB2,1123,False,3,0,0,0,0,0,0,0,0
-488755,Jakov Medić,2026,CGB,1123,False,2,0,0,0,0,0,0,0,0
-1041648,Ferdinand Pohl,2026,NLP,200,False,2,0,0,0,0,0,0,0,0
-1041648,Ferdinand Pohl,2026,NL2,17596,False,20,13,1,986,0,0,17,1,0
-1041648,Ferdinand Pohl,2026,NL1,200,False,17,2,1,124,0,0,0,0,1
-711517,Kevin Paredes,2026,NLP,200,False,2,0,2,0,0,0,0,0,0
-711517,Kevin Paredes,2026,NL1,200,False,17,6,11,107,0,0,2,0,1
-711517,Kevin Paredes,2026,FS,25514,True,4,0,4,0,0,0,0,0,0
-1081906,Jamie Schuldes,2026,NLP,200,False,2,0,0,0,0,0,0,0,0
-1081906,Jamie Schuldes,2026,NL2,17596,False,20,14,0,1092,2,0,12,4,2
-1081906,Jamie Schuldes,2026,NL1,200,False,14,0,0,0,0,0,0,0,0
-903359,Marius Broholm,2026,NLP,200,False,2,2,0,58,0,1,4,1,0
-903359,Marius Broholm,2026,NL1,200,False,15,9,4,407,0,1,10,1,1
-903359,Marius Broholm,2026,FS,16854,True,2,2,0,124,0,0,0,0,0
-1136980,Emmanuel Chigozie Owen,2026,NLP,200,False,2,0,0,0,0,0,0,0,0
-1136980,Emmanuel Chigozie Owen,2026,NL2,17596,False,19,18,0,1390,6,2,43,14,2
-1136980,Emmanuel Chigozie Owen,2026,NL1,200,False,17,1,0,6,0,0,0,0,0
-55619,Nordin Amrabat,2026,NLP,200,False,2,2,0,70,0,1,0,0,0
-55619,Nordin Amrabat,2026,NL1,200,False,13,8,0,366,1,2,6,2,2
 406889,Pelle Boevink,2026,NLP,202,False,1,0,0,0,0,0,0,0,0
 406889,Pelle Boevink,2026,NL1,202,False,13,1,0,90,0,0,0,0,0
 406889,Pelle Boevink,2026,L2,65,False,3,0,0,0,0,0,0,0,0
@@ -2550,6 +2525,37 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1174487,Jahelille Hall,2026,NLBP,14725,False,1,1,0,71,0,0,0,0,0
 1174487,Jahelille Hall,2026,NL1,202,False,17,0,0,0,0,0,0,0,0
 1174487,Jahelille Hall,2026,211F,14725,False,14,8,0,604,1,0,0,0,1
+79573,Sergio Padt,2026,NLP,200,False,2,1,0,90,0,0,0,0,0
+79573,Sergio Padt,2026,NL1,200,False,12,3,0,270,0,0,0,0,0
+79573,Sergio Padt,2026,ECLQ,31614,False,2,0,0,0,0,0,0,0,0
+79573,Sergio Padt,2026,BU1,31614,False,8,0,0,0,0,0,0,0,0
+562665,Nikolas Panagiotou,2026,ZYP1,829,False,1,1,0,29,0,0,0,0,0
+562665,Nikolas Panagiotou,2026,UNLC,3668,True,6,4,0,360,0,0,0,0,0
+562665,Nikolas Panagiotou,2026,NLP,200,False,2,2,0,180,1,0,1,1,0
+562665,Nikolas Panagiotou,2026,NL1,200,False,13,13,0,1138,0,0,3,1,3
+562665,Nikolas Panagiotou,2026,ELQ,829,False,4,4,0,360,1,0,1,1,0
+562665,Nikolas Panagiotou,2026,CLQ,829,False,2,2,0,210,0,0,0,0,0
+488755,Jakov Medić,2026,NLP,200,False,2,0,0,0,0,0,0,0,0
+488755,Jakov Medić,2026,NL1,200,False,13,6,0,232,0,0,0,0,0
+488755,Jakov Medić,2026,GB2,1123,False,3,0,0,0,0,0,0,0,0
+488755,Jakov Medić,2026,CGB,1123,False,2,0,0,0,0,0,0,0,0
+1041648,Ferdinand Pohl,2026,NLP,200,False,2,0,0,0,0,0,0,0,0
+1041648,Ferdinand Pohl,2026,NL2,17596,False,20,13,1,986,0,0,17,1,0
+1041648,Ferdinand Pohl,2026,NL1,200,False,17,2,1,124,0,0,0,0,1
+711517,Kevin Paredes,2026,NLP,200,False,2,0,2,0,0,0,0,0,0
+711517,Kevin Paredes,2026,NL1,200,False,17,6,11,107,0,0,2,0,1
+711517,Kevin Paredes,2026,FS,25514,True,4,0,4,0,0,0,0,0,0
+903359,Marius Broholm,2026,NLP,200,False,2,2,0,58,0,1,4,1,0
+903359,Marius Broholm,2026,NL1,200,False,15,9,4,407,0,1,10,1,1
+903359,Marius Broholm,2026,FS,16854,True,2,2,0,124,0,0,0,0,0
+1136980,Emmanuel Chigozie Owen,2026,NLP,200,False,2,0,0,0,0,0,0,0,0
+1136980,Emmanuel Chigozie Owen,2026,NL2,17596,False,19,18,0,1390,6,2,43,14,2
+1136980,Emmanuel Chigozie Owen,2026,NL1,200,False,17,1,0,6,0,0,0,0,0
+1081906,Jamie Schuldes,2026,NLP,200,False,2,0,0,0,0,0,0,0,0
+1081906,Jamie Schuldes,2026,NL2,17596,False,20,14,0,1092,2,0,12,4,2
+1081906,Jamie Schuldes,2026,NL1,200,False,14,0,0,0,0,0,0,0,0
+55619,Nordin Amrabat,2026,NLP,200,False,2,2,0,70,0,1,0,0,0
+55619,Nordin Amrabat,2026,NL1,200,False,13,8,0,366,1,2,6,2,2
 1312813,Duncan Lindhout,2026,NTD,8621,False,17,2,0,180,0,0,0,0,0
 1312813,Duncan Lindhout,2026,NLP,468,False,1,0,0,0,0,0,0,0,0
 1312813,Duncan Lindhout,2026,NLJV,10703,False,13,9,0,810,0,0,0,0,0
@@ -2591,26 +2597,26 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 457235,Devid Bouah,2026,NL1,133,False,15,14,1,1000,0,1,10,1,4
 1310310,Buddy Vogelzang,2026,NLP,133,False,2,0,0,0,0,0,0,0,0
 1310310,Buddy Vogelzang,2026,NL1,133,False,17,0,0,0,0,0,0,0,0
-1310310,Buddy Vogelzang,2026,211F,20303,False,14,5,0,388,0,0,0,0,1
+1310310,Buddy Vogelzang,2026,211F,20303,False,14,6,0,478,0,0,0,0,1
 1251425,Reen Zandstra,2026,NLP,133,False,2,0,0,0,0,0,0,0,0
 1251425,Reen Zandstra,2026,NL1,133,False,7,0,0,0,0,0,0,0,0
-1251425,Reen Zandstra,2026,211F,20303,False,14,11,0,695,0,0,0,0,3
+1251425,Reen Zandstra,2026,211F,20303,False,14,13,0,829,0,0,0,0,4
 310131,Mathieu Maertens,2026,NLP,133,False,2,1,0,90,0,1,3,1,0
 310131,Mathieu Maertens,2026,NL1,133,False,15,13,0,833,0,0,12,3,5
 931525,Wout Asselman,2026,NLP,133,False,2,1,1,45,0,0,1,0,0
 931525,Wout Asselman,2026,NL1,133,False,13,4,7,48,0,0,0,0,0
 931525,Wout Asselman,2026,ECLQ,157,False,6,0,1,0,0,0,0,0,0
 931525,Wout Asselman,2026,BE1,157,False,3,0,1,0,0,0,0,0,0
-931525,Wout Asselman,2026,211F,20303,False,1,1,0,45,0,0,0,0,1
+931525,Wout Asselman,2026,211F,20303,False,7,2,0,135,0,0,0,0,1
 1176208,Wessel van der Goot,2026,NLP,133,False,2,0,0,0,0,0,0,0,0
 1176208,Wessel van der Goot,2026,NL1,133,False,17,2,0,17,0,0,0,0,0
-1176208,Wessel van der Goot,2026,211F,20303,False,14,5,0,399,3,0,0,0,1
+1176208,Wessel van der Goot,2026,211F,20303,False,14,7,0,516,4,0,0,0,1
 1177941,Wiebe van der Heide,2026,NLP,133,False,2,1,0,23,0,0,0,0,0
 1177941,Wiebe van der Heide,2026,NL1,133,False,17,0,0,0,0,0,0,0,0
-1177941,Wiebe van der Heide,2026,211F,20303,False,10,10,0,692,2,0,0,0,0
+1177941,Wiebe van der Heide,2026,211F,20303,False,11,11,0,782,2,0,0,0,0
 1259720,Damian Westerhof,2026,NLP,133,False,2,1,0,67,0,0,1,0,0
 1259720,Damian Westerhof,2026,NL1,133,False,17,0,2,0,0,0,0,0,0
-1259720,Damian Westerhof,2026,211F,20303,False,14,5,3,297,1,0,0,0,0
+1259720,Damian Westerhof,2026,211F,20303,False,14,7,3,441,1,0,0,0,0
 390661,Jason Çeka,2026,NLP,133,False,2,1,0,65,0,0,0,0,0
 390661,Jason Çeka,2026,NL1,133,False,13,11,0,792,2,2,18,6,2
 390661,Jason Çeka,2026,L1,64,False,1,0,0,0,0,0,0,0,0
@@ -2627,16 +2633,16 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 891833,Skye Vink,2026,211F,20303,False,1,1,0,90,1,0,0,0,0
 1177939,Danyello Look,2026,NLP,133,False,2,0,0,0,0,0,0,0,0
 1177939,Danyello Look,2026,NL1,133,False,17,0,0,0,0,0,0,0,0
-1177939,Danyello Look,2026,211F,20303,False,12,10,0,841,3,0,0,0,1
+1177939,Danyello Look,2026,211F,20303,False,14,12,0,975,4,0,0,0,2
 810846,Kaylen,2026,NLP,385,False,2,0,0,0,0,0,0,0,0
 810846,Kaylen,2026,NL1,385,False,17,0,0,0,0,0,0,0,0
-810846,Kaylen,2026,212F,18338,False,4,2,0,180,0,0,0,0,0
+810846,Kaylen,2026,212F,18338,False,12,3,0,270,0,0,0,0,0
 492313,Rodrigo Guth,2026,NLP,385,False,2,2,0,136,0,0,2,0,0
 492313,Rodrigo Guth,2026,NL1,385,False,15,13,1,1026,1,1,7,1,2
 1537558,Kevin van Burgsteden,2026,NLP,385,False,2,2,0,32,0,0,0,0,0
 1537558,Kevin van Burgsteden,2026,NLBP,18338,False,1,1,0,45,0,0,0,0,1
 1537558,Kevin van Burgsteden,2026,NL1,385,False,17,1,0,1,0,0,0,0,0
-1537558,Kevin van Burgsteden,2026,212F,18338,False,14,5,0,414,0,0,0,0,0
+1537558,Kevin van Burgsteden,2026,212F,18338,False,14,8,0,639,0,0,0,0,0
 583920,Siebe Wylin,2026,NLP,385,False,2,2,0,210,0,1,1,0,0
 583920,Siebe Wylin,2026,NL1,385,False,17,12,4,329,0,0,1,0,0
 746987,Sven Simons,2026,NLP,385,False,2,2,0,134,0,0,2,0,0
@@ -2647,8 +2653,8 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 361070,Ole Romeny,2026,NL1,385,False,17,6,10,360,1,0,9,6,0
 1461492,David Stockbrink,2026,NLP,385,False,2,0,0,0,0,0,0,0,0
 1461492,David Stockbrink,2026,NLBP,18338,False,1,0,0,0,0,0,0,0,0
-1461492,David Stockbrink,2026,NL1,385,False,14,0,0,0,0,0,0,0,0
-1461492,David Stockbrink,2026,212F,18338,False,14,9,0,788,3,0,0,0,2
+1461492,David Stockbrink,2026,NL1,385,False,15,0,0,0,0,0,0,0,0
+1461492,David Stockbrink,2026,212F,18338,False,14,11,0,968,4,0,0,0,2
 1009440,Jan Bürger,2026,NLP,1269,False,1,1,0,4,0,0,0,0,0
 1009440,Jan Bürger,2026,NL1,1269,False,16,10,3,285,0,0,8,1,0
 1009440,Jan Bürger,2026,L2,82,False,1,0,1,0,0,0,0,0,0
@@ -2656,7 +2662,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1626211,Argjend Kosumi,2026,NL1,385,False,1,0,0,0,0,0,0,0,0
 1347761,Milan Westerhuis,2026,NLP,1269,False,1,0,0,0,0,0,0,0,0
 1347761,Milan Westerhuis,2026,NLBP,20300,False,2,0,0,0,0,0,0,0,0
-1347761,Milan Westerhuis,2026,NL1,1269,False,14,0,0,0,0,0,0,0,0
+1347761,Milan Westerhuis,2026,NL1,1269,False,15,0,0,0,0,0,0,0,0
 1347761,Milan Westerhuis,2026,211F,20300,False,14,4,0,360,0,0,0,0,1
 1062580,Torben Bos,2026,NLP,1269,False,1,0,0,0,0,0,0,0,0
 1062580,Torben Bos,2026,NLBP,20300,False,2,1,0,90,0,0,0,0,0
@@ -2677,7 +2683,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1194377,Tygo Kotte,2026,NLP,403,False,2,0,0,0,0,0,0,0,0
 1194377,Tygo Kotte,2026,NLBP,9005,False,1,1,0,120,0,0,0,0,0
 1194377,Tygo Kotte,2026,NL1,403,False,16,0,0,0,0,0,0,0,0
-1194377,Tygo Kotte,2026,211F,9005,False,14,9,0,810,0,0,0,0,0
+1194377,Tygo Kotte,2026,211F,9005,False,14,10,0,900,0,0,0,0,0
 258519,Hidde ter Avest,2026,NLP,403,False,2,2,0,178,0,1,2,0,0
 258519,Hidde ter Avest,2026,NL1,403,False,17,16,1,1314,1,2,13,3,2
 805696,Mats Lemmens,2026,NLP,403,False,2,2,0,210,0,0,0,0,1
@@ -2690,32 +2696,32 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1152029,Thijs Muller,2026,NLP,403,False,2,0,0,0,0,0,0,0,0
 1152029,Thijs Muller,2026,NL2,3892,False,4,2,2,122,0,0,2,0,0
 1152029,Thijs Muller,2026,NL1,403,False,14,0,6,0,0,0,0,0,0
-1152029,Thijs Muller,2026,211F,9005,False,6,3,0,187,3,0,0,0,0
+1152029,Thijs Muller,2026,211F,9005,False,8,4,0,255,5,0,0,0,0
 1175834,Julian van Esdonk,2026,NLP,403,False,2,0,0,0,0,0,0,0,0
 1175834,Julian van Esdonk,2026,NLBP,9005,False,1,1,0,120,0,0,0,0,1
-1175834,Julian van Esdonk,2026,NL1,403,False,16,1,0,1,0,0,0,0,0
-1175834,Julian van Esdonk,2026,211F,9005,False,14,13,0,1081,0,0,0,0,2
+1175834,Julian van Esdonk,2026,NL1,403,False,17,1,0,1,0,0,0,0,0
+1175834,Julian van Esdonk,2026,211F,9005,False,14,14,0,1171,0,0,0,0,2
 1337384,Divano Fernández Iglesias,2026,NLP,403,False,2,0,0,0,0,0,0,0,0
 1337384,Divano Fernández Iglesias,2026,NLBP,9005,False,1,1,0,37,0,0,0,0,0
-1337384,Divano Fernández Iglesias,2026,NL1,403,False,16,1,0,1,0,0,0,0,0
-1337384,Divano Fernández Iglesias,2026,211F,9005,False,14,13,0,491,0,0,0,0,0
+1337384,Divano Fernández Iglesias,2026,NL1,403,False,17,1,0,1,0,0,0,0,0
+1337384,Divano Fernández Iglesias,2026,211F,9005,False,14,14,0,504,0,0,0,0,0
 1042886,Chido Obi,2026,NLP,403,False,2,1,1,24,0,0,0,0,0
 1042886,Chido Obi,2026,NL1,403,False,14,6,0,62,0,0,0,0,1
 1042886,Chido Obi,2026,GB21,9251,False,2,0,0,0,0,0,0,0,0
 1042886,Chido Obi,2026,211F,9005,False,1,1,0,60,0,0,0,0,0
 1175836,Sebas Wermenbol,2026,NLP,403,False,2,0,0,0,0,0,0,0,0
 1175836,Sebas Wermenbol,2026,NLBP,9005,False,1,1,0,83,0,0,0,0,0
-1175836,Sebas Wermenbol,2026,NL1,403,False,16,0,0,0,0,0,0,0,0
-1175836,Sebas Wermenbol,2026,211F,9005,False,14,12,0,884,2,0,0,0,1
+1175836,Sebas Wermenbol,2026,NL1,403,False,17,0,0,0,0,0,0,0,0
+1175836,Sebas Wermenbol,2026,211F,9005,False,14,13,0,961,2,0,0,0,1
 1175837,Ismael Mouhoul,2026,NLP,403,False,2,0,0,0,0,0,0,0,0
 1175837,Ismael Mouhoul,2026,NLBP,9005,False,1,1,0,88,0,0,0,0,0
-1175837,Ismael Mouhoul,2026,NL1,403,False,16,1,0,1,0,0,0,0,0
-1175837,Ismael Mouhoul,2026,211F,9005,False,14,12,0,831,4,1,0,0,0
+1175837,Ismael Mouhoul,2026,NL1,403,False,17,1,0,1,0,0,0,0,0
+1175837,Ismael Mouhoul,2026,211F,9005,False,14,13,0,908,4,1,0,0,1
 1464154,Luca Maal,2026,NLP,403,False,2,0,0,0,0,0,0,0,0
 1464154,Luca Maal,2026,NLEV,4778,False,1,1,0,90,1,0,0,0,1
 1464154,Luca Maal,2026,NLBP,9005,False,1,1,0,67,0,0,0,0,0
-1464154,Luca Maal,2026,NL1,403,False,16,0,0,0,0,0,0,0,0
-1464154,Luca Maal,2026,211F,9005,False,14,12,0,812,3,0,0,0,1
+1464154,Luca Maal,2026,NL1,403,False,17,0,0,0,0,0,0,0,0
+1464154,Luca Maal,2026,211F,9005,False,14,13,0,821,3,0,0,0,1
 348778,Niclas Thiede,2026,NLP,1268,False,1,1,0,120,0,0,0,0,0
 348778,Niclas Thiede,2026,NL1,1268,False,16,0,0,0,0,0,0,0,0
 997478,Othniël Raterink,2026,NLP,1268,False,1,1,0,120,0,0,2,1,0
@@ -2723,7 +2729,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 981969,Sem Eekhout,2026,NLP,1268,False,1,0,0,0,0,0,0,0,0
 981969,Sem Eekhout,2026,NLBP,17775,False,1,1,0,23,0,0,0,0,0
 981969,Sem Eekhout,2026,NL1,1268,False,16,0,0,0,0,0,0,0,0
-981969,Sem Eekhout,2026,212F,17775,False,9,4,1,281,0,0,0,0,0
+981969,Sem Eekhout,2026,212F,17775,False,12,5,1,371,0,0,0,0,0
 658530,Jonas Jensen-Abbew,2026,NLP,1268,False,1,0,0,0,0,0,0,0,0
 658530,Jonas Jensen-Abbew,2026,NL1,1268,False,13,10,0,601,0,0,2,0,0
 658530,Jonas Jensen-Abbew,2026,ELQ,678,False,1,0,1,0,0,0,0,0,0
@@ -2731,14 +2737,14 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 658530,Jonas Jensen-Abbew,2026,CLQ,678,False,4,2,0,134,0,0,0,0,0
 692020,Lasse Wilhelm,2026,NLP,1268,False,1,1,0,120,0,0,0,0,0
 692020,Lasse Wilhelm,2026,NL1,1268,False,16,7,0,274,0,0,0,0,0
+930998,Yannick Eduardo,2026,NLP,1268,False,1,1,0,47,0,0,0,0,0
+930998,Yannick Eduardo,2026,NL1,1268,False,16,15,1,1097,5,2,21,7,3
 1379546,Alexander Veselov,2026,U17Q,10933,True,3,1,0,24,0,0,0,0,0
 1379546,Alexander Veselov,2026,NLP,1268,False,1,0,0,0,0,0,0,0,0
 1379546,Alexander Veselov,2026,NLBP,17775,False,2,1,0,68,0,0,0,0,0
-1379546,Alexander Veselov,2026,NL1,1268,False,14,0,0,0,0,0,0,0,0
+1379546,Alexander Veselov,2026,NL1,1268,False,15,0,0,0,0,0,0,0,0
 1379546,Alexander Veselov,2026,FS,10933,True,4,3,0,102,0,0,0,0,0
-1379546,Alexander Veselov,2026,212F,17775,False,14,8,0,526,0,0,0,0,0
-930998,Yannick Eduardo,2026,NLP,1268,False,1,1,0,47,0,0,0,0,0
-930998,Yannick Eduardo,2026,NL1,1268,False,16,15,1,1097,5,2,21,7,3
+1379546,Alexander Veselov,2026,212F,17775,False,14,9,0,602,0,0,0,0,0
 341272,Álex Pozo,2026,NLP,1268,False,1,1,0,14,0,0,0,0,0
 341272,Álex Pozo,2026,NL1,1268,False,10,3,3,74,0,0,0,0,1
 341272,Álex Pozo,2026,ES2,3302,False,3,0,0,0,0,0,0,0,0
@@ -2747,14 +2753,14 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 633057,Donát Bárány,2026,NL1,1268,False,16,5,9,81,1,0,3,2,0
 1088642,Dani van Loenen,2026,NLP,1268,False,1,0,0,0,0,0,0,0,0
 1088642,Dani van Loenen,2026,NL1,1268,False,16,0,0,0,0,0,0,0,0
-1088642,Dani van Loenen,2026,212F,17775,False,9,7,0,566,9,0,0,0,1
+1088642,Dani van Loenen,2026,212F,17775,False,12,8,0,656,10,0,0,0,1
+461963,Celton Biai,2026,NLP,798,False,2,1,0,120,0,0,0,0,0
+461963,Celton Biai,2026,NL1,798,False,16,0,0,0,0,0,0,0,0
 897481,Eric da Silva Moreira,2026,SU20,5709,True,5,5,0,217,2,0,1,1,0
 897481,Eric da Silva Moreira,2026,NLP,798,False,2,2,0,197,0,0,4,2,0
 897481,Eric da Silva Moreira,2026,NL1,798,False,14,12,0,618,0,0,6,1,1
 897481,Eric da Silva Moreira,2026,GB1,703,False,1,0,0,0,0,0,0,0,0
 897481,Eric da Silva Moreira,2026,CGB,703,False,1,0,0,0,0,0,0,0,0
-461963,Celton Biai,2026,NLP,798,False,2,1,0,120,0,0,0,0,0
-461963,Celton Biai,2026,NL1,798,False,16,0,0,0,0,0,0,0,0
 1154876,Kasey Bos,2026,NLP,798,False,2,1,0,13,0,0,0,0,0
 1154876,Kasey Bos,2026,NL1,798,False,16,12,2,766,0,0,6,1,1
 1154876,Kasey Bos,2026,FS,3433,True,4,2,0,38,0,0,0,0,0
@@ -2765,7 +2771,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1152022,Marlon van de Wetering,2026,NLP,798,False,2,0,0,0,0,0,0,0,0
 1152022,Marlon van de Wetering,2026,NLBP,18333,False,1,1,0,88,0,0,0,0,0
 1152022,Marlon van de Wetering,2026,NL1,798,False,16,0,0,0,0,0,0,0,0
-1152022,Marlon van de Wetering,2026,212F,18333,False,10,5,0,331,1,0,0,0,2
+1152022,Marlon van de Wetering,2026,212F,18333,False,13,6,0,376,1,0,0,0,3
 804034,Valentin Sulzbacher,2026,ofb,409,False,1,0,0,0,0,0,0,0,0
 804034,Valentin Sulzbacher,2026,NLP,798,False,2,2,0,82,0,0,0,0,0
 804034,Valentin Sulzbacher,2026,NL1,798,False,16,6,0,115,1,0,3,1,2
@@ -2775,10 +2781,10 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1235199,Yacqub Finey,2026,NL1,798,False,16,2,0,21,0,0,2,0,0
 1313157,Quinten Kraaivanger,2026,NLP,798,False,2,1,0,1,0,0,0,0,0
 1313157,Quinten Kraaivanger,2026,NLBP,18333,False,1,0,0,0,0,0,0,0,0
-1313157,Quinten Kraaivanger,2026,NL1,798,False,6,0,0,0,0,0,0,0,0
-1313157,Quinten Kraaivanger,2026,212F,18333,False,14,7,0,609,8,0,0,0,2
-908857,Ágúst Orri Thorsteinsson,2026,NLP,798,False,2,2,0,75,0,0,0,0,0
-908857,Ágúst Orri Thorsteinsson,2026,NL1,798,False,14,13,0,929,0,4,10,4,2
+1313157,Quinten Kraaivanger,2026,NL1,798,False,7,0,0,0,0,0,0,0,0
+1313157,Quinten Kraaivanger,2026,212F,18333,False,14,9,0,789,10,0,0,0,2
+908857,Ágúst Orri Þorsteinsson,2026,NLP,798,False,2,2,0,75,0,0,0,0,0
+908857,Ágúst Orri Þorsteinsson,2026,NL1,798,False,14,13,0,929,0,4,10,4,2
 806281,David Garden,2026,NLP,798,False,2,1,0,29,0,0,0,0,0
 806281,David Garden,2026,NL1,798,False,16,12,1,703,3,0,14,5,0
 806281,David Garden,2026,FS,15359,True,1,1,0,61,1,0,0,0,0

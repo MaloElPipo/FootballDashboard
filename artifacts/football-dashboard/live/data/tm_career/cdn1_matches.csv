@@ -12,7 +12,7 @@ player_id,player_name,game_date_utc,season,competition_id,competition_type_id,is
 1017421,Tyler Crawford,2026-12-21T12:15:00+00:00,2026,VIE1,1,False,5037742,13,13950,away,24971,3,1,played,20,0,False,90,0,0,0,0,0,0,,,,0,0
 1017421,Tyler Crawford,2026-12-16T11:00:00+00:00,2026,VIE1,1,False,5037766,12,13950,home,116338,1,0,played,20,0,False,14,0,0,0,0,0,0,,76,,0,0
 1017421,Tyler Crawford,2026-12-11T11:00:00+00:00,2026,VIE1,1,False,5037735,11,13950,home,32018,2,0,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
-1017421,Tyler Crawford,2026-12-04T11:00:00+00:00,2026,VIE1,1,False,5037797,10,13950,away,20830,1,1,played,20,0,False,84,1,0,0,0,0,0,84,,84,0,0
+1017421,Tyler Crawford,2026-12-04T11:00:00+00:00,2026,VIE1,1,False,5037797,10,13950,away,20830,1,1,played,20,4,False,84,1,0,0,0,0,0,84,,84,0,0
 1017421,Tyler Crawford,2026-11-27T11:00:00+00:00,2026,VIE1,1,False,5037749,9,13950,home,81455,0,0,played,20,4,False,83,0,0,0,0,0,0,,,83,0,0
 1017421,Tyler Crawford,2026-11-21T11:00:00+00:00,2026,VIE1,1,False,5037780,8,13950,home,20903,2,1,played,20,4,False,65,0,0,0,0,0,0,,,65,0,0
 1017421,Tyler Crawford,2026-11-06T11:00:00+00:00,2026,VIE1,1,False,5037759,7,13950,away,77974,2,1,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
@@ -50,6 +50,7 @@ player_id,player_name,game_date_utc,season,competition_id,competition_type_id,is
 798768,Bakary Kaboré,2026-06-06T23:00:00+00:00,2025,CDN1,1,False,4850856,9,136159,home,68221,1,1,played,19,8,False,45,0,0,0,0,0,0,,,46,0,0
 798768,Bakary Kaboré,2026-05-29T23:00:00+00:00,2025,CDN1,1,False,4850851,8,136159,home,67002,3,1,played,19,8,False,76,0,1,2,0,2,0,,,76,0,0
 798768,Bakary Kaboré,2026-05-23T22:00:00+00:00,2025,CDN1,1,False,4850832,7,136159,away,94560,1,1,played,19,8,False,90,0,0,2,0,2,0,41,,,0,0
+990800,Jay Herdman,2026-12-26T08:30:00+00:00,2026,IN1L,1,False,5018722,17,49425,home,31444,4,0,played,10,0,False,21,0,0,0,0,0,0,,69,,0,0
 990800,Jay Herdman,2026-12-22T08:30:00+00:00,2026,IN1L,1,False,5018713,16,49425,away,72710,1,1,played,10,0,False,12,0,0,0,0,0,0,,78,,0,0
 990800,Jay Herdman,2026-12-18T12:00:00+00:00,2026,IN1L,1,False,5018709,15,49425,home,70596,3,2,played,10,0,False,24,0,0,0,0,0,0,,66,,0,0
 990800,Jay Herdman,2026-12-12T12:00:00+00:00,2026,IN1L,1,False,5018695,14,49425,away,14107,0,3,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
@@ -89,8 +90,6 @@ player_id,player_name,game_date_utc,season,competition_id,competition_type_id,is
 1162090,Cyprian Kachwele,2026-10-29T11:00:00+00:00,2026,UKRP,8,False,5055607,3,3592,away,10690,4,3,played,11,14,False,8,0,0,0,0,0,0,,82,,0,0
 1162090,Cyprian Kachwele,2026-10-25T11:00:00+00:00,2026,UKR1,1,False,4974470,10,3592,away,21903,0,0,played,11,14,False,45,0,0,0,0,0,0,13,,46,0,0
 1162090,Cyprian Kachwele,2026-10-18T10:30:00+00:00,2026,UKR1,1,False,4974406,9,3592,home,63007,0,3,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
-1162090,Cyprian Kachwele,2026-09-29T14:00:00+00:00,2026,AFCQ,19,True,5047025,4,14666,away,14635,1,1,played,21,14,False,69,1,0,3,1,2,0,,,69,0,0
-1162090,Cyprian Kachwele,2026-09-25T13:00:00+00:00,2026,AFCQ,19,True,5046896,3,14666,away,3701,0,2,in squad,21,,False,0,0,0,0,0,0,0,,,,0,0
 1393221,Henri Godbout,2026-08-15T01:00:00+00:00,2025,CDN1,1,False,4850887,17,94560,home,68221,1,1,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
 1393221,Henri Godbout,2026-08-06T23:00:00+00:00,2025,CDN1,1,False,4850883,16,94560,away,68029,1,0,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
 1393221,Henri Godbout,2026-07-31T22:00:00+00:00,2025,CDN1,1,False,4850881,15,94560,home,79097,3,1,played,24,0,False,1,0,0,0,0,0,0,,90,,0,0
@@ -336,8 +335,6 @@ player_id,player_name,game_date_utc,season,competition_id,competition_type_id,is
 1588547,Daniel Pribytov,2026-10-03T09:00:00+00:00,2026,FS,11,True,4973384,14,48635,away,30403,4,2,played,4,3,False,90,0,0,0,0,0,0,,,,0,0
 1588547,Daniel Pribytov,2026-09-30T23:00:00+00:00,2025,CDN1,1,False,4850919,24,67000,away,79097,2,3,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
 1588547,Daniel Pribytov,2026-09-30T15:00:00+00:00,2026,FS,11,True,5073683,47,48635,away,20947,0,2,played,4,3,False,90,0,0,0,0,0,0,,,,0,0
-1588547,Daniel Pribytov,2026-09-27T15:00:00+00:00,2026,FS,11,True,5074348,3,48635,away,146303,7,6,in squad,4,,False,0,0,0,0,0,0,0,,,,0,0
-1588547,Daniel Pribytov,2026-09-26T01:00:00+00:00,2025,CDN1,1,False,4850915,23,67000,home,136159,6,0,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
 1588548,Kacper Plocinski,2026-11-21T20:00:00+00:00,2025,CAPL,12,False,5140170,3,67000,home,79097,3,2,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
 1588548,Kacper Plocinski,2026-11-07T21:00:00+00:00,2025,CAPL,12,False,5119490,2,67000,home,136159,2,0,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
 1588548,Kacper Plocinski,2026-11-01T21:00:00+00:00,2025,CAPL,12,False,5102085,1,67000,away,136159,1,2,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
@@ -448,9 +445,6 @@ player_id,player_name,game_date_utc,season,competition_id,competition_type_id,is
 294729,Ali Musse,2026-10-12T20:00:00+00:00,2025,CDN1,1,False,4850927,25,67000,away,67001,2,2,played,7,8,False,76,1,0,5,1,4,0,,,76,0,0
 294729,Ali Musse,2026-10-03T16:00:00+00:00,2025,CDN1,1,False,4850920,24,67000,away,67002,1,3,played,7,8,False,90,0,1,2,1,1,0,90,,,0,0
 294729,Ali Musse,2026-09-30T23:00:00+00:00,2025,CDN1,1,False,4850919,24,67000,away,79097,2,3,played,7,14,False,85,0,1,1,0,0,1,,,85,0,0
-294729,Ali Musse,2026-09-29T19:00:00+00:00,2026,AFCQ,19,True,5047008,4,13974,away,3591,0,2,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
-294729,Ali Musse,2026-09-26T01:00:00+00:00,2025,CDN1,1,False,4850915,23,67000,home,136159,6,0,played,7,14,False,90,3,0,6,3,3,0,,,,0,0
-294729,Ali Musse,2026-09-25T16:00:00+00:00,2026,AFCQ,19,True,5046878,3,13974,away,6186,1,2,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
 803839,Goteh Ntignee,2026-11-21T20:00:00+00:00,2025,CAPL,12,False,5140170,3,67000,home,79097,3,2,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
 803839,Goteh Ntignee,2026-11-07T21:00:00+00:00,2025,CAPL,12,False,5119490,2,67000,home,136159,2,0,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
 803839,Goteh Ntignee,2026-11-01T21:00:00+00:00,2025,CAPL,12,False,5102085,1,67000,away,136159,1,2,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
@@ -481,9 +475,6 @@ player_id,player_name,game_date_utc,season,competition_id,competition_type_id,is
 330795,Caniggia Elva,2026-10-03T16:00:00+00:00,2025,CDN1,1,False,4850920,24,67000,away,67002,1,3,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
 330795,Caniggia Elva,2026-10-02T19:00:00+00:00,2026,CNLB,11,True,5016311,3,17761,away,19755,3,0,played,14,10,False,90,1,0,0,0,0,0,90,,,0,0
 330795,Caniggia Elva,2026-09-30T23:00:00+00:00,2025,CDN1,1,False,4850919,24,67000,away,79097,2,3,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
-330795,Caniggia Elva,2026-09-29T00:00:00+00:00,2026,CNLB,11,True,5016304,2,17761,home,15735,5,2,played,14,10,False,90,0,2,0,0,0,0,,,,0,0
-330795,Caniggia Elva,2026-09-26T01:00:00+00:00,2025,CDN1,1,False,4850915,23,67000,home,136159,6,0,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
-330795,Caniggia Elva,2026-09-26T00:00:00+00:00,2026,CNLB,11,True,5016292,1,17761,home,16030,0,2,played,14,14,False,90,0,0,0,0,0,0,,,,0,0
 1002287,Maël Henry,2026-11-21T20:00:00+00:00,2025,CAPL,12,False,5140170,3,67000,home,79097,3,2,played,18,0,False,17,0,0,0,0,0,0,,73,,0,0
 1002287,Maël Henry,2026-11-07T21:00:00+00:00,2025,CAPL,12,False,5119490,2,67000,home,136159,2,0,played,18,0,False,28,0,0,0,0,0,0,,62,,0,0
 1002287,Maël Henry,2026-11-01T21:00:00+00:00,2025,CAPL,12,False,5102085,1,67000,away,136159,1,2,played,18,0,False,21,0,0,0,0,0,0,,69,,0,0
@@ -516,9 +507,6 @@ player_id,player_name,game_date_utc,season,competition_id,competition_type_id,is
 371816,Dimitry Bertaud,2026-10-05T13:00:00+00:00,2026,FS,11,True,5049157,2,3854,away,13497,1,1,played,16,1,False,90,0,0,0,0,0,0,,,,0,0
 371816,Dimitry Bertaud,2026-10-03T20:00:00+00:00,2025,CDN1,1,False,4850921,24,68029,home,67001,3,3,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
 371816,Dimitry Bertaud,2026-10-02T13:00:00+00:00,2026,FS,11,True,5049156,1,3854,away,13497,0,2,played,16,1,False,90,0,0,0,0,0,0,,,,0,0
-371816,Dimitry Bertaud,2026-09-28T16:00:00+00:00,2026,AFCQ,19,True,5047012,4,3854,away,3583,2,1,in squad,16,,False,0,0,0,0,0,0,0,,,,0,0
-371816,Dimitry Bertaud,2026-09-26T23:00:00+00:00,2025,CDN1,1,False,4850917,23,68029,away,94560,1,1,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
-371816,Dimitry Bertaud,2026-09-24T16:00:00+00:00,2026,AFCQ,19,True,5046881,3,3854,home,13485,2,0,in squad,16,,False,0,0,0,0,0,0,0,,,,0,0
 1002284,Dino Bontis,2026-11-07T18:00:00+00:00,2025,CAPL,12,False,5102080,2,68029,home,79097,2,3,in squad,36,,False,0,0,0,0,0,0,0,,,,0,0
 1002284,Dino Bontis,2026-11-01T19:00:00+00:00,2025,CAPL,12,False,5102078,1,68029,away,79097,2,2,in squad,36,,False,0,0,0,0,0,0,0,,,,0,0
 1002284,Dino Bontis,2026-10-25T20:00:00+00:00,2025,CDN1,1,False,4850935,27,68029,away,68221,1,1,in squad,36,,False,0,0,0,0,0,0,0,,,,0,0
@@ -823,8 +811,6 @@ player_id,player_name,game_date_utc,season,competition_id,competition_type_id,is
 1057832,Rony Mbomio,2026-10-11T23:00:00+00:00,2025,CDN1,1,False,4850925,25,79097,away,68221,2,0,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
 1057832,Rony Mbomio,2026-09-30T23:00:00+00:00,2025,CDN1,1,False,4850919,24,79097,home,67000,3,2,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
 1057832,Rony Mbomio,2026-09-28T16:00:00+00:00,2026,AFCQ,19,True,5047011,4,13485,home,6187,1,0,played,24,5,False,90,0,0,0,0,0,0,,,,0,0
-1057832,Rony Mbomio,2026-09-26T20:00:00+00:00,2025,CDN1,1,False,4850916,23,79097,away,67001,1,0,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
-1057832,Rony Mbomio,2026-09-24T16:00:00+00:00,2026,AFCQ,19,True,5046881,3,13485,away,3854,0,2,played,24,5,False,50,0,0,0,0,0,0,,40,,0,0
 817966,Noah Abatneh,2026-11-21T20:00:00+00:00,2025,CAPL,12,False,5140170,3,79097,away,67000,2,3,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
 817966,Noah Abatneh,2026-11-07T18:00:00+00:00,2025,CAPL,12,False,5102080,2,79097,away,68029,3,2,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
 817966,Noah Abatneh,2026-11-01T19:00:00+00:00,2025,CAPL,12,False,5102078,1,79097,home,68029,2,2,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
@@ -965,16 +951,6 @@ player_id,player_name,game_date_utc,season,competition_id,competition_type_id,is
 262092,Juan Castro,2026-09-26T20:00:00+00:00,2025,CDN1,1,False,4850916,23,79097,away,67001,1,0,played,2,0,False,4,0,0,0,0,0,0,,86,,0,0
 262092,Juan Castro,2026-09-20T16:00:00+00:00,2025,CDN1,1,False,4850912,22,79097,home,136159,0,2,played,2,0,False,14,0,0,0,0,0,0,,76,,0,0
 262092,Juan Castro,2026-09-12T23:00:00+00:00,2025,CDN1,1,False,4850907,21,79097,away,68029,0,3,played,2,8,False,71,0,0,0,0,0,0,,,71,0,0
-1242701,Nicolas Fleuriau Chateau,2026-11-21T20:00:00+00:00,2025,CAPL,12,False,5140170,3,79097,away,67000,2,3,played,21,14,False,90,1,0,0,0,0,0,,,,0,0
-1242701,Nicolas Fleuriau Chateau,2026-11-07T18:00:00+00:00,2025,CAPL,12,False,5102080,2,79097,away,68029,3,2,played,21,14,False,90,3,0,6,4,1,1,,,,0,0
-1242701,Nicolas Fleuriau Chateau,2026-11-01T19:00:00+00:00,2025,CAPL,12,False,5102078,1,79097,home,68029,2,2,played,21,14,False,88,0,0,0,0,0,0,,,88,0,0
-1242701,Nicolas Fleuriau Chateau,2026-10-25T20:00:00+00:00,2025,CDN1,1,False,4850934,27,79097,away,67002,1,2,played,21,14,False,90,1,0,1,1,0,0,,,,0,0
-1242701,Nicolas Fleuriau Chateau,2026-10-17T17:00:00+00:00,2025,CDN1,1,False,4850930,26,79097,home,68029,1,2,played,21,14,False,74,0,0,3,0,3,0,,,74,0,0
-1242701,Nicolas Fleuriau Chateau,2026-10-11T23:00:00+00:00,2025,CDN1,1,False,4850925,25,79097,away,68221,2,0,played,21,14,False,79,1,1,1,1,0,0,,,79,0,0
-1242701,Nicolas Fleuriau Chateau,2026-09-30T23:00:00+00:00,2025,CDN1,1,False,4850919,24,79097,home,67000,3,2,played,21,14,False,76,0,0,1,1,0,0,,,76,0,0
-1242701,Nicolas Fleuriau Chateau,2026-09-26T20:00:00+00:00,2025,CDN1,1,False,4850916,23,79097,away,67001,1,0,played,21,14,False,90,0,0,2,1,1,0,,,,0,0
-1242701,Nicolas Fleuriau Chateau,2026-09-20T16:00:00+00:00,2025,CDN1,1,False,4850912,22,79097,home,136159,0,2,played,21,14,False,90,0,0,1,0,1,0,,,,0,0
-1242701,Nicolas Fleuriau Chateau,2026-09-12T23:00:00+00:00,2025,CDN1,1,False,4850907,21,79097,away,68029,0,3,played,21,14,False,90,0,0,4,0,2,2,,,,0,0
 408886,Ballou Tabla,2026-11-21T20:00:00+00:00,2025,CAPL,12,False,5140170,3,79097,away,67000,2,3,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
 408886,Ballou Tabla,2026-11-07T18:00:00+00:00,2025,CAPL,12,False,5102080,2,79097,away,68029,3,2,played,13,10,False,90,0,0,2,1,1,0,,,,0,0
 408886,Ballou Tabla,2026-11-01T19:00:00+00:00,2025,CAPL,12,False,5102078,1,79097,home,68029,2,2,played,13,10,False,90,1,0,0,0,0,0,,,,0,0
@@ -985,6 +961,16 @@ player_id,player_name,game_date_utc,season,competition_id,competition_type_id,is
 408886,Ballou Tabla,2026-09-26T20:00:00+00:00,2025,CDN1,1,False,4850916,23,79097,away,67001,1,0,played,13,10,False,87,1,0,3,1,1,1,,,87,0,0
 408886,Ballou Tabla,2026-09-20T16:00:00+00:00,2025,CDN1,1,False,4850912,22,79097,home,136159,0,2,played,13,10,True,90,0,0,0,0,0,0,11,,,0,0
 408886,Ballou Tabla,2026-09-12T23:00:00+00:00,2025,CDN1,1,False,4850907,21,79097,away,68029,0,3,played,13,14,False,90,0,0,1,1,0,0,,,,0,0
+1242701,Nicolas Fleuriau Chateau,2026-11-21T20:00:00+00:00,2025,CAPL,12,False,5140170,3,79097,away,67000,2,3,played,21,14,False,90,1,0,0,0,0,0,,,,0,0
+1242701,Nicolas Fleuriau Chateau,2026-11-07T18:00:00+00:00,2025,CAPL,12,False,5102080,2,79097,away,68029,3,2,played,21,14,False,90,3,0,6,4,1,1,,,,0,0
+1242701,Nicolas Fleuriau Chateau,2026-11-01T19:00:00+00:00,2025,CAPL,12,False,5102078,1,79097,home,68029,2,2,played,21,14,False,88,0,0,0,0,0,0,,,88,0,0
+1242701,Nicolas Fleuriau Chateau,2026-10-25T20:00:00+00:00,2025,CDN1,1,False,4850934,27,79097,away,67002,1,2,played,21,14,False,90,1,0,1,1,0,0,,,,0,0
+1242701,Nicolas Fleuriau Chateau,2026-10-17T17:00:00+00:00,2025,CDN1,1,False,4850930,26,79097,home,68029,1,2,played,21,14,False,74,0,0,3,0,3,0,,,74,0,0
+1242701,Nicolas Fleuriau Chateau,2026-10-11T23:00:00+00:00,2025,CDN1,1,False,4850925,25,79097,away,68221,2,0,played,21,14,False,79,1,1,1,1,0,0,,,79,0,0
+1242701,Nicolas Fleuriau Chateau,2026-09-30T23:00:00+00:00,2025,CDN1,1,False,4850919,24,79097,home,67000,3,2,played,21,14,False,76,0,0,1,1,0,0,,,76,0,0
+1242701,Nicolas Fleuriau Chateau,2026-09-26T20:00:00+00:00,2025,CDN1,1,False,4850916,23,79097,away,67001,1,0,played,21,14,False,90,0,0,2,1,1,0,,,,0,0
+1242701,Nicolas Fleuriau Chateau,2026-09-20T16:00:00+00:00,2025,CDN1,1,False,4850912,22,79097,home,136159,0,2,played,21,14,False,90,0,0,1,0,1,0,,,,0,0
+1242701,Nicolas Fleuriau Chateau,2026-09-12T23:00:00+00:00,2025,CDN1,1,False,4850907,21,79097,away,68029,0,3,played,21,14,False,90,0,0,4,0,2,2,,,,0,0
 726153,Emiliano García,2026-11-21T20:00:00+00:00,2025,CAPL,12,False,5140170,3,79097,away,67000,2,3,played,7,8,False,64,0,0,0,0,0,0,,,64,0,0
 726153,Emiliano García,2026-11-07T18:00:00+00:00,2025,CAPL,12,False,5102080,2,79097,away,68029,3,2,played,7,8,False,61,0,0,0,0,0,0,,,61,0,0
 726153,Emiliano García,2026-11-01T19:00:00+00:00,2025,CAPL,12,False,5102078,1,79097,home,68029,2,2,played,7,8,False,80,0,0,0,0,0,0,,,80,0,0
@@ -1025,16 +1011,6 @@ player_id,player_name,game_date_utc,season,competition_id,competition_type_id,is
 1578825,Reinaldo Abraham,2026-10-11T23:00:00+00:00,2025,CDN1,1,False,4850925,25,79097,away,68221,2,0,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
 1578825,Reinaldo Abraham,2026-09-30T23:00:00+00:00,2025,CDN1,1,False,4850919,24,79097,home,67000,3,2,played,77,0,False,1,0,0,0,0,0,0,,90,,0,0
 1578825,Reinaldo Abraham,2026-09-26T20:00:00+00:00,2025,CDN1,1,False,4850916,23,79097,away,67001,1,0,played,77,0,False,3,0,0,0,0,0,0,,87,,0,0
-1095864,Santiago López,2026-11-22T01:00:00+00:00,2026,MEXA,1,False,5065313,17,7633,home,2407,0,2,in squad,30,,False,0,0,0,0,0,0,0,,,,0,0
-1095864,Santiago López,2026-11-08T03:10:00+00:00,2026,MEXA,1,False,5065334,16,7633,home,3631,2,2,in squad,30,,False,0,0,0,0,0,0,0,,,,0,0
-1095864,Santiago López,2026-10-31T03:00:00+00:00,2026,MEXA,1,False,5065292,15,7633,away,5662,2,1,in squad,30,,False,0,0,0,0,0,0,0,,,,0,0
-1095864,Santiago López,2026-10-25T03:10:00+00:00,2026,MEXA,1,False,5065308,14,7633,home,7055,1,1,in squad,30,14,False,0,0,0,0,0,0,0,,,,0,0
-1095864,Santiago López,2026-10-22T03:10:00+00:00,2026,MEXA,1,False,5065347,13,7633,away,1403,0,2,played,30,14,False,4,0,0,0,0,0,0,,86,,0,0
-1095864,Santiago López,2026-10-17T03:00:00+00:00,2026,MEXA,1,False,5065283,12,7633,away,6709,2,1,played,30,14,False,1,0,0,0,0,0,0,,90,,0,0
-1095864,Santiago López,2026-10-12T01:15:00+00:00,2026,MEXA,1,False,5065343,11,7633,home,3711,3,3,in squad,30,,False,0,0,0,0,0,0,0,,,,0,0
-1095864,Santiago López,2026-09-27T18:00:00+00:00,2026,MEXA,1,False,5065328,10,7633,home,40188,2,3,in squad,30,,False,0,0,0,0,0,0,0,,,,0,0
-1095864,Santiago López,2026-09-19T23:00:00+00:00,2026,MEXA,1,False,4926796,9,7633,away,8590,1,1,played for a different team,,,False,0,0,0,0,0,0,0,,,,0,0
-1095864,Santiago López,2026-09-19T15:00:00+00:00,2026,M21A,7,False,4921949,9,110448,away,110457,2,1,played,30,14,False,90,0,0,0,0,0,0,,,,0,0
 1405115,Ralph Khoury,2026-11-21T20:00:00+00:00,2025,CAPL,12,False,5140170,3,79097,away,67000,2,3,played,19,0,False,26,0,0,0,0,0,0,,64,,0,0
 1405115,Ralph Khoury,2026-11-07T18:00:00+00:00,2025,CAPL,12,False,5102080,2,79097,away,68029,3,2,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
 1405115,Ralph Khoury,2026-11-01T19:00:00+00:00,2025,CAPL,12,False,5102078,1,79097,home,68029,2,2,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
@@ -1045,6 +1021,16 @@ player_id,player_name,game_date_utc,season,competition_id,competition_type_id,is
 1405115,Ralph Khoury,2026-10-01T14:00:00+00:00,2026,FS,11,True,5052844,3,3586,neutral,15456,6,0,played,15,0,False,27,0,0,0,0,0,0,,63,,0,0
 1405115,Ralph Khoury,2026-09-30T23:00:00+00:00,2025,CDN1,1,False,4850919,24,79097,home,67000,3,2,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
 1405115,Ralph Khoury,2026-09-26T20:00:00+00:00,2025,CDN1,1,False,4850916,23,79097,away,67001,1,0,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
+1095864,Santiago López,2026-11-22T01:00:00+00:00,2026,MEXA,1,False,5065313,17,7633,home,2407,0,2,in squad,30,,False,0,0,0,0,0,0,0,,,,0,0
+1095864,Santiago López,2026-11-08T03:10:00+00:00,2026,MEXA,1,False,5065334,16,7633,home,3631,2,2,in squad,30,,False,0,0,0,0,0,0,0,,,,0,0
+1095864,Santiago López,2026-10-31T03:00:00+00:00,2026,MEXA,1,False,5065292,15,7633,away,5662,2,1,in squad,30,,False,0,0,0,0,0,0,0,,,,0,0
+1095864,Santiago López,2026-10-25T03:10:00+00:00,2026,MEXA,1,False,5065308,14,7633,home,7055,1,1,in squad,30,14,False,0,0,0,0,0,0,0,,,,0,0
+1095864,Santiago López,2026-10-22T03:10:00+00:00,2026,MEXA,1,False,5065347,13,7633,away,1403,0,2,played,30,14,False,4,0,0,0,0,0,0,,86,,0,0
+1095864,Santiago López,2026-10-17T03:00:00+00:00,2026,MEXA,1,False,5065283,12,7633,away,6709,2,1,played,30,14,False,1,0,0,0,0,0,0,,90,,0,0
+1095864,Santiago López,2026-10-12T01:15:00+00:00,2026,MEXA,1,False,5065343,11,7633,home,3711,3,3,in squad,30,,False,0,0,0,0,0,0,0,,,,0,0
+1095864,Santiago López,2026-09-27T18:00:00+00:00,2026,MEXA,1,False,5065328,10,7633,home,40188,2,3,in squad,30,,False,0,0,0,0,0,0,0,,,,0,0
+1095864,Santiago López,2026-09-19T23:00:00+00:00,2026,MEXA,1,False,4926796,9,7633,away,8590,1,1,played for a different team,,,False,0,0,0,0,0,0,0,,,,0,0
+1095864,Santiago López,2026-09-19T15:00:00+00:00,2026,M21A,7,False,4921949,9,110448,away,110457,2,1,played,30,14,False,90,0,0,0,0,0,0,,,,0,0
 442319,Richie Ennin,2026-11-21T20:00:00+00:00,2025,CAPL,12,False,5140170,3,79097,away,67000,2,3,injured,,,False,0,0,0,0,0,0,0,,,,1,0
 442319,Richie Ennin,2026-11-07T18:00:00+00:00,2025,CAPL,12,False,5102080,2,79097,away,68029,3,2,injured,,,False,0,0,0,0,0,0,0,,,,1,0
 442319,Richie Ennin,2026-11-01T19:00:00+00:00,2025,CAPL,12,False,5102078,1,79097,home,68029,2,2,injured,,,False,0,0,0,0,0,0,0,,,,1,0
@@ -1185,9 +1171,6 @@ player_id,player_name,game_date_utc,season,competition_id,competition_type_id,is
 573949,Steffen Yeates,2026-10-03T16:00:00+00:00,2025,CDN1,1,False,4850920,24,67002,home,67000,3,1,played,7,12,False,90,2,0,3,3,0,0,50,,90,0,0
 573949,Steffen Yeates,2026-10-01T22:00:00+00:00,2026,CNLA,11,True,5016274,3,7149,away,32364,0,1,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
 573949,Steffen Yeates,2026-09-28T01:00:00+00:00,2026,CNLA,11,True,5016269,2,7149,home,15232,1,2,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
-573949,Steffen Yeates,2026-09-27T18:00:00+00:00,2025,CDN1,1,False,4850918,23,67002,home,68221,3,4,played,7,7,False,82,0,0,2,0,1,1,,,82,0,0
-573949,Steffen Yeates,2026-09-25T00:00:00+00:00,2026,CNLA,11,True,5016263,1,7149,away,14161,2,3,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
-573949,Steffen Yeates,2026-09-24T02:00:00+00:00,2025,CDN1,1,False,4850914,23,67002,away,94560,3,3,played,7,7,True,80,1,0,2,1,1,0,,,80,0,0
 398224,Ollie Bassett,2026-10-25T20:00:00+00:00,2025,CDN1,1,False,4850934,27,67002,home,79097,2,1,played,10,7,False,90,0,1,0,0,0,0,,,,0,0
 398224,Ollie Bassett,2026-10-16T23:00:00+00:00,2025,CDN1,1,False,4850928,26,67002,away,136159,0,3,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
 398224,Ollie Bassett,2026-10-12T17:00:00+00:00,2025,CDN1,1,False,4850926,25,67002,away,68029,0,5,played,10,7,False,90,0,0,2,0,1,1,,,,0,0
@@ -1673,7 +1656,6 @@ player_id,player_name,game_date_utc,season,competition_id,competition_type_id,is
 1535068,Alexander Makarova,2026-10-03T09:00:00+00:00,2026,FS,11,True,4973384,14,48635,away,30403,4,2,played,11,0,False,2,1,0,0,0,0,0,,88,,0,0
 1535068,Alexander Makarova,2026-09-30T15:00:00+00:00,2026,FS,11,True,5073683,47,48635,away,20947,0,2,in squad,11,,False,0,0,0,0,0,0,0,,,,0,0
 1535068,Alexander Makarova,2026-09-27T15:00:00+00:00,2026,FS,11,True,5074348,3,48635,away,146303,7,6,in squad,11,,False,0,0,0,0,0,0,0,,,,0,0
-1535068,Alexander Makarova,2026-09-26T01:00:00+00:00,2025,CDN1,1,False,4850915,23,136159,away,67000,0,6,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
 1535069,Alexandre Marcoux,2026-11-07T21:00:00+00:00,2025,CAPL,12,False,5119490,2,136159,away,67000,0,2,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
 1535069,Alexandre Marcoux,2026-11-01T21:00:00+00:00,2025,CAPL,12,False,5102085,1,136159,home,67000,2,1,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
 1535069,Alexandre Marcoux,2026-10-25T20:00:00+00:00,2025,CDN1,1,False,4850932,27,136159,away,67001,4,3,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
@@ -1880,7 +1862,6 @@ player_id,player_name,game_date_utc,season,competition_id,competition_type_id,is
 644592,Andre Rampersad,2026-10-01T22:00:00+00:00,2026,CNLA,11,True,5016274,3,7149,away,32364,0,1,played,18,0,False,14,0,0,0,0,0,0,,76,,0,0
 644592,Andre Rampersad,2026-09-28T01:00:00+00:00,2026,CNLA,11,True,5016269,2,7149,home,15232,1,2,played,18,7,False,55,0,0,0,0,0,0,,,55,0,0
 644592,Andre Rampersad,2026-09-26T20:00:00+00:00,2025,CDN1,1,False,4850916,23,67001,home,79097,0,1,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
-644592,Andre Rampersad,2026-09-25T00:00:00+00:00,2026,CNLA,11,True,5016263,1,7149,away,14161,2,3,played,18,7,False,90,0,0,0,0,0,0,,,,0,0
 1374292,Caden Trestrail,2026-10-25T20:00:00+00:00,2025,CDN1,1,False,4850932,27,67001,home,136159,3,4,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
 1374292,Caden Trestrail,2026-10-17T02:00:00+00:00,2025,CDN1,1,False,4850929,26,67001,away,94560,1,2,in squad,37,,False,0,0,0,0,0,0,0,,,,0,0
 1374292,Caden Trestrail,2026-10-12T20:00:00+00:00,2025,CDN1,1,False,4850927,25,67001,home,67000,2,2,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
@@ -1941,7 +1922,6 @@ player_id,player_name,game_date_utc,season,competition_id,competition_type_id,is
 497483,Ryan Telfer,2026-10-01T22:00:00+00:00,2026,CNLA,11,True,5016274,3,7149,away,32364,0,1,played,7,12,False,90,0,0,0,0,0,0,,,,0,0
 497483,Ryan Telfer,2026-09-28T01:00:00+00:00,2026,CNLA,11,True,5016269,2,7149,home,15232,1,2,played,7,0,False,15,0,0,0,0,0,0,,75,,0,0
 497483,Ryan Telfer,2026-09-26T20:00:00+00:00,2025,CDN1,1,False,4850916,23,67001,home,79097,0,1,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
-497483,Ryan Telfer,2026-09-25T00:00:00+00:00,2026,CNLA,11,True,5016263,1,7149,away,14161,2,3,played,7,14,False,90,0,0,0,0,0,0,,,,0,0
 469039,Yohan Baï,2026-10-25T20:00:00+00:00,2025,CDN1,1,False,4850932,27,67001,home,136159,3,4,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
 469039,Yohan Baï,2026-10-17T02:00:00+00:00,2025,CDN1,1,False,4850929,26,67001,away,94560,1,2,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
 469039,Yohan Baï,2026-10-12T20:00:00+00:00,2025,CDN1,1,False,4850927,25,67001,home,67000,2,2,played,10,0,False,15,0,0,1,0,0,1,,75,,0,0
@@ -2292,8 +2272,6 @@ player_id,player_name,game_date_utc,season,competition_id,competition_type_id,is
 659345,Tristan Marshall,2026-10-04T20:00:00+00:00,2025,CDN1,1,False,4850922,24,68221,away,136159,0,5,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
 659345,Tristan Marshall,2026-10-03T21:00:00+00:00,2026,CNLB,11,True,5016316,3,17762,away,37561,4,2,played,19,5,False,90,0,0,0,0,0,0,,,,0,0
 659345,Tristan Marshall,2026-09-30T02:00:00+00:00,2026,CNLB,11,True,5016308,2,17762,away,15919,1,0,played,19,5,False,90,0,0,0,0,0,0,,,,0,0
-659345,Tristan Marshall,2026-09-27T18:00:00+00:00,2025,CDN1,1,False,4850918,23,68221,away,67002,4,3,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
-659345,Tristan Marshall,2026-09-26T21:00:00+00:00,2026,CNLB,11,True,5016295,1,17762,away,19753,2,1,played,19,5,False,90,0,0,0,0,0,0,45,,,0,0
 977314,Juan Quintana,2026-10-25T20:00:00+00:00,2025,CDN1,1,False,4850935,27,68221,home,68029,1,1,not in squad,,,False,0,0,0,0,0,0,0,,,,0,0
 977314,Juan Quintana,2026-10-17T20:00:00+00:00,2025,CDN1,1,False,4850931,26,68221,away,67000,2,4,played,5,3,False,90,0,0,0,0,0,0,50,,,0,0
 977314,Juan Quintana,2026-10-11T23:00:00+00:00,2025,CDN1,1,False,4850925,25,68221,home,79097,0,2,played,5,4,False,62,0,0,0,0,0,0,6,,62,0,0

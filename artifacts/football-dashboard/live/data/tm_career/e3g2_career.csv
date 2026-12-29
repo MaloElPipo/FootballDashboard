@@ -1,7 +1,7 @@
 player_id,player_name,season,competition_id,club_id,is_national_team,matches_total,matches_played,matches_injured_absent,minutes,goals,assists,shots_total,shots_on_goal,yellow_cards
 1225038,Manu González,2026,U19Q,12609,True,3,0,0,0,0,0,0,0,0
 1225038,Manu González,2026,FS,9567,True,2,1,0,90,0,0,0,0,0
-1225038,Manu González,2026,ES1,150,False,16,0,0,0,0,0,0,0,0
+1225038,Manu González,2026,ES1,150,False,17,0,0,0,0,0,0,0,0
 1225038,Manu González,2026,E4G4,2865,False,15,7,0,630,0,0,0,0,0
 1225038,Manu González,2026,CL,150,False,6,0,0,0,0,0,0,0,0
 1225038,Manu González,2026,CDR,150,False,3,1,0,90,0,0,0,0,0
@@ -207,7 +207,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 362744,Elyaz Zidane,2021,17EU,10831,True,6,3,0,109,0,0,1,0,0
 1094415,Mohamed Hamdoune,2026,UCOL,3709,False,6,0,0,0,0,0,0,0,0
 1094415,Mohamed Hamdoune,2026,ES1,3709,False,15,0,0,0,0,0,0,0,0
-1094415,Mohamed Hamdoune,2026,E4G5,8510,False,16,9,0,674,0,0,0,0,5
+1094415,Mohamed Hamdoune,2026,E4G5,8510,False,16,10,0,719,0,0,0,0,6
 1094415,Mohamed Hamdoune,2026,CDR,3709,False,2,0,0,0,0,0,0,0,0
 1094415,Mohamed Hamdoune,2025,E3G2,2865,False,38,14,0,951,0,0,0,0,2
 1094415,Mohamed Hamdoune,2024,E4G4,12605,False,34,22,0,1763,1,0,0,0,10
@@ -345,7 +345,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1061281,Carlos Reina,2026,PT23,109718,False,1,1,0,54,0,0,0,0,0
 1061281,Carlos Reina,2026,POSU,2432,False,1,0,0,0,0,0,0,0,0
 1061281,Carlos Reina,2026,POPO,2432,False,1,1,0,62,0,0,0,0,1
-1061281,Carlos Reina,2026,PO2,2432,False,14,3,0,183,0,2,0,0,0
+1061281,Carlos Reina,2026,PO2,2432,False,15,3,0,183,0,2,0,0,0
 1061281,Carlos Reina,2026,EL,2432,False,6,0,0,0,0,0,0,0,0
 1061281,Carlos Reina,2025,E3G2,2865,False,38,25,0,1483,6,1,0,0,5
 1061281,Carlos Reina,2024,UCOL,150,False,11,0,0,0,0,0,0,0,0
@@ -392,7 +392,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 646735,Aitor Gismera,2021,19YL,41581,False,10,10,0,685,2,0,3,2,2
 646735,Aitor Gismera,2019,FS,33775,True,3,3,0,145,2,0,0,0,0
 646735,Aitor Gismera,2018,FS,70910,True,8,8,0,313,2,0,0,0,0
-961944,Ginés Sorroche,2026,E4G5,8510,False,16,12,0,771,1,0,0,0,0
+961944,Ginés Sorroche,2026,E4G5,8510,False,16,13,0,816,1,0,0,0,1
 961944,Ginés Sorroche,2025,E3G2,2865,False,38,28,0,949,1,1,0,0,4
 961944,Ginés Sorroche,2024,E3G2,2865,False,38,1,28,7,0,0,0,0,0
 961944,Ginés Sorroche,2023,UCOL,150,False,2,1,0,4,0,0,0,0,0
@@ -409,8 +409,8 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1368893,Gnangoro Bouare,2025,E3G2,2865,False,38,30,0,2468,2,1,0,0,10
 1368893,Gnangoro Bouare,2024,E3G2,21322,False,18,17,0,1161,0,0,0,0,4
 1111831,Iván Corralejo,2026,FS,20911,True,1,1,0,45,0,0,0,0,0
-1111831,Iván Corralejo,2026,ES1,150,False,4,0,0,0,0,0,0,0,0
-1111831,Iván Corralejo,2026,E4G4,2865,False,15,13,0,973,1,2,0,0,4
+1111831,Iván Corralejo,2026,ES1,150,False,5,0,0,0,0,0,0,0,0
+1111831,Iván Corralejo,2026,E4G4,2865,False,15,13,0,973,1,1,0,0,4
 1111831,Iván Corralejo,2026,CL,150,False,2,0,0,0,0,0,0,0,0
 1111831,Iván Corralejo,2026,CDR,150,False,3,0,0,0,0,0,0,0,0
 1111831,Iván Corralejo,2026,19YL,122305,False,6,5,0,367,1,3,0,0,1
@@ -463,7 +463,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 961087,Pablo García,2024,19EU,12609,True,5,5,0,399,4,1,26,11,1
 961087,Pablo García,2023,E4G4,2865,False,16,4,0,99,0,0,0,0,0
 961087,Pablo García,2021,FS,33775,True,4,4,0,208,0,0,0,0,0
-1061285,Rodrigo Marina,2026,ES1,150,False,4,0,0,0,0,0,0,0,0
+1061285,Rodrigo Marina,2026,ES1,150,False,5,0,0,0,0,0,0,0,0
 1061285,Rodrigo Marina,2026,E4G4,2865,False,15,13,0,1073,0,2,0,0,3
 1061285,Rodrigo Marina,2026,CL,150,False,2,0,0,0,0,0,0,0,0
 1061285,Rodrigo Marina,2026,CDR,150,False,3,1,0,44,1,0,3,1,0
@@ -476,7 +476,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1061285,Rodrigo Marina,2022,E4G4,2865,False,1,1,0,10,0,0,0,0,0
 1335870,José Antonio Morante,2026,U19Q,12609,True,3,0,0,0,0,0,0,0,0
 1335870,José Antonio Morante,2026,FS,20911,True,1,1,0,90,1,1,0,0,0
-1335870,José Antonio Morante,2026,ES1,150,False,13,3,0,40,1,0,2,1,0
+1335870,José Antonio Morante,2026,ES1,150,False,14,4,0,69,1,0,2,1,0
 1335870,José Antonio Morante,2026,E4G4,2865,False,15,4,0,314,1,1,0,0,0
 1335870,José Antonio Morante,2026,CL,150,False,6,1,0,12,0,0,0,0,0
 1335870,José Antonio Morante,2026,CDR,150,False,3,2,0,121,0,0,1,1,0
@@ -733,7 +733,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 255904,Kaiser,2016,CDR,3368,False,1,0,0,0,0,0,0,0,0
 255904,Kaiser,2015,ES3C,6182,False,6,0,0,0,0,0,0,0,0
 255904,Kaiser,2013,ES3C,6182,False,20,4,0,159,0,0,0,0,1
-476101,Sergi Segura,2026,E4G5,16576,False,16,5,0,380,0,0,0,0,1
+476101,Sergi Segura,2026,E4G5,16576,False,16,6,0,402,0,0,0,0,1
 476101,Sergi Segura,2025,ES2P,11422,False,4,3,0,56,0,0,0,0,0
 476101,Sergi Segura,2025,E3G2,11422,False,38,21,0,1186,0,3,0,0,4
 476101,Sergi Segura,2025,CDR,11422,False,2,2,0,138,0,0,0,0,0
@@ -789,6 +789,8 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 647955,Quadri Liameed,2022,E4G3,33593,False,34,32,0,2518,0,0,0,0,10
 647955,Quadri Liameed,2022,CDR,33593,False,1,1,0,35,0,0,0,0,0
 647955,Quadri Liameed,2018,20AC,22981,True,5,0,0,0,0,0,0,0,0
+1528758,Marc García,2025,ES2P,11422,False,4,0,0,0,0,0,0,0,0
+1528758,Marc García,2025,E3G2,11422,False,10,0,0,0,0,0,0,0,0
 633093,Eneko Aguilar,2026,ES2,11422,False,19,17,0,471,1,0,8,2,2
 633093,Eneko Aguilar,2026,CDR,11422,False,2,1,0,90,0,0,0,0,0
 633093,Eneko Aguilar,2025,ES2P,11422,False,4,4,0,115,1,0,0,0,0
@@ -815,8 +817,6 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1023879,Albert Orriols,2024,CEF1,11422,False,2,2,0,194,1,0,0,0,2
 1023879,Albert Orriols,2022,E4G3,38456,False,34,29,0,2462,3,0,0,0,9
 1023879,Albert Orriols,2022,CDR,38456,False,1,1,0,90,0,0,0,0,1
-1528758,Marc García,2025,ES2P,11422,False,4,0,0,0,0,0,0,0,0
-1528758,Marc García,2025,E3G2,11422,False,10,0,0,0,0,0,0,0,0
 834466,Jan Molina,2025,ES2P,11422,False,4,0,0,0,0,0,0,0,0
 834466,Jan Molina,2025,E3G2,11422,False,38,0,0,0,0,0,0,0,0
 834466,Jan Molina,2025,CDR,11422,False,2,0,0,0,0,0,0,0,0
@@ -1101,7 +1101,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 624905,Ramón Vila,2019,ES3C,2464,False,1,0,0,0,0,0,0,0,0
 624905,Ramón Vila,2019,19YL,41584,False,6,1,0,90,0,0,0,0,0
 624905,Ramón Vila,2018,19YL,41584,False,1,0,0,0,0,0,0,0,0
-634117,Pablo Valencia,2026,E4G5,16576,False,9,8,0,720,0,0,0,0,0
+634117,Pablo Valencia,2026,E4G5,16576,False,9,9,0,810,0,0,0,0,0
 634117,Pablo Valencia,2025,E3G2,12567,False,38,3,0,188,0,0,0,0,0
 634117,Pablo Valencia,2025,CDR,12567,False,3,3,0,270,0,0,0,0,0
 634117,Pablo Valencia,2024,ES1,331,False,15,0,0,0,0,0,0,0,0
@@ -1420,15 +1420,13 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1063334,Carlos Jiménez,2022,ES1P,3368,False,4,0,0,0,0,0,0,0,0
 937957,Hugo Alba,2026,SER1,53,False,5,0,5,0,0,0,0,0,0
 937957,Hugo Alba,2026,QU2L,69892,False,9,9,0,561,3,1,18,8,0
-937957,Hugo Alba,2026,QSCP,69892,False,3,0,0,0,0,0,0,0,0
+937957,Hugo Alba,2026,QSCP,69892,False,4,0,0,0,0,0,0,0,0
 937957,Hugo Alba,2025,SERP,53,False,1,1,0,57,0,0,0,0,0
 937957,Hugo Alba,2025,SER1,53,False,20,13,0,245,1,0,9,5,0
 937957,Hugo Alba,2025,E3G2,12567,False,17,13,0,271,1,0,0,0,1
 937957,Hugo Alba,2024,19YL,41584,False,11,10,0,772,5,1,17,6,0
 937957,Hugo Alba,2023,19YL,41584,False,4,3,0,173,1,0,0,0,0
 937957,Hugo Alba,2021,FS,33775,True,11,9,0,393,3,1,0,0,0
-1451836,Hugo González,2025,E3G2,12567,False,38,1,0,45,0,0,0,0,0
-1451836,Hugo González,2025,CDR,12567,False,3,0,0,0,0,0,0,0,0
 1123335,Hamza Bellari,2026,ES2,2502,False,19,3,0,57,0,0,1,0,0
 1123335,Hamza Bellari,2026,CDR,2502,False,3,3,0,227,0,1,0,0,0
 1123335,Hamza Bellari,2025,E3G2,12567,False,38,34,0,1273,3,1,0,0,9
@@ -1474,7 +1472,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 589456,Rafa Núñez,2019,19YL,41581,False,1,1,0,1,0,0,0,0,0
 589456,Rafa Núñez,2018,FS,12395,True,2,2,0,79,0,0,0,0,0
 634430,Israel Salazar,2026,POPO,1465,False,2,0,2,0,0,0,0,0,0
-634430,Israel Salazar,2026,PO1,1465,False,13,0,13,0,0,0,0,0,0
+634430,Israel Salazar,2026,PO1,1465,False,14,0,14,0,0,0,0,0,0
 634430,Israel Salazar,2025,E3G2,12567,False,38,0,38,0,0,0,0,0,0
 634430,Israel Salazar,2025,CDR,12567,False,3,0,3,0,0,0,0,0,0
 634430,Israel Salazar,2024,POPO,1465,False,1,1,0,64,0,0,0,0,0
@@ -1626,6 +1624,8 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 242532,Rober Ibáñez,2013,EL,1049,False,7,0,0,0,0,0,0,0,0
 242532,Rober Ibáñez,2012,ES3C,6182,False,40,15,0,649,0,0,0,0,0
 242532,Rober Ibáñez,2011,ES3C,6182,False,36,23,0,1020,3,0,0,0,3
+1451836,Hugo González,2025,E3G2,12567,False,38,1,0,45,0,0,0,0,0
+1451836,Hugo González,2025,CDR,12567,False,3,0,0,0,0,0,0,0,0
 1451834,Iván Fenoll,2025,E3G2,12567,False,2,0,0,0,0,0,0,0,0
 766552,Alberto Flores,2026,ES2,16795,False,19,12,0,1080,0,0,0,0,0
 766552,Alberto Flores,2026,CDR,16795,False,3,0,0,0,0,0,0,0,0
@@ -1787,7 +1787,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1060645,Robert Jălade,2023,U19Q,21428,True,5,5,0,450,0,0,0,0,1
 1060645,Robert Jălade,2023,FS,21428,True,6,6,0,466,0,0,0,0,0
 1060645,Robert Jălade,2023,19YL,50474,False,7,7,0,630,0,0,0,0,2
-1064099,Pedro Bornes,2026,E4G4,83100,False,16,14,0,1140,0,0,0,0,6
+1064099,Pedro Bornes,2026,E4G4,83100,False,16,15,0,1230,0,0,0,0,7
 1064099,Pedro Bornes,2025,E3G2,8519,False,29,4,0,125,0,0,0,0,2
 1064099,Pedro Bornes,2024,E3PL,83100,False,6,6,0,570,0,0,0,0,2
 1197362,Mario Díaz,2026,FS,20947,True,3,3,0,148,0,0,0,0,0
@@ -1898,11 +1898,6 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1056935,Edu Altozano,2025,CDR,368,False,3,0,0,0,0,0,0,0,0
 1056935,Edu Altozano,2024,E3G2,8519,False,2,0,0,0,0,0,0,0,0
 1056935,Edu Altozano,2023,19YL,50474,False,6,3,0,85,0,0,0,0,0
-1186228,Jesús Cruz,2026,ES1,368,False,9,0,0,0,0,0,0,0,0
-1186228,Jesús Cruz,2026,E4G4,8519,False,16,6,0,215,0,0,0,0,2
-1186228,Jesús Cruz,2026,CDR,368,False,3,0,0,0,0,0,0,0,0
-1186228,Jesús Cruz,2025,E3G2,8519,False,9,2,0,133,0,1,0,0,1
-1186228,Jesús Cruz,2023,19YL,50474,False,5,1,0,17,0,0,0,0,0
 786235,José Antonio Bozada,2026,E3G2,43454,False,17,0,0,0,0,0,0,0,0
 786235,José Antonio Bozada,2025,E3G2,8519,False,18,3,0,16,1,0,0,0,0
 786235,José Antonio Bozada,2025,E3G2,43454,False,20,2,0,21,0,0,0,0,0
@@ -1910,6 +1905,11 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 786235,José Antonio Bozada,2023,19YL,50474,False,4,3,0,248,1,0,0,0,0
 786235,José Antonio Bozada,2022,19YL,50474,False,2,2,0,18,0,0,0,0,1
 786235,José Antonio Bozada,2021,19YL,50474,False,3,1,0,14,0,0,0,0,0
+1186228,Jesús Cruz,2026,ES1,368,False,9,0,0,0,0,0,0,0,0
+1186228,Jesús Cruz,2026,E4G4,8519,False,16,6,0,215,0,0,0,0,2
+1186228,Jesús Cruz,2026,CDR,368,False,3,0,0,0,0,0,0,0,0
+1186228,Jesús Cruz,2025,E3G2,8519,False,9,2,0,133,0,1,0,0,1
+1186228,Jesús Cruz,2023,19YL,50474,False,5,1,0,17,0,0,0,0,0
 1532030,Francisco Lociga,2026,E4G4,8519,False,16,16,0,781,0,1,0,0,1
 1532030,Francisco Lociga,2025,E3G2,8519,False,9,5,0,297,1,0,0,0,0
 1532031,Hugo Ortiz,2026,E4G4,8519,False,1,0,0,0,0,0,0,0,0
@@ -1956,18 +1956,6 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 916014,Isra Domínguez,2022,E4G4,8519,False,19,5,14,408,1,0,0,0,2
 916014,Isra Domínguez,2022,E4G4,16022,False,15,14,0,772,6,1,0,0,3
 916014,Isra Domínguez,2021,E4G4,16022,False,34,16,0,650,3,0,0,0,3
-860062,Abde Raihani,2026,QU2L,34232,False,9,9,0,797,5,1,21,7,2
-860062,Abde Raihani,2026,QSCP,34232,False,3,0,0,0,0,0,0,0,0
-860062,Abde Raihani,2025,S2PO,91869,False,10,9,0,521,2,0,0,0,1
-860062,Abde Raihani,2025,E3G2,8519,False,22,12,0,441,0,0,0,0,0
-860062,Abde Raihani,2024,E3G2,3679,False,38,8,0,145,2,1,0,0,0
-860062,Abde Raihani,2023,FS,34903,True,2,1,0,45,0,0,0,0,0
-860062,Abde Raihani,2023,ES1,13,False,7,1,0,9,0,0,0,0,0
-860062,Abde Raihani,2023,E3G2,3679,False,38,21,0,842,4,1,0,0,4
-860062,Abde Raihani,2022,FS,37630,True,15,3,0,224,2,0,0,0,0
-860062,Abde Raihani,2022,ES1,13,False,1,0,0,0,0,0,0,0,0
-860062,Abde Raihani,2022,19YL,41581,False,8,8,0,545,4,2,6,3,0
-860062,Abde Raihani,2021,FS,37630,True,9,8,0,454,4,0,0,0,3
 1262288,Alexis Ciria,2026,U19Q,12609,True,6,5,0,346,5,1,0,0,0
 1262288,Alexis Ciria,2026,ES1,418,False,18,0,0,0,0,0,0,0,0
 1262288,Alexis Ciria,2026,E3G2,6767,False,17,15,0,957,2,2,25,6,2
@@ -1998,6 +1986,18 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1306889,Manuel Ángel Castillo,2025,U19Q,12609,True,3,0,0,0,0,0,0,0,0
 1306889,Manuel Ángel Castillo,2025,E3G2,8519,False,22,16,0,1079,0,1,0,0,1
 1306889,Manuel Ángel Castillo,2024,E3G2,8519,False,7,1,0,17,0,0,0,0,0
+860062,Abde Raihani,2026,QU2L,34232,False,9,9,0,797,5,1,21,7,2
+860062,Abde Raihani,2026,QSCP,34232,False,4,0,0,0,0,0,0,0,0
+860062,Abde Raihani,2025,S2PO,91869,False,10,9,0,521,2,0,0,0,1
+860062,Abde Raihani,2025,E3G2,8519,False,22,12,0,441,0,0,0,0,0
+860062,Abde Raihani,2024,E3G2,3679,False,38,8,0,145,2,1,0,0,0
+860062,Abde Raihani,2023,FS,34903,True,2,1,0,45,0,0,0,0,0
+860062,Abde Raihani,2023,ES1,13,False,7,1,0,9,0,0,0,0,0
+860062,Abde Raihani,2023,E3G2,3679,False,38,21,0,842,4,1,0,0,4
+860062,Abde Raihani,2022,FS,37630,True,15,3,0,224,2,0,0,0,0
+860062,Abde Raihani,2022,ES1,13,False,1,0,0,0,0,0,0,0,0
+860062,Abde Raihani,2022,19YL,41581,False,8,8,0,545,4,2,6,3,0
+860062,Abde Raihani,2021,FS,37630,True,9,8,0,454,4,0,0,0,3
 774165,Iker Villar,2026,E4G4,8519,False,16,15,0,836,2,0,0,0,2
 774165,Iker Villar,2025,E4G4,42457,False,15,11,0,348,0,0,0,0,2
 774165,Iker Villar,2025,E3G2,8519,False,20,9,0,56,0,0,0,0,0
@@ -2020,7 +2020,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 941046,Juan Cortez,2021,MXBC,41323,False,2,0,0,0,0,0,0,0,0
 941046,Juan Cortez,2021,MEXB,41323,False,10,2,0,9,0,0,0,0,0
 941046,Juan Cortez,2021,MEX2,41323,False,16,1,0,1,0,0,0,0,0
-766670,Bakary Sow,2026,E4G4,24445,False,16,11,0,370,0,2,0,0,2
+766670,Bakary Sow,2026,E4G4,24445,False,16,12,0,415,0,2,0,0,2
 766670,Bakary Sow,2025,E3G2,8519,False,38,11,0,386,0,0,0,0,2
 766670,Bakary Sow,2024,E3G2,8519,False,38,4,0,159,0,0,0,0,0
 766670,Bakary Sow,2023,E4G4,8519,False,16,6,0,104,0,1,0,0,1
@@ -2254,7 +2254,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 902878,Busi,2021,E4G1,20921,False,34,28,0,1694,1,0,0,0,8
 902878,Busi,2021,E3PP,20921,False,1,1,0,16,0,0,0,0,0
 902878,Busi,2021,CEF1,20921,False,2,2,0,210,0,0,0,0,1
-892422,Imanol Alonso,2026,E4G3,4054,False,16,13,0,855,0,0,0,0,5
+892422,Imanol Alonso,2026,E4G3,4054,False,16,14,0,917,0,0,0,0,6
 892422,Imanol Alonso,2026,CEF1,4054,False,2,2,0,129,0,0,0,0,1
 892422,Imanol Alonso,2025,E3G2,41403,False,38,29,0,1195,0,1,0,0,12
 892422,Imanol Alonso,2025,CDR,41403,False,1,1,0,46,0,0,0,0,0
@@ -2454,7 +2454,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 941851,David Vassilev,2021,FS,27256,True,4,1,0,90,0,0,0,0,0
 941851,David Vassilev,2019,FS,35746,True,2,1,0,90,0,0,0,0,0
 1471089,Carlos Navarro,2025,E3G2,12361,False,32,0,0,0,0,0,0,0,0
-423435,Aitor Puñal,2026,E4G3,34148,False,16,14,0,849,1,0,0,0,7
+423435,Aitor Puñal,2026,E4G3,34148,False,16,15,0,894,1,0,0,0,7
 423435,Aitor Puñal,2025,E4G4,34148,False,15,12,0,941,1,0,0,0,5
 423435,Aitor Puñal,2025,E3G2,12361,False,20,16,0,1060,0,0,0,0,7
 423435,Aitor Puñal,2024,E3G2,12361,False,38,35,0,2443,4,2,0,0,7
@@ -2517,7 +2517,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 718038,Lluís Llácer,2018,E3PL,65711,False,2,0,0,0,0,0,0,0,0
 718038,Lluís Llácer,2017,E3PL,8880,False,4,1,0,26,0,0,0,0,0
 718038,Lluís Llácer,2017,CEF1,8880,False,2,1,0,90,0,0,0,0,0
-709371,Marcos Olguín,2026,E4G4,12361,False,16,11,0,618,0,0,0,0,1
+709371,Marcos Olguín,2026,E4G4,12361,False,16,12,0,662,0,0,0,0,1
 709371,Marcos Olguín,2025,E3G2,12361,False,38,7,31,585,0,0,0,0,2
 709371,Marcos Olguín,2024,E3G2,12361,False,38,31,0,2235,3,2,0,0,8
 709371,Marcos Olguín,2024,CDR,12361,False,3,3,0,270,0,0,0,0,2
@@ -2534,7 +2534,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 709371,Marcos Olguín,2020,ES2,13222,False,12,0,0,0,0,0,0,0,0
 709371,Marcos Olguín,2020,E3PL,41452,False,3,3,0,330,0,0,0,0,0
 709371,Marcos Olguín,2020,CDR,1536,False,2,0,0,0,0,0,0,0,0
-275028,Juan Rodríguez,2026,E4G4,12361,False,15,14,1,1206,0,0,0,0,2
+275028,Juan Rodríguez,2026,E4G4,12361,False,16,15,1,1296,1,0,0,0,2
 275028,Juan Rodríguez,2025,INSC,45277,False,3,3,0,270,0,1,0,0,0
 275028,Juan Rodríguez,2025,E3G2,12361,False,19,17,0,1246,1,0,0,0,3
 275028,Juan Rodríguez,2024,E3G1,11000,False,38,36,0,3231,3,0,2,0,12
@@ -2586,7 +2586,21 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 253826,Adri Castellano,2014,ES2P,11986,False,2,2,0,159,0,0,0,0,1
 253826,Adri Castellano,2013,ES3B,2868,False,38,21,0,1703,0,0,0,0,4
 253826,Adri Castellano,2012,ES3A,2868,False,19,11,0,990,0,0,0,0,1
-186891,Álex Martínez,2026,E4G4,83100,False,16,15,0,1206,1,0,0,0,0
+625648,Álex Carbonell,2025,PT23,109718,False,16,1,0,90,0,0,0,0,0
+625648,Álex Carbonell,2025,POPO,2432,False,2,0,0,0,0,0,0,0,0
+625648,Álex Carbonell,2025,PO2,2432,False,4,0,0,0,0,0,0,0,0
+625648,Álex Carbonell,2025,P23C,109718,False,2,0,0,0,0,0,0,0,0
+625648,Álex Carbonell,2025,E3G2,12361,False,18,8,0,393,1,1,0,0,3
+625648,Álex Carbonell,2024,E3G1,16575,False,38,28,0,2276,2,4,0,0,4
+625648,Álex Carbonell,2024,CDR,16575,False,1,1,0,45,0,0,0,0,0
+625648,Álex Carbonell,2023,E3G1,13240,False,38,32,0,1579,4,0,0,0,3
+625648,Álex Carbonell,2023,CDR,13240,False,2,2,0,103,0,0,1,0,0
+625648,Álex Carbonell,2022,ES2P,9899,False,2,0,0,0,0,0,0,0,0
+625648,Álex Carbonell,2022,E3G2,9899,False,38,15,0,569,0,0,0,0,0
+625648,Álex Carbonell,2021,ES2,9899,False,1,0,0,0,0,0,0,0,0
+625648,Álex Carbonell,2021,E4G2,44822,False,10,4,0,221,0,0,0,0,1
+625648,Álex Carbonell,2021,E3PP,44822,False,1,1,0,4,0,0,0,0,0
+186891,Álex Martínez,2026,E4G4,83100,False,16,16,0,1296,1,0,0,0,0
 186891,Álex Martínez,2025,E3G2,12361,False,38,37,0,3031,2,1,0,0,2
 186891,Álex Martínez,2024,E3G2,21322,False,38,36,0,3102,1,6,0,0,6
 186891,Álex Martínez,2023,ES2,12567,False,21,5,0,269,0,0,0,0,0
@@ -2624,20 +2638,6 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 186891,Álex Martínez,2010,ES3D,2865,False,38,28,0,2271,3,0,0,0,5
 186891,Álex Martínez,2010,ES2,150,False,5,2,0,180,0,0,0,0,0
 186891,Álex Martínez,2009,ES3D,2865,False,25,7,0,420,0,0,0,0,0
-625648,Álex Carbonell,2025,PT23,109718,False,16,1,0,90,0,0,0,0,0
-625648,Álex Carbonell,2025,POPO,2432,False,2,0,0,0,0,0,0,0,0
-625648,Álex Carbonell,2025,PO2,2432,False,4,0,0,0,0,0,0,0,0
-625648,Álex Carbonell,2025,P23C,109718,False,2,0,0,0,0,0,0,0,0
-625648,Álex Carbonell,2025,E3G2,12361,False,18,8,0,393,1,1,0,0,3
-625648,Álex Carbonell,2024,E3G1,16575,False,38,28,0,2276,2,4,0,0,4
-625648,Álex Carbonell,2024,CDR,16575,False,1,1,0,45,0,0,0,0,0
-625648,Álex Carbonell,2023,E3G1,13240,False,38,32,0,1579,4,0,0,0,3
-625648,Álex Carbonell,2023,CDR,13240,False,2,2,0,103,0,0,1,0,0
-625648,Álex Carbonell,2022,ES2P,9899,False,2,0,0,0,0,0,0,0,0
-625648,Álex Carbonell,2022,E3G2,9899,False,38,15,0,569,0,0,0,0,0
-625648,Álex Carbonell,2021,ES2,9899,False,1,0,0,0,0,0,0,0,0
-625648,Álex Carbonell,2021,E4G2,44822,False,10,4,0,221,0,0,0,0,1
-625648,Álex Carbonell,2021,E3PP,44822,False,1,1,0,4,0,0,0,0,0
 147232,Alberto Escassi,2025,E3G2,12361,False,38,33,0,2522,1,1,0,0,7
 147232,Alberto Escassi,2024,ES2P,13241,False,2,0,0,0,0,0,0,0,0
 147232,Alberto Escassi,2024,E3G2,13241,False,38,17,0,1255,1,0,0,0,4
@@ -2847,7 +2847,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 932350,Álex Gil,2023,CDR,41403,False,1,1,0,24,0,0,0,0,0
 932350,Álex Gil,2022,E4G5,17686,False,34,27,0,1647,1,0,0,0,5
 1157607,Adrián Ruiz,2026,PLIC,6182,False,3,3,0,103,0,0,0,0,1
-1157607,Adrián Ruiz,2026,E4G3,6182,False,16,11,0,678,1,0,0,0,2
+1157607,Adrián Ruiz,2026,E4G3,6182,False,16,12,0,701,1,0,0,0,2
 1157607,Adrián Ruiz,2026,E3G1,4542,False,1,0,0,0,0,0,0,0,0
 1157607,Adrián Ruiz,2025,E3G2,12361,False,38,30,0,2086,2,0,0,0,7
 1157607,Adrián Ruiz,2024,ES2P,4542,False,2,2,0,112,0,0,0,0,0
@@ -2943,7 +2943,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 465321,Hicham Boussefiane,2017,E3PL,5649,False,2,2,0,31,0,0,0,0,0
 465321,Hicham Boussefiane,2016,FS,37630,True,4,1,0,90,0,0,0,0,0
 465321,Hicham Boussefiane,2016,19YL,55951,False,4,4,0,360,1,2,0,0,1
-579649,Tahiru Awudu,2026,E4G4,12361,False,15,14,0,522,0,0,0,0,2
+579649,Tahiru Awudu,2026,E4G4,12361,False,16,15,0,532,0,0,0,0,2
 579649,Tahiru Awudu,2025,E3G2,12361,False,38,15,19,537,0,1,0,0,2
 579649,Tahiru Awudu,2024,E3G2,12361,False,38,19,0,893,6,1,0,0,3
 579649,Tahiru Awudu,2024,CDR,12361,False,3,0,0,0,0,0,0,0,0
@@ -2957,8 +2957,8 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 579649,Tahiru Awudu,2020,ES2,16486,False,23,8,0,215,1,0,4,2,0
 579649,Tahiru Awudu,2020,E3FA,2923,False,6,1,0,30,0,0,0,0,0
 579649,Tahiru Awudu,2020,CDR,16486,False,3,2,0,160,1,1,0,0,0
-579649,Tahiru Awudu,2017,GHPL,31855,False,15,13,0,483,1,0,0,0,1
-321919,Ernest Ohemeng,2026,E4G4,12361,False,15,14,0,1087,1,0,0,0,1
+579649,Tahiru Awudu,2017,GHPL,31855,False,15,13,0,483,1,1,0,0,1
+321919,Ernest Ohemeng,2026,E4G4,12361,False,16,15,0,1167,1,0,0,0,1
 321919,Ernest Ohemeng,2025,E3G2,12361,False,38,37,0,2442,2,3,0,0,1
 321919,Ernest Ohemeng,2024,E3G2,12361,False,38,37,0,2473,3,2,0,0,1
 321919,Ernest Ohemeng,2024,CDR,12361,False,3,2,0,160,0,1,0,0,0
@@ -3215,27 +3215,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1300157,Fernando Valencia,2026,E4G4,21322,False,16,0,0,0,0,0,0,0,0
 1300157,Fernando Valencia,2025,E3G2,21322,False,37,1,0,9,0,0,0,0,0
 1300157,Fernando Valencia,2024,E3G2,21322,False,38,0,0,0,0,0,0,0,0
-1032447,Julio Cabrera,2026,E3G1,60225,False,17,15,0,1070,0,0,8,0,5
-1032447,Julio Cabrera,2026,CDR,60225,False,1,0,0,0,0,0,0,0,0
-1032447,Julio Cabrera,2025,E3G2,21322,False,38,32,0,2510,0,0,0,0,6
-1032447,Julio Cabrera,2024,ES2,2687,False,21,0,0,0,0,0,0,0,0
-1032447,Julio Cabrera,2024,E4G4,11669,False,9,7,0,490,0,0,0,0,1
-1032447,Julio Cabrera,2024,E3G2,21322,False,19,6,0,183,0,0,0,0,0
-1032447,Julio Cabrera,2024,CDR,2687,False,2,2,0,171,0,0,1,0,2
-1032447,Julio Cabrera,2023,ES1,2687,False,27,0,0,0,0,0,0,0,0
-1032447,Julio Cabrera,2023,E4G4,11669,False,34,32,0,2503,0,1,0,0,6
-1032447,Julio Cabrera,2023,CDR,2687,False,2,1,0,72,0,0,0,0,0
-1032447,Julio Cabrera,2022,E4G4,21322,False,34,22,0,973,0,0,0,0,5
-1032447,Julio Cabrera,2022,E3PP,21322,False,4,0,0,0,0,0,0,0,0
-971775,Kikín,2026,PT23,132946,False,12,11,0,835,0,0,0,0,3
-971775,Kikín,2025,E3G2,21322,False,38,23,0,963,0,1,0,0,9
-971775,Kikín,2024,E3G2,21322,False,38,31,0,2306,1,0,0,0,7
-971775,Kikín,2023,E4G4,11669,False,34,29,0,2275,0,2,0,0,9
-971775,Kikín,2022,ES1,2687,False,38,0,0,0,0,0,0,0,0
-971775,Kikín,2022,E4G4,11669,False,34,24,0,1631,0,0,0,0,5
-971775,Kikín,2022,CDR,2687,False,1,0,0,0,0,0,0,0,0
-971775,Kikín,2021,E4G4,11669,False,18,5,0,234,0,0,0,0,2
-639732,Raúl Sola,2026,E4G4,21322,False,16,12,0,939,1,0,0,0,1
+639732,Raúl Sola,2026,E4G4,21322,False,16,13,0,984,1,0,0,0,1
 639732,Raúl Sola,2025,E3G2,21322,False,38,31,0,2613,1,0,0,0,6
 639732,Raúl Sola,2024,E4G2,18693,False,34,26,0,1709,0,1,0,0,4
 639732,Raúl Sola,2024,CDR,18693,False,2,1,0,87,0,0,0,0,0
@@ -3248,6 +3228,26 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 639732,Raúl Sola,2019,E3PL,70127,False,2,0,0,0,0,0,0,0,0
 639732,Raúl Sola,2019,CDR,16196,False,1,0,0,0,0,0,0,0,0
 639732,Raúl Sola,2018,ES3C,16196,False,8,0,0,0,0,0,0,0,0
+1032447,Julio Cabrera,2026,E3G1,60225,False,17,15,0,1070,0,0,8,0,5
+1032447,Julio Cabrera,2026,CDR,60225,False,1,0,0,0,0,0,0,0,0
+1032447,Julio Cabrera,2025,E3G2,21322,False,38,32,0,2510,0,0,0,0,6
+1032447,Julio Cabrera,2024,ES2,2687,False,21,0,0,0,0,0,0,0,0
+1032447,Julio Cabrera,2024,E4G4,11669,False,9,7,0,490,0,0,0,0,1
+1032447,Julio Cabrera,2024,E3G2,21322,False,19,6,0,183,0,0,0,0,0
+1032447,Julio Cabrera,2024,CDR,2687,False,2,2,0,171,0,0,1,0,2
+1032447,Julio Cabrera,2023,ES1,2687,False,27,0,0,0,0,0,0,0,0
+1032447,Julio Cabrera,2023,E4G4,11669,False,34,32,0,2503,0,1,0,0,6
+1032447,Julio Cabrera,2023,CDR,2687,False,2,1,0,72,0,0,0,0,0
+1032447,Julio Cabrera,2022,E4G4,21322,False,34,22,0,973,0,0,0,0,5
+1032447,Julio Cabrera,2022,E3PP,21322,False,4,0,0,0,0,0,0,0,0
+971775,Kikín,2026,PT23,132946,False,13,12,0,914,0,0,0,0,4
+971775,Kikín,2025,E3G2,21322,False,38,23,0,963,0,1,0,0,9
+971775,Kikín,2024,E3G2,21322,False,38,31,0,2306,1,0,0,0,7
+971775,Kikín,2023,E4G4,11669,False,34,29,0,2275,0,2,0,0,9
+971775,Kikín,2022,ES1,2687,False,38,0,0,0,0,0,0,0,0
+971775,Kikín,2022,E4G4,11669,False,34,24,0,1631,0,0,0,0,5
+971775,Kikín,2022,CDR,2687,False,1,0,0,0,0,0,0,0,0
+971775,Kikín,2021,E4G4,11669,False,18,5,0,234,0,0,0,0,2
 628922,Alejandro Pavón,2026,E4G4,38059,False,16,13,0,1031,0,0,0,0,5
 628922,Alejandro Pavón,2026,CDR,38059,False,1,1,0,90,0,0,0,0,0
 628922,Alejandro Pavón,2025,E4G4,666,False,21,12,0,721,0,0,0,0,4
@@ -3265,7 +3265,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1487970,Noah Obioma,2025,ES2,2687,False,5,0,0,0,0,0,0,0,0
 1487970,Noah Obioma,2025,E3G2,21322,False,19,19,0,1698,0,0,0,0,4
 1487970,Noah Obioma,2025,CDR,2687,False,1,0,0,0,0,0,0,0,0
-1487970,Noah Obioma,2023,F17A,108119,False,26,7,0,544,0,0,0,0,0
+1487970,Noah Obioma,2023,F17A,108119,False,26,15,0,1110,0,0,0,0,0
 1143322,Sergio Rodríguez,2025,E4G4,11986,False,13,12,0,973,0,2,0,0,5
 1143322,Sergio Rodríguez,2025,E3G2,21322,False,19,3,0,215,0,0,0,0,1
 1143322,Sergio Rodríguez,2024,E4G5,16602,False,34,33,0,2495,2,1,0,0,9
@@ -3276,7 +3276,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1064412,Samu Almagro,2024,ES2,2687,False,42,0,0,0,0,0,0,0,0
 1064412,Samu Almagro,2024,E4G4,11669,False,34,29,0,2379,1,0,0,0,8
 1064412,Samu Almagro,2024,CDR,2687,False,2,0,0,0,0,0,0,0,0
-1161617,Boubacar Diallo,2026,E4G5,6212,False,16,9,0,636,0,0,0,0,0
+1161617,Boubacar Diallo,2026,E4G5,6212,False,16,10,0,681,0,0,0,0,0
 1161617,Boubacar Diallo,2026,CDR,6212,False,3,3,0,300,0,0,0,0,2
 1161617,Boubacar Diallo,2025,E3G2,21322,False,38,22,0,1057,0,0,0,0,5
 1161617,Boubacar Diallo,2024,E4G4,11669,False,32,19,0,1337,0,0,0,0,6
@@ -3304,7 +3304,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 628463,Adrián Gómez,2018,17WC,12395,True,5,2,0,102,0,0,0,0,0
 628463,Adrián Gómez,2018,17EU,12395,True,5,5,0,450,0,0,0,0,1
 628463,Adrián Gómez,2017,FS,12395,True,1,1,0,45,0,0,0,0,0
-1498934,Gabriel Reyes,2026,E4G4,21322,False,16,7,0,173,0,0,0,0,2
+1498934,Gabriel Reyes,2026,E4G4,21322,False,16,8,0,190,0,0,0,0,2
 1498934,Gabriel Reyes,2025,E3G2,21322,False,21,1,0,13,0,0,0,0,0
 1427904,Arnau Bargalló,2026,E4G2,10773,False,16,6,0,356,0,0,0,0,2
 1427904,Arnau Bargalló,2025,IJ1,5618,False,23,0,0,0,0,0,0,0,0
@@ -3410,11 +3410,11 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 331503,Alejandro Viedma,2017,19YL,50474,False,5,4,0,360,1,0,0,0,2
 331503,Alejandro Viedma,2016,19YL,50474,False,7,7,0,427,0,0,0,0,4
 1502513,José Andújar,2025,E3G2,21322,False,19,14,0,1247,0,0,0,0,1
-1290474,Raúl López,2026,E4G4,134,False,16,15,0,1254,0,0,0,0,4
+1290474,Raúl López,2026,E4G4,134,False,16,16,0,1344,0,0,0,0,4
 1290474,Raúl López,2026,CDR,134,False,1,1,0,90,0,0,0,0,1
 1290474,Raúl López,2025,E3G2,21322,False,19,5,0,210,0,0,0,0,1
 1290474,Raúl López,2024,E4G4,11669,False,34,28,0,1683,1,0,0,0,6
-1019407,Fernando Moreno,2026,E4G4,12361,False,16,8,0,440,0,0,0,0,6
+1019407,Fernando Moreno,2026,E4G4,12361,False,16,9,0,468,0,0,0,0,6
 1019407,Fernando Moreno,2025,E4G5,11610,False,1,0,0,0,0,0,0,0,0
 1019407,Fernando Moreno,2025,E3G2,21322,False,22,7,0,129,0,0,0,0,3
 1019407,Fernando Moreno,2023,E3PL,11610,False,2,2,0,134,0,0,0,0,0
@@ -3422,21 +3422,6 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1019407,Fernando Moreno,2021,E3G1,2923,False,1,0,0,0,0,0,0,0,0
 1367677,Twizard Mulenga,2025,E3G2,21322,False,18,6,0,301,0,0,0,0,2
 1367677,Twizard Mulenga,2024,E4G4,11669,False,15,8,0,224,0,0,0,0,1
-905711,Zeki Díaz,2026,E4G4,134,False,16,14,0,972,3,0,0,0,1
-905711,Zeki Díaz,2026,CDR,134,False,1,1,0,45,0,0,0,0,0
-905711,Zeki Díaz,2025,E4G4,134,False,16,14,0,820,2,1,0,0,4
-905711,Zeki Díaz,2025,E3PP,134,False,2,2,0,142,0,0,0,0,1
-905711,Zeki Díaz,2025,E3G2,21322,False,19,18,0,1294,3,2,0,0,4
-905711,Zeki Díaz,2024,E3G2,67212,False,21,20,0,990,2,1,0,0,2
-905711,Zeki Díaz,2024,E3G2,12361,False,17,15,0,415,0,0,0,0,2
-905711,Zeki Díaz,2023,E3G2,3705,False,38,37,0,2365,6,1,0,0,8
-905711,Zeki Díaz,2022,E4G4,21322,False,34,32,0,2133,13,1,0,0,5
-905711,Zeki Díaz,2022,E3PP,21322,False,4,4,0,249,2,0,0,0,1
-905711,Zeki Díaz,2021,E3PL,38059,False,2,2,0,167,1,0,0,0,0
-905711,Zeki Díaz,2020,E3PL,6685,False,1,0,0,0,0,0,0,0,0
-905711,Zeki Díaz,2020,CEF1,6685,False,1,0,0,0,0,0,0,0,0
-905711,Zeki Díaz,2019,E3PL,6685,False,1,0,0,0,0,0,0,0,0
-905711,Zeki Díaz,2019,CEF1,16602,False,1,1,0,67,0,0,0,0,0
 632872,Francisco Mwepu,2025,ES2,2687,False,2,0,0,0,0,0,0,0,0
 632872,Francisco Mwepu,2025,E3G2,21322,False,38,0,0,0,0,0,0,0,0
 632872,Francisco Mwepu,2024,ES2,2687,False,42,9,0,199,1,0,9,3,0
@@ -3477,13 +3462,28 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 632898,Rodri Val,2020,ES3B,41403,False,18,18,0,1325,2,0,0,0,7
 632898,Rodri Val,2020,E3FI,41403,False,8,7,0,439,0,0,0,0,1
 632898,Rodri Val,2020,CDR,41403,False,1,1,0,51,0,0,0,0,0
-1161276,Iomar Vidal,2026,E4G3,14796,False,16,11,0,601,3,0,0,0,3
+905711,Zeki Díaz,2026,E4G4,134,False,16,15,0,1041,3,0,0,0,1
+905711,Zeki Díaz,2026,CDR,134,False,1,1,0,45,0,0,0,0,0
+905711,Zeki Díaz,2025,E4G4,134,False,16,14,0,820,2,1,0,0,4
+905711,Zeki Díaz,2025,E3PP,134,False,2,2,0,142,0,0,0,0,1
+905711,Zeki Díaz,2025,E3G2,21322,False,19,18,0,1294,3,2,0,0,4
+905711,Zeki Díaz,2024,E3G2,67212,False,21,20,0,990,2,1,0,0,2
+905711,Zeki Díaz,2024,E3G2,12361,False,17,15,0,415,0,0,0,0,2
+905711,Zeki Díaz,2023,E3G2,3705,False,38,37,0,2365,6,1,0,0,8
+905711,Zeki Díaz,2022,E4G4,21322,False,34,32,0,2133,13,1,0,0,5
+905711,Zeki Díaz,2022,E3PP,21322,False,4,4,0,249,2,0,0,0,1
+905711,Zeki Díaz,2021,E3PL,38059,False,2,2,0,167,1,0,0,0,0
+905711,Zeki Díaz,2020,E3PL,6685,False,1,0,0,0,0,0,0,0,0
+905711,Zeki Díaz,2020,CEF1,6685,False,1,0,0,0,0,0,0,0,0
+905711,Zeki Díaz,2019,E3PL,6685,False,1,0,0,0,0,0,0,0,0
+905711,Zeki Díaz,2019,CEF1,16602,False,1,1,0,67,0,0,0,0,0
+1161276,Iomar Vidal,2026,E4G3,14796,False,16,12,0,661,4,0,0,0,3
 1161276,Iomar Vidal,2025,ES2,8568,False,1,0,0,0,0,0,0,0,0
 1161276,Iomar Vidal,2025,E3G2,21322,False,20,14,0,597,0,0,0,0,2
 1161276,Iomar Vidal,2025,E3G2,16022,False,17,5,0,32,0,0,0,0,0
 1161276,Iomar Vidal,2025,CDR,16022,False,1,0,0,0,0,0,0,0,0
 1161276,Iomar Vidal,2024,E4G3,12317,False,34,25,0,1776,11,2,0,0,3
-646737,Marcos Denia,2026,E4G5,8510,False,16,15,0,847,4,0,0,0,4
+646737,Marcos Denia,2026,E4G5,8510,False,16,16,0,908,4,0,0,0,4
 646737,Marcos Denia,2025,ES2,2687,False,3,0,0,0,0,0,0,0,0
 646737,Marcos Denia,2025,E3G2,21322,False,21,19,0,774,1,0,0,0,2
 646737,Marcos Denia,2025,E3G1,5650,False,16,5,0,39,0,0,0,0,1
@@ -3520,7 +3520,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1304399,Sergio Niza,2026,E4G4,83100,False,16,9,0,488,3,0,0,0,2
 1304399,Sergio Niza,2025,E3G2,21322,False,18,14,0,705,1,0,0,0,1
 1304399,Sergio Niza,2024,E4G4,11669,False,34,5,0,165,0,0,0,0,0
-1330012,Luis Simón,2026,E4G5,13436,False,16,14,0,1041,6,0,0,0,3
+1330012,Luis Simón,2026,E4G5,13436,False,16,15,0,1131,6,0,0,0,3
 1330012,Luis Simón,2026,CDR,13436,False,1,1,0,52,1,0,0,0,0
 1330012,Luis Simón,2025,E3G2,21322,False,18,11,0,449,0,1,0,0,1
 1330012,Luis Simón,2024,CEF1,16736,False,3,2,0,28,0,0,0,0,1
@@ -3560,7 +3560,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1453814,Israel González,2025,E3G2,21322,False,26,2,0,5,0,0,0,0,0
 1118201,Alejandro Mestanza,2026,POPO,7788,False,1,1,0,86,0,0,0,0,0
 1118201,Alejandro Mestanza,2026,POCP,7788,False,1,1,0,20,0,0,1,0,0
-1118201,Alejandro Mestanza,2026,PO1,7788,False,14,14,0,412,0,2,7,0,4
+1118201,Alejandro Mestanza,2026,PO1,7788,False,15,15,0,430,0,2,7,0,4
 1118201,Alejandro Mestanza,2025,ES1,3709,False,21,3,0,70,0,0,1,0,0
 1118201,Alejandro Mestanza,2025,E4G5,8510,False,34,31,0,2527,12,4,0,0,3
 1118201,Alejandro Mestanza,2025,E3PP,8510,False,2,2,0,180,0,0,0,0,1
@@ -3607,7 +3607,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 891658,Fernando Cortijo,2022,CDR,16775,False,1,1,0,90,0,0,0,0,0
 891658,Fernando Cortijo,2021,E4G5,30696,False,34,31,0,2206,3,0,0,0,4
 891658,Fernando Cortijo,2020,E3PL,8506,False,1,1,0,81,0,0,0,0,0
-1547298,Rubén Ávila,2026,E4G4,38059,False,16,9,0,139,0,0,0,0,3
+1547298,Rubén Ávila,2026,E4G4,38059,False,16,10,0,146,0,0,0,0,3
 1547298,Rubén Ávila,2026,CDR,38059,False,1,1,0,61,0,0,0,0,0
 1547298,Rubén Ávila,2025,E3PL,130045,False,2,2,0,210,0,0,0,0,0
 534455,Ñito González,2025,E4G4,666,False,17,16,0,1324,3,0,0,0,3
@@ -3788,7 +3788,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 336729,Cedric Omoigui,2015,ES3C,6182,False,37,12,0,944,1,0,0,0,0
 336729,Cedric Omoigui,2014,ES3C,8494,False,38,36,0,2701,17,0,0,0,2
 336729,Cedric Omoigui,2014,ES2,237,False,26,5,0,104,0,0,0,0,0
-632481,Marc Álvarez,2026,E4G3,78108,False,16,15,0,1042,3,1,0,0,2
+632481,Marc Álvarez,2026,E4G3,78108,False,16,16,0,1110,3,1,0,0,2
 632481,Marc Álvarez,2026,CDR,78108,False,1,1,0,54,0,0,0,0,0
 632481,Marc Álvarez,2025,E3G2,5648,False,38,0,16,0,0,0,0,0,0
 632481,Marc Álvarez,2025,CDR,5648,False,1,0,1,0,0,0,0,0,0
@@ -3844,7 +3844,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 341717,Miguel Acosta,2018,E3PL,8510,False,2,0,0,0,0,0,0,0,0
 341717,Miguel Acosta,2017,E3PL,8510,False,4,4,0,360,0,0,0,0,0
 341717,Miguel Acosta,2016,19YL,41581,False,3,3,0,240,1,0,0,0,2
-636392,Dani Vidal,2026,E4G3,67212,False,16,13,0,658,1,0,0,0,5
+636392,Dani Vidal,2026,E4G3,67212,False,16,14,0,689,1,0,0,0,5
 636392,Dani Vidal,2025,E4G5,13702,False,34,30,0,1770,0,5,0,0,9
 636392,Dani Vidal,2025,CDR,13702,False,1,1,0,72,1,0,0,0,1
 636392,Dani Vidal,2024,E3G1,11000,False,38,28,0,1029,0,0,3,1,4
@@ -3860,7 +3860,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 636392,Dani Vidal,2020,ES2,11000,False,42,1,0,30,0,0,0,0,0
 636392,Dani Vidal,2020,E3PL,50595,False,1,1,0,90,0,0,0,0,1
 636392,Dani Vidal,2020,CDR,11000,False,2,0,0,0,0,0,0,0,0
-1080743,Diego Rodríguez,2026,E4G3,11259,False,16,8,0,457,0,0,0,0,1
+1080743,Diego Rodríguez,2026,E4G3,11259,False,16,9,0,503,0,0,0,0,2
 1080743,Diego Rodríguez,2026,CDR,11259,False,1,1,0,50,0,0,0,0,0
 1080743,Diego Rodríguez,2025,E4G5,13702,False,34,18,0,408,0,0,0,0,0
 1080743,Diego Rodríguez,2025,CDR,13702,False,1,0,0,0,0,0,0,0,0
@@ -3886,7 +3886,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 614195,Dani Plomer,2019,CDR,1244,False,4,2,0,33,0,0,1,1,0
 614195,Dani Plomer,2018,E3PL,28014,False,4,1,0,90,1,0,0,0,0
 614195,Dani Plomer,2018,CDR,28014,False,1,1,0,33,0,0,0,0,0
-534372,Javi Martín,2026,E4G3,14796,False,16,14,0,819,4,0,0,0,4
+534372,Javi Martín,2026,E4G3,14796,False,16,15,0,886,5,0,0,0,4
 534372,Javi Martín,2025,E4G5,13702,False,34,20,0,640,4,0,0,0,2
 534372,Javi Martín,2025,CDR,13702,False,1,1,0,45,0,0,0,0,0
 534372,Javi Martín,2024,E3G2,21337,False,17,14,0,652,1,1,0,0,3
@@ -3963,7 +3963,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 481009,Teddy Sutherland,2017,CEF1,56393,False,2,1,0,90,0,0,0,0,0
 481009,Teddy Sutherland,2016,ES3D,7077,False,19,1,0,1,0,0,0,0,0
 481009,Teddy Sutherland,2016,ES2P,7077,False,1,0,0,0,0,0,0,0,0
-1009938,Álvaro Merencio,2026,E4G5,16602,False,16,15,0,792,1,0,0,0,2
+1009938,Álvaro Merencio,2026,E4G5,16602,False,16,16,0,851,1,0,0,0,2
 1009938,Álvaro Merencio,2026,CDR,16602,False,1,1,0,90,0,0,0,0,0
 1009938,Álvaro Merencio,2025,E3G2,19301,False,38,31,0,1410,3,0,0,0,3
 1009938,Álvaro Merencio,2025,CDR,19301,False,1,1,0,8,0,0,0,0,0
@@ -4036,7 +4036,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 710969,Samed Bazdar,2026,UCOL,475,False,6,6,0,337,3,1,12,4,0
 710969,Samed Bazdar,2026,ELQ,475,False,2,2,0,126,0,1,5,1,1
 710969,Samed Bazdar,2026,CCB,475,False,2,2,0,42,0,0,0,0,1
-710969,Samed Bazdar,2026,BE1,475,False,15,13,0,831,8,2,37,17,3
+710969,Samed Bazdar,2026,BE1,475,False,16,13,0,831,8,2,37,17,3
 710969,Samed Bazdar,2025,UCOL,2300,False,2,2,0,143,0,0,5,0,1
 710969,Samed Bazdar,2025,POWM,3446,True,2,0,0,0,0,0,0,0,0
 710969,Samed Bazdar,2025,PL31,8716,False,1,1,0,68,2,1,0,0,0
@@ -4118,7 +4118,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1249340,Alassane Diatta,2024,ES1,1050,False,26,0,0,0,0,0,0,0,0
 1249340,Alassane Diatta,2024,E3G2,11972,False,38,28,0,1675,1,0,0,0,13
 1249340,Alassane Diatta,2024,CDR,1050,False,1,1,0,56,0,0,0,0,0
-1063553,Pau Cabanes,2026,ES2,12567,False,18,8,6,406,0,2,8,2,0
+1063553,Pau Cabanes,2026,ES2,12567,False,19,8,7,406,0,2,8,2,0
 1063553,Pau Cabanes,2026,CDR,12567,False,2,2,0,61,0,0,0,0,0
 1063553,Pau Cabanes,2025,ES2P,11972,False,2,2,0,66,0,0,0,0,1
 1063553,Pau Cabanes,2025,ES1,1050,False,38,1,35,15,0,0,0,0,0
@@ -4130,7 +4130,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1063553,Pau Cabanes,2024,E3G2,11972,False,18,11,0,735,2,1,0,0,1
 1063553,Pau Cabanes,2024,CDR,1050,False,2,2,0,180,1,0,2,1,0
 1063553,Pau Cabanes,2023,ES2,11972,False,3,2,0,26,0,0,1,0,1
-720523,Loren Zúñiga,2026,LPL,13506,False,6,4,0,356,2,1,0,0,1
+720523,Loren Zúñiga,2026,LPL,13506,False,8,4,0,356,2,1,0,0,1
 720523,Loren Zúñiga,2026,AFCQ,13485,True,4,4,0,207,1,0,6,3,1
 720523,Loren Zúñiga,2025,PLIC,6767,False,7,5,0,293,0,0,0,0,0
 720523,Loren Zúñiga,2025,FS,13485,True,5,3,0,211,0,0,0,0,0
@@ -4326,7 +4326,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 937942,Daniel Budesca,2023,EL,1050,False,2,0,0,0,0,0,0,0,0
 937942,Daniel Budesca,2022,FS,12395,True,1,1,0,59,0,0,0,0,0
 937942,Daniel Budesca,2021,FS,33775,True,6,4,0,160,0,0,0,0,0
-1424663,Adrian Fernández,2026,E4G4,12361,False,16,13,0,539,0,0,0,0,1
+1424663,Adrian Fernández,2026,E4G4,12361,False,16,14,0,629,0,0,0,0,2
 1424663,Adrian Fernández,2025,E4G4,666,False,16,0,0,0,0,0,0,0,0
 1424663,Adrian Fernández,2025,E3PP,666,False,4,0,0,0,0,0,0,0,0
 1424663,Adrian Fernández,2025,E3G2,43454,False,19,0,0,0,0,0,0,0,0
@@ -4478,7 +4478,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 276002,Emil Hansson,2009,FS,8595,True,1,1,0,90,0,0,0,0,0
 1479006,Dani Pérez,2026,E4G5,12666,False,16,12,0,672,0,0,0,0,1
 1479006,Dani Pérez,2025,19YL,41581,False,6,2,0,180,0,0,1,1,0
-947435,Pablo Moyá,2026,E4G5,13436,False,16,10,0,354,0,0,0,0,0
+947435,Pablo Moyá,2026,E4G5,13436,False,16,11,0,444,0,0,0,0,0
 947435,Pablo Moyá,2026,E3G2,7077,False,1,0,0,0,0,0,0,0,0
 947435,Pablo Moyá,2026,CDR,13436,False,1,1,0,120,0,0,0,0,1
 947435,Pablo Moyá,2025,E3G1,58946,False,38,15,0,605,0,0,0,0,3
@@ -4642,7 +4642,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 935281,David Jiménez,2022,19YL,41596,False,8,4,0,189,1,1,1,1,0
 935281,David Jiménez,2022,19EU,12609,True,4,2,0,92,0,0,1,0,0
 935281,David Jiménez,2021,19YL,41596,False,2,2,0,180,0,0,0,0,0
-646824,Manuel Ángel,2026,GB1,931,False,14,3,0,54,0,0,0,0,1
+646824,Manuel Ángel,2026,GB1,931,False,15,4,0,99,0,0,0,0,1
 646824,Manuel Ángel,2026,E3G2,6767,False,1,0,0,0,0,0,0,0,0
 646824,Manuel Ángel,2026,CGB,931,False,2,1,0,27,0,0,0,0,0
 646824,Manuel Ángel,2025,PLIC,6767,False,7,6,0,380,0,0,0,0,1
@@ -4738,7 +4738,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 725920,Youssef Zayzoun,2020,CDR,26132,False,1,0,0,0,0,0,0,0,0
 725920,Youssef Zayzoun,2019,ES3C,26132,False,1,0,0,0,0,0,0,0,0
 674454,Sébastien Lauture,2026,ECLQ,38208,False,2,2,0,180,0,0,0,0,0
-674454,Sébastien Lauture,2026,E4G5,2296,False,16,13,1,668,1,0,0,0,2
+674454,Sébastien Lauture,2026,E4G5,2296,False,16,14,1,677,1,0,0,0,2
 674454,Sébastien Lauture,2026,E3G2,16022,False,1,0,0,0,0,0,0,0,0
 674454,Sébastien Lauture,2026,CDR,2296,False,2,2,0,153,0,0,0,0,0
 674454,Sébastien Lauture,2025,E4G3,67509,False,14,13,0,1157,0,1,0,0,2
@@ -4781,7 +4781,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 944566,Nenad Krivokapic,2021,MNE1,4391,False,8,0,0,0,0,0,0,0,0
 944566,Nenad Krivokapic,2021,FS,34071,True,4,4,0,179,2,0,0,0,0
 944566,Nenad Krivokapic,2019,FS,51304,True,1,0,0,0,0,0,0,0,0
-473359,Agus Alonso,2026,E4G4,2867,False,16,11,0,622,5,1,0,0,0
+473359,Agus Alonso,2026,E4G4,2867,False,16,12,0,700,5,1,0,0,0
 473359,Agus Alonso,2026,E3G2,666,False,1,0,0,0,0,0,0,0,0
 473359,Agus Alonso,2026,CEF1,2867,False,5,4,0,115,0,0,0,0,1
 473359,Agus Alonso,2026,CDR,2867,False,1,0,0,0,0,0,0,0,0
@@ -4803,7 +4803,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 473359,Agus Alonso,2017,ES3B,1536,False,2,0,0,0,0,0,0,0,0
 473359,Agus Alonso,2017,ES3A,33306,False,19,19,0,1504,4,0,0,0,2
 473359,Agus Alonso,2016,ES3C,6638,False,24,6,0,196,1,0,0,0,1
-1064655,Abel Sánchez,2026,E4G4,18443,False,16,6,0,91,1,0,0,0,0
+1064655,Abel Sánchez,2026,E4G4,18443,False,16,7,0,125,1,0,0,0,0
 1064655,Abel Sánchez,2026,E3G2,666,False,1,0,0,0,0,0,0,0,0
 1064655,Abel Sánchez,2026,CDR,18443,False,1,0,0,0,0,0,0,0,0
 1064655,Abel Sánchez,2025,E3PL,4030,False,2,1,0,63,0,0,0,0,0
@@ -5004,7 +5004,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1176520,Mario Rivas,2024,CDR,418,False,4,0,0,0,0,0,0,0,0
 1176520,Mario Rivas,2024,19YL,41596,False,8,5,0,303,0,0,5,0,2
 1176520,Mario Rivas,2023,FS,12395,True,3,2,0,135,0,0,0,0,0
-1318907,Liberto Navascués,2026,E4G5,92878,False,16,11,0,654,0,0,0,0,4
+1318907,Liberto Navascués,2026,E4G5,92878,False,16,12,0,724,1,0,0,0,4
 1318907,Liberto Navascués,2026,E3G2,6767,False,6,1,0,13,0,0,0,0,0
 1318907,Liberto Navascués,2026,19YL,41596,False,1,0,0,0,0,0,0,0,0
 1318907,Liberto Navascués,2025,PLIC,6767,False,4,3,0,165,0,0,0,0,0
@@ -5015,7 +5015,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1318907,Liberto Navascués,2025,E3G1,6767,False,22,10,0,461,2,1,0,0,2
 1318907,Liberto Navascués,2025,19YL,41596,False,11,10,0,537,2,1,4,1,2
 1318907,Liberto Navascués,2024,19YL,41596,False,6,5,0,261,0,1,5,1,1
-948272,César Palacios,2026,GB1,931,False,16,13,0,440,1,0,12,3,1
+948272,César Palacios,2026,GB1,931,False,17,14,0,485,1,0,12,3,1
 948272,César Palacios,2026,CGB,931,False,3,3,0,165,1,1,4,2,0
 948272,César Palacios,2025,PLIC,6767,False,7,5,0,199,1,1,0,0,0
 948272,César Palacios,2025,ES2P,6767,False,2,2,0,173,1,0,0,0,1
@@ -5246,10 +5246,10 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1460961,Jorge Domínguez,2026,U17Q,12395,True,3,0,0,0,0,0,0,0,0
 1460961,Jorge Domínguez,2026,FS,20947,True,4,3,0,249,0,0,0,0,0
 1460961,Jorge Domínguez,2026,FS,12395,True,1,0,0,0,0,0,0,0,0
-1460961,Jorge Domínguez,2026,ES1,13,False,18,1,0,45,0,0,0,0,1
-1460961,Jorge Domínguez,2026,E4G5,12666,False,1,1,0,81,0,0,0,0,1
-1460961,Jorge Domínguez,2026,E3G2,3679,False,17,0,0,0,0,0,0,0,0
-1460961,Jorge Domínguez,2026,CL,13,False,6,0,0,0,0,0,0,0,0
+1460961,Jorge Domínguez,2026,ES1,13,False,18,1,5,45,0,0,0,0,1
+1460961,Jorge Domínguez,2026,E4G5,12666,False,9,2,5,154,0,0,0,0,1
+1460961,Jorge Domínguez,2026,E3G2,3679,False,17,0,6,0,0,0,0,0,0
+1460961,Jorge Domínguez,2026,CL,13,False,6,0,2,0,0,0,0,0,0
 1460961,Jorge Domínguez,2026,CDR,13,False,1,0,0,0,0,0,0,0,0
 1460961,Jorge Domínguez,2025,U17Q,12395,True,3,1,0,90,0,1,0,0,0
 1460961,Jorge Domínguez,2025,FS,12395,True,6,5,0,274,1,0,0,0,0
@@ -5276,9 +5276,9 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 945753,Julio Díaz,2023,19EU,12609,True,5,4,0,390,0,1,1,1,1
 945753,Julio Díaz,2022,FS,20947,True,5,5,0,327,0,0,0,0,1
 945753,Julio Díaz,2022,19YL,41581,False,8,8,0,587,0,3,0,0,2
-699233,Aleksa Puric,2026,UALC,94732,False,3,0,0,0,0,0,0,0,0
+699233,Aleksa Puric,2026,UALC,94732,False,3,2,0,170,0,0,0,0,0
 699233,Aleksa Puric,2026,UAEP,94732,False,1,1,0,90,0,0,0,0,0
-699233,Aleksa Puric,2026,UAE1,94732,False,5,4,0,360,0,0,2,0,0
+699233,Aleksa Puric,2026,UAE1,94732,False,6,5,0,450,0,0,2,0,0
 699233,Aleksa Puric,2026,U19Q,17383,True,6,0,0,0,0,0,0,0,0
 699233,Aleksa Puric,2026,FS,17383,True,3,0,0,0,0,0,0,0,0
 699233,Aleksa Puric,2026,E3G2,3679,False,5,1,0,32,0,0,0,0,0
@@ -5393,7 +5393,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 720517,Matías Barboza,2022,E3PL,12834,False,6,5,0,409,1,0,0,0,4
 720517,Matías Barboza,2021,E3PL,5649,False,1,1,0,6,0,0,0,0,0
 720517,Matías Barboza,2020,E3PL,5649,False,3,2,0,200,0,0,0,0,1
-1221531,Javi Aznar,2026,E4G5,12666,False,11,3,0,181,0,0,0,0,0
+1221531,Javi Aznar,2026,E4G5,12666,False,12,4,0,271,0,0,0,0,0
 1221531,Javi Aznar,2026,E3G2,3679,False,17,5,0,230,0,0,4,0,1
 1221531,Javi Aznar,2025,E3G2,3679,False,1,1,0,18,0,0,0,0,0
 944583,Marko Perovic,2026,UNLC,11953,True,6,1,2,30,0,0,1,1,0
@@ -5437,6 +5437,11 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 944583,Marko Perovic,2021,FS,40099,True,11,6,0,489,2,0,0,0,0
 944583,Marko Perovic,2021,FS,34415,True,7,3,0,240,0,0,0,0,0
 944583,Marko Perovic,2020,FS,51304,True,1,1,0,40,0,0,0,0,0
+1460962,Cristian Grant,2026,E4G5,12666,False,16,5,0,237,0,0,0,0,0
+1460962,Cristian Grant,2026,19YL,41581,False,4,2,0,41,0,0,0,0,0
+1460962,Cristian Grant,2025,FS,20947,True,1,1,0,45,0,0,0,0,1
+1460962,Cristian Grant,2025,E3G2,3679,False,17,2,0,46,0,0,0,0,0
+1460962,Cristian Grant,2025,19YL,41581,False,9,6,0,375,0,0,5,0,1
 1209287,Jano Monserrate,2026,UCOL,610,False,3,0,0,0,0,0,0,0,0
 1209287,Jano Monserrate,2026,NLP,610,False,1,0,0,0,0,0,0,0,0
 1209287,Jano Monserrate,2026,NL2,8817,False,20,20,0,1552,3,4,27,10,4
@@ -5456,11 +5461,6 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1209287,Jano Monserrate,2023,E4G2,8384,False,1,1,0,5,0,0,0,0,0
 1209287,Jano Monserrate,2023,E3G2,3679,False,1,1,0,2,0,0,0,0,0
 1209287,Jano Monserrate,2023,19YL,41581,False,1,1,0,63,0,0,0,0,1
-1460962,Cristian Grant,2026,E4G5,12666,False,16,4,0,212,0,0,0,0,0
-1460962,Cristian Grant,2026,19YL,41581,False,4,2,0,41,0,0,0,0,0
-1460962,Cristian Grant,2025,FS,20947,True,1,1,0,45,0,0,0,0,1
-1460962,Cristian Grant,2025,E3G2,3679,False,17,2,0,46,0,0,0,0,0
-1460962,Cristian Grant,2025,19YL,41581,False,9,6,0,375,0,0,5,0,1
 961086,Jorge Castillo,2026,ES1,13,False,18,0,0,0,0,0,0,0,0
 961086,Jorge Castillo,2026,E3G2,3679,False,17,10,0,671,0,0,7,1,1
 961086,Jorge Castillo,2026,CL,13,False,6,0,0,0,0,0,0,0,0
@@ -5491,7 +5491,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1114187,Taufik Seidu,2022,FS,70910,True,5,4,0,191,0,0,0,0,0
 1114187,Taufik Seidu,2022,FS,33775,True,2,1,0,60,1,0,0,0,0
 1296748,Marcos Parriego,2026,ES2,366,False,19,1,0,5,0,0,0,0,0
-1296748,Marcos Parriego,2026,E4G5,7078,False,16,10,0,735,0,0,0,0,2
+1296748,Marcos Parriego,2026,E4G5,7078,False,16,11,0,806,0,0,0,0,2
 1296748,Marcos Parriego,2026,CDR,366,False,2,0,0,0,0,0,0,0,0
 1296748,Marcos Parriego,2025,ES2P,3679,False,2,0,0,0,0,0,0,0,0
 1296748,Marcos Parriego,2025,E4G3,2464,False,20,1,11,2,0,0,0,0,0
@@ -5528,7 +5528,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1453065,Miguel Cubo,2025,CL,13,False,2,0,0,0,0,0,0,0,0
 1453065,Miguel Cubo,2025,19YL,41581,False,9,5,0,357,2,1,3,3,0
 1453065,Miguel Cubo,2025,19EU,12609,True,5,0,0,0,0,0,0,0,0
-661135,Martín Bellotti,2026,E4G3,67212,False,16,14,0,607,0,0,0,0,1
+661135,Martín Bellotti,2026,E4G3,67212,False,16,15,0,666,0,0,0,0,2
 661135,Martín Bellotti,2025,ES2P,3679,False,2,2,0,154,0,0,0,0,1
 661135,Martín Bellotti,2025,E3G2,3679,False,38,37,0,2836,4,3,0,0,7
 661135,Martín Bellotti,2024,ES2P,8568,False,2,2,0,31,0,0,0,0,0
@@ -5617,6 +5617,19 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 806955,Dario Sits,2020,IJ2A,5243,False,21,5,0,81,1,0,0,0,0
 806955,Dario Sits,2020,FS,28832,True,2,2,0,156,1,0,0,0,1
 806955,Dario Sits,2020,CITP,5243,False,1,0,0,0,0,0,0,0,0
+1319952,Sergio Esteban,2026,U19Q,12609,True,3,0,0,0,0,0,0,0,0
+1319952,Sergio Esteban,2026,E3G2,3679,False,17,3,1,167,0,0,8,4,0
+1319952,Sergio Esteban,2025,U19Q,12609,True,3,0,0,0,0,0,0,0,0
+1319952,Sergio Esteban,2025,FS,12609,True,8,8,0,408,3,0,0,0,1
+1319952,Sergio Esteban,2025,ES2P,3679,False,2,1,0,1,0,0,0,0,0
+1319952,Sergio Esteban,2025,ES1,13,False,18,0,0,0,0,0,0,0,0
+1319952,Sergio Esteban,2025,E3G2,3679,False,27,2,0,19,0,0,0,0,0
+1319952,Sergio Esteban,2025,CL,13,False,9,0,0,0,0,0,0,0,0
+1319952,Sergio Esteban,2025,CDR,13,False,4,0,0,0,0,0,0,0,0
+1319952,Sergio Esteban,2025,19YL,41581,False,7,7,0,597,6,1,2,1,1
+1319952,Sergio Esteban,2025,19EU,12609,True,5,5,0,160,3,0,10,4,0
+1319952,Sergio Esteban,2024,FS,20947,True,1,1,0,25,0,0,0,0,0
+1319952,Sergio Esteban,2024,19YL,41581,False,8,7,0,144,4,0,1,1,1
 853299,Rafa Llorente,2026,MEXA,40188,False,17,17,0,1332,4,1,39,13,1
 853299,Rafa Llorente,2025,USMX,40188,False,3,2,0,164,2,0,4,2,0
 853299,Rafa Llorente,2025,ES2P,3679,False,2,2,0,180,0,0,0,0,1
@@ -5635,19 +5648,6 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 853299,Rafa Llorente,2020,E3FD,16736,False,8,8,0,263,0,0,0,0,0
 853299,Rafa Llorente,2020,CEF1,16736,False,5,0,0,0,0,0,0,0,0
 853299,Rafa Llorente,2020,CDR,16736,False,2,1,0,56,0,0,0,0,0
-1319952,Sergio Esteban,2026,U19Q,12609,True,3,0,0,0,0,0,0,0,0
-1319952,Sergio Esteban,2026,E3G2,3679,False,17,3,1,167,0,0,8,4,0
-1319952,Sergio Esteban,2025,U19Q,12609,True,3,0,0,0,0,0,0,0,0
-1319952,Sergio Esteban,2025,FS,12609,True,8,8,0,408,3,0,0,0,1
-1319952,Sergio Esteban,2025,ES2P,3679,False,2,1,0,1,0,0,0,0,0
-1319952,Sergio Esteban,2025,ES1,13,False,18,0,0,0,0,0,0,0,0
-1319952,Sergio Esteban,2025,E3G2,3679,False,27,2,0,19,0,0,0,0,0
-1319952,Sergio Esteban,2025,CL,13,False,9,0,0,0,0,0,0,0,0
-1319952,Sergio Esteban,2025,CDR,13,False,4,0,0,0,0,0,0,0,0
-1319952,Sergio Esteban,2025,19YL,41581,False,7,7,0,597,6,1,2,1,1
-1319952,Sergio Esteban,2025,19EU,12609,True,5,5,0,160,3,0,10,4,0
-1319952,Sergio Esteban,2024,FS,20947,True,1,1,0,25,0,0,0,0,0
-1319952,Sergio Esteban,2024,19YL,41581,False,8,7,0,144,4,0,1,1,1
 1018562,Jorge Rajado,2026,E4G5,92878,False,16,3,0,168,0,0,0,0,0
 1018562,Jorge Rajado,2026,E3G2,6767,False,1,1,0,6,0,0,0,0,0
 1018562,Jorge Rajado,2025,E3G2,3679,False,19,0,0,0,0,0,0,0,0
@@ -5788,7 +5788,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 105888,Esteban Andrada,2009,CLI,333,False,6,0,0,0,0,0,0,0,0
 105888,Esteban Andrada,2009,ARGC,333,False,19,0,0,0,0,0,0,0,0
 105888,Esteban Andrada,2009,ARG1,333,False,16,0,0,0,0,0,0,0,0
-105888,Esteban Andrada,2008,FS,11940,True,3,1,0,90,0,0,0,0,0
+105888,Esteban Andrada,2008,FS,11940,True,4,1,0,90,0,0,0,0,0
 105888,Esteban Andrada,2008,CS,333,False,3,0,0,0,0,0,0,0,0
 1371198,Ale Gomes,2026,U19Q,12609,True,3,2,0,27,0,0,0,0,0
 1371198,Ale Gomes,2026,IT1,607,False,16,0,0,0,0,0,0,0,0
@@ -5923,7 +5923,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 483573,Martín Aguirregabiria,2016,ES1,1108,False,20,0,0,0,0,0,0,0,0
 483573,Martín Aguirregabiria,2016,CDR,1108,False,4,0,0,0,0,0,0,0,0
 171362,Pablo Insua,2026,THFA,35387,False,1,0,1,0,0,0,0,0,0
-171362,Pablo Insua,2026,THA1,35387,False,9,0,9,0,0,0,0,0,0
+171362,Pablo Insua,2026,THA1,35387,False,11,0,11,0,0,0,0,0,0
 171362,Pablo Insua,2026,ASCC,35387,False,4,2,0,180,1,0,0,0,0
 171362,Pablo Insua,2026,ACLE,35387,False,5,5,0,359,0,0,1,1,1
 171362,Pablo Insua,2025,ES2,16795,False,2,1,0,17,0,0,0,0,0
@@ -6121,7 +6121,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1209286,Yussif Saidu,2023,E4G2,8384,False,1,0,0,0,0,0,0,0,0
 295065,Toni Moya,2026,THLC,25449,False,1,0,0,0,0,0,0,0,0
 295065,Toni Moya,2026,THFA,25449,False,1,0,0,0,0,0,0,0,0
-295065,Toni Moya,2026,THA1,25449,False,8,0,8,0,0,0,0,0,0
+295065,Toni Moya,2026,THA1,25449,False,10,0,10,0,0,0,0,0,0
 295065,Toni Moya,2026,ASCC,25449,False,3,3,0,239,1,0,0,0,1
 295065,Toni Moya,2026,ACLE,25449,False,5,5,0,437,0,0,9,3,0
 295065,Toni Moya,2025,ES2,142,False,42,25,0,1237,1,1,22,6,3
@@ -6352,8 +6352,8 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 422460,Dani Gómez,2016,FS,12609,True,4,1,0,21,0,0,0,0,0
 422460,Dani Gómez,2016,19YL,41596,False,9,7,0,372,4,0,0,0,0
 422460,Dani Gómez,2015,19YL,41596,False,4,2,0,9,0,0,0,0,0
-368982,Nikola Cumic,2026,SERP,669,False,2,2,0,90,1,2,0,0,0
-368982,Nikola Cumic,2026,SER1,669,False,14,13,0,828,3,1,34,16,1
+368982,Nikola Cumic,2026,SERP,669,False,2,2,0,90,1,3,0,0,0
+368982,Nikola Cumic,2026,SER1,669,False,14,13,0,828,3,2,34,16,1
 368982,Nikola Cumic,2026,RUP,2698,False,1,0,0,0,0,0,0,0,0
 368982,Nikola Cumic,2026,RU1,2698,False,4,0,0,0,0,0,0,0,0
 368982,Nikola Cumic,2026,ECLQ,669,False,2,2,0,73,0,0,4,0,0
@@ -6439,7 +6439,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 505675,Rober González,2016,17WC,12395,True,3,0,0,0,0,0,0,0,0
 292617,Sebas Moyano,2026,THLC,25449,False,1,0,0,0,0,0,0,0,0
 292617,Sebas Moyano,2026,THFA,25449,False,1,0,0,0,0,0,0,0,0
-292617,Sebas Moyano,2026,THA1,25449,False,11,11,0,568,2,2,17,7,2
+292617,Sebas Moyano,2026,THA1,25449,False,13,13,0,581,2,2,17,7,2
 292617,Sebas Moyano,2026,ASCC,25449,False,3,1,0,23,0,0,0,0,0
 292617,Sebas Moyano,2026,ACLE,25449,False,6,5,0,275,0,1,8,1,0
 292617,Sebas Moyano,2025,ES2,142,False,42,24,0,1316,2,0,32,9,1
@@ -6475,6 +6475,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 292617,Sebas Moyano,2013,ES3D,12834,False,37,29,0,1400,0,0,0,0,2
 292617,Sebas Moyano,2013,ES2,993,False,2,0,0,0,0,0,0,0,0
 564388,Willy Agada,2026,ISR1,810,False,15,12,0,437,2,0,20,6,0
+564388,Willy Agada,2026,ISPO,810,False,1,1,0,45,1,0,0,0,0
 564388,Willy Agada,2025,ES2,142,False,19,3,0,49,0,0,1,0,1
 564388,Willy Agada,2024,USMX,6643,False,3,3,0,224,1,0,6,3,1
 564388,Willy Agada,2024,POUS,6643,False,1,1,0,25,0,0,2,0,0
@@ -6501,7 +6502,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 564388,Willy Agada,2018,ISR2,43119,False,37,30,0,2178,8,0,0,0,7
 564388,Willy Agada,2018,ISPO,43119,False,2,1,0,33,0,0,0,0,0
 197126,Kenan Kodro,2026,UNG1,279,False,3,1,0,1,0,0,0,0,0
-197126,Kenan Kodro,2026,GRP,653,False,4,3,1,187,0,0,0,0,0
+197126,Kenan Kodro,2026,GRP,653,False,5,4,1,211,0,0,0,0,0
 197126,Kenan Kodro,2026,GR1,653,False,14,9,3,483,4,0,11,5,0
 197126,Kenan Kodro,2026,ELQ,279,False,8,2,4,2,0,0,0,0,0
 197126,Kenan Kodro,2026,EL,653,False,6,4,1,288,0,1,0,0,0
@@ -6595,7 +6596,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 261502,Paulino de la Fuente,2012,FS,33775,True,2,2,0,75,0,0,0,0,0
 331496,Valery Fernández,2026,POPO,7788,False,1,1,0,4,0,0,0,0,0
 331496,Valery Fernández,2026,POCP,7788,False,1,1,0,61,0,0,0,0,0
-331496,Valery Fernández,2026,PO1,7788,False,10,1,0,4,0,0,0,0,0
+331496,Valery Fernández,2026,PO1,7788,False,11,2,0,22,0,1,0,0,0
 331496,Valery Fernández,2026,E3G2,142,False,1,0,0,0,0,0,0,0,0
 331496,Valery Fernández,2025,ES2,142,False,42,18,13,975,0,0,4,0,1
 331496,Valery Fernández,2025,CDR,142,False,2,1,0,58,0,0,0,0,0
@@ -6666,7 +6667,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 134631,Sinan Bakış,2013,TRP,3205,False,4,0,0,0,0,0,0,0,0
 134631,Sinan Bakış,2013,TR1,3205,False,31,6,0,216,0,0,0,0,0
 134631,Sinan Bakış,2013,RLW3,211,False,6,0,0,0,0,0,0,0,0
-134631,Sinan Bakış,2013,FS,22586,True,2,2,0,93,0,0,0,0,1
+134631,Sinan Bakış,2013,FS,22586,True,3,3,0,148,0,0,0,0,1
 134631,Sinan Bakış,2012,U19Q,22585,True,3,3,0,61,0,0,0,0,0
 134631,Sinan Bakış,2012,FS,22586,True,2,1,0,14,0,0,0,0,0
 134631,Sinan Bakış,2012,FS,22585,True,10,3,0,91,0,0,0,0,0
@@ -7047,6 +7048,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 372050,David del Pozo,2015,ES3B,8510,False,26,17,0,1046,0,0,0,0,2
 372050,David del Pozo,2014,ES3B,8510,False,1,1,0,62,0,0,0,0,0
 468549,Tamir Glazer,2026,ISR1,2785,False,15,7,0,90,0,0,1,0,1
+468549,Tamir Glazer,2026,ISPO,2785,False,1,1,0,45,0,0,0,0,0
 468549,Tamir Glazer,2025,E3G2,13241,False,21,5,0,138,0,0,0,0,1
 468549,Tamir Glazer,2025,E3G1,16122,False,17,3,0,146,0,0,0,0,1
 468549,Tamir Glazer,2025,CDR,13241,False,1,0,0,0,0,0,0,0,0
@@ -7259,7 +7261,24 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 645924,Davo,2021,E3G1,897,False,37,0,0,0,0,0,0,0,0
 645924,Davo,2021,CDR,897,False,2,0,0,0,0,0,0,0,0
 645924,Davo,2020,E3PL,41395,False,1,1,0,90,0,0,0,0,0
-288460,Ernesto Gómez,2026,IN1L,14106,False,16,16,0,1271,5,4,0,0,1
+930600,Izan Yurrieta,2026,E3G1,10907,False,16,12,0,836,3,0,24,10,2
+930600,Izan Yurrieta,2026,CDR,10907,False,3,1,0,70,0,0,1,1,0
+930600,Izan Yurrieta,2025,ES2,630,False,18,0,0,0,0,0,0,0,0
+930600,Izan Yurrieta,2025,E4G1,10980,False,17,17,0,1490,7,1,0,0,2
+930600,Izan Yurrieta,2025,E3G2,13241,False,19,16,0,908,1,2,0,0,2
+930600,Izan Yurrieta,2025,CDR,630,False,3,2,0,57,1,0,0,0,0
+930600,Izan Yurrieta,2024,ES2,630,False,28,1,0,10,0,0,0,0,0
+930600,Izan Yurrieta,2024,ES1P,630,False,2,0,0,0,0,0,0,0,0
+930600,Izan Yurrieta,2024,E4G1,10980,False,34,32,0,2097,3,2,0,0,3
+930600,Izan Yurrieta,2024,CDR,630,False,2,0,0,0,0,0,0,0,0
+930600,Izan Yurrieta,2023,E4G1,10980,False,34,15,0,363,0,1,0,0,0
+930600,Izan Yurrieta,2023,E3PP,10980,False,2,0,0,0,0,0,0,0,0
+930600,Izan Yurrieta,2022,E4G1,10980,False,34,27,0,877,0,2,0,0,3
+930600,Izan Yurrieta,2021,ES2P,630,False,1,0,0,0,0,0,0,0,0
+930600,Izan Yurrieta,2021,E4G2,10980,False,34,31,0,1482,0,4,0,0,1
+930600,Izan Yurrieta,2021,E3PP,10980,False,1,1,0,34,0,0,0,0,0
+930600,Izan Yurrieta,2021,E3G1,630,False,10,0,0,0,0,0,0,0,0
+288460,Ernesto Gómez,2026,IN1L,14106,False,17,17,0,1361,5,4,0,0,1
 288460,Ernesto Gómez,2026,ILC3,14106,False,2,0,0,0,0,0,0,0,0
 288460,Ernesto Gómez,2025,IN1L,14106,False,15,15,0,1336,5,3,0,0,1
 288460,Ernesto Gómez,2025,E3G2,13241,False,22,17,0,1018,1,0,0,0,1
@@ -7286,23 +7305,6 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 288460,Ernesto Gómez,2016,CDR,13226,False,3,1,0,57,0,0,0,0,0
 288460,Ernesto Gómez,2013,ES3D,12181,False,36,22,0,1235,1,0,0,0,1
 288460,Ernesto Gómez,2013,CDR,12181,False,2,2,0,40,0,0,0,0,0
-930600,Izan Yurrieta,2026,E3G1,10907,False,16,12,0,836,3,0,24,10,2
-930600,Izan Yurrieta,2026,CDR,10907,False,3,1,0,70,0,0,1,1,0
-930600,Izan Yurrieta,2025,ES2,630,False,18,0,0,0,0,0,0,0,0
-930600,Izan Yurrieta,2025,E4G1,10980,False,17,17,0,1490,7,1,0,0,2
-930600,Izan Yurrieta,2025,E3G2,13241,False,19,16,0,908,1,2,0,0,2
-930600,Izan Yurrieta,2025,CDR,630,False,3,2,0,57,1,0,0,0,0
-930600,Izan Yurrieta,2024,ES2,630,False,28,1,0,10,0,0,0,0,0
-930600,Izan Yurrieta,2024,ES1P,630,False,2,0,0,0,0,0,0,0,0
-930600,Izan Yurrieta,2024,E4G1,10980,False,34,32,0,2097,3,2,0,0,3
-930600,Izan Yurrieta,2024,CDR,630,False,2,0,0,0,0,0,0,0,0
-930600,Izan Yurrieta,2023,E4G1,10980,False,34,15,0,363,0,1,0,0,0
-930600,Izan Yurrieta,2023,E3PP,10980,False,2,0,0,0,0,0,0,0,0
-930600,Izan Yurrieta,2022,E4G1,10980,False,34,27,0,877,0,2,0,0,3
-930600,Izan Yurrieta,2021,ES2P,630,False,1,0,0,0,0,0,0,0,0
-930600,Izan Yurrieta,2021,E4G2,10980,False,34,31,0,1482,0,4,0,0,1
-930600,Izan Yurrieta,2021,E3PP,10980,False,1,1,0,34,0,0,0,0,0
-930600,Izan Yurrieta,2021,E3G1,630,False,10,0,0,0,0,0,0,0,0
 210143,Álex Gallar,2026,E3G1,11000,False,17,14,0,847,6,3,25,12,3
 210143,Álex Gallar,2025,E3G2,13241,False,19,10,0,565,1,0,0,0,2
 210143,Álex Gallar,2025,E3G1,11000,False,19,17,0,1230,1,3,0,0,2
@@ -7737,14 +7739,6 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1099061,Dani Martín,2023,E3G1,13702,False,38,31,0,2790,0,0,0,0,2
 1099061,Dani Martín,2022,E3PL,82851,False,2,2,0,210,0,0,0,0,0
 1099061,Dani Martín,2022,E3G1,13702,False,1,0,0,0,0,0,0,0,0
-715813,Bouba Barry,2026,E4G5,16576,False,16,13,1,534,2,0,0,0,1
-715813,Bouba Barry,2025,E4G3,12697,False,13,11,0,389,0,0,0,0,1
-715813,Bouba Barry,2025,E4G2,13244,False,21,19,0,789,4,1,0,0,5
-715813,Bouba Barry,2025,CDR,13244,False,1,0,0,0,0,0,0,0,0
-715813,Bouba Barry,2024,E4G3,16196,False,34,24,0,1073,5,1,0,0,2
-715813,Bouba Barry,2023,E4G4,11669,False,34,33,0,2051,3,2,0,0,5
-715813,Bouba Barry,2022,E4G4,38173,False,34,24,0,811,0,0,0,0,4
-715813,Bouba Barry,2021,E4G1,42039,False,18,6,0,146,0,0,0,0,0
 298613,Juan Pérez,2025,ES2,5358,False,42,0,0,0,0,0,0,0,0
 298613,Juan Pérez,2025,CDR,5358,False,3,0,0,0,0,0,0,0,0
 298613,Juan Pérez,2024,ES2,5358,False,42,9,0,739,0,0,0,0,0
@@ -7815,7 +7809,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 126509,Dani Jiménez,2009,ES1,368,False,32,0,0,0,0,0,0,0,0
 126509,Dani Jiménez,2009,CL,368,False,6,0,0,0,0,0,0,0,0
 126509,Dani Jiménez,2009,CDR,368,False,9,0,0,0,0,0,0,0,0
-521455,Julio Alonso,2026,GRP,9,False,5,3,0,207,0,0,0,0,1
+521455,Julio Alonso,2026,GRP,9,False,6,4,0,219,0,0,0,0,1
 521455,Julio Alonso,2026,GR1,9,False,15,14,1,1059,0,2,2,0,4
 521455,Julio Alonso,2025,ES2,5358,False,42,30,0,2193,0,0,5,2,7
 521455,Julio Alonso,2025,CDR,5358,False,3,1,0,90,0,0,0,0,0
@@ -7838,7 +7832,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 521455,Julio Alonso,2018,CDR,150,False,4,0,0,0,0,0,0,0,0
 521455,Julio Alonso,2017,ES3D,2865,False,38,24,0,1470,0,0,0,0,5
 521455,Julio Alonso,2017,CEF1,2865,False,6,5,0,450,0,0,0,0,0
-652330,Álvaro Carrillo,2026,ZYP1,2784,False,14,8,2,601,1,0,0,0,0
+652330,Álvaro Carrillo,2026,ZYP1,2784,False,14,8,4,601,1,0,0,0,0
 652330,Álvaro Carrillo,2026,CPO1,2784,False,1,0,0,0,0,0,0,0,0
 652330,Álvaro Carrillo,2025,ES2,5358,False,42,33,0,2308,3,3,19,3,5
 652330,Álvaro Carrillo,2025,CDR,5358,False,3,2,0,163,0,0,0,0,0
@@ -7978,19 +7972,6 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 277500,Piña,2016,CDR,44129,False,3,3,0,333,0,0,0,0,1
 277500,Piña,2013,ES3B,29271,False,38,14,0,555,0,0,0,0,3
 277500,Piña,2013,CDR,29271,False,2,0,0,0,0,0,0,0,0
-949116,Ro Abajas,2026,TSP,1897,False,2,2,0,65,0,0,0,0,1
-949116,Ro Abajas,2026,TS1,1897,False,15,3,0,39,0,0,0,0,1
-949116,Ro Abajas,2026,ECLQ,1897,False,2,0,2,0,0,0,0,0,0
-949116,Ro Abajas,2025,ES2,5358,False,42,21,0,691,0,0,8,3,4
-949116,Ro Abajas,2025,CDR,5358,False,3,2,0,210,0,0,2,0,0
-949116,Ro Abajas,2024,PLIC,6182,False,5,2,0,127,0,0,0,0,1
-949116,Ro Abajas,2024,ES1,1049,False,38,1,0,66,0,0,1,0,1
-949116,Ro Abajas,2024,E4G3,6182,False,34,23,0,1339,0,0,0,0,8
-949116,Ro Abajas,2024,CDR,1049,False,5,0,0,0,0,0,0,0,0
-949116,Ro Abajas,2023,E3G1,13702,False,38,26,0,1483,2,3,2,1,5
-949116,Ro Abajas,2022,ES2,1244,False,1,0,0,0,0,0,0,0,0
-949116,Ro Abajas,2022,E4G5,17686,False,34,24,0,1737,0,0,0,0,2
-949116,Ro Abajas,2021,E4G1,17686,False,2,2,0,67,0,0,0,0,1
 221321,Joaquín Fernández,2026,E3G1,13222,False,17,12,0,867,0,0,2,1,2
 221321,Joaquín Fernández,2026,CDR,13222,False,3,0,0,0,0,0,0,0,0
 221321,Joaquín Fernández,2025,ES2,5358,False,19,2,0,43,0,0,1,0,0
@@ -8029,6 +8010,19 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 221321,Joaquín Fernández,2011,U17Q,12395,True,1,0,0,0,0,0,0,0,0
 221321,Joaquín Fernández,2011,FS,33775,True,2,2,0,120,0,0,0,0,0
 221321,Joaquín Fernández,2011,FS,12395,True,1,1,0,80,0,0,0,0,0
+949116,Ro Abajas,2026,TSP,1897,False,2,2,0,65,0,0,0,0,1
+949116,Ro Abajas,2026,TS1,1897,False,15,3,0,39,0,0,0,0,1
+949116,Ro Abajas,2026,ECLQ,1897,False,2,0,2,0,0,0,0,0,0
+949116,Ro Abajas,2025,ES2,5358,False,42,21,0,691,0,0,8,3,4
+949116,Ro Abajas,2025,CDR,5358,False,3,2,0,210,0,0,2,0,0
+949116,Ro Abajas,2024,PLIC,6182,False,5,2,0,127,0,0,0,0,1
+949116,Ro Abajas,2024,ES1,1049,False,38,1,0,66,0,0,1,0,1
+949116,Ro Abajas,2024,E4G3,6182,False,34,23,0,1339,0,0,0,0,8
+949116,Ro Abajas,2024,CDR,1049,False,5,0,0,0,0,0,0,0,0
+949116,Ro Abajas,2023,E3G1,13702,False,38,26,0,1483,2,3,2,1,5
+949116,Ro Abajas,2022,ES2,1244,False,1,0,0,0,0,0,0,0,0
+949116,Ro Abajas,2022,E4G5,17686,False,34,24,0,1737,0,0,0,0,2
+949116,Ro Abajas,2021,E4G1,17686,False,2,2,0,67,0,0,0,0,1
 541920,Jesús Álvarez,2026,ES2,648,False,19,13,4,733,1,0,8,3,4
 541920,Jesús Álvarez,2026,CDR,648,False,3,2,0,73,0,0,0,0,0
 541920,Jesús Álvarez,2025,ES2,5358,False,42,36,0,2622,0,0,19,3,7
@@ -8101,7 +8095,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 353018,Javi Mier,2015,U17Q,12395,True,3,1,0,1,0,0,0,0,0
 353018,Javi Mier,2015,FS,12395,True,2,2,0,108,0,0,0,0,0
 353018,Javi Mier,2014,FS,33775,True,6,5,0,207,0,0,0,0,0
-722365,Michael Agbekpornu,2026,MAR1,2068,False,9,6,0,362,0,0,0,0,3
+722365,Michael Agbekpornu,2026,MAR1,2068,False,11,7,0,452,0,0,0,0,4
 722365,Michael Agbekpornu,2026,CAFC,2068,False,5,3,0,246,0,0,6,0,0
 722365,Michael Agbekpornu,2025,KRC,2362,False,2,1,0,62,0,0,0,0,0
 722365,Michael Agbekpornu,2025,KR1,2362,False,20,17,1,1138,1,1,5,2,6
@@ -8461,6 +8455,14 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 81988,Sergi Enrich,2009,CDR,237,False,1,1,0,5,0,0,0,0,0
 81988,Sergi Enrich,2008,U19Q,12609,True,3,0,0,0,0,0,0,0,0
 81988,Sergi Enrich,2008,FS,12609,True,2,2,0,113,0,0,0,0,0
+715813,Bouba Barry,2026,E4G5,16576,False,16,13,1,534,2,0,0,0,1
+715813,Bouba Barry,2025,E4G3,12697,False,13,11,0,389,0,0,0,0,1
+715813,Bouba Barry,2025,E4G2,13244,False,21,19,0,789,4,1,0,0,5
+715813,Bouba Barry,2025,CDR,13244,False,1,0,0,0,0,0,0,0,0
+715813,Bouba Barry,2024,E4G3,16196,False,34,24,0,1073,5,1,0,0,2
+715813,Bouba Barry,2023,E4G4,11669,False,34,33,0,2051,3,2,0,0,5
+715813,Bouba Barry,2022,E4G4,38173,False,34,24,0,811,0,0,0,0,4
+715813,Bouba Barry,2021,E4G1,42039,False,18,6,0,146,0,0,0,0,0
 944330,Alessandro Blazic,2026,E3G2,7971,False,17,11,0,990,0,1,0,0,0
 944330,Alessandro Blazic,2025,E3G2,7971,False,25,10,2,900,0,0,0,0,0
 944330,Alessandro Blazic,2024,U19Q,21142,True,3,0,0,0,0,0,0,0,0
@@ -8624,7 +8626,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 967030,Rubén Cantero,2021,E3G2,1532,False,22,1,0,1,0,0,0,0,0
 967030,Rubén Cantero,2021,CDR,1532,False,1,0,0,0,0,0,0,0,0
 281990,Nacho Monsalve,2026,INDC,14099,False,6,2,0,64,0,0,0,0,0
-281990,Nacho Monsalve,2026,IND1,14099,False,9,0,0,0,0,0,0,0,0
+281990,Nacho Monsalve,2026,IND1,14099,False,8,0,0,0,0,0,0,0,0
 281990,Nacho Monsalve,2026,ACL2,14099,False,6,0,0,0,0,0,0,0,0
 281990,Nacho Monsalve,2026,AC2Q,14099,False,1,0,0,0,0,0,0,0,0
 281990,Nacho Monsalve,2025,E3G2,7971,False,38,22,0,1738,1,1,0,0,2
@@ -8787,7 +8789,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 617070,Oriol Soldevila,2021,GB21,24212,False,26,19,0,1468,4,5,42,18,1
 617070,Oriol Soldevila,2021,21PL,24212,False,6,0,0,0,0,0,0,0,0
 617070,Oriol Soldevila,2019,19YL,41584,False,6,6,0,38,0,0,0,0,0
-1451048,Vique Gomes,2026,E4G5,16602,False,16,13,1,615,0,0,0,0,1
+1451048,Vique Gomes,2026,E4G5,16602,False,16,14,1,634,0,0,0,0,1
 1451048,Vique Gomes,2026,CDR,16602,False,1,1,0,90,0,0,0,0,0
 1451048,Vique Gomes,2025,E4G5,16602,False,15,14,0,1137,0,0,0,0,7
 1451048,Vique Gomes,2025,E3PP,16602,False,4,4,0,383,0,1,0,0,2
@@ -9216,12 +9218,12 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 156817,Jon García,2012,ES2P,6688,False,4,3,0,200,0,0,0,0,1
 156817,Jon García,2011,ES3B,6688,False,38,9,0,527,0,0,0,0,2
 156817,Jon García,2010,ES3B,6688,False,3,0,0,0,0,0,0,0,0
-1517434,Eloy Giménez,2026,E4G3,11646,False,16,13,0,1161,0,0,0,0,5
+1517434,Eloy Giménez,2026,E4G3,11646,False,16,14,0,1251,0,0,0,0,6
 1517434,Eloy Giménez,2026,E3G2,171,False,14,1,0,24,0,0,0,0,0
 1517434,Eloy Giménez,2026,CEF1,171,False,2,1,0,35,0,0,0,0,1
 1517434,Eloy Giménez,2025,E3PL,11646,False,6,6,0,517,2,1,0,0,2
 1517434,Eloy Giménez,2025,E3G2,171,False,16,0,0,0,0,0,0,0,0
-1459394,Kayode Adebayo,2026,E4G3,11646,False,16,9,0,656,0,0,0,0,1
+1459394,Kayode Adebayo,2026,E4G3,11646,False,16,10,0,746,0,0,0,0,1
 1459394,Kayode Adebayo,2025,E3PL,11646,False,6,3,0,197,0,0,0,0,0
 1459394,Kayode Adebayo,2025,E3G2,171,False,36,2,0,65,0,0,0,0,0
 1459394,Kayode Adebayo,2025,CDR,171,False,3,0,0,0,0,0,0,0,0
@@ -9280,7 +9282,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1477046,Rubén Vila,2025,E3PL,11646,False,6,4,0,207,0,0,0,0,0
 1477046,Rubén Vila,2025,E3G2,171,False,30,1,0,24,0,0,0,0,0
 1477046,Rubén Vila,2025,CDR,171,False,3,1,0,46,0,0,0,0,0
-1484395,Alhassane Sylla,2026,E4G3,11646,False,10,10,0,817,0,0,0,0,4
+1484395,Alhassane Sylla,2026,E4G3,11646,False,11,11,0,907,0,0,0,0,4
 1484395,Alhassane Sylla,2025,E3PL,11646,False,6,0,0,0,0,0,0,0,0
 1484395,Alhassane Sylla,2025,E3G2,171,False,26,1,0,32,0,0,0,0,1
 1484395,Alhassane Sylla,2025,CDR,171,False,2,0,0,0,0,0,0,0,0
@@ -9362,7 +9364,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 263214,Isi Gómez,2014,ES3B,15080,False,38,20,0,894,0,0,0,0,1
 263214,Isi Gómez,2012,ES1,367,False,10,1,0,5,0,0,0,0,0
 895332,Antonio David,2026,ES2,1532,False,16,2,0,16,0,0,0,0,0
-895332,Antonio David,2026,E4G5,8506,False,16,8,0,512,1,0,0,0,2
+895332,Antonio David,2026,E4G5,8506,False,16,9,0,602,1,0,0,0,3
 895332,Antonio David,2026,CDR,1532,False,3,0,0,0,0,0,0,0,0
 895332,Antonio David,2025,E3G2,171,False,38,14,0,765,1,0,0,0,3
 895332,Antonio David,2025,CDR,171,False,3,2,0,135,0,0,1,0,0
@@ -9426,7 +9428,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 945698,Alonso Yoldi,2025,E3PL,11646,False,6,5,0,427,0,0,0,0,0
 945698,Alonso Yoldi,2025,E3G2,171,False,38,6,0,331,0,0,0,0,1
 945698,Alonso Yoldi,2025,CDR,171,False,3,0,0,0,0,0,0,0,0
-201861,Juan Carlos Real,2026,E4G3,44584,False,16,14,0,832,2,0,0,0,3
+201861,Juan Carlos Real,2026,E4G3,44584,False,16,15,0,877,3,0,0,0,3
 201861,Juan Carlos Real,2026,CDR,44584,False,1,1,0,73,0,0,0,0,0
 201861,Juan Carlos Real,2025,E3G2,171,False,38,29,0,1174,2,2,0,0,4
 201861,Juan Carlos Real,2025,CDR,171,False,3,1,0,74,0,0,0,0,0
@@ -9464,7 +9466,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 201861,Juan Carlos Real,2011,ES2,897,False,40,1,0,28,0,0,0,0,0
 201861,Juan Carlos Real,2011,CDR,897,False,4,4,0,216,0,0,0,0,2
 201861,Juan Carlos Real,2010,ES3A,11603,False,38,36,0,2528,4,0,0,0,8
-1452361,Aitor Sarabia,2026,E4G3,11646,False,16,6,0,194,0,0,0,0,0
+1452361,Aitor Sarabia,2026,E4G3,11646,False,16,7,0,283,0,0,0,0,0
 1452361,Aitor Sarabia,2025,E3PL,11646,False,6,0,0,0,0,0,0,0,0
 1452361,Aitor Sarabia,2025,E3G2,171,False,18,1,0,11,0,0,0,0,0
 1452361,Aitor Sarabia,2025,CDR,171,False,3,0,0,0,0,0,0,0,0
@@ -9476,7 +9478,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1480054,Manu Lara,2025,E3PL,11646,False,6,0,0,0,0,0,0,0,0
 1480054,Manu Lara,2025,E3G2,171,False,28,0,0,0,0,0,0,0,0
 1480054,Manu Lara,2025,CDR,171,False,2,1,0,69,0,0,0,0,0
-1532389,Hugo Porras,2026,E4G3,11646,False,16,6,0,264,0,0,0,0,3
+1532389,Hugo Porras,2026,E4G3,11646,False,16,7,0,265,0,0,0,0,3
 1532389,Hugo Porras,2025,E3PL,11646,False,6,4,0,33,0,0,0,0,1
 1532389,Hugo Porras,2025,E3G2,171,False,6,0,0,0,0,0,0,0,0
 506941,David Flakus,2026,E3G2,171,False,17,13,4,919,6,0,32,10,1
@@ -9518,8 +9520,8 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 506941,David Flakus,2018,SL1,11033,False,36,3,0,36,0,1,0,0,1
 506941,David Flakus,2018,FS,22906,True,4,4,0,190,2,0,0,0,0
 506941,David Flakus,2016,FS,53687,True,5,5,0,208,0,0,0,0,0
-835794,Pedro Benito,2026,E3G1,4542,False,17,10,0,799,4,1,23,11,2
-835794,Pedro Benito,2026,CDR,4542,False,2,1,0,18,0,0,0,0,0
+835794,Pedro Benito,2026,E3G1,4542,False,17,10,7,799,4,1,23,11,2
+835794,Pedro Benito,2026,CDR,4542,False,2,1,1,18,0,0,0,0,0
 835794,Pedro Benito,2025,E3G2,171,False,38,37,0,2487,5,5,0,0,4
 835794,Pedro Benito,2025,CDR,171,False,3,2,0,153,1,0,0,0,0
 835794,Pedro Benito,2024,ES2P,171,False,2,2,0,155,1,0,0,0,0
@@ -9780,7 +9782,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1182570,Álex Meca,2024,E3G2,21337,False,33,5,0,66,0,0,0,0,1
 1182570,Álex Meca,2024,CDR,21337,False,2,1,0,3,0,0,0,0,0
 1182570,Álex Meca,2023,E4G4,56393,False,14,3,0,43,0,0,0,0,0
-1551691,Pablo Reyes,2026,E4G3,11646,False,16,13,0,413,4,0,0,0,1
+1551691,Pablo Reyes,2026,E4G3,11646,False,16,14,0,480,4,0,0,0,1
 1551691,Pablo Reyes,2025,E3PL,11646,False,4,1,0,19,0,0,0,0,0
 1551691,Pablo Reyes,2025,E3G2,171,False,1,1,0,9,0,0,0,0,0
 868060,Matheus Cadorini,2025,E3G2,171,False,18,5,0,106,0,0,0,0,1
@@ -9842,7 +9844,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 963727,Caio Matheus,2020,BRA1,585,False,3,0,0,0,0,0,0,0,0
 963727,Caio Matheus,2019,C20P,14708,False,1,0,0,0,0,0,0,0,0
 566666,Dani Rebollo,2026,POPO,110302,False,3,0,0,0,0,0,0,0,0
-566666,Dani Rebollo,2026,PO2,110302,False,15,15,0,1350,0,0,0,0,1
+566666,Dani Rebollo,2026,PO2,110302,False,16,16,0,1440,0,0,0,0,2
 566666,Dani Rebollo,2025,E3G2,5648,False,38,35,0,3150,0,0,0,0,1
 566666,Dani Rebollo,2025,CDR,5648,False,1,0,0,0,0,0,0,0,0
 566666,Dani Rebollo,2024,ES2P,5648,False,4,4,0,390,0,0,0,0,1
@@ -9918,9 +9920,9 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 51587,Pedro León,2005,ES2,171,False,42,30,0,1628,2,0,0,0,9
 51587,Pedro León,2005,CDR,171,False,2,2,0,53,0,0,0,0,0
 51587,Pedro León,2004,ES2,171,False,30,7,0,154,1,0,0,0,1
-817434,Eduardo Esteves,2026,PT23,143199,False,15,3,0,270,0,0,0,0,1
+817434,Eduardo Esteves,2026,PT23,143199,False,16,3,0,270,0,0,0,0,1
 817434,Eduardo Esteves,2026,POPO,1701,False,3,0,0,0,0,0,0,0,0
-817434,Eduardo Esteves,2026,PO2,1701,False,14,0,0,0,0,0,0,0,0
+817434,Eduardo Esteves,2026,PO2,1701,False,15,0,0,0,0,0,0,0,0
 817434,Eduardo Esteves,2025,E3G2,5648,False,38,0,0,0,0,0,0,0,0
 817434,Eduardo Esteves,2025,CDR,5648,False,1,0,0,0,0,0,0,0,0
 817434,Eduardo Esteves,2024,PTPR,109718,False,5,1,0,90,0,0,0,0,0
@@ -9938,8 +9940,8 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 817434,Eduardo Esteves,2020,PTPR,68077,False,5,0,0,0,0,0,0,0,0
 817434,Eduardo Esteves,2020,PT23,68077,False,12,0,0,0,0,0,0,0,0
 817434,Eduardo Esteves,2020,P232,68077,False,10,0,0,0,0,0,0,0,0
-379632,Sergio Camus,2026,E3G1,3708,False,16,3,0,114,0,0,0,0,0
-379632,Sergio Camus,2026,CDR,3708,False,1,0,0,0,0,0,0,0,0
+379632,Sergio Camus,2026,E3G1,3708,False,16,3,11,114,0,0,0,0,0
+379632,Sergio Camus,2026,CDR,3708,False,1,0,1,0,0,0,0,0,0
 379632,Sergio Camus,2025,E3G2,5648,False,38,27,0,2101,0,1,0,0,4
 379632,Sergio Camus,2025,CDR,5648,False,1,1,0,14,0,0,0,0,0
 379632,Sergio Camus,2024,E3G1,41403,False,38,37,0,3320,1,1,2,1,7
@@ -9998,7 +10000,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 718027,Hugo Pérez,2026,PT23,109718,False,1,1,0,82,1,0,0,0,0
 718027,Hugo Pérez,2026,POSU,2432,False,1,0,0,0,0,0,0,0,0
 718027,Hugo Pérez,2026,POPO,2432,False,1,1,0,70,0,0,0,0,1
-718027,Hugo Pérez,2026,PO2,2432,False,14,7,0,323,0,0,0,0,2
+718027,Hugo Pérez,2026,PO2,2432,False,15,8,0,402,0,0,0,0,2
 718027,Hugo Pérez,2026,EL,2432,False,6,0,0,0,0,0,0,0,0
 718027,Hugo Pérez,2025,ES2,5358,False,22,4,0,247,0,0,1,0,1
 718027,Hugo Pérez,2025,E3G2,5648,False,18,12,0,844,0,0,0,0,3
@@ -10223,20 +10225,6 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 632367,Óscar Sanz,2019,ES3C,5648,False,23,1,0,55,0,0,0,0,1
 632367,Óscar Sanz,2019,CDR,5648,False,2,0,0,0,0,0,0,0,0
 1503274,Eric Mora,2025,E3G2,5648,False,19,0,0,0,0,0,0,0,0
-939266,Marc Montalvo,2026,E3G2,5648,False,17,15,1,1238,0,2,5,1,6
-939266,Marc Montalvo,2025,E3G2,5648,False,38,37,0,2909,2,0,0,0,7
-939266,Marc Montalvo,2025,CDR,5648,False,1,1,0,14,0,0,0,0,0
-939266,Marc Montalvo,2024,ES2P,5648,False,4,4,0,294,0,1,0,0,2
-939266,Marc Montalvo,2024,E3G1,5648,False,38,34,0,2317,0,2,3,0,4
-939266,Marc Montalvo,2024,CDR,5648,False,2,1,0,90,0,0,0,0,0
-939266,Marc Montalvo,2023,ES2P,5648,False,4,1,0,1,0,0,0,0,0
-939266,Marc Montalvo,2023,E3G1,5648,False,38,32,0,1731,0,3,0,0,5
-939266,Marc Montalvo,2023,CDR,5648,False,1,1,0,24,0,0,0,0,0
-939266,Marc Montalvo,2022,E3G2,5648,False,38,35,0,2464,1,0,0,0,9
-939266,Marc Montalvo,2022,CDR,5648,False,3,3,0,245,0,0,1,1,2
-939266,Marc Montalvo,2021,ES2P,5648,False,2,0,0,0,0,0,0,0,0
-939266,Marc Montalvo,2021,E3G2,5648,False,34,1,0,1,0,0,0,0,0
-939266,Marc Montalvo,2021,CDR,5648,False,1,0,0,0,0,0,0,0,0
 652329,Aitor Gelardo,2026,E3G2,5648,False,17,0,0,0,0,0,0,0,0
 652329,Aitor Gelardo,2025,E3G2,5648,False,19,15,0,710,0,0,0,0,4
 652329,Aitor Gelardo,2025,E3G1,1176,False,19,14,0,483,0,0,0,0,3
@@ -10271,6 +10259,31 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 636411,Mangel Prendes,2022,E4G1,14707,False,15,9,0,743,0,0,0,0,3
 636411,Mangel Prendes,2022,CDR,2497,False,3,3,0,226,0,0,0,0,0
 636411,Mangel Prendes,2021,ES2,2497,False,20,1,0,21,0,0,2,1,0
+939266,Marc Montalvo,2026,E3G2,5648,False,17,15,1,1238,0,2,5,1,6
+939266,Marc Montalvo,2025,E3G2,5648,False,38,37,0,2909,2,0,0,0,7
+939266,Marc Montalvo,2025,CDR,5648,False,1,1,0,14,0,0,0,0,0
+939266,Marc Montalvo,2024,ES2P,5648,False,4,4,0,294,0,1,0,0,2
+939266,Marc Montalvo,2024,E3G1,5648,False,38,34,0,2317,0,2,3,0,4
+939266,Marc Montalvo,2024,CDR,5648,False,2,1,0,90,0,0,0,0,0
+939266,Marc Montalvo,2023,ES2P,5648,False,4,1,0,1,0,0,0,0,0
+939266,Marc Montalvo,2023,E3G1,5648,False,38,32,0,1731,0,3,0,0,5
+939266,Marc Montalvo,2023,CDR,5648,False,1,1,0,24,0,0,0,0,0
+939266,Marc Montalvo,2022,E3G2,5648,False,38,35,0,2464,1,0,0,0,9
+939266,Marc Montalvo,2022,CDR,5648,False,3,3,0,245,0,0,1,1,2
+939266,Marc Montalvo,2021,ES2P,5648,False,2,0,0,0,0,0,0,0,0
+939266,Marc Montalvo,2021,E3G2,5648,False,34,1,0,1,0,0,0,0,0
+939266,Marc Montalvo,2021,CDR,5648,False,1,0,0,0,0,0,0,0,0
+1243053,Fernando Torres,2025,E3G2,5648,False,25,4,0,90,0,0,0,0,1
+1243053,Fernando Torres,2025,COPO,18231,False,4,3,0,270,0,0,0,0,1
+1243053,Fernando Torres,2025,CO2T,18231,False,8,7,0,409,1,0,0,0,1
+1243053,Fernando Torres,2025,CO22,18231,False,14,14,0,1062,2,0,0,0,2
+1243053,Fernando Torres,2025,CDR,5648,False,1,1,0,90,0,0,0,0,0
+1243053,Fernando Torres,2024,CO2T,18231,False,16,14,0,673,3,0,0,0,2
+1243053,Fernando Torres,2024,CO2P,18231,False,8,8,0,590,0,0,0,0,3
+1243053,Fernando Torres,2024,CO22,18231,False,3,1,0,64,0,0,0,0,0
+1243053,Fernando Torres,2023,COPO,18231,False,2,1,0,90,0,0,0,0,0
+1243053,Fernando Torres,2023,COLP,18231,False,10,4,0,48,0,0,0,0,1
+1243053,Fernando Torres,2023,COL1,18231,False,3,0,0,0,0,0,0,0,0
 256120,Wilfrid Kaptoum,2026,E3G2,43454,False,17,9,0,574,0,0,2,0,2
 256120,Wilfrid Kaptoum,2025,E3G2,5648,False,22,8,0,185,1,0,0,0,1
 256120,Wilfrid Kaptoum,2025,E3G1,11602,False,16,7,0,166,0,0,0,0,0
@@ -10315,17 +10328,6 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 256120,Wilfrid Kaptoum,2014,19YL,41584,False,2,2,0,147,0,0,0,0,1
 256120,Wilfrid Kaptoum,2013,ES2,2464,False,1,0,0,0,0,0,0,0,0
 256120,Wilfrid Kaptoum,2013,19YL,41584,False,10,9,0,369,1,1,0,0,1
-1243053,Fernando Torres,2025,E3G2,5648,False,25,4,0,90,0,0,0,0,1
-1243053,Fernando Torres,2025,COPO,18231,False,4,3,0,270,0,0,0,0,1
-1243053,Fernando Torres,2025,CO2T,18231,False,8,7,0,409,1,0,0,0,1
-1243053,Fernando Torres,2025,CO22,18231,False,14,14,0,1062,2,0,0,0,2
-1243053,Fernando Torres,2025,CDR,5648,False,1,1,0,90,0,0,0,0,0
-1243053,Fernando Torres,2024,CO2T,18231,False,16,14,0,673,3,0,0,0,2
-1243053,Fernando Torres,2024,CO2P,18231,False,8,8,0,590,0,0,0,0,3
-1243053,Fernando Torres,2024,CO22,18231,False,3,1,0,64,0,0,0,0,0
-1243053,Fernando Torres,2023,COPO,18231,False,2,1,0,90,0,0,0,0,0
-1243053,Fernando Torres,2023,COLP,18231,False,10,4,0,48,0,0,0,0,1
-1243053,Fernando Torres,2023,COL1,18231,False,3,0,0,0,0,0,0,0,0
 1397079,Agustín Gutiérrez,2026,E4G2,83848,False,16,8,0,329,0,0,0,0,3
 1397079,Agustín Gutiérrez,2026,CDR,83848,False,3,1,0,30,0,0,0,0,0
 1397079,Agustín Gutiérrez,2025,E3G2,5648,False,38,2,0,32,0,0,0,0,0
@@ -10424,7 +10426,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 568196,Jaume Jardí,2018,19YL,41584,False,1,0,0,0,0,0,0,0,0
 568196,Jaume Jardí,2017,FS,33775,True,3,3,0,140,0,0,0,0,0
 184885,Christos Albanis,2026,GRS2,4603,False,16,12,2,662,2,0,0,0,1
-184885,Christos Albanis,2026,GRP,4603,False,6,4,0,153,1,0,0,0,0
+184885,Christos Albanis,2026,GRP,4603,False,7,4,1,153,1,0,0,0,0
 184885,Christos Albanis,2025,E3G2,5648,False,38,15,0,420,1,1,0,0,2
 184885,Christos Albanis,2025,CDR,5648,False,1,1,0,57,0,0,0,0,0
 184885,Christos Albanis,2024,ES2P,10718,False,4,2,0,97,0,0,0,0,0
@@ -10577,7 +10579,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 490616,Sergio Nieto,2019,ES2P,7078,False,1,0,0,0,0,0,0,0,0
 490616,Sergio Nieto,2018,ES3A,7078,False,38,0,0,0,0,0,0,0,0
 490616,Sergio Nieto,2016,ES3A,7078,False,12,0,0,0,0,0,0,0,0
-631098,Lanchi,2026,E4G4,12361,False,16,13,0,1042,1,0,0,0,5
+631098,Lanchi,2026,E4G4,12361,False,16,14,0,1088,1,0,0,0,5
 631098,Lanchi,2025,MEX2,18662,False,14,10,0,814,2,1,0,0,2
 631098,Lanchi,2025,E3G2,11596,False,17,11,0,183,0,0,0,0,0
 631098,Lanchi,2024,ES2P,4542,False,2,1,0,81,0,0,0,0,0
@@ -10791,6 +10793,13 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1207659,Dax Palmer,2023,CRPV,4720,False,4,0,0,0,0,0,0,0,0
 1207659,Dax Palmer,2023,CRPD,4720,False,1,1,0,45,0,0,0,0,0
 1207659,Dax Palmer,2023,CCL,4720,False,2,0,0,0,0,0,0,0,0
+1052859,Vladyslav Kopotun,2026,ES2,2687,False,19,15,2,620,2,1,16,9,1
+1052859,Vladyslav Kopotun,2026,CDR,2687,False,3,2,1,118,1,0,1,0,0
+1052859,Vladyslav Kopotun,2025,E3G2,11596,False,38,34,2,2256,7,2,0,0,4
+1052859,Vladyslav Kopotun,2024,E3G2,11596,False,38,31,1,2536,14,2,0,0,5
+1052859,Vladyslav Kopotun,2024,CDR,11596,False,1,0,0,0,0,0,0,0,0
+1052859,Vladyslav Kopotun,2023,E3G1,11422,False,38,34,0,1950,5,4,0,0,5
+1052859,Vladyslav Kopotun,2022,E3G2,11422,False,38,9,0,126,2,0,0,0,1
 234866,Rai Marchán,2026,E4G2,38456,False,16,15,1,1286,2,0,0,0,6
 234866,Rai Marchán,2025,E3G2,11596,False,38,31,0,2287,0,0,0,0,4
 234866,Rai Marchán,2024,ES2,1532,False,42,19,0,689,1,0,3,2,4
@@ -10819,13 +10828,6 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 234866,Rai Marchán,2013,ES3B,2868,False,38,32,0,1862,0,0,0,0,10
 234866,Rai Marchán,2012,ES3A,1244,False,38,7,0,396,0,0,0,0,6
 234866,Rai Marchán,2012,ES2P,1244,False,2,0,0,0,0,0,0,0,0
-1052859,Vladyslav Kopotun,2026,ES2,2687,False,19,15,2,620,2,1,16,9,1
-1052859,Vladyslav Kopotun,2026,CDR,2687,False,3,2,1,118,1,0,1,0,0
-1052859,Vladyslav Kopotun,2025,E3G2,11596,False,38,34,2,2256,7,2,0,0,4
-1052859,Vladyslav Kopotun,2024,E3G2,11596,False,38,31,1,2536,14,2,0,0,5
-1052859,Vladyslav Kopotun,2024,CDR,11596,False,1,0,0,0,0,0,0,0,0
-1052859,Vladyslav Kopotun,2023,E3G1,11422,False,38,34,0,1950,5,4,0,0,5
-1052859,Vladyslav Kopotun,2022,E3G2,11422,False,38,9,0,126,2,0,0,0,1
 1019145,Omar Ouhdadi,2026,E3G2,11596,False,17,16,0,1274,6,6,46,19,5
 1019145,Omar Ouhdadi,2025,E3G2,11596,False,18,12,0,706,3,1,0,0,1
 1019145,Omar Ouhdadi,2025,E3G1,55398,False,20,20,0,1439,3,2,0,0,3
@@ -10836,14 +10838,6 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1019145,Omar Ouhdadi,2023,E4G3,41709,False,34,31,0,2130,6,0,0,0,6
 1019145,Omar Ouhdadi,2023,CDR,41709,False,1,1,0,120,0,0,0,0,0
 1019145,Omar Ouhdadi,2017,FR4A,36693,False,1,1,0,26,1,0,0,0,0
-827984,Mariano Carmona,2026,ES2,12567,False,19,10,5,594,3,0,13,4,1
-827984,Mariano Carmona,2026,CDR,12567,False,2,0,0,0,0,0,0,0,0
-827984,Mariano Carmona,2025,E3G2,11596,False,38,31,0,2265,6,1,0,0,6
-827984,Mariano Carmona,2024,E4G5,50684,False,34,29,0,2167,13,2,0,0,6
-827984,Mariano Carmona,2024,CDR,50684,False,1,1,0,19,0,0,0,0,0
-827984,Mariano Carmona,2023,E3PL,11646,False,6,6,0,332,1,0,0,0,1
-827984,Mariano Carmona,2023,E3G2,171,False,22,7,0,145,0,0,0,0,2
-827984,Mariano Carmona,2021,E3PL,59026,False,1,0,0,0,0,0,0,0,0
 708369,Esteban Aparicio,2026,E3G2,11596,False,17,17,0,1333,7,8,49,20,4
 708369,Esteban Aparicio,2025,E3G2,11596,False,38,31,0,1496,8,2,0,0,5
 708369,Esteban Aparicio,2024,E3G2,11596,False,38,33,0,2240,10,1,0,0,5
@@ -10856,6 +10850,21 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 708369,Esteban Aparicio,2020,ES3C,6638,False,20,12,0,366,1,0,0,0,2
 708369,Esteban Aparicio,2020,E3FI,6638,False,6,3,0,129,0,0,0,0,0
 708369,Esteban Aparicio,2019,19YL,41596,False,5,3,0,182,0,2,0,0,2
+827984,Mariano Carmona,2026,ES2,12567,False,19,10,5,594,3,0,13,4,1
+827984,Mariano Carmona,2026,CDR,12567,False,2,0,0,0,0,0,0,0,0
+827984,Mariano Carmona,2025,E3G2,11596,False,38,31,0,2265,6,1,0,0,6
+827984,Mariano Carmona,2024,E4G5,50684,False,34,29,0,2167,13,2,0,0,6
+827984,Mariano Carmona,2024,CDR,50684,False,1,1,0,19,0,0,0,0,0
+827984,Mariano Carmona,2023,E3PL,11646,False,6,6,0,332,1,0,0,0,1
+827984,Mariano Carmona,2023,E3G2,171,False,22,7,0,145,0,0,0,0,2
+827984,Mariano Carmona,2021,E3PL,59026,False,1,0,0,0,0,0,0,0,0
+1271102,Everson,2025,E3G2,11596,False,21,4,0,36,0,0,0,0,0
+1271102,Everson,2025,BRA2,2646,False,11,2,0,118,0,0,1,0,0
+1271102,Everson,2024,SPjr,124971,False,3,3,0,183,0,0,0,0,0
+1271102,Everson,2024,BRSE,7816,False,9,4,0,64,0,0,0,0,0
+1271102,Everson,2024,BRC,7816,False,1,0,0,0,0,0,0,0,0
+1271102,Everson,2024,BRA4,7816,False,16,0,0,0,0,0,0,0,0
+1271102,Everson,2023,BRA4,7816,False,9,5,0,228,0,0,0,0,0
 245157,Borja Martínez,2026,IND1,41030,False,9,9,0,759,6,3,29,12,1
 245157,Borja Martínez,2025,E3G2,11596,False,38,33,0,1198,3,2,0,0,4
 245157,Borja Martínez,2024,E3G2,67212,False,38,34,0,2548,2,10,0,0,7
@@ -10880,19 +10889,32 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 245157,Borja Martínez,2014,ES3A,4542,False,38,34,0,1737,5,1,0,0,7
 245157,Borja Martínez,2013,ES3C,10773,False,38,29,0,1544,2,0,0,0,6
 245157,Borja Martínez,2012,ES2,7971,False,34,6,0,137,0,0,0,0,0
-1271102,Everson,2025,E3G2,11596,False,21,4,0,36,0,0,0,0,0
-1271102,Everson,2025,BRA2,2646,False,11,2,0,118,0,0,1,0,0
-1271102,Everson,2024,SPjr,124971,False,3,3,0,183,0,0,0,0,0
-1271102,Everson,2024,BRSE,7816,False,9,4,0,64,0,0,0,0,0
-1271102,Everson,2024,BRC,7816,False,1,0,0,0,0,0,0,0,0
-1271102,Everson,2024,BRA4,7816,False,16,0,0,0,0,0,0,0,0
-1271102,Everson,2023,BRA4,7816,False,9,5,0,228,0,0,0,0,0
 1061332,Dani Alcover,2026,E3G2,16022,False,17,11,0,990,0,0,1,0,0
 1061332,Dani Alcover,2026,CDR,16022,False,3,0,0,0,0,0,0,0,0
 1061332,Dani Alcover,2025,E3G2,16022,False,38,29,0,2546,0,0,0,0,2
 1061332,Dani Alcover,2025,CDR,16022,False,1,0,0,0,0,0,0,0,0
 1061332,Dani Alcover,2024,ES2P,16022,False,2,0,0,0,0,0,0,0,0
 1061332,Dani Alcover,2024,E3G2,16022,False,38,1,0,90,0,0,0,0,0
+766675,Iván Morales,2026,ECLQ,38208,False,2,0,0,0,0,0,0,0,0
+766675,Iván Morales,2026,CDR,2923,False,1,0,0,0,0,0,0,0,0
+766675,Iván Morales,2025,E3G2,16022,False,29,0,0,0,0,0,0,0,0
+766675,Iván Morales,2025,CDR,16022,False,1,0,0,0,0,0,0,0,0
+766675,Iván Morales,2024,E3PL,38059,False,4,0,0,0,0,0,0,0,0
+766675,Iván Morales,2024,CDR,38059,False,1,1,0,90,0,0,0,0,0
+766675,Iván Morales,2022,19YL,50474,False,6,1,0,90,0,0,0,0,0
+716150,Álex Barbu,2026,E3G1,46854,False,17,14,1,943,0,1,9,1,6
+716150,Álex Barbu,2025,E3G2,16022,False,38,35,0,3050,2,0,0,0,8
+716150,Álex Barbu,2025,CDR,16022,False,1,1,0,120,0,0,0,0,1
+716150,Álex Barbu,2024,ES2,13222,False,2,0,0,0,0,0,0,0,0
+716150,Álex Barbu,2024,E3G2,16486,False,37,26,0,1751,1,0,0,0,9
+716150,Álex Barbu,2023,ES2,13222,False,42,24,0,1301,1,0,5,2,5
+716150,Álex Barbu,2023,CDR,13222,False,2,2,0,210,0,0,0,0,1
+716150,Álex Barbu,2022,ES2,13222,False,42,30,0,2692,3,0,12,3,10
+716150,Álex Barbu,2022,CDR,13222,False,2,2,0,135,0,0,0,0,0
+716150,Álex Barbu,2021,E3G1,12405,False,38,25,0,2090,2,0,0,0,4
+716150,Álex Barbu,2021,CDR,12405,False,1,0,0,0,0,0,0,0,0
+716150,Álex Barbu,2020,E3PL,17676,False,2,2,0,210,0,0,0,0,2
+716150,Álex Barbu,2019,E3PL,17676,False,2,0,0,0,0,0,0,0,0
 363541,Samu Pérez,2026,E3G2,16022,False,17,0,16,0,0,0,0,0,0
 363541,Samu Pérez,2026,CDR,16022,False,3,0,3,0,0,0,0,0,0
 363541,Samu Pérez,2025,E3G2,16022,False,38,10,1,874,0,0,0,0,0
@@ -10917,26 +10939,6 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 363541,Samu Pérez,2016,ES2,8519,False,2,0,0,0,0,0,0,0,0
 363541,Samu Pérez,2015,19YL,50474,False,6,0,0,0,0,0,0,0,0
 363541,Samu Pérez,2014,ES3D,8519,False,30,0,0,0,0,0,0,0,0
-716150,Álex Barbu,2026,E3G1,46854,False,17,14,1,943,0,1,9,1,6
-716150,Álex Barbu,2025,E3G2,16022,False,38,35,0,3050,2,0,0,0,8
-716150,Álex Barbu,2025,CDR,16022,False,1,1,0,120,0,0,0,0,1
-716150,Álex Barbu,2024,ES2,13222,False,2,0,0,0,0,0,0,0,0
-716150,Álex Barbu,2024,E3G2,16486,False,37,26,0,1751,1,0,0,0,9
-716150,Álex Barbu,2023,ES2,13222,False,42,24,0,1301,1,0,5,2,5
-716150,Álex Barbu,2023,CDR,13222,False,2,2,0,210,0,0,0,0,1
-716150,Álex Barbu,2022,ES2,13222,False,42,30,0,2692,3,0,12,3,10
-716150,Álex Barbu,2022,CDR,13222,False,2,2,0,135,0,0,0,0,0
-716150,Álex Barbu,2021,E3G1,12405,False,38,25,0,2090,2,0,0,0,4
-716150,Álex Barbu,2021,CDR,12405,False,1,0,0,0,0,0,0,0,0
-716150,Álex Barbu,2020,E3PL,17676,False,2,2,0,210,0,0,0,0,2
-716150,Álex Barbu,2019,E3PL,17676,False,2,0,0,0,0,0,0,0,0
-766675,Iván Morales,2026,ECLQ,38208,False,2,0,0,0,0,0,0,0,0
-766675,Iván Morales,2026,CDR,2923,False,1,0,0,0,0,0,0,0,0
-766675,Iván Morales,2025,E3G2,16022,False,29,0,0,0,0,0,0,0,0
-766675,Iván Morales,2025,CDR,16022,False,1,0,0,0,0,0,0,0,0
-766675,Iván Morales,2024,E3PL,38059,False,4,0,0,0,0,0,0,0,0
-766675,Iván Morales,2024,CDR,38059,False,1,1,0,90,0,0,0,0,0
-766675,Iván Morales,2022,19YL,50474,False,6,1,0,90,0,0,0,0,0
 821501,Javi Antón,2026,E3G2,16022,False,17,15,1,1036,0,1,9,1,5
 821501,Javi Antón,2026,CDR,16022,False,3,3,0,300,0,0,3,0,0
 821501,Javi Antón,2025,E3G2,16022,False,38,28,0,2338,2,0,0,0,11
@@ -11137,7 +11139,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 719723,Juan Aspra,2021,E3PL,12331,False,2,2,0,45,0,0,0,0,0
 719723,Juan Aspra,2020,ES3A,12331,False,10,3,0,19,0,0,0,0,0
 719723,Juan Aspra,2020,E3FD,12331,False,8,4,0,271,0,0,0,0,1
-582717,David Ramos,2026,E4G3,44584,False,16,15,0,1055,0,0,0,0,3
+582717,David Ramos,2026,E4G3,44584,False,16,16,0,1145,0,0,0,0,4
 582717,David Ramos,2026,CDR,44584,False,1,1,0,46,0,0,0,0,0
 582717,David Ramos,2025,E3G2,16022,False,38,32,0,1939,1,0,0,0,3
 582717,David Ramos,2025,CDR,16022,False,1,1,0,34,0,0,0,0,0
@@ -11185,7 +11187,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 783880,Rafa Diz,2021,CDR,11596,False,2,0,0,0,0,0,0,0,0
 783880,Rafa Diz,2020,E3PL,17676,False,2,0,0,0,0,0,0,0,0
 783880,Rafa Diz,2019,E3PL,17676,False,2,2,0,44,0,0,0,0,0
-945701,Dani Clavijo,2026,E4G4,21322,False,16,12,0,847,0,0,0,0,1
+945701,Dani Clavijo,2026,E4G4,21322,False,16,13,0,937,0,0,0,0,1
 945701,Dani Clavijo,2025,E3G2,16022,False,38,9,0,358,0,0,0,0,1
 945701,Dani Clavijo,2025,CDR,16022,False,1,0,0,0,0,0,0,0,0
 945701,Dani Clavijo,2024,ES2P,16022,False,2,0,0,0,0,0,0,0,0
@@ -11209,7 +11211,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1151630,Álex Rubio,2023,CDR,171,False,1,1,0,56,0,0,0,0,0
 1474029,Ángel di Criscio,2025,E3G2,16022,False,31,0,0,0,0,0,0,0,0
 1474029,Ángel di Criscio,2025,CDR,16022,False,1,0,0,0,0,0,0,0,0
-409472,Ousama Siddiki,2026,MAR1,12721,False,11,6,0,102,0,0,0,0,0
+409472,Ousama Siddiki,2026,MAR1,12721,False,12,6,0,102,0,0,0,0,0
 409472,Ousama Siddiki,2025,E3G2,16022,False,38,32,0,2299,6,6,0,0,10
 409472,Ousama Siddiki,2025,CDR,16022,False,1,1,0,77,0,0,0,0,0
 409472,Ousama Siddiki,2024,ES2P,16022,False,2,2,0,59,0,0,0,0,0
@@ -11282,7 +11284,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1054922,Nico Njalla,2023,E4G4,11669,False,34,26,0,1643,5,3,0,0,2
 1054922,Nico Njalla,2023,CDR,2687,False,2,0,0,0,0,0,0,0,0
 1054922,Nico Njalla,2022,E4G4,11669,False,34,8,0,264,1,0,0,0,0
-1019380,Isaac González,2026,E4G5,16576,False,16,13,0,859,1,0,0,0,4
+1019380,Isaac González,2026,E4G5,16576,False,16,14,0,927,1,0,0,0,4
 1019380,Isaac González,2025,E3G2,43454,False,20,10,0,264,1,1,0,0,2
 1019380,Isaac González,2025,E3G2,16022,False,18,3,0,50,0,0,0,0,0
 1019380,Isaac González,2025,CDR,16022,False,1,1,0,63,0,0,0,0,0
@@ -11293,7 +11295,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1019380,Isaac González,2023,E4G1,16641,False,34,29,0,1057,1,2,0,0,5
 1019380,Isaac González,2021,ES2P,1176,False,1,0,0,0,0,0,0,0,0
 1019380,Isaac González,2021,E3G1,1176,False,1,1,0,14,0,0,0,0,0
-1128259,Luis Rivas,2026,E4G5,16602,False,16,15,0,775,1,0,0,0,4
+1128259,Luis Rivas,2026,E4G5,16602,False,16,16,0,806,1,0,0,0,5
 1128259,Luis Rivas,2026,CDR,16602,False,1,1,0,90,0,0,0,0,0
 1128259,Luis Rivas,2025,E3G2,16022,False,21,10,0,164,0,1,0,0,0
 1128259,Luis Rivas,2025,E3G1,55398,False,17,2,0,42,0,0,0,0,0
@@ -11408,7 +11410,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 715640,Juan Durán,2021,ES2,13222,False,24,1,0,5,0,0,0,0,0
 715640,Juan Durán,2021,E3PL,41452,False,2,2,0,240,0,0,0,0,1
 715640,Juan Durán,2021,CDR,13222,False,3,1,0,3,0,0,0,0,0
-1009941,Álex García,2026,E4G5,16602,False,16,14,0,1170,0,0,0,0,5
+1009941,Álex García,2026,E4G5,16602,False,16,15,0,1260,0,0,0,0,6
 1009941,Álex García,2026,CDR,16602,False,1,1,0,58,0,0,0,0,0
 1009941,Álex García,2025,E4G5,13702,False,34,22,0,1603,1,4,0,0,2
 1009941,Álex García,2025,CDR,13702,False,1,0,0,0,0,0,0,0,0
@@ -11460,7 +11462,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 343256,Álvaro Télis,2015,URU2,20189,False,7,0,0,0,0,0,0,0,0
 343256,Álvaro Télis,2015,UR2S,20189,False,14,0,0,0,0,0,0,0,0
 343256,Álvaro Télis,2014,URU2,20189,False,28,12,0,928,0,0,0,0,2
-1075192,Sergio Carmona,2026,E4G3,49806,False,16,13,0,889,0,0,0,0,1
+1075192,Sergio Carmona,2026,E4G3,49806,False,16,14,0,967,0,0,0,0,1
 1075192,Sergio Carmona,2025,E4G5,13702,False,34,15,0,624,1,1,0,0,2
 1075192,Sergio Carmona,2025,CDR,13702,False,1,0,0,0,0,0,0,0,0
 1075192,Sergio Carmona,2024,SINP,4131,False,7,2,0,167,0,0,0,0,0
@@ -11470,7 +11472,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1075192,Sergio Carmona,2023,SPCS,4131,False,1,1,0,11,0,0,0,0,0
 1075192,Sergio Carmona,2023,E4G5,21368,False,29,3,0,30,0,1,0,0,0
 1075192,Sergio Carmona,2023,CEF1,21368,False,2,2,0,165,0,0,0,0,0
-1264423,Javi Gordo,2026,E4G3,21337,False,16,8,0,562,1,0,0,0,4
+1264423,Javi Gordo,2026,E4G3,21337,False,16,9,0,652,1,0,0,0,4
 1264423,Javi Gordo,2025,E4G5,13702,False,34,19,0,1048,0,0,0,0,3
 1264423,Javi Gordo,2025,CDR,13702,False,1,0,0,0,0,0,0,0,0
 1264423,Javi Gordo,2024,E3PL,85662,False,2,2,0,180,0,0,0,0,0
@@ -11510,7 +11512,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 718036,Ato,2020,E3PL,12317,False,2,2,0,110,1,0,0,0,1
 718036,Ato,2018,E3PL,65711,False,2,0,0,0,0,0,0,0,0
 733575,Ilies Faure,2026,POPO,2990,False,3,2,0,90,0,1,0,0,0
-733575,Ilies Faure,2026,PO2,2990,False,15,11,0,443,0,0,0,0,1
+733575,Ilies Faure,2026,PO2,2990,False,16,12,0,455,0,0,0,0,1
 733575,Ilies Faure,2025,E4G5,13702,False,34,32,0,2511,15,2,0,0,4
 733575,Ilies Faure,2025,CDR,13702,False,1,1,0,90,0,0,0,0,1
 733575,Ilies Faure,2024,E3G2,16486,False,38,30,0,1071,2,1,0,0,3
@@ -11552,7 +11554,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 99348,Antonio Amaro,2014,ES2P,24420,False,2,0,0,0,0,0,0,0,0
 99348,Antonio Amaro,2013,ES1,366,False,23,0,0,0,0,0,0,0,0
 99348,Antonio Amaro,2013,CDR,366,False,2,0,0,0,0,0,0,0,0
-572686,Pol Prats,2026,E4G4,2867,False,16,14,0,423,0,0,0,0,0
+572686,Pol Prats,2026,E4G4,2867,False,16,15,0,495,1,0,0,0,0
 572686,Pol Prats,2026,CEF1,2867,False,5,5,0,301,0,0,0,0,0
 572686,Pol Prats,2026,CDR,2867,False,1,1,0,78,0,0,1,0,0
 572686,Pol Prats,2025,E4G5,13702,False,34,32,0,1549,2,3,0,0,1
@@ -11575,7 +11577,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 572686,Pol Prats,2019,CDR,5648,False,2,0,0,0,0,0,0,0,0
 572686,Pol Prats,2018,ES2,5648,False,5,4,0,261,1,1,10,5,1
 572686,Pol Prats,2017,ES2,5648,False,14,0,0,0,0,0,0,0,0
-610370,Fran Pérez,2026,E4G5,11245,False,16,13,0,668,0,0,0,0,0
+610370,Fran Pérez,2026,E4G5,11245,False,16,14,0,758,0,0,0,0,0
 610370,Fran Pérez,2026,CDR,11245,False,1,0,0,0,0,0,0,0,0
 610370,Fran Pérez,2025,E4G5,13702,False,34,29,0,1451,2,4,0,0,4
 610370,Fran Pérez,2025,CDR,13702,False,1,0,0,0,0,0,0,0,0
@@ -11599,7 +11601,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1456047,Iñigo Ramos,2026,CDR,13702,False,3,2,0,81,0,0,0,0,0
 1456047,Iñigo Ramos,2025,E4G5,13702,False,34,22,0,519,1,1,0,0,1
 1456047,Iñigo Ramos,2025,CDR,13702,False,1,1,0,23,0,0,0,0,0
-568183,Iván Martínez,2026,E4G5,2296,False,16,15,0,1305,1,0,0,0,1
+568183,Iván Martínez,2026,E4G5,2296,False,16,16,0,1395,1,0,0,0,1
 568183,Iván Martínez,2026,CDR,2296,False,2,1,0,45,0,0,0,0,0
 568183,Iván Martínez,2025,E3G2,7077,False,38,11,0,990,0,0,0,0,0
 568183,Iván Martínez,2025,CDR,7077,False,2,1,0,120,0,0,0,0,0
@@ -11789,7 +11791,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 720035,Marco Carrascal,2023,E3PP,10980,False,2,2,0,210,0,0,0,0,1
 720035,Marco Carrascal,2022,E4G1,10980,False,34,31,0,2402,0,2,0,0,9
 720035,Marco Carrascal,2021,E4G2,10980,False,10,3,0,37,0,0,0,0,0
-82503,Aridane Hernández,2026,E4G5,68575,False,16,13,0,988,1,0,0,0,0
+82503,Aridane Hernández,2026,E4G5,68575,False,16,14,0,1078,1,0,0,0,0
 82503,Aridane Hernández,2026,CDR,68575,False,2,1,0,70,0,0,1,1,1
 82503,Aridane Hernández,2025,ES2,3302,False,20,5,0,292,0,0,0,0,1
 82503,Aridane Hernández,2025,E3G2,7077,False,12,8,0,675,1,0,0,0,1
@@ -11859,7 +11861,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 127554,Nacho Martínez,2011,ES3A,8510,False,38,32,0,2753,3,0,0,0,15
 127554,Nacho Martínez,2010,ES3B,8516,False,38,32,0,2725,0,0,0,0,10
 127554,Nacho Martínez,2009,ES3A,8516,False,38,28,0,1993,0,0,0,0,10
-1354607,Ian Jové,2026,E4G3,78108,False,16,12,0,991,1,0,0,0,6
+1354607,Ian Jové,2026,E4G3,78108,False,16,13,0,1081,1,0,0,0,6
 1354607,Ian Jové,2026,CDR,78108,False,1,1,0,40,0,0,0,0,0
 1354607,Ian Jové,2025,E3G2,7077,False,25,0,0,0,0,0,0,0,0
 1354607,Ian Jové,2025,CDR,7077,False,1,0,0,0,0,0,0,0,0
@@ -12196,8 +12198,8 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 941104,Diego Gómez,2022,ES2P,897,False,2,0,0,0,0,0,0,0,0
 941104,Diego Gómez,2022,E3G1,897,False,14,0,0,0,0,0,0,0,0
 941104,Diego Gómez,2021,19YL,92845,False,5,3,0,61,0,0,0,0,0
-324475,Carlos Calderón,2026,E3G1,4032,False,17,13,1,883,0,1,6,1,5
-324475,Carlos Calderón,2026,CDR,4032,False,2,1,0,67,0,0,0,0,1
+324475,Carlos Calderón,2026,E3G1,4032,False,17,13,4,883,0,1,6,1,5
+324475,Carlos Calderón,2026,CDR,4032,False,2,1,1,67,0,0,0,0,1
 324475,Carlos Calderón,2025,ES2P,4032,False,4,4,0,319,0,1,0,0,0
 324475,Carlos Calderón,2025,E3G2,7077,False,20,17,0,594,0,2,0,0,4
 324475,Carlos Calderón,2025,E3G1,4032,False,18,17,0,936,0,3,0,0,5
@@ -12293,7 +12295,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 282672,Benito Ramírez,2017,CDR,472,False,4,0,0,0,0,0,0,0,0
 282672,Benito Ramírez,2016,ES1,472,False,18,2,0,14,0,0,0,0,0
 282672,Benito Ramírez,2013,ES3B,11610,False,27,16,0,605,0,0,0,0,2
-391047,Nacho Sánchez,2026,E4G4,2923,False,16,11,0,406,2,0,0,0,2
+391047,Nacho Sánchez,2026,E4G4,2923,False,16,12,0,412,2,0,0,0,2
 391047,Nacho Sánchez,2026,CDR,2923,False,1,1,0,45,0,0,0,0,0
 391047,Nacho Sánchez,2025,E3G2,7077,False,22,9,0,349,0,0,0,0,2
 391047,Nacho Sánchez,2025,CDR,7077,False,2,2,0,210,0,0,0,0,0
@@ -12472,7 +12474,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 655455,Héctor Martínez,2019,ES3D,46854,False,28,16,0,1179,0,0,0,0,3
 655455,Héctor Martínez,2019,CDR,46854,False,2,1,0,33,0,0,0,0,0
 655455,Héctor Martínez,2018,E3PL,46854,False,2,0,0,0,0,0,0,0,0
-631215,Edu López,2026,E4G4,2923,False,16,15,0,1350,0,2,0,0,3
+631215,Edu López,2026,E4G4,2923,False,16,16,0,1440,0,2,0,0,3
 631215,Edu López,2026,CDR,2923,False,1,1,0,24,0,0,0,0,0
 631215,Edu López,2025,E3G2,43454,False,38,25,0,1785,0,0,0,0,5
 631215,Edu López,2025,CDR,43454,False,1,1,0,62,0,0,0,0,0
@@ -12669,7 +12671,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1120241,Fran Gallego,2024,E4G4,43454,False,34,31,0,1484,7,3,0,0,1
 1120241,Fran Gallego,2024,CDR,43454,False,1,1,0,71,0,0,0,0,0
 1120241,Fran Gallego,2022,E3PL,12176,False,6,0,0,0,0,0,0,0,0
-465322,Cristóbal Moreno,2026,E4G4,12361,False,16,12,2,914,1,0,0,0,5
+465322,Cristóbal Moreno,2026,E4G4,12361,False,16,13,2,976,1,0,0,0,6
 465322,Cristóbal Moreno,2025,E3G2,43454,False,38,29,0,1538,1,1,0,0,3
 465322,Cristóbal Moreno,2025,CDR,43454,False,1,1,0,75,0,0,0,0,0
 465322,Cristóbal Moreno,2024,E4G4,43454,False,31,29,0,1781,3,2,0,0,5
@@ -12705,7 +12707,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1035501,Lesedi Steve,2024,E4G4,43454,False,34,22,0,1582,0,1,0,0,2
 1035501,Lesedi Steve,2024,CDR,43454,False,1,1,0,90,0,0,0,0,0
 1035501,Lesedi Steve,2022,E4G2,29271,False,34,5,0,64,0,0,0,0,0
-949374,Luis Roldán,2026,E4G5,2296,False,16,15,0,865,0,0,0,0,3
+949374,Luis Roldán,2026,E4G5,2296,False,16,16,0,955,0,0,0,0,3
 949374,Luis Roldán,2026,CDR,2296,False,2,2,0,84,0,0,0,0,1
 949374,Luis Roldán,2025,E3G2,43454,False,17,7,0,189,0,0,0,0,1
 949374,Luis Roldán,2025,E3G1,52397,False,21,17,0,615,0,0,0,0,2
@@ -12821,7 +12823,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 497230,Christian Albert,2019,E3PL,69006,False,2,2,0,34,0,0,0,0,0
 497230,Christian Albert,2018,ES3C,11516,False,36,8,0,277,0,0,0,0,0
 497230,Christian Albert,2016,ES3C,11516,False,1,1,0,8,0,0,0,0,0
-722363,Larry Opara,2026,E4G5,42039,False,15,10,0,621,2,1,0,0,1
+722363,Larry Opara,2026,E4G5,42039,False,15,11,0,696,4,2,0,0,1
 722363,Larry Opara,2026,CEF1,42039,False,3,3,0,123,1,0,0,0,0
 722363,Larry Opara,2026,CDR,42039,False,1,1,0,45,0,0,0,0,1
 722363,Larry Opara,2025,E4G3,1881,False,13,13,0,718,2,0,0,0,1
@@ -12861,7 +12863,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 464899,Alex Escardó,2019,E3PL,53283,False,2,2,0,179,0,0,0,0,1
 464899,Alex Escardó,2017,ES3D,4050,False,38,24,0,842,2,0,0,0,5
 464899,Alex Escardó,2016,19YL,55951,False,1,1,0,22,0,0,0,0,0
-350001,Pito Camacho,2026,E4G4,12361,False,16,9,0,420,2,0,0,0,2
+350001,Pito Camacho,2026,E4G4,12361,False,16,10,0,430,2,0,0,0,2
 350001,Pito Camacho,2025,E3G2,43454,False,38,31,0,1783,9,2,0,0,8
 350001,Pito Camacho,2025,CDR,43454,False,1,0,0,0,0,0,0,0,0
 350001,Pito Camacho,2024,E3G1,10907,False,38,27,0,1682,6,3,2,0,3
@@ -12898,14 +12900,14 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 892421,Alex Quevedo,2023,CDR,237,False,5,0,0,0,0,0,0,0,0
 892421,Alex Quevedo,2022,E4G3,8494,False,27,9,0,810,0,0,0,0,1
 892421,Alex Quevedo,2021,FS,20947,True,2,0,0,0,0,0,0,0,0
-1189400,Yago Moreira,2026,PT23,132946,False,15,4,0,360,0,0,0,0,0
-1189400,Yago Moreira,2026,POPO,2639,False,3,0,0,0,0,0,0,0,0
+1189400,Yago Moreira,2026,PT23,132946,False,16,4,0,360,0,0,0,0,0
+1189400,Yago Moreira,2026,POPO,2639,False,4,0,0,0,0,0,0,0,0
 1189400,Yago Moreira,2026,PO2,2639,False,14,0,0,0,0,0,0,0,0
 1189400,Yago Moreira,2025,E3PL,12853,False,2,2,0,180,0,0,0,0,0
 1189400,Yago Moreira,2025,E3G2,11972,False,18,0,0,0,0,0,0,0,0
 1189400,Yago Moreira,2024,FS,12609,True,3,1,0,90,0,0,0,0,0
 718195,Ismael Sierra,2026,POPO,1465,False,2,0,0,0,0,0,0,0,0
-718195,Ismael Sierra,2026,PO1,1465,False,13,7,0,630,0,0,9,1,3
+718195,Ismael Sierra,2026,PO1,1465,False,14,7,0,630,0,0,9,1,3
 718195,Ismael Sierra,2025,ES2P,11972,False,2,1,0,120,0,0,0,0,1
 718195,Ismael Sierra,2025,ES1,1050,False,33,0,0,0,0,0,0,0,0
 718195,Ismael Sierra,2025,E3G2,11972,False,38,26,0,2196,2,1,0,0,10
@@ -13056,7 +13058,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1176512,Joselillo Gaitán,2023,FS,12395,True,3,3,0,135,0,0,0,0,0
 742864,Luis Quintero,2026,POSU,2432,False,1,1,0,67,0,0,0,0,1
 742864,Luis Quintero,2026,POPO,2432,False,1,1,0,45,0,0,0,0,0
-742864,Luis Quintero,2026,PO2,2432,False,14,8,0,303,0,0,0,0,0
+742864,Luis Quintero,2026,PO2,2432,False,15,8,0,303,0,0,0,0,0
 742864,Luis Quintero,2026,EL,2432,False,6,4,0,72,0,0,4,1,0
 742864,Luis Quintero,2025,PTRL,2432,False,2,2,0,139,0,0,1,0,0
 742864,Luis Quintero,2025,POPO,2432,False,3,3,0,151,0,0,3,2,0
@@ -13093,23 +13095,6 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 895335,Víctor Moreno,2021,FS,12395,True,4,3,0,162,0,0,0,0,0
 895335,Víctor Moreno,2021,AA17,12395,True,3,3,0,107,1,0,0,0,0
 895335,Víctor Moreno,2021,17EU,12395,True,4,4,0,107,0,0,1,0,0
-707359,Etienne Eto'o,2026,ES1,367,False,3,0,0,0,0,0,0,0,0
-707359,Etienne Eto'o,2026,E3G1,1176,False,16,16,0,767,4,0,37,15,3
-707359,Etienne Eto'o,2025,ES2P,11972,False,2,1,0,14,0,0,0,0,0
-707359,Etienne Eto'o,2025,ES2,13222,False,18,6,0,103,0,0,4,1,1
-707359,Etienne Eto'o,2025,ES1,367,False,3,0,0,0,0,0,0,0,0
-707359,Etienne Eto'o,2025,ECLQ,367,False,2,0,0,0,0,0,0,0,0
-707359,Etienne Eto'o,2025,E3G2,11972,False,19,17,0,735,2,0,0,0,0
-707359,Etienne Eto'o,2025,CDR,13222,False,2,2,0,148,0,0,0,0,0
-707359,Etienne Eto'o,2024,ES1,367,False,38,2,0,38,0,0,0,0,0
-707359,Etienne Eto'o,2024,E3PL,15080,False,6,6,0,531,6,0,0,0,2
-707359,Etienne Eto'o,2024,CDR,367,False,4,1,0,15,1,0,3,1,0
-707359,Etienne Eto'o,2023,E3G1,13702,False,22,1,0,7,0,0,0,0,0
-707359,Etienne Eto'o,2022,E3PL,28014,False,2,2,0,18,0,0,0,0,1
-707359,Etienne Eto'o,2022,CEF1,28014,False,1,1,0,60,0,0,0,0,0
-707359,Etienne Eto'o,2021,PT23,68188,False,9,4,0,102,0,0,0,0,0
-707359,Etienne Eto'o,2021,P23Q,68188,False,14,6,0,102,1,0,0,0,1
-707359,Etienne Eto'o,2020,20AC,22980,True,4,2,0,108,2,1,0,0,0
 1137080,Ayman Arguigue,2026,E3G2,11972,False,17,13,0,248,2,0,13,5,2
 1137080,Ayman Arguigue,2025,FS,37630,True,4,0,0,0,0,0,0,0,0
 1137080,Ayman Arguigue,2025,FS,34903,True,1,0,0,0,0,0,0,0,0
@@ -13128,6 +13113,23 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1137080,Ayman Arguigue,2023,CDR,5358,False,1,0,0,0,0,0,0,0,0
 1137080,Ayman Arguigue,2022,FS,37630,True,1,1,0,28,0,0,0,0,0
 1137080,Ayman Arguigue,2022,E3PL,70841,False,1,1,0,22,0,0,0,0,0
+707359,Etienne Eto'o,2026,ES1,367,False,3,0,0,0,0,0,0,0,0
+707359,Etienne Eto'o,2026,E3G1,1176,False,16,16,0,767,4,0,37,15,3
+707359,Etienne Eto'o,2025,ES2P,11972,False,2,1,0,14,0,0,0,0,0
+707359,Etienne Eto'o,2025,ES2,13222,False,18,6,0,103,0,0,4,1,1
+707359,Etienne Eto'o,2025,ES1,367,False,3,0,0,0,0,0,0,0,0
+707359,Etienne Eto'o,2025,ECLQ,367,False,2,0,0,0,0,0,0,0,0
+707359,Etienne Eto'o,2025,E3G2,11972,False,19,17,0,735,2,0,0,0,0
+707359,Etienne Eto'o,2025,CDR,13222,False,2,2,0,148,0,0,0,0,0
+707359,Etienne Eto'o,2024,ES1,367,False,38,2,0,38,0,0,0,0,0
+707359,Etienne Eto'o,2024,E3PL,15080,False,6,6,0,531,6,0,0,0,2
+707359,Etienne Eto'o,2024,CDR,367,False,4,1,0,15,1,0,3,1,0
+707359,Etienne Eto'o,2023,E3G1,13702,False,22,1,0,7,0,0,0,0,0
+707359,Etienne Eto'o,2022,E3PL,28014,False,2,2,0,18,0,0,0,0,1
+707359,Etienne Eto'o,2022,CEF1,28014,False,1,1,0,60,0,0,0,0,0
+707359,Etienne Eto'o,2021,PT23,68188,False,9,4,0,102,0,0,0,0,0
+707359,Etienne Eto'o,2021,P23Q,68188,False,14,6,0,102,1,0,0,0,1
+707359,Etienne Eto'o,2020,20AC,22980,True,4,2,0,108,2,1,0,0,0
 1132630,Mahamoud Barry,2026,FS,46122,True,2,0,0,0,0,0,0,0,0
 1132630,Mahamoud Barry,2026,E3G2,11972,False,17,10,1,220,0,2,5,0,0
 1132630,Mahamoud Barry,2025,FS,46122,True,2,0,0,0,0,0,0,0,0
@@ -13161,7 +13163,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1074959,Nico Barattucci,2022,FS,25501,True,3,1,0,58,0,0,0,0,0
 1345855,Sebas Salazar,2026,UCOL,3709,False,4,0,0,0,0,0,0,0,0
 1345855,Sebas Salazar,2026,ES1,3709,False,7,0,0,0,0,0,0,0,0
-1345855,Sebas Salazar,2026,E4G5,8510,False,16,12,0,793,3,0,0,0,2
+1345855,Sebas Salazar,2026,E4G5,8510,False,16,13,0,838,3,0,0,0,2
 1345855,Sebas Salazar,2026,CDR,3709,False,2,1,0,90,0,0,4,0,0
 1345855,Sebas Salazar,2025,ES2P,11972,False,2,0,0,0,0,0,0,0,0
 1345855,Sebas Salazar,2025,E4G5,8510,False,21,17,0,930,3,0,0,0,6
@@ -13258,7 +13260,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 694182,José Mas,2020,CDR,14796,False,2,1,0,90,0,0,1,0,0
 694182,José Mas,2019,ES3C,14796,False,28,13,0,1070,0,0,0,0,5
 694182,José Mas,2019,CDR,14796,False,1,1,0,120,0,0,0,0,0
-840185,Ebuka Nwenyi,2026,E4G3,56725,False,16,14,0,1063,1,0,0,0,4
+840185,Ebuka Nwenyi,2026,E4G3,56725,False,16,15,0,1153,1,0,0,0,4
 840185,Ebuka Nwenyi,2026,CDR,56725,False,1,1,0,90,0,0,0,0,0
 840185,Ebuka Nwenyi,2025,E4G4,49957,False,34,25,0,1440,0,0,0,0,6
 840185,Ebuka Nwenyi,2025,E3PP,49957,False,4,3,0,34,0,0,0,0,0
@@ -13301,7 +13303,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 724458,Uriel Jové,2020,CDR,7077,False,1,1,0,76,0,0,0,0,0
 724458,Uriel Jové,2019,ES3D,7077,False,16,2,0,180,0,0,0,0,0
 724458,Uriel Jové,2019,CDR,7077,False,2,1,0,33,0,0,0,0,0
-1035128,Aitor Hidalgo,2026,E4G3,56725,False,16,15,0,1237,1,0,0,0,1
+1035128,Aitor Hidalgo,2026,E4G3,56725,False,16,16,0,1327,1,0,0,0,1
 1035128,Aitor Hidalgo,2026,CDR,56725,False,1,1,0,66,0,0,0,0,0
 1035128,Aitor Hidalgo,2025,E4G4,49957,False,34,26,0,1463,4,4,0,0,4
 1035128,Aitor Hidalgo,2025,E3PP,49957,False,4,4,0,91,0,1,0,0,0
@@ -13395,7 +13397,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 636436,Christian Martínez,2021,E4G1,16055,False,16,14,0,646,5,0,0,0,1
 636436,Christian Martínez,2020,ES2,11000,False,5,0,0,0,0,0,0,0,0
 636436,Christian Martínez,2020,E3PL,50595,False,1,1,0,90,0,0,0,0,0
-731109,Javi Pedrosa,2026,E4G3,49806,False,16,15,0,1191,1,0,0,0,4
+731109,Javi Pedrosa,2026,E4G3,49806,False,16,16,0,1269,1,0,0,0,4
 731109,Javi Pedrosa,2025,E4G4,49957,False,34,30,0,2268,3,4,0,0,0
 731109,Javi Pedrosa,2025,E3PP,49957,False,4,4,0,280,0,0,0,0,0
 731109,Javi Pedrosa,2024,E4G4,24452,False,34,30,0,1205,1,1,0,0,1
@@ -13423,7 +13425,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 896016,Javi Castedo,2023,E4G3,73876,False,34,30,0,2126,10,4,0,0,1
 896016,Javi Castedo,2023,CDR,73876,False,2,2,0,143,1,1,0,0,0
 896016,Javi Castedo,2020,E3PL,21293,False,1,1,0,90,0,0,0,0,0
-577876,Pipo,2026,E4G3,44584,False,16,14,0,780,0,2,0,0,3
+577876,Pipo,2026,E4G3,44584,False,16,15,0,801,0,2,0,0,3
 577876,Pipo,2026,CDR,44584,False,1,1,0,73,0,0,0,0,0
 577876,Pipo,2025,E4G4,49957,False,34,29,0,1510,1,1,0,0,2
 577876,Pipo,2025,E3PP,49957,False,4,4,0,248,1,1,0,0,0
@@ -13444,7 +13446,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 577876,Pipo,2019,CDR,18669,False,1,1,0,120,0,0,0,0,0
 577876,Pipo,2018,E3PL,18669,False,2,0,0,0,0,0,0,0,0
 577876,Pipo,2017,ES3D,34148,False,1,0,0,0,0,0,0,0,0
-677177,Kevin Manzano,2026,E4G5,13436,False,16,12,0,791,2,1,0,0,2
+677177,Kevin Manzano,2026,E4G5,13436,False,16,13,0,881,2,1,0,0,2
 677177,Kevin Manzano,2026,CDR,13436,False,1,1,0,57,0,0,0,0,0
 677177,Kevin Manzano,2025,E4G4,49957,False,34,27,0,1076,0,3,0,0,7
 677177,Kevin Manzano,2025,E3PP,49957,False,4,4,0,120,1,0,0,0,0
@@ -13458,7 +13460,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 677177,Kevin Manzano,2021,CDR,16486,False,3,1,0,91,0,0,2,1,0
 677177,Kevin Manzano,2020,E3PL,15080,False,1,0,0,0,0,0,0,0,0
 677177,Kevin Manzano,2018,E3PL,8510,False,2,0,0,0,0,0,0,0,0
-541044,Seth Vega,2026,E4G4,60350,False,16,8,0,372,0,0,0,0,0
+541044,Seth Vega,2026,E4G4,60350,False,16,9,0,461,0,0,0,0,0
 541044,Seth Vega,2025,E4G4,49957,False,34,9,22,450,1,0,0,0,2
 541044,Seth Vega,2025,E3PP,49957,False,4,0,4,0,0,0,0,0,0
 541044,Seth Vega,2024,E4G4,24452,False,34,29,0,1576,5,0,0,0,5
@@ -13482,7 +13484,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 541044,Seth Vega,2017,ES2,2687,False,41,1,0,36,0,0,0,0,0
 541044,Seth Vega,2017,E3PL,11669,False,6,6,0,448,2,1,0,0,1
 541044,Seth Vega,2017,CDR,2687,False,6,0,0,0,0,0,0,0,0
-783881,Boris Kouassi,2026,E4G3,44584,False,16,15,0,737,5,0,0,0,2
+783881,Boris Kouassi,2026,E4G3,44584,False,16,16,0,818,5,0,0,0,2
 783881,Boris Kouassi,2026,CDR,44584,False,1,1,0,86,1,0,0,0,1
 783881,Boris Kouassi,2025,E4G4,49957,False,15,13,0,649,2,2,0,0,2
 783881,Boris Kouassi,2025,E4G3,67509,False,19,13,0,663,3,0,0,0,0
@@ -13533,7 +13535,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1064092,Curro Burgos,2026,UCOL,3709,False,6,0,0,0,0,0,0,0,0
 1064092,Curro Burgos,2026,ES1,3709,False,16,0,0,0,0,0,0,0,0
 1064092,Curro Burgos,2026,ECLQ,3709,False,1,0,0,0,0,0,0,0,0
-1064092,Curro Burgos,2026,E4G5,8510,False,16,14,0,848,0,1,0,0,5
+1064092,Curro Burgos,2026,E4G5,8510,False,16,15,0,893,1,1,0,0,5
 1064092,Curro Burgos,2026,CDR,3709,False,2,0,0,0,0,0,0,0,0
 1064092,Curro Burgos,2025,E4G4,666,False,34,32,0,1829,2,1,0,0,3
 1064092,Curro Burgos,2025,E3PP,666,False,4,4,0,215,0,0,0,0,1
@@ -13546,8 +13548,8 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 948261,David Serrano,2025,E3PP,666,False,4,4,0,397,0,0,0,0,0
 948261,David Serrano,2025,CDR,666,False,1,1,0,45,0,0,0,0,0
 948261,David Serrano,2023,19YL,41596,False,2,1,0,15,0,0,0,0,0
-456751,Moha Sanhaji,2026,E3G2,666,False,14,13,0,1098,1,1,6,2,4
-456751,Moha Sanhaji,2026,CDR,666,False,1,0,0,0,0,0,0,0,0
+456751,Moha Sanhaji,2026,E3G2,666,False,17,13,0,1098,1,1,6,2,4
+456751,Moha Sanhaji,2026,CDR,666,False,2,0,0,0,0,0,0,0,0
 456751,Moha Sanhaji,2025,E4G4,666,False,34,31,0,2177,0,1,0,0,4
 456751,Moha Sanhaji,2025,E3PP,666,False,4,4,0,385,0,0,0,0,1
 456751,Moha Sanhaji,2025,CDR,666,False,1,1,0,68,0,0,0,0,0
@@ -13568,7 +13570,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 456751,Moha Sanhaji,2018,E3PL,11640,False,4,0,0,0,0,0,0,0,0
 456751,Moha Sanhaji,2016,ES2,2296,False,41,0,0,0,0,0,0,0,0
 456751,Moha Sanhaji,2016,CDR,2296,False,1,0,0,0,0,0,0,0,0
-311665,Pelayo Suárez,2026,E4G5,2296,False,16,13,0,1162,1,0,0,0,6
+311665,Pelayo Suárez,2026,E4G5,2296,False,16,14,0,1243,1,0,0,0,6
 311665,Pelayo Suárez,2026,CDR,2296,False,2,1,0,120,0,0,0,0,0
 311665,Pelayo Suárez,2025,E4G4,666,False,14,9,0,248,0,0,0,0,3
 311665,Pelayo Suárez,2025,E3PP,666,False,4,2,0,80,0,0,0,0,0
@@ -13592,7 +13594,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 311665,Pelayo Suárez,2014,FS,12395,True,4,3,0,187,0,0,0,0,0
 311665,Pelayo Suárez,2014,ES3A,12331,False,21,3,0,85,0,0,0,0,2
 311665,Pelayo Suárez,2013,FS,33775,True,1,1,0,80,0,0,0,0,0
-291239,Connor Ruane,2026,E4G4,60350,False,16,10,0,432,0,0,0,0,0
+291239,Connor Ruane,2026,E4G4,60350,False,16,11,0,517,0,0,0,0,0
 291239,Connor Ruane,2025,E4G4,666,False,34,7,0,225,0,0,0,0,2
 291239,Connor Ruane,2025,E3PP,666,False,4,1,0,23,0,0,0,0,0
 291239,Connor Ruane,2025,CDR,666,False,1,1,0,45,0,0,0,0,0
@@ -13750,7 +13752,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 364890,Antonio Caballero,2016,ES2,1531,False,23,3,0,136,0,0,0,0,1
 364890,Antonio Caballero,2014,ES3D,16487,False,16,7,0,135,0,0,0,0,1
 364890,Antonio Caballero,2014,ES3D,12605,False,1,0,0,0,0,0,0,0,0
-934425,Nacho Vizcaíno,2026,E4G3,12826,False,16,13,0,729,1,0,0,0,1
+934425,Nacho Vizcaíno,2026,E4G3,12826,False,16,14,0,819,1,0,0,0,2
 934425,Nacho Vizcaíno,2025,E4G4,666,False,34,26,0,1282,0,0,0,0,3
 934425,Nacho Vizcaíno,2025,E3PP,666,False,4,2,0,21,0,0,0,0,0
 934425,Nacho Vizcaíno,2025,CDR,666,False,1,1,0,45,0,0,0,0,0
@@ -13797,7 +13799,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 443376,Oscar Lozano,2017,ES2,3302,False,24,2,0,39,0,0,0,0,0
 443376,Oscar Lozano,2017,E3PL,11986,False,6,3,0,187,1,0,0,0,0
 443376,Oscar Lozano,2016,ES3D,12834,False,19,10,0,317,0,0,0,0,1
-731222,Alberto Bernardo,2026,E4G5,47421,False,16,15,0,1115,3,1,0,0,2
+731222,Alberto Bernardo,2026,E4G5,47421,False,16,16,0,1205,4,1,0,0,2
 731222,Alberto Bernardo,2026,CEF1,47421,False,1,1,0,53,0,0,0,0,0
 731222,Alberto Bernardo,2025,E4G4,666,False,34,33,0,1707,3,2,0,0,4
 731222,Alberto Bernardo,2025,E3PP,666,False,4,3,0,33,0,0,0,0,0
@@ -13873,7 +13875,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 480966,Emilio Bernad,2017,FS,12609,True,4,2,0,135,0,0,0,0,0
 480966,Emilio Bernad,2017,ES3C,6182,False,27,4,0,360,0,0,0,0,0
 480966,Emilio Bernad,2016,ES3C,6182,False,18,0,0,0,0,0,0,0,0
-98247,Mario Martos,2026,E3G2,666,False,14,13,0,975,3,3,24,11,0
+98247,Mario Martos,2026,E3G2,666,False,17,13,0,975,3,3,24,11,0
 98247,Mario Martos,2026,CDR,666,False,2,2,0,101,0,0,0,0,0
 98247,Mario Martos,2025,E4G4,666,False,34,31,0,2448,6,1,0,0,4
 98247,Mario Martos,2025,E3PP,666,False,4,4,0,399,0,0,0,0,1
@@ -13908,7 +13910,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 98247,Mario Martos,2010,CDR,666,False,1,1,0,22,0,0,0,0,0
 98247,Mario Martos,2009,ES3D,666,False,11,1,0,8,0,0,0,0,0
 98247,Mario Martos,2009,ES2P,666,False,4,0,0,0,0,0,0,0,0
-249210,Rubén Gálvez,2026,E4G4,21322,False,16,15,0,1350,0,0,0,0,3
+249210,Rubén Gálvez,2026,E4G4,21322,False,16,16,0,1440,0,0,0,0,4
 249210,Rubén Gálvez,2025,E3G2,19301,False,38,33,0,2970,0,0,0,0,4
 249210,Rubén Gálvez,2025,CDR,19301,False,1,0,0,0,0,0,0,0,0
 249210,Rubén Gálvez,2024,E3G2,2867,False,38,38,0,3364,0,0,0,0,7
@@ -13944,8 +13946,6 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1044645,Alejandro Palop,2023,E3G1,4032,False,38,0,0,0,0,0,0,0,0
 1044645,Alejandro Palop,2023,CDR,4032,False,1,0,0,0,0,0,0,0,0
 1044645,Alejandro Palop,2022,E3G1,11245,False,38,0,0,0,0,0,0,0,0
-1476650,Samuel Joel Smith,2025,E3G2,19301,False,29,0,0,0,0,0,0,0,0
-1476650,Samuel Joel Smith,2025,CDR,19301,False,1,0,0,0,0,0,0,0,0
 771032,Andrés Rodríguez,2026,ES2,472,False,19,10,0,511,0,1,5,1,3
 771032,Andrés Rodríguez,2026,CDR,472,False,2,2,0,165,0,1,0,0,1
 771032,Andrés Rodríguez,2025,E3G2,19301,False,38,27,0,2090,1,1,0,0,3
@@ -13956,6 +13956,8 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 771032,Andrés Rodríguez,2023,CDR,21337,False,2,2,0,210,0,0,0,0,0
 771032,Andrés Rodríguez,2022,E3PL,75083,False,2,2,0,120,0,0,0,0,0
 771032,Andrés Rodríguez,2021,E3PL,56393,False,3,1,0,3,0,0,0,0,0
+1476650,Samuel Joel Smith,2025,E3G2,19301,False,29,0,0,0,0,0,0,0,0
+1476650,Samuel Joel Smith,2025,CDR,19301,False,1,0,0,0,0,0,0,0,0
 589459,Joseda Menargues,2026,E3G2,5648,False,17,15,2,1319,2,0,14,5,6
 589459,Joseda Menargues,2025,E3G2,19301,False,36,33,0,2397,0,6,0,0,7
 589459,Joseda Menargues,2025,CDR,19301,False,1,1,0,46,0,0,0,0,0
@@ -14155,7 +14157,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 222013,Haritz Albisua,2011,ES3B,6688,False,37,32,0,2786,1,0,0,0,5
 222013,Haritz Albisua,2011,ES3B,1533,False,23,3,0,166,0,0,0,0,1
 222013,Haritz Albisua,2011,ES2P,1533,False,2,0,0,0,0,0,0,0,0
-707566,Mateo Enríquez,2026,E4G3,49806,False,16,14,0,798,0,0,0,0,6
+707566,Mateo Enríquez,2026,E4G3,49806,False,16,15,0,888,1,0,0,0,6
 707566,Mateo Enríquez,2025,E4G4,49957,False,21,19,0,1132,3,0,0,0,0
 707566,Mateo Enríquez,2025,E3G2,19301,False,7,2,0,71,0,0,0,0,0
 707566,Mateo Enríquez,2024,E4G3,16196,False,33,25,0,1601,6,1,0,0,5
@@ -14261,7 +14263,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 401910,Iván Moreno,2021,E4G4,16022,False,34,33,0,2970,0,0,0,0,3
 401910,Iván Moreno,2020,E3PL,16022,False,2,2,0,240,0,0,0,0,0
 401910,Iván Moreno,2017,ES3C,11259,False,15,0,0,0,0,0,0,0,0
-388888,Samu Casado,2026,E4G3,44584,False,16,12,0,1080,0,0,0,0,0
+388888,Samu Casado,2026,E4G3,44584,False,16,13,0,1170,0,0,0,0,0
 388888,Samu Casado,2026,CDR,44584,False,1,1,0,120,0,0,0,0,0
 388888,Samu Casado,2025,E3G2,3705,False,38,3,0,270,0,0,0,0,1
 388888,Samu Casado,2024,E3G2,67212,False,38,33,0,2970,0,0,0,0,0
@@ -14368,7 +14370,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1171468,Ángel Gómez,2023,E4G5,7052,False,17,15,0,1219,1,1,0,0,2
 1171468,Ángel Gómez,2023,E4G3,10773,False,17,12,0,1005,0,0,0,0,4
 1171468,Ángel Gómez,2023,CDR,7052,False,2,2,0,35,0,0,0,0,0
-1031968,Carlos Arauz,2026,E4G3,21337,False,16,12,0,631,1,0,0,0,0
+1031968,Carlos Arauz,2026,E4G3,21337,False,16,13,0,721,1,0,0,0,0
 1031968,Carlos Arauz,2025,E3G2,3705,False,38,21,0,384,0,0,0,0,0
 1031968,Carlos Arauz,2024,E4G5,47421,False,34,24,0,1223,1,2,0,0,6
 1031968,Carlos Arauz,2024,E3PP,47421,False,4,3,0,103,2,0,0,0,0
@@ -15049,13 +15051,9 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1185057,Oscar Naasei,2024,E4G4,21550,False,34,13,0,1130,0,0,0,0,2
 1185057,Oscar Naasei,2024,CDR,16795,False,3,1,0,19,0,0,0,0,0
 1185057,Oscar Naasei,2023,E3G2,21550,False,15,10,0,887,0,1,0,0,0
-1326466,Diego Arroyo,2026,E3G2,6767,False,17,0,0,0,0,0,0,0,0
-1326466,Diego Arroyo,2025,ES3P,92878,False,2,0,0,0,0,0,0,0,0
-1326466,Diego Arroyo,2025,E4G5,92878,False,34,9,0,722,0,0,0,0,1
-1326466,Diego Arroyo,2024,19YL,41596,False,7,0,0,0,0,0,0,0,0
 1066225,Álvaro Lezcano,2026,U19Q,12609,True,6,5,0,450,0,1,0,0,0
 1066225,Álvaro Lezcano,2026,E4G5,92878,False,11,10,0,823,0,0,0,0,2
-1066225,Álvaro Lezcano,2026,E3G2,6767,False,17,3,0,134,0,0,1,0,0
+1066225,Álvaro Lezcano,2026,E3G2,6767,False,17,3,4,134,0,0,1,0,0
 1066225,Álvaro Lezcano,2026,19YL,41596,False,6,5,0,388,1,2,0,0,3
 1066225,Álvaro Lezcano,2025,U19Q,12609,True,3,0,0,0,0,0,0,0,0
 1066225,Álvaro Lezcano,2025,PLIC,6767,False,3,1,0,90,0,0,0,0,0
@@ -15070,13 +15068,17 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1066225,Álvaro Lezcano,2024,AA17,12395,True,3,2,0,113,0,0,0,0,0
 1066225,Álvaro Lezcano,2024,19YL,41596,False,1,0,0,0,0,0,0,0,0
 1066225,Álvaro Lezcano,2022,FS,70910,True,5,4,0,215,0,0,0,0,0
+1326466,Diego Arroyo,2026,E3G2,6767,False,17,0,0,0,0,0,0,0,0
+1326466,Diego Arroyo,2025,ES3P,92878,False,2,0,0,0,0,0,0,0,0
+1326466,Diego Arroyo,2025,E4G5,92878,False,34,9,0,722,0,0,0,0,1
+1326466,Diego Arroyo,2024,19YL,41596,False,7,0,0,0,0,0,0,0,0
 1365467,Guille González,2026,E4G5,92878,False,16,13,0,864,0,0,0,0,2
 1365467,Guille González,2026,E3G2,6767,False,1,0,0,0,0,0,0,0,0
 1365467,Guille González,2026,19YL,41596,False,6,6,0,299,0,0,0,0,1
 1365467,Guille González,2025,FS,20947,True,4,3,0,109,0,0,0,0,0
 1365467,Guille González,2025,FIYO,41596,False,1,0,0,0,0,0,0,0,0
 1365467,Guille González,2024,FS,12395,True,4,3,0,155,0,0,0,0,0
-1060473,Alfredo Sotres,2026,E4G5,92878,False,15,4,0,283,0,0,0,0,2
+1060473,Alfredo Sotres,2026,E4G5,92878,False,16,5,0,353,0,0,0,0,2
 1060473,Alfredo Sotres,2026,E3G2,6767,False,1,0,0,0,0,0,0,0,0
 1060473,Alfredo Sotres,2025,ES3P,92878,False,2,2,0,180,0,0,0,0,0
 1060473,Alfredo Sotres,2025,E4G5,92878,False,34,23,0,1786,2,0,0,0,6
@@ -15086,7 +15088,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1060473,Alfredo Sotres,2023,E4G5,21368,False,34,34,0,2316,1,1,0,0,4
 1060473,Alfredo Sotres,2023,CEF1,21368,False,2,2,0,135,0,0,0,0,1
 1060473,Alfredo Sotres,2022,19YL,41596,False,2,1,0,9,0,0,0,0,0
-962123,Melvin Ukpeigbe,2026,E4G5,92878,False,16,8,0,416,0,0,0,0,1
+962123,Melvin Ukpeigbe,2026,E4G5,92878,False,16,9,0,493,0,0,0,0,1
 962123,Melvin Ukpeigbe,2026,E3G2,6767,False,2,0,0,0,0,0,0,0,0
 962123,Melvin Ukpeigbe,2025,ES3P,92878,False,2,0,0,0,0,0,0,0,0
 962123,Melvin Ukpeigbe,2025,ES2P,6767,False,2,0,0,0,0,0,0,0,0
@@ -15133,7 +15135,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1393961,Sergio Martínez,2025,E4G1,10980,False,26,17,0,1344,0,0,0,0,2
 1393961,Sergio Martínez,2025,CDR,630,False,4,3,0,266,0,1,1,0,0
 1393961,Sergio Martínez,2024,E4G1,10980,False,1,1,0,1,0,0,0,0,0
-1295281,Diego Lacosta,2026,E4G5,92878,False,16,13,0,1012,0,0,0,0,2
+1295281,Diego Lacosta,2026,E4G5,92878,False,16,14,0,1057,1,0,0,0,2
 1295281,Diego Lacosta,2026,E3G2,6767,False,6,0,0,0,0,0,0,0,0
 1295281,Diego Lacosta,2026,19YL,41596,False,6,6,0,455,1,0,0,0,0
 1295281,Diego Lacosta,2025,PLIC,6767,False,2,2,0,67,0,0,0,0,0
@@ -15145,7 +15147,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1295281,Diego Lacosta,2024,U17Q,12395,True,3,2,0,60,0,0,0,0,1
 1295281,Diego Lacosta,2024,FS,12395,True,2,2,0,113,1,0,0,0,0
 1295281,Diego Lacosta,2024,AA17,12395,True,3,2,0,84,0,0,0,0,1
-1081495,Beto,2026,E4G5,92878,False,16,15,0,989,1,0,0,0,4
+1081495,Beto,2026,E4G5,92878,False,16,16,0,1050,1,0,0,0,5
 1081495,Beto,2026,E3G2,6767,False,1,0,0,0,0,0,0,0,0
 1081495,Beto,2026,19YL,41596,False,1,0,0,0,0,0,0,0,0
 1081495,Beto,2025,PLIC,6767,False,3,0,0,0,0,0,0,0,0
@@ -15265,7 +15267,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1160260,Javier Gil,2023,IJ1,11008,False,34,32,1,2810,1,3,0,0,4
 1160260,Javier Gil,2023,CITP,11008,False,1,1,0,90,0,0,0,0,0
 1543138,Beltrán Auguste,2026,ES2,1244,False,3,0,0,0,0,0,0,0,0
-1543138,Beltrán Auguste,2026,E4G5,12666,False,16,10,2,806,0,0,0,0,2
+1543138,Beltrán Auguste,2026,E4G5,12666,False,16,11,2,896,0,0,0,0,2
 1543138,Beltrán Auguste,2026,E3G2,3679,False,6,2,0,22,0,0,0,0,0
 1543138,Beltrán Auguste,2025,ES2,1244,False,5,0,0,0,0,0,0,0,0
 1543138,Beltrán Auguste,2025,E3PL,17686,False,2,2,0,210,0,0,0,0,1
@@ -15295,7 +15297,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1319944,Pablo Pan,2026,E3G2,3679,False,17,3,0,182,0,0,0,0,0
 1319944,Pablo Pan,2024,E3G2,3679,False,2,2,0,18,0,0,0,0,0
 1319944,Pablo Pan,2024,19YL,41581,False,8,8,0,711,1,1,0,0,0
-1136036,David Arza,2026,E4G5,12666,False,16,14,0,1108,1,0,0,0,4
+1136036,David Arza,2026,E4G5,12666,False,16,15,0,1198,1,0,0,0,4
 1136036,David Arza,2026,E3G2,3679,False,4,1,0,1,0,0,0,0,0
 1136036,David Arza,2024,19YL,41581,False,8,6,0,210,0,0,0,0,2
 1136036,David Arza,2023,FS,20947,True,3,3,0,127,0,1,0,0,0
@@ -15309,13 +15311,6 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1237131,Adrian Lis,2024,U17Q,23136,True,3,2,0,84,0,0,0,0,0
 1237131,Adrian Lis,2024,FS,28647,True,11,8,0,700,1,0,0,0,2
 1237131,Adrian Lis,2023,FS,28244,True,5,5,0,263,0,0,0,0,2
-1460963,Miguel Gil,2026,U19Q,12609,True,6,5,0,450,0,0,0,0,0
-1460963,Miguel Gil,2026,E4G5,12666,False,16,4,0,360,0,0,0,0,1
-1460963,Miguel Gil,2026,E3G2,3679,False,12,6,0,426,1,1,3,1,2
-1460963,Miguel Gil,2025,U19Q,12609,True,3,0,0,0,0,0,0,0,0
-1460963,Miguel Gil,2025,FS,20947,True,4,4,0,200,0,0,0,0,1
-1460963,Miguel Gil,2025,19YL,41581,False,9,8,0,712,1,0,1,1,2
-1460963,Miguel Gil,2025,19EU,12609,True,5,0,0,0,0,0,0,0,0
 997827,Thiago Helguera,2026,PO1,1075,False,1,0,0,0,0,0,0,0,0
 997827,Thiago Helguera,2026,ECLQ,1075,False,5,0,0,0,0,0,0,0,0
 997827,Thiago Helguera,2026,E3G2,3679,False,17,9,0,533,0,2,4,0,0
@@ -15356,6 +15351,13 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 895242,David Muñoz,2021,U17Q,12395,True,3,3,0,65,0,0,0,0,0
 895242,David Muñoz,2021,FS,12395,True,4,4,0,266,0,1,0,0,0
 895242,David Muñoz,2021,AA17,12395,True,3,3,0,76,0,0,0,0,0
+1460963,Miguel Gil,2026,U19Q,12609,True,6,5,0,450,0,0,0,0,0
+1460963,Miguel Gil,2026,E4G5,12666,False,16,4,0,360,0,0,0,0,1
+1460963,Miguel Gil,2026,E3G2,3679,False,12,6,0,426,1,1,3,1,2
+1460963,Miguel Gil,2025,U19Q,12609,True,3,0,0,0,0,0,0,0,0
+1460963,Miguel Gil,2025,FS,20947,True,4,4,0,200,0,0,0,0,1
+1460963,Miguel Gil,2025,19YL,41581,False,9,8,0,712,1,0,1,1,2
+1460963,Miguel Gil,2025,19EU,12609,True,5,0,0,0,0,0,0,0,0
 1245284,Álvaro Justo,2026,E3G2,3679,False,17,17,0,748,0,1,14,5,0
 1245284,Álvaro Justo,2024,E4G4,21550,False,24,9,0,405,0,0,0,0,0
 885623,Issiaka Kamate,2026,IT3C,41119,False,2,0,0,0,0,0,0,0,0
@@ -15417,24 +15419,24 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1064475,Álvaro Santos,2022,FS,20947,True,4,4,0,215,0,0,0,0,0
 1064475,Álvaro Santos,2022,FS,12609,True,2,1,0,90,0,0,0,0,0
 1064475,Álvaro Santos,2021,FS,20947,True,1,1,0,30,0,0,0,0,0
-1319940,David Fernández,2026,E4G5,12666,False,16,14,0,1195,0,0,0,0,2
+1319940,David Fernández,2026,E4G5,12666,False,16,15,0,1240,0,0,0,0,2
 1319940,David Fernández,2026,E3G2,3679,False,13,0,0,0,0,0,0,0,0
 1319940,David Fernández,2026,19YL,41581,False,5,5,0,450,0,2,0,0,0
 1319940,David Fernández,2025,19YL,41581,False,8,5,0,267,0,0,0,0,0
 1319940,David Fernández,2024,19YL,41581,False,8,8,0,476,0,0,1,0,3
-1319939,Gonzalo Gross,2026,E4G5,12666,False,16,13,0,877,5,0,0,0,2
+1319939,Gonzalo Gross,2026,E4G5,12666,False,16,14,0,967,5,0,0,0,2
 1319939,Gonzalo Gross,2026,E3G2,3679,False,3,2,0,29,0,0,1,0,0
 1319939,Gonzalo Gross,2026,19YL,41581,False,6,6,0,364,6,0,3,1,0
 1319939,Gonzalo Gross,2025,19YL,41581,False,9,7,0,275,1,0,7,4,0
 1319939,Gonzalo Gross,2024,19YL,41581,False,8,2,0,26,0,0,1,0,0
 1270158,Álvaro Vega,2026,U17Q,12395,True,3,2,0,115,0,1,0,0,0
-1270158,Álvaro Vega,2026,E4G5,12666,False,16,8,0,639,3,0,0,0,1
+1270158,Álvaro Vega,2026,E4G5,12666,False,16,9,0,712,3,0,0,0,1
 1270158,Álvaro Vega,2026,E3G2,3679,False,17,5,0,52,0,0,2,1,0
 1270158,Álvaro Vega,2026,19YL,41581,False,6,4,0,278,0,1,1,1,1
 1270158,Álvaro Vega,2025,FS,33775,True,2,2,0,70,0,0,0,0,0
 1270158,Álvaro Vega,2024,FS,70910,True,4,4,0,212,3,0,0,0,0
 1360962,Martín Cuéllar,2026,FS,22991,True,2,2,0,165,1,0,0,0,0
-1360962,Martín Cuéllar,2026,E4G5,12666,False,16,10,0,649,3,0,0,0,1
+1360962,Martín Cuéllar,2026,E4G5,12666,False,16,11,0,666,3,0,0,0,1
 1360962,Martín Cuéllar,2026,E3G2,3679,False,11,4,0,15,0,0,1,0,1
 1360962,Martín Cuéllar,2025,E4G5,8510,False,30,11,0,342,3,0,0,0,3
 1360962,Martín Cuéllar,2025,E3PP,8510,False,2,2,0,85,0,0,0,0,0
@@ -15960,29 +15962,6 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1305565,Douga Fofana,2026,E3G2,11972,False,17,15,0,423,6,1,27,11,1
 1305565,Douga Fofana,2025,E3PL,12853,False,2,2,0,120,1,0,0,0,0
 1305565,Douga Fofana,2024,E3G2,11972,False,8,3,0,29,0,0,0,0,0
-1183180,Nico Sánchez,2026,E3G2,11972,False,17,3,0,38,0,0,0,0,0
-1183180,Nico Sánchez,2025,E4G5,13436,False,18,18,0,1182,4,3,0,0,1
-1183180,Nico Sánchez,2025,E3PL,12853,False,2,2,0,75,0,0,0,0,0
-1183180,Nico Sánchez,2025,CDR,13436,False,1,1,0,90,0,0,0,0,0
-1183180,Nico Sánchez,2024,ES3P,92878,False,2,0,0,0,0,0,0,0,0
-1183180,Nico Sánchez,2024,E4G5,92878,False,34,9,0,174,0,0,0,0,0
-1183180,Nico Sánchez,2023,19YL,41596,False,4,2,0,90,0,0,0,0,0
-890817,Dimitrios Stamatakis,2026,E3G2,13241,False,17,5,0,405,0,0,0,0,0
-890817,Dimitrios Stamatakis,2025,ES1,331,False,38,0,0,0,0,0,0,0,0
-890817,Dimitrios Stamatakis,2025,E3G1,8516,False,38,19,0,1710,0,0,0,0,1
-890817,Dimitrios Stamatakis,2025,CDR,331,False,4,0,0,0,0,0,0,0,0
-890817,Dimitrios Stamatakis,2024,ES1,331,False,38,0,0,0,0,0,0,0,0
-890817,Dimitrios Stamatakis,2024,E3G1,8516,False,38,16,0,1440,0,0,0,0,0
-890817,Dimitrios Stamatakis,2024,CDR,331,False,5,0,0,0,0,0,0,0,0
-890817,Dimitrios Stamatakis,2023,SUC,331,False,1,0,0,0,0,0,0,0,0
-890817,Dimitrios Stamatakis,2023,ES1,331,False,36,0,0,0,0,0,0,0,0
-890817,Dimitrios Stamatakis,2023,ECLQ,331,False,1,0,0,0,0,0,0,0,0
-890817,Dimitrios Stamatakis,2023,E3G1,8516,False,38,24,0,2160,0,0,0,0,1
-890817,Dimitrios Stamatakis,2023,CDR,331,False,2,0,0,0,0,0,0,0,0
-890817,Dimitrios Stamatakis,2022,ES2P,12567,False,4,0,0,0,0,0,0,0,0
-890817,Dimitrios Stamatakis,2022,E3G2,12567,False,38,6,0,519,0,0,0,0,0
-890817,Dimitrios Stamatakis,2022,CDR,12567,False,3,3,0,300,0,0,0,0,0
-890817,Dimitrios Stamatakis,2021,19YL,41581,False,1,0,0,0,0,0,0,0,0
 238032,Andrés Prieto,2026,E3G2,13241,False,17,13,0,1125,0,0,0,0,0
 238032,Andrés Prieto,2025,ES2P,4032,False,4,4,0,360,0,0,0,0,0
 238032,Andrés Prieto,2025,E3G1,4032,False,38,25,0,2234,0,0,0,0,1
@@ -16024,6 +16003,22 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 238032,Andrés Prieto,2013,ES3B,2868,False,38,5,0,450,0,0,0,0,2
 238032,Andrés Prieto,2012,ES3A,2868,False,38,0,0,0,0,0,0,0,0
 238032,Andrés Prieto,2012,ES2,6767,False,32,1,0,22,0,0,0,0,0
+890817,Dimitrios Stamatakis,2026,E3G2,13241,False,17,5,0,405,0,0,0,0,0
+890817,Dimitrios Stamatakis,2025,ES1,331,False,38,0,0,0,0,0,0,0,0
+890817,Dimitrios Stamatakis,2025,E3G1,8516,False,38,19,0,1710,0,0,0,0,1
+890817,Dimitrios Stamatakis,2025,CDR,331,False,4,0,0,0,0,0,0,0,0
+890817,Dimitrios Stamatakis,2024,ES1,331,False,38,0,0,0,0,0,0,0,0
+890817,Dimitrios Stamatakis,2024,E3G1,8516,False,38,16,0,1440,0,0,0,0,0
+890817,Dimitrios Stamatakis,2024,CDR,331,False,5,0,0,0,0,0,0,0,0
+890817,Dimitrios Stamatakis,2023,SUC,331,False,1,0,0,0,0,0,0,0,0
+890817,Dimitrios Stamatakis,2023,ES1,331,False,36,0,0,0,0,0,0,0,0
+890817,Dimitrios Stamatakis,2023,ECLQ,331,False,1,0,0,0,0,0,0,0,0
+890817,Dimitrios Stamatakis,2023,E3G1,8516,False,38,24,0,2160,0,0,0,0,1
+890817,Dimitrios Stamatakis,2023,CDR,331,False,2,0,0,0,0,0,0,0,0
+890817,Dimitrios Stamatakis,2022,ES2P,12567,False,4,0,0,0,0,0,0,0,0
+890817,Dimitrios Stamatakis,2022,E3G2,12567,False,38,6,0,519,0,0,0,0,0
+890817,Dimitrios Stamatakis,2022,CDR,12567,False,3,3,0,300,0,0,0,0,0
+890817,Dimitrios Stamatakis,2021,19YL,41581,False,1,0,0,0,0,0,0,0,0
 1388066,Rareș Vlad,2026,E3G2,13241,False,17,0,0,0,0,0,0,0,0
 1388066,Rareș Vlad,2025,ES1,237,False,10,0,0,0,0,0,0,0,0
 1388066,Rareș Vlad,2024,E4G3,8494,False,1,0,0,0,0,0,0,0,0
@@ -16121,27 +16116,6 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1061116,Ismael Fadel,2024,E4G2,18693,False,34,26,0,1308,2,0,0,0,7
 1061116,Ismael Fadel,2024,CDR,18693,False,2,2,0,24,0,0,0,0,0
 1061116,Ismael Fadel,2023,CEF1,18693,False,3,3,0,330,0,0,0,0,0
-510960,Erik Ruiz,2026,E3G2,13241,False,16,13,0,1099,0,0,9,3,3
-510960,Erik Ruiz,2025,ES2P,10907,False,4,4,0,390,0,0,0,0,1
-510960,Erik Ruiz,2025,E3G1,10907,False,38,25,0,2060,2,1,0,0,5
-510960,Erik Ruiz,2025,CEF1,10907,False,2,2,0,106,0,0,0,0,0
-510960,Erik Ruiz,2024,E3G1,11000,False,38,31,0,2782,3,1,2,1,10
-510960,Erik Ruiz,2024,CEF1,11000,False,2,1,0,55,0,0,0,0,0
-510960,Erik Ruiz,2023,E3G1,52397,False,38,34,0,3039,2,1,1,1,7
-510960,Erik Ruiz,2023,CDR,52397,False,4,4,0,283,0,0,1,1,1
-510960,Erik Ruiz,2022,E3G1,46854,False,38,23,0,1086,1,0,0,0,5
-510960,Erik Ruiz,2022,CDR,46854,False,2,2,0,210,1,0,0,0,2
-510960,Erik Ruiz,2021,E3G1,12405,False,38,19,0,1390,0,1,0,0,4
-510960,Erik Ruiz,2021,CDR,12405,False,1,1,0,90,0,0,0,0,0
-510960,Erik Ruiz,2020,ES3E,46854,False,18,17,0,1530,0,0,0,0,5
-510960,Erik Ruiz,2020,E3FI,46854,False,6,6,0,512,0,0,0,0,3
-510960,Erik Ruiz,2019,ES3B,8880,False,28,27,0,2430,2,1,0,0,9
-510960,Erik Ruiz,2018,ES3B,3708,False,38,27,0,2430,1,0,0,0,7
-510960,Erik Ruiz,2018,ES2P,3708,False,2,2,0,180,0,0,0,0,0
-510960,Erik Ruiz,2018,E3PL,8880,False,1,0,0,0,0,0,0,0,0
-510960,Erik Ruiz,2018,CDR,3708,False,1,1,0,120,0,0,0,0,0
-510960,Erik Ruiz,2017,E3PL,8880,False,4,2,0,180,0,0,0,0,2
-510960,Erik Ruiz,2017,CEF1,8880,False,2,0,0,0,0,0,0,0,0
 390823,Eric Curbelo,2026,E3G2,13241,False,17,8,0,500,0,1,1,0,3
 390823,Eric Curbelo,2025,ES2,2448,False,42,22,0,1372,0,0,8,1,3
 390823,Eric Curbelo,2025,CDR,2448,False,3,1,0,90,0,0,0,0,0
@@ -16163,6 +16137,27 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 390823,Eric Curbelo,2017,ES3D,11610,False,38,26,0,2003,2,0,0,0,8
 390823,Eric Curbelo,2016,ES1,472,False,20,0,0,0,0,0,0,0,0
 390823,Eric Curbelo,2015,ES3B,29733,False,18,5,0,94,0,0,0,0,2
+510960,Erik Ruiz,2026,E3G2,13241,False,16,13,0,1099,0,0,9,3,3
+510960,Erik Ruiz,2025,ES2P,10907,False,4,4,0,390,0,0,0,0,1
+510960,Erik Ruiz,2025,E3G1,10907,False,38,25,0,2060,2,1,0,0,5
+510960,Erik Ruiz,2025,CEF1,10907,False,2,2,0,106,0,0,0,0,0
+510960,Erik Ruiz,2024,E3G1,11000,False,38,31,0,2782,3,1,2,1,10
+510960,Erik Ruiz,2024,CEF1,11000,False,2,1,0,55,0,0,0,0,0
+510960,Erik Ruiz,2023,E3G1,52397,False,38,34,0,3039,2,1,1,1,7
+510960,Erik Ruiz,2023,CDR,52397,False,4,4,0,283,0,0,1,1,1
+510960,Erik Ruiz,2022,E3G1,46854,False,38,23,0,1086,1,0,0,0,5
+510960,Erik Ruiz,2022,CDR,46854,False,2,2,0,210,1,0,0,0,2
+510960,Erik Ruiz,2021,E3G1,12405,False,38,19,0,1390,0,1,0,0,4
+510960,Erik Ruiz,2021,CDR,12405,False,1,1,0,90,0,0,0,0,0
+510960,Erik Ruiz,2020,ES3E,46854,False,18,17,0,1530,0,0,0,0,5
+510960,Erik Ruiz,2020,E3FI,46854,False,6,6,0,512,0,0,0,0,3
+510960,Erik Ruiz,2019,ES3B,8880,False,28,27,0,2430,2,1,0,0,9
+510960,Erik Ruiz,2018,ES3B,3708,False,38,27,0,2430,1,0,0,0,7
+510960,Erik Ruiz,2018,ES2P,3708,False,2,2,0,180,0,0,0,0,0
+510960,Erik Ruiz,2018,E3PL,8880,False,1,0,0,0,0,0,0,0,0
+510960,Erik Ruiz,2018,CDR,3708,False,1,1,0,120,0,0,0,0,0
+510960,Erik Ruiz,2017,E3PL,8880,False,4,2,0,180,0,0,0,0,2
+510960,Erik Ruiz,2017,CEF1,8880,False,2,0,0,0,0,0,0,0,0
 610238,Pedro Ortiz,2026,E3G2,13241,False,17,16,0,1106,6,2,33,15,5
 610238,Pedro Ortiz,2025,ES2,993,False,42,19,0,869,0,0,9,3,5
 610238,Pedro Ortiz,2025,CDR,993,False,1,1,0,87,0,0,0,0,0
@@ -16209,6 +16204,13 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 396109,Genaro Rodríguez,2016,FS,12609,True,3,3,0,210,1,0,0,0,1
 396109,Genaro Rodríguez,2016,19YL,50474,False,6,5,0,450,0,0,0,0,1
 396109,Genaro Rodríguez,2015,19YL,50474,False,7,7,0,580,0,0,0,0,2
+1183180,Nico Sánchez,2026,E3G2,11972,False,17,3,0,38,0,0,0,0,0
+1183180,Nico Sánchez,2025,E4G5,13436,False,18,18,0,1182,4,3,0,0,1
+1183180,Nico Sánchez,2025,E3PL,12853,False,2,2,0,75,0,0,0,0,0
+1183180,Nico Sánchez,2025,CDR,13436,False,1,1,0,90,0,0,0,0,0
+1183180,Nico Sánchez,2024,ES3P,92878,False,2,0,0,0,0,0,0,0,0
+1183180,Nico Sánchez,2024,E4G5,92878,False,34,9,0,174,0,0,0,0,0
+1183180,Nico Sánchez,2023,19YL,41596,False,4,2,0,90,0,0,0,0,0
 593357,Manu Justo,2026,E3G2,13241,False,17,16,0,1011,3,2,23,10,1
 593357,Manu Justo,2025,ES2,4542,False,42,29,0,1182,5,0,29,15,0
 593357,Manu Justo,2025,CDR,4542,False,4,2,0,100,0,1,1,0,0
@@ -16481,9 +16483,9 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1036451,Álvaro Killane,2023,ES1,472,False,15,0,0,0,0,0,0,0,0
 1036451,Álvaro Killane,2023,E3PL,11610,False,2,2,0,210,0,0,0,0,0
 1036451,Álvaro Killane,2021,FS,11940,True,1,0,0,0,0,0,0,0,0
-1063332,Carlos Peñaranda,2026,E3G2,7971,False,1,0,0,0,0,0,0,0,0
+1063332,Carlos Peñaranda,2026,E3G2,7971,False,3,0,0,0,0,0,0,0,0
 1063332,Carlos Peñaranda,2025,E4G4,21337,False,13,6,0,425,0,0,0,0,1
-1136828,Nico Azagra,2026,E3G2,5358,False,12,0,0,0,0,0,0,0,0
+1136828,Nico Azagra,2026,E3G2,5358,False,14,0,0,0,0,0,0,0,0
 1136828,Nico Azagra,2026,CDR,5358,False,2,0,0,0,0,0,0,0,0
 1136828,Nico Azagra,2022,E3PL,70841,False,2,0,0,0,0,0,0,0,0
 602156,Guillem Molina,2026,PO2,110302,False,3,2,0,30,0,0,0,0,0
@@ -16509,6 +16511,13 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 602156,Guillem Molina,2019,19YL,50635,False,6,4,0,360,0,0,0,0,0
 602156,Guillem Molina,2018,ES3C,6182,False,38,17,0,1241,0,0,0,0,2
 602156,Guillem Molina,2018,19YL,50635,False,6,5,0,387,0,0,0,0,3
+1061128,Javier Abbad,2026,E3G2,5358,False,13,0,0,0,0,0,0,0,0
+1061128,Javier Abbad,2026,CDR,5358,False,2,0,0,0,0,0,0,0,0
+1061128,Javier Abbad,2025,E3PL,92895,False,2,1,0,90,0,0,0,0,0
+1061128,Javier Abbad,2024,CEF1,92895,False,1,1,0,120,0,0,0,0,0
+1061128,Javier Abbad,2023,E3PL,92895,False,2,1,0,90,0,0,0,0,0
+1061128,Javier Abbad,2022,ES2,142,False,2,0,0,0,0,0,0,0,0
+1061128,Javier Abbad,2022,E4G3,8384,False,16,0,0,0,0,0,0,0,0
 426943,Mohamed Djetei,2026,E3G2,5358,False,17,6,2,286,0,0,1,0,3
 426943,Mohamed Djetei,2026,CDR,5358,False,2,2,0,135,1,0,0,0,1
 426943,Mohamed Djetei,2025,ISR1,5223,False,21,4,4,189,0,0,0,0,2
@@ -16788,13 +16797,6 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 450258,Ander Gorostidi,2017,ES3B,9899,False,37,20,0,838,1,0,0,0,3
 450258,Ander Gorostidi,2017,ES2P,9899,False,2,2,0,119,0,0,0,0,0
 450258,Ander Gorostidi,2016,ES3B,9899,False,23,17,0,730,1,0,0,0,0
-1061128,Javier Abbad,2026,E3G2,5358,False,13,0,0,0,0,0,0,0,0
-1061128,Javier Abbad,2026,CDR,5358,False,2,0,0,0,0,0,0,0,0
-1061128,Javier Abbad,2025,E3PL,92895,False,2,1,0,90,0,0,0,0,0
-1061128,Javier Abbad,2024,CEF1,92895,False,1,1,0,120,0,0,0,0,0
-1061128,Javier Abbad,2023,E3PL,92895,False,2,1,0,90,0,0,0,0,0
-1061128,Javier Abbad,2022,ES2,142,False,2,0,0,0,0,0,0,0,0
-1061128,Javier Abbad,2022,E4G3,8384,False,16,0,0,0,0,0,0,0,0
 461959,Douglas Aurélio,2026,E3G2,5358,False,17,15,0,800,4,2,18,10,3
 461959,Douglas Aurélio,2026,CDR,5358,False,2,1,0,25,0,1,0,0,0
 461959,Douglas Aurélio,2025,ES2,2502,False,42,4,0,51,1,0,2,1,1
@@ -16899,7 +16901,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 237617,Cristian Herrera,2013,ES3C,12317,False,19,14,0,1245,13,0,0,0,1
 237617,Cristian Herrera,2013,ES1,1531,False,28,21,0,1080,3,1,0,0,2
 237617,Cristian Herrera,2013,CDR,1531,False,2,1,0,90,0,0,0,0,0
-1198278,Diego Hernández,2026,E3G2,5358,False,8,0,0,0,0,0,0,0,0
+1198278,Diego Hernández,2026,E3G2,5358,False,9,0,0,0,0,0,0,0,0
 1198278,Diego Hernández,2026,CDR,5358,False,2,1,0,25,0,0,0,0,1
 1198278,Diego Hernández,2023,E4G2,8384,False,26,5,0,43,0,0,0,0,0
 1198278,Diego Hernández,2023,E3PP,8384,False,2,1,0,25,0,0,0,0,0
@@ -16907,7 +16909,6 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1409108,Pablo Osán,2026,CDR,5358,False,2,2,0,170,0,0,0,0,0
 1409108,Pablo Osán,2025,ES2,5358,False,1,1,0,18,0,0,2,1,0
 1409108,Pablo Osán,2024,E3PL,70841,False,2,2,0,45,0,0,0,0,0
-1627791,Nicolás Roche,2026,E3G2,5358,False,1,1,0,1,0,0,0,0,0
 472259,Víctor Olmedo,2026,E3G2,171,False,17,11,0,396,1,1,10,4,2
 472259,Víctor Olmedo,2026,CEF1,171,False,3,1,0,66,0,0,0,0,0
 472259,Víctor Olmedo,2025,E3G1,52397,False,38,32,0,2587,5,8,0,0,9
@@ -16929,6 +16930,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 472259,Víctor Olmedo,2017,ES3C,7971,False,7,0,0,0,0,0,0,0,0
 472259,Víctor Olmedo,2016,ES3C,7971,False,26,0,0,0,0,0,0,0,0
 472259,Víctor Olmedo,2016,CDR,7971,False,2,0,0,0,0,0,0,0,0
+1627791,Nicolás Roche,2026,E3G2,5358,False,1,1,0,1,0,0,0,0,0
 434660,Chema Núñez,2026,E3G2,171,False,17,16,0,701,0,0,4,1,1
 434660,Chema Núñez,2026,CEF1,171,False,3,3,0,157,0,0,0,0,1
 434660,Chema Núñez,2025,PL2,22431,False,15,12,0,1013,1,1,0,0,0
@@ -17179,7 +17181,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1254491,Fran Sabina,2024,ES2,648,False,37,1,0,30,0,0,0,0,0
 1254491,Fran Sabina,2024,E4G5,11617,False,34,21,0,803,5,0,0,0,2
 1254491,Fran Sabina,2024,CDR,648,False,3,0,0,0,0,0,0,0,0
-1633703,Alberto Pérez,2026,E3G2,11596,False,1,0,0,0,0,0,0,0,0
+1633703,Alberto Pérez,2026,E3G2,11596,False,3,0,0,0,0,0,0,0,0
 1381054,Nicola Di Domenico,2026,E3G2,11596,False,17,13,0,381,0,0,7,3,1
 1381054,Nicola Di Domenico,2024,E3G2,11596,False,13,0,0,0,0,0,0,0,0
 1005786,Fer Pérez,2026,E3G2,16022,False,17,6,0,540,0,0,0,0,1
@@ -17253,10 +17255,11 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1080907,Raúl Alarcón,2025,E4G3,16387,False,34,32,0,2700,0,0,0,0,8
 1080907,Raúl Alarcón,2024,ES2,5358,False,6,0,0,0,0,0,0,0,0
 1080907,Raúl Alarcón,2024,E3PL,70841,False,2,2,0,180,1,0,0,0,0
-1634104,Jesús Núñez,2026,E3G2,16022,False,1,0,0,0,0,0,0,0,0
+1634104,Jesús Núñez,2026,E3G2,16022,False,3,0,0,0,0,0,0,0,0
+1634104,Jesús Núñez,2026,CDR,16022,False,1,0,0,0,0,0,0,0,0
 966055,Óscar Sáez,2026,E3G2,16022,False,5,0,0,0,0,0,0,0,0
 966055,Óscar Sáez,2021,E4G4,16022,False,20,1,0,1,0,0,0,0,0
-1268765,Ángel González,2026,E3G2,16022,False,7,0,0,0,0,0,0,0,0
+1268765,Ángel González,2026,E3G2,16022,False,8,0,0,0,0,0,0,0,0
 1268765,Ángel González,2026,CDR,16022,False,3,0,0,0,0,0,0,0,0
 1268765,Ángel González,2023,E3G2,16022,False,1,1,0,19,0,0,0,0,0
 587562,Antonio Zarzana,2026,E3G2,16022,False,17,10,0,291,1,0,10,1,1
@@ -17318,7 +17321,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 751633,Pablo Rodríguez,2022,E4G5,18443,False,15,12,0,685,1,0,0,0,2
 751633,Pablo Rodríguez,2021,E4G4,38173,False,33,25,0,986,4,0,0,0,6
 751633,Pablo Rodríguez,2021,CDR,38173,False,1,1,0,37,0,0,0,0,0
-1620004,Alejandro Joya,2026,E3G2,16022,False,7,1,0,1,0,0,0,0,0
+1620004,Alejandro Joya,2026,E3G2,16022,False,8,1,0,1,0,0,0,0,0
 1620004,Alejandro Joya,2026,CDR,16022,False,3,0,0,0,0,0,0,0,0
 741251,Vicent Abril,2026,E3G2,5648,False,17,2,0,180,0,0,0,0,0
 741251,Vicent Abril,2025,PLIC,6182,False,5,0,0,0,0,0,0,0,0
@@ -17713,53 +17716,6 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 490288,Mamadouba Diaby,2017,RESE,8877,False,2,0,0,0,0,0,0,0,0
 490288,Mamadouba Diaby,2016,20WC,56030,True,3,3,0,270,0,0,0,0,0
 490288,Mamadouba Diaby,2016,20AC,56030,True,5,4,0,342,0,0,0,0,1
-479144,Emin Grozdanić,2026,E3G2,43454,False,17,17,0,1472,1,0,5,2,0
-479144,Emin Grozdanić,2025,SEC,3622,False,1,0,0,0,0,0,0,0,0
-479144,Emin Grozdanić,2024,SEC,3622,False,4,3,0,208,0,0,0,0,0
-479144,Emin Grozdanić,2024,SE1,3622,False,30,23,0,1890,1,1,16,5,2
-479144,Emin Grozdanić,2023,SEC,3622,False,4,0,3,0,0,0,0,0,0
-479144,Emin Grozdanić,2023,SE1,3622,False,30,20,9,1546,0,1,17,5,1
-479144,Emin Grozdanić,2023,RESE,3622,False,2,1,0,36,1,0,1,1,1
-479144,Emin Grozdanić,2022,SEC,7009,False,2,0,0,0,0,0,0,0,0
-479144,Emin Grozdanić,2022,SE1,3622,False,30,29,0,2543,0,0,20,4,3
-479144,Emin Grozdanić,2021,SEC,7009,False,4,3,0,270,0,0,0,0,1
-479144,Emin Grozdanić,2021,SE3S,7009,False,30,29,0,2610,2,0,0,0,5
-479144,Emin Grozdanić,2020,SEC,7009,False,4,4,0,340,0,0,0,0,1
-479144,Emin Grozdanić,2020,SE2,7009,False,30,29,0,2590,0,0,0,0,4
-479144,Emin Grozdanić,2020,RESU,7009,False,2,2,0,180,0,0,0,0,0
-479144,Emin Grozdanić,2019,SEC,7406,False,3,0,0,0,0,0,0,0,0
-479144,Emin Grozdanić,2019,SEC,7009,False,1,0,0,0,0,0,0,0,0
-479144,Emin Grozdanić,2019,SE2,7009,False,30,17,0,591,0,0,0,0,1
-479144,Emin Grozdanić,2019,S21M,27304,False,1,1,0,90,0,0,0,0,0
-479144,Emin Grozdanić,2018,SEC,7009,False,5,0,0,0,0,0,0,0,0
-479144,Emin Grozdanić,2018,SE2,7406,False,30,14,0,1008,0,0,0,0,1
-479144,Emin Grozdanić,2017,SEC,7009,False,5,1,0,90,0,0,0,0,0
-479144,Emin Grozdanić,2017,SE2,7009,False,30,7,0,630,0,0,0,0,2
-479144,Emin Grozdanić,2016,SE2,7009,False,18,2,0,56,0,0,0,0,0
-479144,Emin Grozdanić,2016,JUSÖ,14289,False,26,19,0,1691,1,0,0,0,4
-479144,Emin Grozdanić,2015,JUSÖ,14289,False,13,7,0,630,0,3,0,0,0
-1105075,Martín Krug,2026,FS,3577,True,3,2,0,124,0,0,0,0,2
-1105075,Martín Krug,2026,ES1,3368,False,3,0,0,0,0,0,0,0,0
-1105075,Martín Krug,2026,E3G2,43454,False,16,12,3,1012,1,0,5,1,3
-1105075,Martín Krug,2026,CNNF,3577,True,2,0,0,0,0,0,0,0,0
-1105075,Martín Krug,2025,FS,3577,True,7,1,0,66,0,0,0,0,1
-1105075,Martín Krug,2025,FS,29432,True,2,0,0,0,0,0,0,0,0
-1105075,Martín Krug,2025,FIWC,3577,True,3,0,0,0,0,0,0,0,0
-1105075,Martín Krug,2025,ES1,3368,False,38,0,4,0,0,0,0,0,0
-1105075,Martín Krug,2025,E3PL,11516,False,4,4,0,360,0,0,0,0,2
-1105075,Martín Krug,2025,CDR,3368,False,3,1,0,90,0,0,0,0,0
-1105075,Martín Krug,2024,GOCU,3577,True,4,0,0,0,0,0,0,0,0
-1105075,Martín Krug,2024,FS,3577,True,3,0,0,0,0,0,0,0,0
-1105075,Martín Krug,2024,FS,29432,True,4,4,0,315,0,0,0,0,0
-1105075,Martín Krug,2024,CNNF,3577,True,4,0,0,0,0,0,0,0,0
-1105075,Martín Krug,2024,20WC,29432,True,3,3,0,270,1,0,1,1,0
-1105075,Martín Krug,2023,WMQ3,3577,True,8,0,0,0,0,0,0,0,0
-1105075,Martín Krug,2023,FS,3577,True,1,1,0,9,0,0,0,0,0
-1105075,Martín Krug,2023,FS,32652,True,3,2,0,180,0,0,0,0,0
-1105075,Martín Krug,2023,COPA,3577,True,4,0,0,0,0,0,0,0,0
-1105075,Martín Krug,2023,C220,29432,True,5,4,0,345,0,0,1,0,0
-1105075,Martín Krug,2022,CO17,32652,True,6,5,0,429,0,0,2,0,2
-1105075,Martín Krug,2022,17WC,32652,True,3,3,0,270,0,0,1,1,1
 374142,Manu Sánchez,2026,E3G2,43454,False,17,10,0,371,0,1,5,1,1
 374142,Manu Sánchez,2025,ES2,8568,False,42,5,0,115,1,0,2,2,0
 374142,Manu Sánchez,2025,CDR,8568,False,2,1,0,65,1,0,0,0,0
@@ -17785,6 +17741,53 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 374142,Manu Sánchez,2017,ES3D,53283,False,20,10,0,409,0,0,0,0,1
 374142,Manu Sánchez,2017,E3PL,11669,False,6,6,0,536,1,0,0,0,0
 374142,Manu Sánchez,2014,ES3D,2687,False,1,1,0,90,0,0,0,0,0
+1105075,Martín Krug,2026,FS,3577,True,3,2,0,124,0,0,0,0,2
+1105075,Martín Krug,2026,ES1,3368,False,3,0,0,0,0,0,0,0,0
+1105075,Martín Krug,2026,E3G2,43454,False,16,12,3,1012,1,0,5,1,3
+1105075,Martín Krug,2026,CNNF,3577,True,2,0,0,0,0,0,0,0,0
+1105075,Martín Krug,2025,FS,3577,True,7,1,0,66,0,0,0,0,1
+1105075,Martín Krug,2025,FS,29432,True,2,0,0,0,0,0,0,0,0
+1105075,Martín Krug,2025,FIWC,3577,True,3,0,0,0,0,0,0,0,0
+1105075,Martín Krug,2025,ES1,3368,False,38,0,4,0,0,0,0,0,0
+1105075,Martín Krug,2025,E3PL,11516,False,4,4,0,360,0,0,0,0,2
+1105075,Martín Krug,2025,CDR,3368,False,3,1,0,90,0,0,0,0,0
+1105075,Martín Krug,2024,GOCU,3577,True,4,0,0,0,0,0,0,0,0
+1105075,Martín Krug,2024,FS,3577,True,3,0,0,0,0,0,0,0,0
+1105075,Martín Krug,2024,FS,29432,True,4,4,0,315,0,0,0,0,0
+1105075,Martín Krug,2024,CNNF,3577,True,4,0,0,0,0,0,0,0,0
+1105075,Martín Krug,2024,20WC,29432,True,3,3,0,270,1,0,1,1,0
+1105075,Martín Krug,2023,WMQ3,3577,True,8,0,0,0,0,0,0,0,0
+1105075,Martín Krug,2023,FS,3577,True,1,1,0,9,0,0,0,0,0
+1105075,Martín Krug,2023,FS,32652,True,3,2,0,180,0,0,0,0,0
+1105075,Martín Krug,2023,COPA,3577,True,4,0,0,0,0,0,0,0,0
+1105075,Martín Krug,2023,C220,29432,True,5,4,0,345,0,0,1,0,0
+1105075,Martín Krug,2022,CO17,32652,True,6,5,0,429,0,0,2,0,2
+1105075,Martín Krug,2022,17WC,32652,True,3,3,0,270,0,0,1,1,1
+479144,Emin Grozdanić,2026,E3G2,43454,False,17,17,0,1472,1,0,5,2,0
+479144,Emin Grozdanić,2025,SEC,3622,False,1,0,0,0,0,0,0,0,0
+479144,Emin Grozdanić,2024,SEC,3622,False,4,3,0,208,0,0,0,0,0
+479144,Emin Grozdanić,2024,SE1,3622,False,30,23,0,1890,1,1,16,5,2
+479144,Emin Grozdanić,2023,SEC,3622,False,4,0,3,0,0,0,0,0,0
+479144,Emin Grozdanić,2023,SE1,3622,False,30,20,9,1546,0,1,17,5,1
+479144,Emin Grozdanić,2023,RESE,3622,False,2,1,0,36,1,0,1,1,1
+479144,Emin Grozdanić,2022,SEC,7009,False,2,0,0,0,0,0,0,0,0
+479144,Emin Grozdanić,2022,SE1,3622,False,30,29,0,2543,0,0,20,4,3
+479144,Emin Grozdanić,2021,SEC,7009,False,4,3,0,270,0,0,0,0,1
+479144,Emin Grozdanić,2021,SE3S,7009,False,30,29,0,2610,2,0,0,0,5
+479144,Emin Grozdanić,2020,SEC,7009,False,4,4,0,340,0,0,0,0,1
+479144,Emin Grozdanić,2020,SE2,7009,False,30,29,0,2590,0,0,0,0,4
+479144,Emin Grozdanić,2020,RESU,7009,False,2,2,0,180,0,0,0,0,0
+479144,Emin Grozdanić,2019,SEC,7406,False,3,0,0,0,0,0,0,0,0
+479144,Emin Grozdanić,2019,SEC,7009,False,1,0,0,0,0,0,0,0,0
+479144,Emin Grozdanić,2019,SE2,7009,False,30,17,0,591,0,0,0,0,1
+479144,Emin Grozdanić,2019,S21M,27304,False,1,1,0,90,0,0,0,0,0
+479144,Emin Grozdanić,2018,SEC,7009,False,5,0,0,0,0,0,0,0,0
+479144,Emin Grozdanić,2018,SE2,7406,False,30,14,0,1008,0,0,0,0,1
+479144,Emin Grozdanić,2017,SEC,7009,False,5,1,0,90,0,0,0,0,0
+479144,Emin Grozdanić,2017,SE2,7009,False,30,7,0,630,0,0,0,0,2
+479144,Emin Grozdanić,2016,SE2,7009,False,18,2,0,56,0,0,0,0,0
+479144,Emin Grozdanić,2016,JUSÖ,14289,False,26,19,0,1691,1,0,0,0,4
+479144,Emin Grozdanić,2015,JUSÖ,14289,False,13,7,0,630,0,3,0,0,0
 1038746,Mateo Prevedini,2026,E3G2,43454,False,16,11,0,692,0,1,1,0,2
 1038746,Mateo Prevedini,2025,PLIC,6182,False,5,1,0,90,0,0,0,0,0
 1038746,Mateo Prevedini,2025,E4G3,6182,False,34,32,0,2275,1,0,0,0,9
@@ -17855,6 +17858,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1592717,Nacho Ocaña,2026,E3G2,43454,False,1,0,0,0,0,0,0,0,0
 1592714,Driton Panxha,2026,E3G2,43454,False,16,1,0,26,0,0,0,0,0
 1592716,Manu Sánchez,2026,E3G2,43454,False,17,2,0,51,0,0,0,0,0
+1592718,Juan Antonio Liñán,2026,E3G2,43454,False,1,0,0,0,0,0,0,0,0
 376702,Oscar Buch,2026,E3G2,43454,False,17,10,0,363,0,0,5,1,0
 376702,Oscar Buch,2025,DKRE,133955,False,2,2,0,93,0,0,0,0,0
 376702,Oscar Buch,2025,DKP,5776,False,3,3,0,212,3,0,4,2,0
@@ -17908,7 +17912,6 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1090954,Ifenna Dorgu,2023,DK2R,23297,False,10,7,0,160,1,0,5,3,1
 1090954,Ifenna Dorgu,2023,DK2,23297,False,20,19,0,462,3,0,11,5,2
 1090954,Ifenna Dorgu,2022,DKDD,25016,False,21,12,0,824,6,0,0,0,0
-1592718,Juan Antonio Liñán,2026,E3G2,43454,False,1,0,0,0,0,0,0,0,0
 181006,Gustavo Blanco Leschuk,2026,E3G2,43454,False,4,4,0,248,0,1,6,3,1
 181006,Gustavo Blanco Leschuk,2025,IRNP,6076,False,2,2,0,87,0,1,0,0,1
 181006,Gustavo Blanco Leschuk,2025,IRN1,6076,False,25,18,0,853,1,0,0,0,0
@@ -18067,7 +18070,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1063543,David Montejano,2025,E4G4,132258,False,34,16,0,1330,0,1,0,0,1
 1063543,David Montejano,2025,CDR,132258,False,1,0,0,0,0,0,0,0,0
 1063543,David Montejano,2024,E3PL,27448,False,2,2,0,149,0,0,0,0,2
-1030554,Seydou Fall,2026,E3G2,666,False,13,0,0,0,0,0,0,0,0
+1030554,Seydou Fall,2026,E3G2,666,False,15,0,0,0,0,0,0,0,0
 1030554,Seydou Fall,2026,CDR,666,False,2,0,0,0,0,0,0,0,0
 1030554,Seydou Fall,2025,ES2,16795,False,42,0,0,0,0,0,0,0,0
 1030554,Seydou Fall,2025,CDR,16795,False,3,0,0,0,0,0,0,0,0
@@ -18209,8 +18212,8 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 961902,Neco Celorio,2023,E3PP,10980,False,2,2,0,172,0,1,0,0,2
 961902,Neco Celorio,2022,E4G1,10980,False,34,32,0,1351,3,4,0,0,2
 961902,Neco Celorio,2021,E4G2,10980,False,19,5,0,97,1,1,0,0,0
-1592116,Sergio Míguez,2026,E3G2,13702,False,15,0,0,0,0,0,0,0,0
-1592116,Sergio Míguez,2026,CDR,13702,False,2,0,0,0,0,0,0,0,0
+1592116,Sergio Míguez,2026,E3G2,13702,False,17,0,0,0,0,0,0,0,0
+1592116,Sergio Míguez,2026,CDR,13702,False,3,0,0,0,0,0,0,0,0
 750681,Joshua Farrell,2026,E3G2,13702,False,17,0,13,0,0,0,0,0,0
 750681,Joshua Farrell,2026,CDR,13702,False,3,0,1,0,0,0,0,0,0
 750681,Joshua Farrell,2025,ES2P,10907,False,4,0,0,0,0,0,0,0,0
@@ -18323,7 +18326,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 803377,Fromsa,2022,E3PL,30863,False,2,2,0,210,0,0,0,0,0
 803377,Fromsa,2021,E3PL,56393,False,3,2,0,21,0,0,0,0,0
 803377,Fromsa,2020,E3PL,56393,False,2,2,0,240,0,0,0,0,2
-1466414,Daniel Zaeck,2026,E3G2,49957,False,3,0,0,0,0,0,0,0,0
+1466414,Daniel Zaeck,2026,E3G2,49957,False,4,0,0,0,0,0,0,0,0
 1466414,Daniel Zaeck,2025,E4G3,12826,False,13,8,0,341,0,0,0,0,1
 982832,Adri Heredia,2026,E3G2,49957,False,17,17,0,721,1,0,13,6,3
 982832,Adri Heredia,2026,CDR,49957,False,1,1,0,72,0,0,0,0,0
@@ -18352,6 +18355,8 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 464900,Jesús Carrillo,2018,ES3D,7077,False,38,9,0,458,0,0,0,0,3
 464900,Jesús Carrillo,2018,ES2P,7077,False,4,0,0,0,0,0,0,0,0
 464900,Jesús Carrillo,2018,CDR,7077,False,2,2,0,165,0,0,0,0,0
+945774,Emilio de Teresa,2026,E3G2,49957,False,15,6,0,123,0,0,3,2,1
+945774,Emilio de Teresa,2026,CDR,49957,False,1,0,0,0,0,0,0,0,0
 635333,Serpeta,2026,E3G2,49957,False,17,13,0,813,1,1,8,2,3
 635333,Serpeta,2026,CDR,49957,False,1,1,0,72,0,0,0,0,1
 635333,Serpeta,2025,ES2,2502,False,23,3,12,73,0,0,2,1,0
@@ -18365,8 +18370,6 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 635333,Serpeta,2022,E3PL,69006,False,4,4,0,314,0,0,0,0,1
 635333,Serpeta,2020,E3PL,11986,False,2,2,0,47,0,0,0,0,0
 635333,Serpeta,2018,ES3D,11986,False,19,5,0,151,0,0,0,0,0
-945774,Emilio de Teresa,2026,E3G2,49957,False,15,6,0,123,0,0,3,2,1
-945774,Emilio de Teresa,2026,CDR,49957,False,1,0,0,0,0,0,0,0,0
 565242,José Manuel Raigal,2026,E3G2,49957,False,17,17,0,1453,3,4,41,12,2
 565242,José Manuel Raigal,2026,CDR,49957,False,1,1,0,45,0,0,0,0,0
 565242,José Manuel Raigal,2025,KR1,11194,False,4,0,0,0,0,0,0,0,0
@@ -18507,7 +18510,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 537370,Fran Carmona,2020,E3FD,11610,False,8,3,0,225,0,0,0,0,2
 537370,Fran Carmona,2019,ES3D,8519,False,13,2,0,6,0,0,0,0,0
 537370,Fran Carmona,2017,19YL,50474,False,6,4,0,154,0,0,0,0,0
-1632095,Manuel Espósito,2026,E3G2,3705,False,1,0,0,0,0,0,0,0,0
+1632095,Manuel Espósito,2026,E3G2,3705,False,4,0,0,0,0,0,0,0,0
 1614635,Jairo Rubio,2026,E3G2,3705,False,10,0,0,0,0,0,0,0,0
 1604670,Sergio Gutiérrez,2026,E3G2,3705,False,13,0,0,0,0,0,0,0,0
 599207,Raúl Rubio,2026,E3G2,3705,False,17,16,0,1119,4,0,24,11,1

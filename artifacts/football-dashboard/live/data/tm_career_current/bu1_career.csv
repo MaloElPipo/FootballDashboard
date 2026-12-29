@@ -96,7 +96,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1029191,Malick Fall,2026,BULP,4362,False,2,2,0,161,0,0,0,0,1
 1029191,Malick Fall,2026,BU2,4362,False,19,14,0,1025,0,0,0,0,3
 371017,Di Mateo Lovric,2026,VPO1,35327,False,1,0,0,0,0,0,0,0,0
-371017,Di Mateo Lovric,2026,VIE1,35327,False,13,10,0,896,1,3,0,0,1
+371017,Di Mateo Lovric,2026,VIE1,35327,False,13,13,0,1072,1,3,0,0,1
 882652,Krasian Kolev,2026,BULP,4494,False,1,1,0,90,0,0,0,0,0
 882652,Krasian Kolev,2026,BU2,4494,False,19,18,0,1585,6,9,0,0,7
 639382,Diogo Ressurreição,2026,PT3A,74155,False,13,11,0,206,0,1,0,0,0
@@ -120,7 +120,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 522412,Boubacar Hanne,2026,BULP,9599,False,2,0,0,0,0,0,0,0,0
 522412,Boubacar Hanne,2026,BU1,9599,False,17,16,0,1166,2,0,0,0,3
 306143,Valdu Té,2026,POPO,12815,False,3,3,0,232,5,0,0,0,0
-306143,Valdu Té,2026,CPSD,12815,False,12,11,0,870,3,0,0,0,3
+306143,Valdu Té,2026,CPSD,12815,False,12,12,0,915,4,0,0,0,3
 532125,Georgi Trifonov,2026,BULP,109262,False,1,1,0,1,0,0,0,0,1
 532125,Georgi Trifonov,2026,BU2,109262,False,11,9,0,404,5,0,0,0,2
 532125,Georgi Trifonov,2026,BU1,9599,False,8,5,1,127,0,0,0,0,1
@@ -153,8 +153,8 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 575889,Christopher Acheampong,2026,BULP,36821,False,2,1,0,90,0,0,0,0,0
 575889,Christopher Acheampong,2026,BU2,36821,False,16,12,0,1055,0,1,0,0,1
 575889,Christopher Acheampong,2026,BU1,61955,False,4,0,0,0,0,0,0,0,0
-471477,Arian Mrsulja,2026,ISR2,25067,False,17,5,0,259,0,0,0,0,2
-471477,Arian Mrsulja,2026,ISPO,25067,False,1,1,0,8,0,0,0,0,0
+471477,Arian Mrsulja,2026,ISR2,25067,False,17,6,0,349,0,0,0,0,3
+471477,Arian Mrsulja,2026,ISPO,25067,False,2,2,0,98,0,0,0,0,1
 520102,Jorginho Soares,2026,KOP1,34429,False,1,0,0,0,0,0,0,0,0
 520102,Jorginho Soares,2026,KO1,34429,False,17,9,3,810,1,0,0,0,1
 628951,Aleksandar Todorov,2026,BULP,967,False,2,1,0,45,0,0,0,0,0
@@ -162,7 +162,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 481122,Anton Tungarov,2026,BULP,11255,False,1,0,0,0,0,0,0,0,0
 481122,Anton Tungarov,2026,BU2,11255,False,19,18,0,1388,2,4,0,0,6
 609647,Angelos Tsingaras,2026,GRS2,4603,False,16,15,0,1350,0,0,0,0,2
-609647,Angelos Tsingaras,2026,GRP,4603,False,6,6,0,343,0,0,0,0,0
+609647,Angelos Tsingaras,2026,GRP,4603,False,7,7,0,433,0,0,0,0,0
 937559,Viktor Dobrev,2026,BU2,19784,False,19,19,0,1612,2,1,0,0,3
 565832,Ilias Iliadis,2026,GRS2,4585,False,16,2,14,112,0,0,0,0,0
 565832,Ilias Iliadis,2026,GRP,4585,False,1,1,0,28,0,0,0,0,0
@@ -225,7 +225,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 664743,Stipe Vulikic,2026,BU1,40416,False,10,4,3,252,0,0,0,0,0
 664743,Stipe Vulikic,2026,BU1,156,False,6,0,6,0,0,0,0,0,0
 1239795,John Emmanuel,2026,QU2L,26730,False,8,7,0,527,0,0,7,1,1
-1239795,John Emmanuel,2026,QSCP,26730,False,3,0,0,0,0,0,0,0,0
+1239795,John Emmanuel,2026,QSCP,26730,False,4,0,0,0,0,0,0,0,0
 1239795,John Emmanuel,2026,BU1,2531,False,7,0,0,0,0,0,0,0,0
 1335365,Valentin Dimitrov,2026,BULP,40416,False,1,0,0,0,0,0,0,0,0
 1335365,Valentin Dimitrov,2026,BU1,9599,False,10,0,0,0,0,0,0,0,0
@@ -270,6 +270,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 588072,Aldair,2026,BULP,156,False,2,1,0,120,0,0,0,0,0
 588072,Aldair,2026,BU1,156,False,17,15,0,831,1,4,0,0,2
 639754,Tsunami,2026,ISR1,1064,False,15,13,1,1021,3,0,10,4,1
+639754,Tsunami,2026,ISPO,1064,False,1,0,0,0,0,0,0,0,0
 969154,Oliver Kamdem,2026,EL,156,False,6,0,6,0,0,0,0,0,0
 969154,Oliver Kamdem,2026,CLQ,156,False,8,2,6,180,0,0,0,0,0
 969154,Oliver Kamdem,2026,BULS,156,False,1,0,1,0,0,0,0,0,0
@@ -303,8 +304,8 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 859713,Asen Mitkov,2026,BULS,156,False,1,1,0,6,0,0,0,0,0
 859713,Asen Mitkov,2026,BULP,156,False,2,1,1,60,0,1,0,0,0
 859713,Asen Mitkov,2026,BU1,156,False,17,10,6,485,0,1,0,0,1
-344323,Patrik Myslovic,2026,ALB1,2049,False,17,17,0,1258,0,1,0,0,3
 800177,Rildo,2026,PO1,2423,False,5,1,0,11,0,0,1,0,0
+344323,Patrik Myslovic,2026,ALB1,2049,False,18,17,0,1258,0,1,0,0,3
 675946,Marin Petkov,2026,UNLC,3394,True,6,5,0,186,0,0,4,1,1
 675946,Marin Petkov,2026,SAKC,28844,False,1,1,0,90,0,0,3,2,0
 675946,Marin Petkov,2026,SA1,28844,False,16,16,0,1287,0,1,24,6,2
@@ -335,7 +336,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 740425,Karl Fabien,2026,SER1,32113,False,11,8,0,274,1,0,7,3,1
 740425,Karl Fabien,2026,CLQ,156,False,8,0,4,0,0,0,0,0,0
 740425,Karl Fabien,2026,BU1,156,False,7,0,2,0,0,0,0,0,0
-225961,Marko Dugandzic,2026,IN1L,49425,False,12,12,0,758,5,1,0,0,1
+225961,Marko Dugandzic,2026,IN1L,49425,False,14,13,0,814,5,1,0,0,1
 225961,Marko Dugandzic,2026,ILC3,49425,False,2,0,0,0,0,0,0,0,0
 140109,Radoslav Kirilov,2026,EL,156,False,6,0,6,0,0,0,0,0,0
 140109,Radoslav Kirilov,2026,CLQ,156,False,8,0,8,0,0,0,0,0,0
@@ -351,12 +352,12 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 104220,Hendrik Bonmann,2026,ECLQ,31614,False,2,2,0,180,0,0,0,0,0
 104220,Hendrik Bonmann,2026,BULP,31614,False,2,0,0,0,0,0,0,0,0
 104220,Hendrik Bonmann,2026,BU1,31614,False,17,13,0,1170,0,0,0,0,1
+817632,Damyan Hristov,2026,BULP,967,False,2,0,0,0,0,0,0,0,0
+817632,Damyan Hristov,2026,BU1,967,False,16,3,0,270,0,0,0,0,0
 79573,Sergio Padt,2026,NLP,200,False,2,1,0,90,0,0,0,0,0
 79573,Sergio Padt,2026,NL1,200,False,12,3,0,270,0,0,0,0,0
 79573,Sergio Padt,2026,ECLQ,31614,False,2,0,0,0,0,0,0,0,0
 79573,Sergio Padt,2026,BU1,31614,False,8,0,0,0,0,0,0,0,0
-817632,Damyan Hristov,2026,BULP,967,False,2,0,0,0,0,0,0,0,0
-817632,Damyan Hristov,2026,BU1,967,False,16,3,0,270,0,0,0,0,0
 555058,Edvin Kurtulus,2026,ECLQ,31614,False,2,2,0,166,0,0,0,0,0
 555058,Edvin Kurtulus,2026,BULP,31614,False,2,2,0,205,0,0,0,0,0
 555058,Edvin Kurtulus,2026,BU1,31614,False,17,12,0,947,0,0,0,0,3
@@ -372,6 +373,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 218441,Anton Nedyalkov,2026,BULP,31614,False,2,1,0,90,0,0,0,0,0
 218441,Anton Nedyalkov,2026,BU1,31614,False,17,9,0,732,0,1,0,0,1
 504125,Olivier Verdon,2026,ISR1,5223,False,11,9,0,777,0,0,2,0,0
+504125,Olivier Verdon,2026,ISPO,5223,False,1,1,0,90,1,0,0,0,0
 504125,Olivier Verdon,2026,ECLQ,31614,False,2,0,0,0,0,0,0,0,0
 504125,Olivier Verdon,2026,BU1,31614,False,9,2,0,92,0,0,0,0,0
 329519,Dinis Almeida,2026,UCOL,208,False,6,6,0,522,2,0,5,3,1
@@ -380,6 +382,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 329519,Dinis Almeida,2026,BU1,208,False,11,6,0,369,0,1,0,0,0
 408422,Idan Nachmias,2026,UNLB,5547,True,6,5,0,436,0,0,0,0,1
 408422,Idan Nachmias,2026,ISR1,2976,False,14,8,0,522,0,0,4,2,4
+408422,Idan Nachmias,2026,ISPO,2976,False,1,0,0,0,0,0,0,0,0
 408422,Idan Nachmias,2026,EL,2976,False,6,5,0,254,0,0,2,0,0
 408422,Idan Nachmias,2026,ECLQ,31614,False,2,1,0,14,0,0,0,0,0
 408422,Idan Nachmias,2026,BU1,31614,False,7,3,0,225,0,0,0,0,1
@@ -391,11 +394,11 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 976611,Nikolay Nikolov,2026,BULP,31614,False,2,0,0,0,0,0,0,0,0
 976611,Nikolay Nikolov,2026,BU2,40678,False,19,16,1,1391,1,2,0,0,6
 976611,Nikolay Nikolov,2026,BU1,31614,False,17,0,0,0,0,0,0,0,0
+377243,Jakub Piotrowski,2026,IT1,410,False,16,9,6,429,1,0,9,1,2
+377243,Jakub Piotrowski,2026,CIT,410,False,2,1,0,90,0,0,1,0,0
 95790,Georgi Terziev,2026,BULP,31614,False,2,0,0,0,0,0,0,0,0
 95790,Georgi Terziev,2026,BU2,40678,False,14,9,0,771,0,0,0,0,0
 95790,Georgi Terziev,2026,BU1,31614,False,13,0,0,0,0,0,0,0,0
-377243,Jakub Piotrowski,2026,IT1,410,False,16,9,6,429,1,0,9,1,2
-377243,Jakub Piotrowski,2026,CIT,410,False,2,1,0,90,0,0,1,0,0
 766306,Petar Stanic,2026,ECLQ,31614,False,2,2,0,177,0,1,0,0,2
 766306,Petar Stanic,2026,BULP,31614,False,2,2,0,124,0,0,0,0,0
 766306,Petar Stanic,2026,BU1,31614,False,17,13,0,788,3,1,0,0,3
@@ -440,7 +443,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 973569,Rwan Cruz,2026,ECLQ,31614,False,2,2,0,87,0,0,0,0,1
 973569,Rwan Cruz,2026,BULP,31614,False,2,2,0,143,2,0,0,0,1
 973569,Rwan Cruz,2026,BU1,31614,False,17,15,1,984,6,3,0,0,3
-355641,Mounir Chouiar,2026,MAR1,37176,False,9,6,3,462,1,1,0,0,0
+355641,Mounir Chouiar,2026,MAR1,37176,False,11,6,5,462,1,1,0,0,0
 355641,Mounir Chouiar,2026,ACL,37176,False,5,1,3,90,0,0,0,0,0
 422380,Bernard Tekpetey,2026,ECLQ,31614,False,2,2,0,117,1,0,0,0,0
 422380,Bernard Tekpetey,2026,BULP,31614,False,2,2,0,68,0,0,0,0,1
@@ -460,6 +463,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1099718,Matheus Machado,2026,SAKC,27221,False,1,0,0,0,0,0,0,0,0
 1099718,Matheus Machado,2026,SA1,27221,False,4,0,0,0,0,0,0,0,0
 1096637,Yves Erick Bile,2026,ISR1,262,False,11,11,0,892,4,0,18,7,2
+1096637,Yves Erick Bile,2026,ISPO,262,False,1,1,0,21,0,0,0,0,0
 1096637,Yves Erick Bile,2026,ECLQ,31614,False,2,2,0,86,0,0,0,0,1
 1096637,Yves Erick Bile,2026,BU2,40678,False,7,3,0,250,2,0,0,0,0
 1096637,Yves Erick Bile,2026,BU1,31614,False,8,2,0,16,0,0,0,0,0
@@ -483,7 +487,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 198418,Dimitar Evtimov,2026,BU2,9524,False,9,2,0,180,0,0,0,0,0
 198418,Dimitar Evtimov,2026,BU1,208,False,17,0,0,0,0,0,0,0,0
 542469,Lumbardh Dellova,2026,UNLB,53982,True,4,4,0,360,0,0,2,2,1
-542469,Lumbardh Dellova,2026,TRP,12382,False,1,0,1,0,0,0,0,0,0
+542469,Lumbardh Dellova,2026,TRP,12382,False,2,1,1,90,0,0,0,0,0
 542469,Lumbardh Dellova,2026,TR1,12382,False,16,12,4,1047,0,1,5,0,5
 542469,Lumbardh Dellova,2026,ELQ,208,False,1,0,0,0,0,0,0,0,0
 927269,Teodor Ivanov,2026,UNLC,3394,True,5,1,0,82,0,0,0,0,0
@@ -520,7 +524,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 188501,Thibaut Vion,2026,LUXP,12346,False,2,1,0,90,0,0,0,0,0
 188501,Thibaut Vion,2026,LUX1,12346,False,15,14,0,1234,0,1,0,0,5
 75067,Liam Cooper,2026,GBFL,1035,False,3,0,0,0,0,0,0,0,0
-75067,Liam Cooper,2026,GB3,1035,False,20,16,0,1170,0,2,6,1,4
+75067,Liam Cooper,2026,GB3,1035,False,21,16,0,1170,0,2,6,1,4
 75067,Liam Cooper,2026,FAC,1035,False,1,0,0,0,0,0,0,0,0
 75067,Liam Cooper,2026,CGB,1035,False,2,0,0,0,0,0,0,0,0
 1431119,Aleks Tunchev,2026,UCOL,208,False,6,0,0,0,0,0,0,0,0
@@ -569,10 +573,10 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1281876,Yulian Iliev,2026,BU2,9524,False,8,8,0,710,0,0,0,0,2
 1281876,Yulian Iliev,2026,BU1,2259,False,9,8,0,621,0,0,0,0,1
 1281876,Yulian Iliev,2026,BU1,208,False,7,0,0,0,0,0,0,0,0
-978808,Georgi Chorbadzhiyski,2026,UCOL,208,False,4,0,0,0,0,0,0,0,0
+978808,Georgi Chorbadzhiyski,2026,UCOL,208,False,6,0,0,0,0,0,0,0,0
 978808,Georgi Chorbadzhiyski,2026,ELQ,208,False,8,0,0,0,0,0,0,0,0
 978808,Georgi Chorbadzhiyski,2026,BULS,208,False,1,0,0,0,0,0,0,0,0
-978808,Georgi Chorbadzhiyski,2026,BULP,208,False,1,0,0,0,0,0,0,0,0
+978808,Georgi Chorbadzhiyski,2026,BULP,208,False,2,0,0,0,0,0,0,0,0
 978808,Georgi Chorbadzhiyski,2026,BU2,9524,False,19,8,0,497,0,1,0,0,0
 978808,Georgi Chorbadzhiyski,2026,BU1,208,False,17,1,0,4,0,0,0,0,0
 1100752,Vasil Kaymakanov,2026,UCOL,208,False,6,0,0,0,0,0,0,0,0
@@ -610,7 +614,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 851725,Ivan Tasev,2026,BU1,208,False,5,0,0,0,0,0,0,0,0
 818381,Mark-Emilio Papazov,2026,BULP,730,False,2,2,0,184,0,1,0,0,0
 818381,Mark-Emilio Papazov,2026,BU1,730,False,17,9,0,245,1,0,0,0,2
-717205,Martin Sorakov,2026,UCOL,208,False,5,0,0,0,0,0,0,0,0
+717205,Martin Sorakov,2026,UCOL,208,False,6,0,0,0,0,0,0,0,0
 717205,Martin Sorakov,2026,ELQ,208,False,8,0,0,0,0,0,0,0,0
 717205,Martin Sorakov,2026,BULS,208,False,1,0,0,0,0,0,0,0,0
 717205,Martin Sorakov,2026,BULP,208,False,2,0,0,0,0,0,0,0,0
@@ -620,7 +624,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 818906,Yoan Bornosuzov,2026,BU1,675,False,17,15,0,629,2,1,0,0,1
 1081951,Ilian Antonov,2026,BULP,675,False,2,1,0,45,0,0,0,0,0
 1081951,Ilian Antonov,2026,BU1,675,False,17,6,0,43,0,0,0,0,1
-550468,Radoslav Zhivkov,2026,UCOL,208,False,5,0,0,0,0,0,0,0,0
+550468,Radoslav Zhivkov,2026,UCOL,208,False,6,0,0,0,0,0,0,0,0
 550468,Radoslav Zhivkov,2026,ELQ,208,False,8,0,0,0,0,0,0,0,0
 550468,Radoslav Zhivkov,2026,BULS,208,False,1,0,0,0,0,0,0,0,0
 550468,Radoslav Zhivkov,2026,BULP,208,False,2,0,0,0,0,0,0,0,0
@@ -792,9 +796,9 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 650069,Mascote,2026,BULP,2531,False,2,1,0,29,0,0,0,0,0
 650069,Mascote,2026,BU1,2531,False,17,15,0,725,4,2,0,0,0
 646434,Tailson,2026,THFA,50659,False,2,0,0,0,0,0,0,0,0
-646434,Tailson,2026,THA1,50659,False,12,10,0,650,1,4,11,4,1
+646434,Tailson,2026,THA1,50659,False,14,12,0,785,2,4,16,8,2
 646434,Tailson,2026,BU1,2531,False,3,0,0,0,0,0,0,0,0
-462067,Dimitar Mitkov,2026,IN1L,41654,False,15,11,4,931,6,1,0,0,0
+462067,Dimitar Mitkov,2026,IN1L,41654,False,17,13,4,1111,6,1,0,0,0
 462067,Dimitar Mitkov,2026,ILC3,41654,False,2,0,2,0,0,0,0,0,0
 910797,Carlos Meotti,2026,BULP,2531,False,2,2,0,135,1,2,0,0,0
 910797,Carlos Meotti,2026,BU1,2531,False,17,14,0,710,2,5,0,0,1
@@ -813,7 +817,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 323403,Dimitar Velkovski,2026,BU1,40604,False,17,13,0,1036,0,4,0,0,1
 468272,Gustavo Cascardo,2026,ROMP,54585,False,4,2,0,61,0,0,0,0,0
 468272,Gustavo Cascardo,2026,RO1,54585,False,20,17,0,1374,0,1,6,2,1
-296359,Félix Eboa Eboa,2026,VIE1,13950,False,13,12,0,1080,0,1,0,0,1
+296359,Félix Eboa Eboa,2026,VIE1,13950,False,13,13,0,1170,1,1,0,0,1
 672802,Vyacheslav Velev,2026,BULP,40604,False,2,1,1,90,0,0,0,0,0
 672802,Vyacheslav Velev,2026,BU1,40604,False,17,17,0,1521,1,1,0,0,6
 669174,Martin Paskalev,2026,BULP,40604,False,2,1,0,22,0,0,0,0,0
@@ -853,7 +857,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 532128,Ivo Kazakov,2026,BU2,6764,False,12,8,0,274,0,0,0,0,0
 532128,Ivo Kazakov,2026,BU2,521,False,7,6,0,474,3,0,0,0,1
 880244,Isnaba Mané,2026,POPO,102624,False,1,1,0,45,0,0,0,0,1
-880244,Isnaba Mané,2026,CPSB,102624,False,9,7,0,483,1,0,0,0,1
+880244,Isnaba Mané,2026,CPSB,102624,False,9,8,0,556,1,0,0,0,1
 490950,Martin Velichkov,2026,BULP,730,False,2,1,0,120,0,0,0,0,0
 490950,Martin Velichkov,2026,BU1,730,False,17,15,0,1350,0,0,0,0,0
 221560,Aleksandar Lyubenov,2026,BULP,730,False,2,1,0,90,0,0,0,0,0
@@ -869,7 +873,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 919901,Nikola Neychev,2026,BULP,730,False,2,1,0,41,0,0,0,0,0
 919901,Nikola Neychev,2026,BU1,730,False,17,6,0,259,0,0,0,0,1
 593442,Messie Biatoumoussoka,2026,MT1N,17149,False,6,0,0,0,0,0,0,0,0
-593442,Messie Biatoumoussoka,2026,LPL,78405,False,8,1,0,90,0,0,0,0,0
+593442,Messie Biatoumoussoka,2026,LPL,78405,False,9,1,0,90,0,0,0,0,0
 593442,Messie Biatoumoussoka,2026,ECLQ,17149,False,2,1,0,90,0,0,0,0,0
 541287,Dominik Yankov,2026,BULP,40604,False,2,0,0,0,0,0,0,0,0
 541287,Dominik Yankov,2026,BU1,40604,False,17,10,0,444,2,2,0,0,2
@@ -886,7 +890,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 587689,Krasimir Miloshev,2026,BULP,730,False,2,2,0,104,0,0,0,0,0
 587689,Krasimir Miloshev,2026,BU1,730,False,17,8,0,251,0,0,0,0,1
 979701,Luann,2026,VPO1,6758,False,1,0,0,0,0,0,0,0,0
-979701,Luann,2026,VIE1,6758,False,12,12,0,1080,3,3,0,0,1
+979701,Luann,2026,VIE1,6758,False,13,13,0,1170,3,3,0,0,1
 979701,Luann,2026,ECLQ,61955,False,2,0,0,0,0,0,0,0,0
 979701,Luann,2026,BU1,61955,False,3,0,0,0,0,0,0,0,0
 547052,Donaldo Acka,2026,GRS2,3392,False,16,12,0,892,1,0,0,0,4
@@ -897,7 +901,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 340199,Ante Aralica,2026,BU1,730,False,17,12,5,756,2,2,0,0,3
 221567,Georgi Minchev,2026,BULP,730,False,2,0,0,0,0,0,0,0,0
 221567,Georgi Minchev,2026,BU1,730,False,17,9,1,555,1,0,0,0,5
-616276,Diego Raposo,2026,IND1,85902,False,8,6,0,400,0,0,4,2,0
+616276,Diego Raposo,2026,IND1,85902,False,9,7,0,470,0,0,4,2,0
 429706,Mitko Mitkov,2026,BULP,12504,False,1,1,0,45,0,0,0,0,0
 429706,Mitko Mitkov,2026,BU2,12504,False,11,10,0,638,2,0,0,0,2
 429706,Mitko Mitkov,2026,BU1,730,False,7,0,0,0,0,0,0,0,0
@@ -933,6 +937,8 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 988833,Plamen Petrov,2026,BU1,2259,False,17,0,0,0,0,0,0,0,0
 1512438,Denis Kirashki,2026,BULP,2259,False,2,1,0,90,0,0,0,0,0
 1512438,Denis Kirashki,2026,BU1,2259,False,17,1,0,45,0,0,0,0,1
+1496772,Stanislav Vitanov,2026,BULP,2259,False,2,0,0,0,0,0,0,0,0
+1496772,Stanislav Vitanov,2026,BU1,2259,False,17,0,0,0,0,0,0,0,0
 1519180,Radoslav Palazov,2026,U19Q,27256,True,3,0,0,0,0,0,0,0,0
 1519180,Radoslav Palazov,2026,FS,27256,True,3,0,0,0,0,0,0,0,0
 1519180,Radoslav Palazov,2026,BU1,2259,False,7,0,0,0,0,0,0,0,0
@@ -988,7 +994,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 717240,Ivan Andonov,2026,BU1,675,False,17,17,0,1530,0,0,0,0,0
 877118,Martin Georgiev,2026,GRSC,2441,False,1,0,0,0,0,0,0,0,0
 877118,Martin Georgiev,2026,GRP,2441,False,4,3,0,242,1,0,0,0,0
-877118,Martin Georgiev,2026,GR1,2441,False,14,2,0,48,0,0,0,0,0
+877118,Martin Georgiev,2026,GR1,2441,False,15,2,0,48,0,0,0,0,0
 877118,Martin Georgiev,2026,CLQ,2441,False,2,0,0,0,0,0,0,0,0
 877118,Martin Georgiev,2026,CL,2441,False,6,0,6,0,0,0,0,0,0
 15262,Georgi Petkov,2026,BULP,675,False,2,0,0,0,0,0,0,0,0
@@ -1008,10 +1014,11 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 875326,Kristiyan Stoyanov,2026,BULP,675,False,2,1,0,66,0,0,0,0,0
 875326,Kristiyan Stoyanov,2026,BU1,675,False,17,12,0,680,0,0,0,0,2
 310144,Iliyan Stefanov,2026,ISR2,8907,False,17,12,0,596,1,0,0,0,1
+310144,Iliyan Stefanov,2026,ISPO,8907,False,1,0,0,0,0,0,0,0,0
 310144,Iliyan Stefanov,2026,BU1,675,False,4,2,0,135,0,1,0,0,1
 796884,Mouhamed Dosso,2026,BULP,675,False,2,0,0,0,0,0,0,0,0
 796884,Mouhamed Dosso,2026,BU1,675,False,17,12,0,500,0,1,0,0,3
-877127,Chung Nguyen Do,2026,VIE1,93137,False,12,6,1,340,1,2,0,0,1
+877127,Chung Nguyen Do,2026,VIE1,93137,False,13,7,1,430,1,2,0,0,1
 940719,Georgi Shopov,2026,BULP,675,False,2,1,0,33,0,0,0,0,0
 940719,Georgi Shopov,2026,BU1,675,False,17,1,0,70,0,0,0,0,0
 1196336,Boris Todorov,2026,BULP,675,False,2,2,0,180,0,0,0,0,0
@@ -1059,7 +1066,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 511545,Ertan Tombak,2026,BULP,967,False,2,2,0,180,0,1,0,0,0
 511545,Ertan Tombak,2026,BU1,967,False,17,13,0,1099,1,2,0,0,4
 165468,Vlatko Drobarov,2026,MT1N,329,False,16,14,0,1192,1,0,0,0,3
-165468,Vlatko Drobarov,2026,MALC,329,False,1,0,0,0,0,0,0,0,0
+165468,Vlatko Drobarov,2026,MALC,329,False,1,1,0,25,0,0,0,0,0
 911810,Rosen Stefanov,2026,BULP,109262,False,1,1,0,90,0,0,0,0,0
 911810,Rosen Stefanov,2026,BU2,109262,False,19,18,1,1612,1,1,0,0,5
 1339576,Emanuil Nyagolov,2026,U19Q,27256,True,6,6,0,450,0,3,0,0,0
@@ -1096,7 +1103,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 908863,Georgi Lazarov,2026,BULP,967,False,2,2,0,88,1,0,0,0,0
 908863,Georgi Lazarov,2026,BU1,967,False,17,15,0,1037,4,1,0,0,3
 850179,Nikolay Zlatev,2026,QU2L,19585,False,9,5,0,358,0,0,2,2,3
-850179,Nikolay Zlatev,2026,QSCP,19585,False,3,0,0,0,0,0,0,0,0
+850179,Nikolay Zlatev,2026,QSCP,19585,False,4,0,0,0,0,0,0,0,0
 850179,Nikolay Zlatev,2026,BU1,967,False,6,4,0,185,1,0,0,0,2
 1084622,Phellipe,2026,TRP,924,False,1,0,0,0,0,0,0,0,0
 1084622,Phellipe,2026,TR2,924,False,15,7,0,420,0,2,9,4,1
@@ -1133,7 +1140,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1268213,Tsvetoslav Marinov,2026,BULP,9599,False,2,0,0,0,0,0,0,0,0
 1268213,Tsvetoslav Marinov,2026,BU1,9599,False,17,15,1,1069,0,0,0,0,5
 990068,Damyan Yordanov,2026,SAKC,107818,False,1,0,0,0,0,0,0,0,0
-990068,Damyan Yordanov,2026,SA2L,107818,False,16,4,0,63,0,0,2,1,1
+990068,Damyan Yordanov,2026,SA2L,107818,False,17,4,0,63,0,0,2,1,1
 990068,Damyan Yordanov,2026,BU1,9599,False,4,3,0,209,0,1,0,0,1
 512938,Emil Yanchev,2026,BULP,4494,False,1,1,0,90,0,0,0,0,0
 512938,Emil Yanchev,2026,BU2,4494,False,19,17,0,1239,0,0,0,0,3
@@ -1141,7 +1148,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 715562,Zhak Pehlivanov,2026,BU2,26563,False,3,0,0,0,0,0,0,0,0
 976588,Xande,2026,SL1,4772,False,18,0,18,0,0,0,0,0,0
 670317,Georg Stojanovski,2026,QSL,77101,False,12,7,0,72,0,1,2,1,0
-670317,Georg Stojanovski,2026,QSCP,77101,False,3,2,0,180,2,0,0,0,0
+670317,Georg Stojanovski,2026,QSCP,77101,False,4,3,0,206,4,0,0,0,0
 670317,Georg Stojanovski,2026,BU1,9599,False,3,2,0,179,2,1,0,0,0
 817664,Jota Lopes,2026,BULP,9599,False,2,2,0,135,2,4,0,0,0
 817664,Jota Lopes,2026,BU1,9599,False,17,17,0,941,0,2,0,0,1
@@ -1204,10 +1211,10 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1046660,Tamimou Ouorou,2026,BULP,208,False,2,0,0,0,0,0,0,0,0
 1046660,Tamimou Ouorou,2026,BU1,208,False,17,3,0,144,0,0,0,0,0
 1046660,Tamimou Ouorou,2026,AFCQ,3955,True,4,4,0,360,0,0,1,0,0
-271399,Bozhidar Chorbadzhiyski,2026,BULP,19780,False,2,2,0,210,0,0,0,0,0
-271399,Bozhidar Chorbadzhiyski,2026,BU1,19780,False,7,6,0,456,0,0,0,0,1
 591785,Milen Stoev,2026,BULP,26462,False,2,2,0,210,0,0,0,0,1
 591785,Milen Stoev,2026,BU1,26462,False,17,15,0,1350,1,0,0,0,3
+271399,Bozhidar Chorbadzhiyski,2026,BULP,19780,False,2,2,0,210,0,0,0,0,0
+271399,Bozhidar Chorbadzhiyski,2026,BU1,19780,False,7,6,0,456,0,0,0,0,1
 1080514,Martin Bachev,2026,BULP,521,False,1,1,0,90,0,0,0,0,1
 1080514,Martin Bachev,2026,BU2,521,False,8,7,0,630,1,0,0,0,2
 693342,Martin Achkov,2026,BULP,26462,False,2,2,0,57,0,0,0,0,0
@@ -1251,7 +1258,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 216263,Aymen Souda,2026,BU2,4362,False,13,6,0,408,0,1,0,0,0
 534095,Mehdi Boukassi,2026,TSP,479,False,1,0,0,0,0,0,0,0,0
 534095,Mehdi Boukassi,2026,TS2,479,False,5,0,0,0,0,0,0,0,0
-534095,Mehdi Boukassi,2026,ALG1,42093,False,13,1,0,3,0,0,0,0,0
+534095,Mehdi Boukassi,2026,ALG1,42093,False,14,1,0,3,0,0,0,0,0
 842899,Danylo Polonskyi,2026,ARPO,74661,False,1,0,0,0,0,0,0,0,0
 842899,Danylo Polonskyi,2026,ARM1,74661,False,10,10,0,659,0,2,0,0,1
 1373165,Paolo Tsenov,2026,BU2,9524,False,2,0,0,0,0,0,0,0,0
@@ -1260,7 +1267,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 628052,Martin Petkov,2026,BULP,26462,False,2,1,0,31,1,0,0,0,0
 628052,Martin Petkov,2026,BU1,26462,False,17,16,0,1143,2,1,0,0,2
 706860,Mitchy Ntelo,2026,SCP,370,False,3,3,0,147,1,0,1,1,0
-706860,Mitchy Ntelo,2026,SC1,370,False,18,4,0,182,0,0,1,1,0
+706860,Mitchy Ntelo,2026,SC1,370,False,19,4,0,182,0,0,1,1,0
 706860,Mitchy Ntelo,2026,C2,322,False,3,0,0,0,0,0,0,0,0
 585868,Vladislav Naydenov,2026,BULP,26462,False,2,2,0,104,0,0,0,0,0
 585868,Vladislav Naydenov,2026,BU1,26462,False,17,14,1,849,0,0,0,0,3
@@ -1293,10 +1300,10 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1391951,Borislav Stoichkov,2026,BULP,40416,False,1,1,0,77,0,0,0,0,1
 1391951,Borislav Stoichkov,2026,BU1,40416,False,17,4,0,223,0,0,0,0,1
 1391951,Borislav Stoichkov,2026,19YL,69407,False,2,2,0,163,0,0,0,0,0
-410616,Valon Hamdiu,2026,SCC,8463,False,2,2,0,114,0,0,0,0,1
-410616,Valon Hamdiu,2026,C2,8463,False,16,12,4,795,0,0,7,3,6
 499449,Yoan Baurenski,2026,BULP,40416,False,1,1,0,55,0,0,0,0,1
 499449,Yoan Baurenski,2026,BU1,40416,False,17,15,1,1279,0,2,0,0,6
+410616,Valon Hamdiu,2026,SCC,8463,False,2,2,0,114,0,0,0,0,1
+410616,Valon Hamdiu,2026,C2,8463,False,16,12,4,795,0,0,7,3,6
 1042202,Victor Ochayi,2026,ISR2,46771,False,8,7,0,501,0,0,0,0,0
 1042202,Victor Ochayi,2026,ISPO,46771,False,1,1,0,90,0,0,0,0,0
 877121,Zahari Atanasov,2026,BULP,40416,False,1,0,0,0,0,0,0,0,0

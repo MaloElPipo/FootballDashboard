@@ -11,7 +11,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 488189,Aleksander Iljin,2026,ECLQ,22783,False,4,0,0,0,0,0,0,0,0
 1450428,Moussa Sambe,2026,ESTP,43214,False,1,1,0,90,2,0,0,0,0
 1450428,Moussa Sambe,2026,ECLQ,5771,False,4,1,0,8,0,0,0,0,0
-199000,Rauno Sappinen,2026,ZYP1,1402,False,15,9,0,416,0,0,0,0,0
+199000,Rauno Sappinen,2026,ZYP1,1402,False,15,9,0,415,0,0,0,0,0
 199000,Rauno Sappinen,2026,ECLQ,1002,False,4,4,0,375,0,0,0,0,0
 199000,Rauno Sappinen,2026,CPO1,1402,False,1,0,0,0,0,0,0,0,0
 199000,Rauno Sappinen,2026,CLQ,1002,False,2,2,0,180,1,0,0,0,0
@@ -280,9 +280,6 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 774551,Danyl Mashchenko,2026,ECLQ,22783,False,4,4,0,292,0,0,0,0,0
 1076945,Roko Vukušić,2026,ESTP,22783,False,2,1,0,90,0,0,0,0,0
 1076945,Roko Vukušić,2026,ECLQ,22783,False,4,4,0,360,1,1,0,0,0
-488299,Daniil Sotsugov,2026,FS,28243,True,5,0,0,0,0,0,0,0,0
-488299,Daniil Sotsugov,2026,ESTP,22783,False,2,2,0,106,1,0,0,0,0
-488299,Daniil Sotsugov,2026,ECLQ,22783,False,4,4,0,81,0,0,0,0,0
 781873,Alex Boronilstsikov,2026,ESTP,22783,False,2,0,0,0,0,0,0,0,0
 781873,Alex Boronilstsikov,2026,ECLQ,22783,False,4,2,0,99,0,0,0,0,0
 356715,Uku Korre,2026,ESTP,22783,False,2,2,0,180,0,0,0,0,0
@@ -311,6 +308,9 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 593277,Mihhail Orlov,2026,FS,28243,True,5,0,0,0,0,0,0,0,0
 593277,Mihhail Orlov,2026,ESTP,22783,False,2,1,0,45,1,0,0,0,0
 593277,Mihhail Orlov,2026,ECLQ,22783,False,4,4,0,143,1,0,0,0,0
+488299,Daniil Sotsugov,2026,FS,28243,True,5,0,0,0,0,0,0,0,0
+488299,Daniil Sotsugov,2026,ESTP,22783,False,2,2,0,106,1,0,0,0,0
+488299,Daniil Sotsugov,2026,ECLQ,22783,False,4,4,0,81,0,0,0,0,0
 570907,Daniil Tarassenkov,2026,ESTP,22783,False,2,2,0,119,1,0,0,0,0
 570907,Daniil Tarassenkov,2026,ECLQ,22783,False,4,0,0,0,0,0,0,0,0
 1194113,Enrique Esono,2026,ESTP,22783,False,2,1,0,90,0,0,0,0,0
@@ -339,6 +339,8 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 225003,Edgar Tur,2026,ECLQ,23371,False,6,6,0,472,0,0,0,0,0
 133770,Nikita Baranov,2026,ESTP,23371,False,1,0,0,0,0,0,0,0,0
 133770,Nikita Baranov,2026,ECLQ,23371,False,6,6,0,530,0,0,0,0,1
+1068456,Romet Nigula,2026,ESTP,23371,False,1,0,0,0,0,0,0,0,0
+1068456,Romet Nigula,2026,ECLQ,23371,False,6,2,0,70,0,0,0,0,1
 707986,Kristofer Käit,2026,ESTP,23371,False,1,1,0,90,0,0,0,0,0
 707986,Kristofer Käit,2026,ECLQ,23371,False,2,0,0,0,0,0,0,0,0
 192285,Gerdo Juhkam,2026,ESTP,23371,False,1,0,1,0,0,0,0,0,0
@@ -352,8 +354,6 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 242152,Martin Miller,2026,ECLQ,23371,False,6,6,0,409,0,0,0,0,0
 662328,Daniel Cabral,2026,ESTP,23371,False,1,1,0,90,0,0,0,0,0
 662328,Daniel Cabral,2026,ECLQ,23371,False,6,6,0,289,0,1,2,0,0
-1068456,Romet Nigula,2026,ESTP,23371,False,1,0,0,0,0,0,0,0,0
-1068456,Romet Nigula,2026,ECLQ,23371,False,6,2,0,70,0,0,0,0,1
 1091752,William Gabriel,2026,ESTP,23371,False,1,0,0,0,0,0,0,0,0
 1091752,William Gabriel,2026,ECLQ,23371,False,6,0,0,0,0,0,0,0,0
 574236,Ramon Smirnov,2026,ESTP,23371,False,1,0,0,0,0,0,0,0,0
@@ -597,6 +597,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1105131,Oscar Joost,2026,ESTP,23368,False,3,1,0,90,0,0,0,0,0
 529519,Deivid Andreas,2026,ESTP,23368,False,3,1,0,90,2,0,0,0,0
 125596,Sander Sinilaid,2026,ESTP,23368,False,3,1,0,18,0,0,0,0,0
+1079223,Rasmus Talu,2026,ESTP,23368,False,3,1,0,62,1,0,0,0,0
 1000192,Roland Lukas,2026,ESTP,23368,False,3,3,0,252,1,0,0,0,1
 898461,Markus Leivategija,2026,ESTP,23368,False,3,1,0,72,2,0,0,0,0
 1114829,Rando Tarkmeel,2026,ESTP,23368,False,3,3,0,242,1,0,0,0,0
@@ -604,7 +605,6 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 866857,Taavi Jürisoo,2026,ESTP,23368,False,3,2,0,73,2,0,0,0,0
 711979,Andero Kivi,2026,ESTP,23368,False,3,2,0,118,0,0,0,0,0
 356699,Jevgeni Demidov,2026,ESTP,23368,False,3,2,0,135,2,0,0,0,0
-1079223,Rasmus Talu,2026,ESTP,23368,False,3,1,0,62,1,0,0,0,0
 1296851,Aston Visse,2026,U19Q,25907,True,3,3,0,93,1,1,0,0,0
 1296851,Aston Visse,2026,FS,25907,True,2,1,0,17,1,0,0,0,0
 1296851,Aston Visse,2026,ESTP,23368,False,3,2,0,146,1,0,0,0,0

@@ -15,7 +15,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1301211,Dominik Damjanovic,2026,KR2,456,False,15,3,0,270,0,0,0,0,0
 450290,Antonio Bosec,2026,SLP,21460,False,2,1,0,45,0,0,0,0,0
 450290,Antonio Bosec,2026,SL1,21460,False,18,17,0,1498,2,0,0,0,4
-553905,Kerim Calhanoglu,2026,TRP,2832,False,2,1,0,90,0,1,0,0,0
+553905,Kerim Calhanoglu,2026,TRP,2832,False,3,2,0,180,0,1,0,0,0
 553905,Kerim Calhanoglu,2026,TR1,2832,False,16,13,0,743,1,0,3,2,1
 494849,Dominik Mulac,2026,KR2,26357,False,15,15,0,1298,0,0,0,0,1
 985061,Jakov Gurlica,2026,KRC,11194,False,2,2,0,119,0,0,0,0,1
@@ -36,7 +36,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 945348,Kristijan Cabrajic,2026,FS,11943,True,1,1,0,61,0,0,0,0,0
 510898,Nikita Vlasenko,2026,SLO1,32314,False,12,5,0,386,0,0,3,1,0
 510898,Nikita Vlasenko,2026,SKC,32314,False,2,1,0,90,0,0,0,0,0
-66638,Mario Ticinovic,2026,KRC,1821,False,2,1,0,83,0,0,0,0,0
+66638,Mario Ticinovic,2026,KRC,1821,False,2,2,0,173,0,0,0,0,0
 422986,Halid Sabanovic,2026,BOS1,765,False,18,13,1,716,0,0,0,0,4
 422986,Halid Sabanovic,2026,BIHP,765,False,1,1,0,90,0,0,0,0,0
 362548,Mario Tadic,2026,KRC,10314,False,3,1,0,90,0,0,0,0,0
@@ -63,7 +63,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 205901,Jakov Biljan,2026,FS,21141,True,3,0,0,0,0,0,0,0,0
 1059685,Ivan Ljubicic,2026,OBLC,4900,False,19,16,0,948,0,1,0,0,2
 1059685,Ivan Ljubicic,2026,HEPO,4900,False,1,0,0,0,0,0,0,0,0
-335427,Miran Horvat,2026,KRC,66040,False,2,1,0,90,0,0,0,0,1
+335427,Miran Horvat,2026,KRC,66040,False,2,2,0,168,0,0,0,0,1
 926235,Samuel Koeberlé,2026,FR5H,50669,False,10,6,0,537,0,0,0,0,2
 937973,Lovro Banovec,2026,KRC,2362,False,2,2,0,90,1,0,0,0,1
 937973,Lovro Banovec,2026,KR1,2362,False,18,15,0,1151,4,3,30,9,0
@@ -89,7 +89,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1510012,Dino Jergovic,2026,KRC,456,False,3,1,0,90,0,0,0,0,0
 1510012,Dino Jergovic,2026,KR2,456,False,15,9,0,315,2,1,0,0,0
 375856,Zvonimir Sarlija,2026,QSL,34694,False,10,8,0,625,0,0,2,0,4
-375856,Zvonimir Sarlija,2026,QSCP,34694,False,2,1,0,90,0,0,0,0,0
+375856,Zvonimir Sarlija,2026,QSCP,34694,False,3,1,0,90,0,0,0,0,0
 375856,Zvonimir Sarlija,2026,KR1,447,False,4,0,0,0,0,0,0,0,0
 375856,Zvonimir Sarlija,2026,ELQ,447,False,4,0,0,0,0,0,0,0,0
 375856,Zvonimir Sarlija,2026,ECLQ,447,False,4,0,0,0,0,0,0,0,0
@@ -100,7 +100,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1009487,Lovre Loncar,2026,KR1,2362,False,18,4,0,106,0,0,2,0,0
 1009487,Lovre Loncar,2026,FS,28207,True,4,0,0,0,0,0,0,0,0
 1009487,Lovre Loncar,2026,ELQ,447,False,2,0,0,0,0,0,0,0,0
-398886,Merveil Ndockyt,2026,MAR1,9099,False,9,7,0,464,1,0,0,0,1
+398886,Merveil Ndockyt,2026,MAR1,9099,False,11,8,0,531,1,0,0,0,1
 398886,Merveil Ndockyt,2026,CAFC,9099,False,5,3,0,233,0,1,3,1,0
 398886,Merveil Ndockyt,2026,AFCQ,3702,True,4,4,0,249,0,0,5,1,0
 1071641,Marino Zeravica,2026,KRC,22766,False,2,1,0,74,0,0,0,0,0
@@ -128,7 +128,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1045531,Duje Korac,2026,ECLQ,33783,False,3,1,0,45,0,0,0,0,0
 854382,Mounsef Bakrar,2026,FS,3614,True,1,1,0,61,0,0,0,0,0
 854382,Mounsef Bakrar,2026,EGYP,7,False,1,1,0,75,0,0,0,0,0
-854382,Mounsef Bakrar,2026,EGY1,7,False,11,9,2,500,1,0,16,6,0
+854382,Mounsef Bakrar,2026,EGY1,7,False,13,9,4,500,1,0,16,6,0
 854382,Mounsef Bakrar,2026,EGLC,7,False,2,1,0,1,0,0,0,0,0
 854382,Mounsef Bakrar,2026,CLQ,419,False,1,0,0,0,0,0,0,0,0
 854382,Mounsef Bakrar,2026,CAFC,7,False,5,1,1,90,0,0,0,0,0
@@ -139,16 +139,16 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 892170,Ivan Krstanovic,2026,ELQ,447,False,3,0,0,0,0,0,0,0,0
 892170,Ivan Krstanovic,2026,BOS1,1242,False,18,16,0,1353,0,2,0,0,2
 892170,Ivan Krstanovic,2026,BIHP,1242,False,1,1,0,90,0,0,0,0,0
-1241802,Toni Perajica,2026,KRC,16268,False,1,0,0,0,0,0,0,0,0
+1241802,Toni Perajica,2026,KRC,16268,False,2,1,0,45,0,0,0,0,0
 495629,Hugo Guillamón,2026,ES2,2448,False,19,9,8,305,0,0,1,0,3
 495629,Hugo Guillamón,2026,ELQ,447,False,3,0,0,0,0,0,0,0,0
 495629,Hugo Guillamón,2026,CDR,2448,False,3,3,0,230,0,0,1,1,0
 890469,Harun Sadzak,2026,BIHP,6807,False,1,0,0,0,0,0,0,0,0
 890469,Harun Sadzak,2026,BH2S,6807,False,17,3,0,22,0,0,0,0,0
-1156640,Aleks Stojakovic,2026,KRC,419,False,2,0,0,0,0,0,0,0,0
-1156640,Aleks Stojakovic,2026,KR1,419,False,18,2,0,24,1,0,4,2,0
-1156640,Aleks Stojakovic,2026,EL,419,False,6,0,0,0,0,0,0,0,0
-1156640,Aleks Stojakovic,2026,CLQ,419,False,4,0,0,0,0,0,0,0,0
+1156640,Aleks Stojaković,2026,KRC,419,False,2,0,0,0,0,0,0,0,0
+1156640,Aleks Stojaković,2026,KR1,419,False,18,2,0,24,1,0,4,2,0
+1156640,Aleks Stojaković,2026,EL,419,False,6,0,0,0,0,0,0,0,0
+1156640,Aleks Stojaković,2026,CLQ,419,False,4,0,0,0,0,0,0,0,0
 892185,Bartol Kardum,2026,KRC,24575,False,2,2,0,99,0,0,0,0,0
 892185,Bartol Kardum,2026,KR1,24575,False,18,6,0,79,0,0,4,0,0
 892185,Bartol Kardum,2026,FS,28207,True,4,0,0,0,0,0,0,0,0
@@ -184,7 +184,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1081779,Adrian Hrvojevic,2026,ECLQ,447,False,1,0,0,0,0,0,0,0,0
 1056486,Noa Skoko,2026,KRC,11083,False,2,1,0,45,0,0,0,0,1
 1056486,Noa Skoko,2026,KR1,447,False,1,0,0,0,0,0,0,0,0
-1056486,Noa Skoko,2026,KR1,11083,False,17,16,0,1290,5,0,17,10,0
+1056486,Noa Skoko,2026,KR1,11083,False,16,16,0,1290,5,0,17,10,0
 1056486,Noa Skoko,2026,FS,11943,True,1,0,0,0,0,0,0,0,0
 1056486,Noa Skoko,2026,ELQ,447,False,4,1,0,64,0,0,0,0,0
 1056486,Noa Skoko,2026,ECLQ,447,False,1,0,0,0,0,0,0,0,0
@@ -203,6 +203,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1009499,Zvonimir Josic,2026,KR1,24575,False,1,0,0,0,0,0,0,0,0
 491965,Stjepan Plazonja,2026,SA2L,55761,False,6,4,0,168,0,0,2,0,0
 1277095,Vito Oreskovic,2026,KR1,11083,False,1,0,0,0,0,0,0,0,0
+502130,Filip Hlevnjak,2026,KRC,12794,False,1,1,0,90,0,0,0,0,0
 1284131,Maroje Kostopec,2026,U19Q,17379,True,3,0,0,0,0,0,0,0,0
 1284131,Maroje Kostopec,2026,KRC,10314,False,3,1,0,90,0,0,0,0,0
 1284131,Maroje Kostopec,2026,KR2,10314,False,15,3,0,270,0,0,0,0,1
@@ -218,7 +219,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1024198,Luka Jurak,2026,KR2,12817,False,15,11,1,466,0,0,0,0,3
 723701,Atdhe Mazari,2026,KR1,599,False,2,0,0,0,0,0,0,0,0
 723701,Atdhe Mazari,2026,ECLQ,599,False,2,0,0,0,0,0,0,0,0
-723701,Atdhe Mazari,2026,ALB1,98106,False,17,17,0,1294,6,2,0,0,2
+723701,Atdhe Mazari,2026,ALB1,98106,False,18,18,0,1384,7,2,0,0,2
 658694,Fran Zilinski,2026,KRC,10314,False,3,3,0,201,2,0,0,0,0
 658694,Fran Zilinski,2026,KR2,10314,False,15,14,1,1209,0,0,0,0,5
 1208992,Ante Matic,2026,SL2,12908,False,15,0,0,0,0,0,0,0,0
@@ -229,7 +230,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 909403,Gojko Jelic,2026,BIHP,1014,False,1,1,0,90,0,0,0,0,0
 1045401,Fabijan Sasek,2026,KRC,11060,False,1,1,0,90,0,0,0,0,0
 476755,Mateo Les,2026,SAKC,40079,False,1,0,0,0,0,0,0,0,0
-476755,Mateo Les,2026,SA2L,40079,False,16,16,0,1440,1,1,5,1,2
+476755,Mateo Les,2026,SA2L,40079,False,17,17,0,1530,1,1,6,1,2
 395514,Théo Epailly,2026,KR1,24575,False,2,0,0,0,0,0,0,0,0
 395514,Théo Epailly,2026,FRC,7042,False,1,0,0,0,0,0,0,0,0
 395514,Théo Epailly,2026,FR2,7042,False,14,14,0,896,3,3,22,10,3
@@ -276,11 +277,11 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1412728,Filip Kutlesa,2026,KR1,2362,False,12,2,1,19,0,0,0,0,0
 1412728,Filip Kutlesa,2026,FS,28207,True,4,3,0,135,0,0,0,0,0
 1133011,Andro Sokac,2026,U17Q,21141,True,3,0,0,0,0,0,0,0,0
-1133011,Andro Sokac,2026,KRC,10139,False,1,0,0,0,0,0,0,0,0
+1133011,Andro Sokac,2026,KRC,10139,False,1,1,0,45,0,0,0,0,0
 1133011,Andro Sokac,2026,KR2,11148,False,12,9,0,430,0,0,0,0,1
 1133011,Andro Sokac,2026,KR1,2362,False,3,0,0,0,0,0,0,0,0
 1133011,Andro Sokac,2026,FS,21141,True,3,0,0,0,0,0,0,0,0
-1307080,Jan Katic,2026,KRC,10139,False,2,1,0,90,0,0,0,0,0
+1307080,Jan Katic,2026,KRC,10139,False,2,2,0,180,0,0,0,0,0
 1307080,Jan Katic,2026,KR1,2362,False,3,0,0,0,0,0,0,0,0
 1100938,Georgi Stoyanov,2026,BU2,40678,False,16,12,0,130,0,0,0,0,0
 651766,Dominik Ceko,2026,KR1,11083,False,3,0,0,0,0,0,0,0,0
@@ -310,7 +311,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1121428,Marko Zebic,2026,KRC,11083,False,2,1,0,90,0,0,0,0,0
 1121428,Marko Zebic,2026,KR2,44796,False,3,3,0,270,0,0,0,0,1
 1121428,Marko Zebic,2026,KR1,419,False,4,0,0,0,0,0,0,0,0
-1121428,Marko Zebic,2026,KR1,11083,False,13,9,3,790,1,0,4,2,2
+1121428,Marko Zebic,2026,KR1,11083,False,12,9,2,790,1,0,4,2,2
 1121428,Marko Zebic,2026,FS,11943,True,1,1,0,21,0,0,0,0,0
 1121428,Marko Zebic,2026,CLQ,419,False,6,0,0,0,0,0,0,0,0
 486813,Stanislav Shopov,2026,KR1,327,False,5,0,0,0,0,0,0,0,0
@@ -368,11 +369,11 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1342570,Vito Kovac,2026,KR1,144,False,17,0,0,0,0,0,0,0,0
 1342570,Vito Kovac,2026,FS,17379,True,3,2,0,119,0,0,0,0,0
 1342570,Vito Kovac,2026,ECLQ,144,False,6,0,0,0,0,0,0,0,0
-384568,Stjepan Radeljic,2026,UNLB,3446,True,6,2,0,68,0,0,0,0,0
-384568,Stjepan Radeljic,2026,KRC,419,False,2,1,0,90,0,0,0,0,0
-384568,Stjepan Radeljic,2026,KR1,419,False,18,9,0,798,0,2,9,0,1
-384568,Stjepan Radeljic,2026,EL,419,False,6,2,0,135,0,0,0,0,0
-384568,Stjepan Radeljic,2026,CLQ,419,False,6,1,0,1,0,0,0,0,0
+384568,Stjepan Radeljić,2026,UNLB,3446,True,6,2,0,68,0,0,0,0,0
+384568,Stjepan Radeljić,2026,KRC,419,False,2,1,0,90,0,0,0,0,0
+384568,Stjepan Radeljić,2026,KR1,419,False,18,9,0,798,0,2,9,0,1
+384568,Stjepan Radeljić,2026,EL,419,False,6,2,0,135,0,0,0,0,0
+384568,Stjepan Radeljić,2026,CLQ,419,False,6,1,0,1,0,0,0,0,0
 745248,Ante Orec,2026,KRC,144,False,2,2,0,135,0,0,0,0,0
 745248,Ante Orec,2026,KR1,144,False,18,16,0,1305,0,2,8,3,2
 745248,Ante Orec,2026,ECLQ,144,False,6,6,0,540,0,1,0,0,1
@@ -419,7 +420,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 650966,Samuele Vignato,2026,KR1,144,False,18,13,0,1039,7,1,19,12,1
 650966,Samuele Vignato,2026,ECLQ,144,False,6,2,0,109,0,0,0,0,0
 320859,Dejan Petrovic,2026,MYSP,15817,False,6,1,0,62,0,1,0,0,0
-320859,Dejan Petrovic,2026,MYS1,15817,False,9,7,0,588,0,2,0,0,0
+320859,Dejan Petrovic,2026,MYS1,15817,False,10,8,0,668,0,2,0,0,0
 320859,Dejan Petrovic,2026,ASCC,15817,False,4,0,0,0,0,0,0,0,0
 320859,Dejan Petrovic,2026,ACLE,15817,False,6,6,0,525,0,0,2,2,0
 671538,Alfonso Barco,2026,KRC,144,False,2,1,0,90,1,0,0,0,0
@@ -456,17 +457,16 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 743567,Gabriel Rukavina,2026,POPO,8024,False,2,1,0,59,0,0,0,0,0
 743567,Gabriel Rukavina,2026,PO1,8024,False,11,8,0,226,0,0,3,1,1
 743567,Gabriel Rukavina,2026,KR1,144,False,4,2,0,130,0,0,1,1,0
-743567,Gabriel Rukavina,2026,FS,36543,True,1,0,0,0,0,0,0,0,0
 743567,Gabriel Rukavina,2026,ECLQ,144,False,6,2,0,18,0,0,0,0,0
 464604,Bruno Bogojevic,2026,KRC,24575,False,2,2,0,169,2,0,0,0,0
 464604,Bruno Bogojevic,2026,KR1,24575,False,18,18,0,1463,5,1,33,12,3
-316047,Luka Menalo,2026,IN1L,14105,False,14,14,0,635,6,3,0,0,3
+316047,Luka Menalo,2026,IN1L,14105,False,16,16,0,719,6,3,0,0,3
 316047,Luka Menalo,2026,ASCC,14105,False,4,3,0,187,2,3,0,0,1
 316047,Luka Menalo,2026,ACL2,14105,False,6,5,0,207,2,0,7,5,0
 316047,Luka Menalo,2026,AC2Q,14105,False,1,1,0,64,0,0,0,0,0
 1373497,Cherno Saho,2026,KRC,11083,False,2,2,0,180,1,0,0,0,1
 1373497,Cherno Saho,2026,KR1,144,False,3,0,0,0,0,0,0,0,0
-1373497,Cherno Saho,2026,KR1,11083,False,14,11,0,604,4,1,18,7,2
+1373497,Cherno Saho,2026,KR1,11083,False,13,11,0,604,4,1,18,7,2
 1373497,Cherno Saho,2026,ECLQ,144,False,6,0,0,0,0,0,0,0,0
 522263,Omar Sijaric,2026,UCOL,3900,False,6,3,0,134,0,1,2,0,1
 522263,Omar Sijaric,2026,ECLQ,3900,False,6,0,0,0,0,0,0,0,0
@@ -482,14 +482,14 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 587505,Nikola Cavlina,2026,POPU,30974,False,1,0,0,0,0,0,0,0,0
 587505,Nikola Cavlina,2026,PL34,101472,False,1,1,0,90,0,0,0,0,0
 587505,Nikola Cavlina,2026,PL1,30974,False,18,2,0,180,0,0,0,0,0
-293185,Ivan Nevistic,2026,KRC,419,False,2,0,0,0,0,0,0,0,0
-293185,Ivan Nevistic,2026,KR1,419,False,18,3,0,270,0,0,0,0,0
-293185,Ivan Nevistic,2026,EL,419,False,6,0,0,0,0,0,0,0,0
-293185,Ivan Nevistic,2026,CLQ,419,False,6,3,0,236,0,0,0,0,0
-234187,Ivan Filipovic,2026,KRC,419,False,2,2,0,180,0,0,0,0,0
-234187,Ivan Filipovic,2026,KR1,419,False,18,1,0,90,0,0,0,0,0
-234187,Ivan Filipovic,2026,EL,419,False,6,0,0,0,0,0,0,0,0
-234187,Ivan Filipovic,2026,CLQ,419,False,6,4,1,332,0,0,0,0,0
+293185,Ivan Nevistić,2026,KRC,419,False,2,0,0,0,0,0,0,0,0
+293185,Ivan Nevistić,2026,KR1,419,False,18,3,0,270,0,0,0,0,0
+293185,Ivan Nevistić,2026,EL,419,False,6,0,0,0,0,0,0,0,0
+293185,Ivan Nevistić,2026,CLQ,419,False,6,3,0,236,0,0,0,0,0
+234187,Ivan Filipović,2026,KRC,419,False,2,2,0,180,0,0,0,0,0
+234187,Ivan Filipović,2026,KR1,419,False,18,1,0,90,0,0,0,0,0
+234187,Ivan Filipović,2026,EL,419,False,6,0,0,0,0,0,0,0,0
+234187,Ivan Filipović,2026,CLQ,419,False,6,4,1,332,0,0,0,0,0
 131310,Danijel Zagorac,2026,KRC,419,False,2,0,0,0,0,0,0,0,0
 131310,Danijel Zagorac,2026,KR1,419,False,18,0,0,0,0,0,0,0,0
 131310,Danijel Zagorac,2026,EL,419,False,6,0,0,0,0,0,0,0,0
@@ -528,31 +528,31 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1137274,Leon Jakirović,2026,CL,46,False,3,0,0,0,0,0,0,0,0
 1137274,Leon Jakirović,2026,CIT,46,False,1,0,0,0,0,0,0,0,0
 1137274,Leon Jakirović,2026,CILP,41119,False,1,1,0,11,0,0,0,0,0
-502686,Moris Valincic,2026,KRC,419,False,2,1,0,20,0,0,0,0,0
-502686,Moris Valincic,2026,KR1,419,False,18,16,0,1054,1,0,6,2,2
-502686,Moris Valincic,2026,EL,419,False,6,5,0,321,0,0,0,0,1
-502686,Moris Valincic,2026,CLQ,419,False,6,6,0,556,1,1,5,3,1
+502686,Moris Valinčić,2026,KRC,419,False,2,1,0,20,0,0,0,0,0
+502686,Moris Valinčić,2026,KR1,419,False,18,16,0,1054,1,0,6,2,2
+502686,Moris Valinčić,2026,EL,419,False,6,5,0,321,0,0,0,0,1
+502686,Moris Valinčić,2026,CLQ,419,False,6,6,0,556,1,1,5,3,1
 414956,Bruno Goda,2026,KRC,419,False,2,1,0,90,0,0,0,0,0
 414956,Bruno Goda,2026,KR1,419,False,18,7,0,486,1,0,3,2,0
 414956,Bruno Goda,2026,EL,419,False,6,5,0,302,0,0,1,0,1
 414956,Bruno Goda,2026,CLQ,419,False,6,3,0,181,0,0,1,0,1
-1107315,Noa Mikic,2026,U19Q,17379,True,3,0,0,0,0,0,0,0,0
-1107315,Noa Mikic,2026,PLIC,44796,False,2,2,0,172,0,0,0,0,1
-1107315,Noa Mikic,2026,KRC,419,False,2,1,0,90,0,0,0,0,1
-1107315,Noa Mikic,2026,KR2,44796,False,15,13,1,1053,0,1,0,0,6
-1107315,Noa Mikic,2026,KR1,419,False,18,0,0,0,0,0,0,0,0
-1107315,Noa Mikic,2026,FS,11943,True,1,0,0,0,0,0,0,0,0
-1107315,Noa Mikic,2026,EL,419,False,6,1,0,1,0,0,0,0,0
-1107315,Noa Mikic,2026,CLQ,419,False,6,0,0,0,0,0,0,0,0
-1267602,Borna Orlic,2026,PLIC,44796,False,2,0,0,0,0,0,0,0,0
-1267602,Borna Orlic,2026,KRC,419,False,2,0,0,0,0,0,0,0,0
-1267602,Borna Orlic,2026,KR2,44796,False,15,9,0,738,1,0,0,0,1
-1267602,Borna Orlic,2026,KR1,419,False,18,0,0,0,0,0,0,0,0
-1267602,Borna Orlic,2026,EL,419,False,6,0,0,0,0,0,0,0,0
-1267602,Borna Orlic,2026,CLQ,419,False,6,0,0,0,0,0,0,0,0
+1107315,Noa Mikić,2026,U19Q,17379,True,3,0,0,0,0,0,0,0,0
+1107315,Noa Mikić,2026,PLIC,44796,False,2,2,0,172,0,0,0,0,1
+1107315,Noa Mikić,2026,KRC,419,False,2,1,0,90,0,0,0,0,1
+1107315,Noa Mikić,2026,KR2,44796,False,15,13,1,1053,0,1,0,0,6
+1107315,Noa Mikić,2026,KR1,419,False,18,0,0,0,0,0,0,0,0
+1107315,Noa Mikić,2026,FS,11943,True,1,0,0,0,0,0,0,0,0
+1107315,Noa Mikić,2026,EL,419,False,6,1,0,1,0,0,0,0,0
+1107315,Noa Mikić,2026,CLQ,419,False,6,0,0,0,0,0,0,0,0
+1267602,Borna Orlić,2026,PLIC,44796,False,2,0,0,0,0,0,0,0,0
+1267602,Borna Orlić,2026,KRC,419,False,2,0,0,0,0,0,0,0,0
+1267602,Borna Orlić,2026,KR2,44796,False,15,9,0,738,1,0,0,0,1
+1267602,Borna Orlić,2026,KR1,419,False,18,0,0,0,0,0,0,0,0
+1267602,Borna Orlić,2026,EL,419,False,6,0,0,0,0,0,0,0,0
+1267602,Borna Orlić,2026,CLQ,419,False,6,0,0,0,0,0,0,0,0
 946957,Matija Ruskovacki,2026,KR2,25029,False,15,12,2,1020,1,1,0,0,3
 351816,Ismaël Bennacer,2026,QSL,6297,False,8,5,0,354,0,1,9,1,1
-351816,Ismaël Bennacer,2026,QSCP,6297,False,1,0,0,0,0,0,0,0,0
+351816,Ismaël Bennacer,2026,QSCP,6297,False,3,0,0,0,0,0,0,0,0
 351816,Ismaël Bennacer,2026,ACLE,6297,False,6,1,3,33,0,0,0,0,0
 1464120,Petar Simun Zaja,2026,PLIC,44796,False,2,2,0,180,0,0,0,0,0
 1464120,Petar Simun Zaja,2026,KRC,419,False,1,0,0,0,0,0,0,0,0
@@ -562,35 +562,35 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1464120,Petar Simun Zaja,2026,19YL,50634,False,3,2,0,180,0,0,0,0,1
 287188,Dejan Ljubicic,2026,L1,33,False,14,10,4,702,0,0,6,1,1
 287188,Dejan Ljubicic,2026,DFB,33,False,2,2,0,105,1,0,4,2,0
-665266,Luka Stojković,2026,KRC,419,False,2,1,0,6,0,0,0,0,0
-665266,Luka Stojković,2026,KR1,419,False,18,15,0,1009,4,3,37,10,4
-665266,Luka Stojković,2026,EL,419,False,6,6,0,451,1,1,19,7,1
-665266,Luka Stojković,2026,CLQ,419,False,6,4,2,281,1,1,7,1,0
 398163,Gonzalo Villar,2026,ES1,1531,False,17,15,0,1152,0,1,8,5,4
 398163,Gonzalo Villar,2026,CDR,1531,False,2,1,0,39,0,0,1,0,0
 623825,Marko Soldo,2026,TSP,2311,False,1,1,0,120,0,0,0,0,0
 623825,Marko Soldo,2026,TS1,2311,False,18,18,0,1139,2,1,17,9,2
+665266,Luka Stojković,2026,KRC,419,False,2,1,0,6,0,0,0,0,0
+665266,Luka Stojković,2026,KR1,419,False,18,15,0,1009,4,3,37,10,4
+665266,Luka Stojković,2026,EL,419,False,6,6,0,451,1,1,19,7,1
+665266,Luka Stojković,2026,CLQ,419,False,6,4,2,281,1,1,7,1,0
 149829,Miha Zajc,2026,KRC,419,False,2,1,0,27,0,0,0,0,0
 149829,Miha Zajc,2026,KR1,419,False,18,14,0,749,3,0,20,10,1
 149829,Miha Zajc,2026,EL,419,False,6,1,0,66,0,0,0,0,0
 149829,Miha Zajc,2026,CLQ,419,False,6,5,0,396,2,0,12,3,2
-227035,Josip Misic,2026,UNLA,3556,True,6,3,0,180,0,0,1,0,1
-227035,Josip Misic,2026,KRC,419,False,2,0,1,0,0,0,0,0,0
-227035,Josip Misic,2026,KR1,419,False,18,16,1,1307,0,2,13,3,2
-227035,Josip Misic,2026,EL,419,False,6,6,0,453,0,0,5,1,1
-227035,Josip Misic,2026,CLQ,419,False,6,6,0,570,1,2,6,0,1
-339584,Robert Mudrazija,2026,KRC,419,False,2,2,0,93,0,0,0,0,0
-339584,Robert Mudrazija,2026,KR1,419,False,18,3,0,67,1,1,3,3,0
-339584,Robert Mudrazija,2026,EL,419,False,6,0,0,0,0,0,0,0,0
-339584,Robert Mudrazija,2026,CLQ,419,False,6,2,0,30,0,0,0,0,0
-1009603,Sven Sunta,2026,U19Q,21142,True,3,0,0,0,0,0,0,0,0
-1009603,Sven Sunta,2026,PLIC,44796,False,2,2,0,101,0,0,0,0,0
-1009603,Sven Sunta,2026,KRC,419,False,2,0,0,0,0,0,0,0,0
-1009603,Sven Sunta,2026,KR2,44796,False,14,13,0,897,2,4,0,0,1
-1009603,Sven Sunta,2026,KR1,419,False,18,2,0,26,0,0,1,1,0
-1009603,Sven Sunta,2026,FS,53687,True,1,0,0,0,0,0,0,0,0
-1009603,Sven Sunta,2026,EL,419,False,6,0,0,0,0,0,0,0,0
-1009603,Sven Sunta,2026,CLQ,419,False,6,0,0,0,0,0,0,0,0
+227035,Josip Mišić,2026,UNLA,3556,True,6,3,0,180,0,0,1,0,1
+227035,Josip Mišić,2026,KRC,419,False,2,0,1,0,0,0,0,0,0
+227035,Josip Mišić,2026,KR1,419,False,18,16,1,1307,0,2,13,3,2
+227035,Josip Mišić,2026,EL,419,False,6,6,0,453,0,0,5,1,1
+227035,Josip Mišić,2026,CLQ,419,False,6,6,0,570,1,2,6,0,1
+339584,Robert Mudražija,2026,KRC,419,False,2,2,0,93,0,0,0,0,0
+339584,Robert Mudražija,2026,KR1,419,False,18,3,0,67,1,1,3,3,0
+339584,Robert Mudražija,2026,EL,419,False,6,0,0,0,0,0,0,0,0
+339584,Robert Mudražija,2026,CLQ,419,False,6,2,0,30,0,0,0,0,0
+1009603,Sven Šunta,2026,U19Q,21142,True,3,0,0,0,0,0,0,0,0
+1009603,Sven Šunta,2026,PLIC,44796,False,2,2,0,101,0,0,0,0,0
+1009603,Sven Šunta,2026,KRC,419,False,2,0,0,0,0,0,0,0,0
+1009603,Sven Šunta,2026,KR2,44796,False,14,13,0,897,2,4,0,0,1
+1009603,Sven Šunta,2026,KR1,419,False,18,2,0,26,0,0,1,1,0
+1009603,Sven Šunta,2026,FS,53687,True,1,0,0,0,0,0,0,0,0
+1009603,Sven Šunta,2026,EL,419,False,6,0,0,0,0,0,0,0,0
+1009603,Sven Šunta,2026,CLQ,419,False,6,0,0,0,0,0,0,0,0
 357778,Sandro Kulenović,2026,IT1,416,False,16,9,0,199,2,0,5,3,0
 357778,Sandro Kulenović,2026,CIT,416,False,2,2,0,68,0,0,1,0,1
 604327,Gabriel Vidović,2026,L1,127,False,14,13,1,826,1,1,12,4,0
@@ -612,19 +612,18 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 665275,Mateo Lisica,2026,EL,419,False,6,3,0,213,0,0,2,0,0
 665275,Mateo Lisica,2026,CLQ,419,False,6,6,0,378,2,0,7,1,1
 1134201,Cardoso Varela,2026,U19Q,16372,True,3,0,0,0,0,0,0,0,0
-1134201,Cardoso Varela,2026,PO2,10331,False,13,5,0,182,0,0,0,0,0
+1134201,Cardoso Varela,2026,PO2,10331,False,15,5,0,182,0,0,0,0,0
 1134201,Cardoso Varela,2026,PLIC,10331,False,2,1,0,70,0,0,0,0,0
 1134201,Cardoso Varela,2026,FS,16372,True,3,3,0,96,0,0,0,0,0
 1134201,Cardoso Varela,2026,19YL,41588,False,6,6,0,181,0,0,4,0,2
-927306,Fran Topic,2026,KRC,419,False,2,1,0,33,0,0,0,0,0
-927306,Fran Topic,2026,KR1,419,False,18,12,0,466,4,1,19,9,3
-927306,Fran Topic,2026,FS,11943,True,1,1,0,90,2,0,3,2,0
-927306,Fran Topic,2026,EL,419,False,6,0,0,0,0,0,0,0,0
-927306,Fran Topic,2026,CLQ,419,False,6,5,0,128,0,2,3,0,1
+927306,Fran Topić,2026,KRC,419,False,2,1,0,33,0,0,0,0,0
+927306,Fran Topić,2026,KR1,419,False,18,12,0,466,4,1,19,9,3
+927306,Fran Topić,2026,FS,11943,True,1,1,0,90,2,0,3,2,0
+927306,Fran Topić,2026,EL,419,False,6,0,0,0,0,0,0,0,0
+927306,Fran Topić,2026,CLQ,419,False,6,5,0,128,0,2,3,0,1
 833313,Toni Silic,2026,UCOL,447,False,6,5,0,450,0,0,0,0,0
 833313,Toni Silic,2026,KRC,447,False,2,0,0,0,0,0,0,0,0
-833313,Toni Silic,2026,KR1,447,False,18,17,0,1530,0,0,0,0,2
-833313,Toni Silic,2026,FS,36543,True,1,0,0,0,0,0,0,0,0
+833313,Toni Silic,2026,KR1,447,False,17,17,0,1530,0,0,0,0,2
 833313,Toni Silic,2026,FS,11943,True,1,1,0,90,0,0,0,0,0
 833313,Toni Silic,2026,ELQ,447,False,4,4,0,390,0,0,0,0,0
 833313,Toni Silic,2026,ECLQ,447,False,4,4,0,390,0,0,0,0,0
@@ -646,11 +645,11 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 86635,Dante Stipica,2026,ELQ,447,False,4,0,0,0,0,0,0,0,0
 86635,Dante Stipica,2026,ECLQ,447,False,4,0,0,0,0,0,0,0,0
 1300966,Branimir Mlacic,2026,IT1,410,False,2,0,0,0,0,0,0,0,0
-1300966,Branimir Mlacic,2026,GB2,1010,False,19,15,0,957,0,0,8,2,3
+1300966,Branimir Mlacic,2026,GB2,1010,False,20,16,0,1047,0,0,8,2,4
 1300966,Branimir Mlacic,2026,FS,28207,True,4,0,0,0,0,0,0,0,0
 1300966,Branimir Mlacic,2026,FS,11943,True,1,1,0,90,0,1,0,0,0
 1300966,Branimir Mlacic,2026,CIT,410,False,1,0,0,0,0,0,0,0,0
-1071990,Ivan Pocrnjic,2026,KRC,1821,False,1,1,0,120,0,0,0,0,0
+1071990,Ivan Pocrnjic,2026,KRC,1821,False,2,1,0,120,0,0,0,0,0
 921553,Šimun Hrgović,2026,UNLA,3556,True,2,0,0,0,0,0,0,0,0
 921553,Šimun Hrgović,2026,UCOL,447,False,6,6,0,530,0,0,5,0,0
 921553,Šimun Hrgović,2026,KRC,447,False,2,0,0,0,0,0,0,0,0
@@ -698,7 +697,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1411272,Roko Gabric,2026,ELQ,447,False,4,0,0,0,0,0,0,0,0
 1411272,Roko Gabric,2026,ECLQ,447,False,4,0,0,0,0,0,0,0,0
 1268852,Mateo Cupic,2026,U19Q,17379,True,3,2,0,70,0,0,0,0,1
-1268852,Mateo Cupic,2026,KRC,1821,False,1,1,0,120,0,0,0,0,1
+1268852,Mateo Cupic,2026,KRC,1821,False,2,2,0,177,0,0,0,0,1
 1268852,Mateo Cupic,2026,FS,17379,True,3,3,0,125,0,0,0,0,0
 1587317,Raymond Anthony,2026,UCOL,447,False,6,0,0,0,0,0,0,0,0
 1587317,Raymond Anthony,2026,KRC,447,False,2,1,0,19,0,0,0,0,0
@@ -714,7 +713,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1045375,Niko Sigur,2026,ECLQ,447,False,4,4,0,244,0,0,0,0,1
 1045375,Niko Sigur,2026,CNNF,3510,True,2,2,0,180,0,0,0,0,1
 887816,Rokas Pukstas,2026,KR1,447,False,4,3,0,270,2,1,11,6,0
-887816,Rokas Pukstas,2026,GB2,641,False,19,1,14,6,0,0,0,0,0
+887816,Rokas Pukstas,2026,GB2,641,False,20,1,15,6,0,0,0,0,0
 887816,Rokas Pukstas,2026,ELQ,447,False,4,4,0,390,0,0,0,0,1
 887816,Rokas Pukstas,2026,ECLQ,447,False,4,3,0,288,2,0,2,1,2
 887816,Rokas Pukstas,2026,CGB,641,False,1,1,0,6,0,0,2,0,0
@@ -772,8 +771,8 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 693906,Abdoulie Sanyang,2026,AFCQ,6186,True,4,4,0,139,0,0,3,1,0
 892179,Dominik Babic,2026,UCOL,447,False,6,0,0,0,0,0,0,0,0
 892179,Dominik Babic,2026,KRC,447,False,2,0,0,0,0,0,0,0,0
-892179,Dominik Babic,2026,KRC,1821,False,1,1,0,83,1,0,0,0,0
-892179,Dominik Babic,2026,KR1,447,False,18,0,0,0,0,0,0,0,0
+892179,Dominik Babic,2026,KRC,1821,False,2,2,0,128,1,0,0,0,1
+892179,Dominik Babic,2026,KR1,447,False,17,0,0,0,0,0,0,0,0
 892179,Dominik Babic,2026,ELQ,447,False,4,0,0,0,0,0,0,0,0
 892179,Dominik Babic,2026,ECLQ,447,False,4,0,0,0,0,0,0,0,0
 1506539,Peter Nnaemeka Ugwuodo,2026,UCOL,447,False,6,1,0,2,0,0,0,0,0
@@ -869,11 +868,12 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 371004,Matej Vuk,2026,KR1,599,False,18,13,0,470,0,4,10,3,0
 371004,Matej Vuk,2026,ECLQ,599,False,2,2,0,74,0,0,0,0,0
 446996,Ivan Mamut,2026,KR1,599,False,6,5,0,404,2,2,11,4,0
-446996,Ivan Mamut,2026,IN1L,14107,False,14,14,0,411,4,0,0,0,2
+446996,Ivan Mamut,2026,IN1L,14107,False,16,16,0,464,6,0,0,0,2
 446996,Ivan Mamut,2026,ILC3,14107,False,2,0,0,0,0,0,0,0,0
 446996,Ivan Mamut,2026,ECLQ,599,False,2,2,0,121,1,0,0,0,1
 530115,Rüfat Abdullazada,2026,UNLD,8605,True,4,3,0,104,0,0,4,0,0
 530115,Rüfat Abdullazada,2026,ISR1,6028,False,15,15,0,852,1,0,20,5,2
+530115,Rüfat Abdullazada,2026,ISPO,6028,False,1,1,0,70,0,0,0,0,0
 530115,Rüfat Abdullazada,2026,FS,8605,True,2,0,0,0,0,0,0,0,0
 465593,Stipe Juric,2026,KRC,599,False,2,1,0,90,2,0,0,0,0
 465593,Stipe Juric,2026,KR1,599,False,18,5,0,203,0,1,3,0,1
@@ -886,11 +886,11 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1522139,Filipe Jose Quissequel,2026,KR1,599,False,18,0,0,0,0,0,0,0,0
 1522139,Filipe Jose Quissequel,2026,ECLQ,599,False,2,0,0,0,0,0,0,0,0
 663899,Franko Kolic,2026,KRC,999,False,2,0,0,0,0,0,0,0,0
-663899,Franko Kolic,2026,KR1,999,False,18,17,0,1530,0,0,0,0,0
+663899,Franko Kolic,2026,KR1,999,False,17,17,0,1530,0,0,0,0,0
 830280,Jan Paus-Kunst,2026,KRC,999,False,2,2,0,180,0,0,0,0,0
-830280,Jan Paus-Kunst,2026,KR1,999,False,18,0,0,0,0,0,0,0,0
+830280,Jan Paus-Kunst,2026,KR1,999,False,17,0,0,0,0,0,0,0,0
 1357760,Roko Banovac,2026,KRC,999,False,1,0,0,0,0,0,0,0,0
-1357760,Roko Banovac,2026,KR1,999,False,11,0,0,0,0,0,0,0,0
+1357760,Roko Banovac,2026,KR1,999,False,10,0,0,0,0,0,0,0,0
 1357760,Roko Banovac,2026,FS,28207,True,4,2,0,90,0,0,0,0,0
 581326,Ville Koski,2026,UNLC,3443,True,6,4,1,270,0,0,1,1,0
 581326,Ville Koski,2026,ES1,1108,False,17,17,0,1449,1,0,4,2,1
@@ -898,48 +898,48 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1317438,Petar Nemet,2026,19YL,50634,False,4,4,0,289,0,0,0,0,0
 1137273,Raul Kumar,2026,U19Q,17379,True,6,6,0,494,1,0,0,0,0
 1137273,Raul Kumar,2026,KRC,999,False,2,1,0,56,0,0,0,0,0
-1137273,Raul Kumar,2026,KR1,999,False,18,15,0,1061,1,0,9,5,1
+1137273,Raul Kumar,2026,KR1,999,False,17,15,0,1061,1,0,9,5,1
 1137273,Raul Kumar,2026,FS,17379,True,3,0,0,0,0,0,0,0,0
 1083702,Niko Sepic,2026,KRC,999,False,2,1,0,15,0,0,0,0,0
-1083702,Niko Sepic,2026,KR1,999,False,18,17,0,1493,0,1,20,6,1
+1083702,Niko Sepic,2026,KR1,999,False,17,17,0,1493,0,1,20,6,1
 1083702,Niko Sepic,2026,FS,11943,True,1,1,0,29,0,0,0,0,0
 318829,Advan Kadusic,2026,KRC,999,False,2,2,0,171,0,0,0,0,0
-318829,Advan Kadusic,2026,KR1,999,False,18,8,0,141,0,0,0,0,0
+318829,Advan Kadusic,2026,KR1,999,False,17,8,0,141,0,0,0,0,0
 1132953,Jovan Ivanisevic,2026,FS,3510,True,3,2,0,54,0,0,0,0,0
 1132953,Jovan Ivanisevic,2026,ECLQ,282,False,2,0,0,0,0,0,0,0,0
 1132953,Jovan Ivanisevic,2026,CNNF,3510,True,2,1,0,45,0,0,0,0,0
 1132953,Jovan Ivanisevic,2026,BOS1,282,False,18,12,1,1042,0,0,0,0,4
 1132953,Jovan Ivanisevic,2026,BIHP,282,False,1,1,0,45,0,0,0,0,0
 939479,Mohamed Nasraoui,2026,KRC,999,False,2,1,0,90,0,0,0,0,0
-939479,Mohamed Nasraoui,2026,KR1,999,False,18,14,0,1130,1,1,7,4,0
+939479,Mohamed Nasraoui,2026,KR1,999,False,17,14,0,1130,1,1,7,4,0
 939479,Mohamed Nasraoui,2026,AFCQ,3670,True,2,1,0,83,0,0,1,0,0
 891575,Filip Taraba,2026,KRC,11083,False,2,1,0,90,0,0,0,0,0
 891575,Filip Taraba,2026,KR1,999,False,5,1,0,1,0,0,0,0,0
-891575,Filip Taraba,2026,KR1,11083,False,13,11,0,405,0,1,0,0,1
+891575,Filip Taraba,2026,KR1,11083,False,12,11,0,405,0,1,0,0,1
 891575,Filip Taraba,2026,FS,11941,True,1,1,0,88,0,0,0,0,0
 807247,Samuli Miettinen,2026,UNLC,3443,True,4,3,0,270,0,0,2,0,1
 807247,Samuli Miettinen,2026,KRC,999,False,2,1,0,34,0,0,0,0,0
-807247,Samuli Miettinen,2026,KR1,999,False,18,9,0,723,0,0,2,1,1
+807247,Samuli Miettinen,2026,KR1,999,False,17,9,0,723,0,0,2,1,1
 708534,Alejandro Jay,2026,E3G1,46854,False,17,16,0,985,1,1,5,2,2
 981083,Rene Hrvatin,2026,KRC,999,False,2,0,0,0,0,0,0,0,0
-981083,Rene Hrvatin,2026,KR1,999,False,18,17,0,1379,0,0,10,0,2
+981083,Rene Hrvatin,2026,KR1,999,False,17,17,0,1379,0,0,10,0,2
 1450840,Ante Gagula,2026,KR2,11148,False,14,11,0,806,0,0,0,0,1
 1400025,Mutari Momoh,2026,KRC,999,False,2,2,0,180,0,0,0,0,1
-1400025,Mutari Momoh,2026,KR1,999,False,18,5,0,188,0,0,0,0,1
-341300,Stjepan Loncar,2026,IN1L,14107,False,15,15,0,1188,3,3,0,0,2
+1400025,Mutari Momoh,2026,KR1,999,False,17,5,0,188,0,0,0,0,1
+341300,Stjepan Loncar,2026,IN1L,14107,False,17,17,0,1333,3,4,0,0,2
 341300,Stjepan Loncar,2026,ILC3,14107,False,2,0,0,0,0,0,0,0,0
 1199576,Dukan Ahmeti,2026,KRC,999,False,2,2,0,120,0,0,0,0,1
-1199576,Dukan Ahmeti,2026,KR1,999,False,18,17,0,1083,3,5,24,9,3
+1199576,Dukan Ahmeti,2026,KR1,999,False,17,17,0,1083,3,5,24,9,3
 945489,Antonio Mauric,2026,KRC,999,False,2,1,1,69,0,0,0,0,0
-945489,Antonio Mauric,2026,KR1,999,False,18,9,9,390,1,0,4,2,1
+945489,Antonio Mauric,2026,KR1,999,False,17,9,8,390,1,0,4,2,1
 160506,Josip Radošević,2026,KRC,999,False,2,0,0,0,0,0,0,0,0
-160506,Josip Radošević,2026,KR1,999,False,18,0,0,0,0,0,0,0,0
+160506,Josip Radošević,2026,KR1,999,False,17,0,0,0,0,0,0,0,0
 171159,Leo Stulac,2026,SLP,433,False,1,1,0,90,0,0,0,0,0
 171159,Leo Stulac,2026,SL1,433,False,18,8,0,261,0,0,0,0,1
 171159,Leo Stulac,2026,ECLQ,433,False,2,0,0,0,0,0,0,0,0
 708879,Logi Hrafn Róbertsson,2026,SEC,3622,False,1,0,0,0,0,0,0,0,0
 1074967,Gustavo Albarracín,2026,KRC,999,False,2,1,0,65,0,0,0,0,0
-1074967,Gustavo Albarracín,2026,KR1,999,False,18,16,0,1221,0,0,5,1,3
+1074967,Gustavo Albarracín,2026,KR1,999,False,17,16,0,1221,0,0,5,1,3
 982370,Marin Zgomba,2026,WRPO,17959,False,2,2,0,111,1,0,0,0,1
 1129903,Salim Fago Lawal,2026,TSP,941,False,2,1,0,55,0,1,0,0,0
 1129903,Salim Fago Lawal,2026,TS1,941,False,17,7,0,216,0,0,3,0,0
@@ -947,17 +947,17 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1129903,Salim Fago Lawal,2026,EL,941,False,6,3,0,87,0,0,2,0,0
 1129903,Salim Fago Lawal,2026,CZ3C,8751,False,1,1,0,78,0,0,0,0,0
 422941,Emil Frederiksen,2026,KRC,999,False,2,0,0,0,0,0,0,0,0
-422941,Emil Frederiksen,2026,KR1,999,False,18,17,0,1494,12,6,52,25,0
+422941,Emil Frederiksen,2026,KR1,999,False,17,17,0,1494,12,6,52,25,0
 1050373,Allen Obando,2026,POPO,982,False,1,1,0,23,0,0,0,0,0
 1050373,Allen Obando,2026,PO1,982,False,14,11,0,292,1,0,8,5,0
 1454692,Nik Škafar Žužić,2026,U19Q,17379,True,3,3,0,136,0,2,0,0,0
 1454692,Nik Škafar Žužić,2026,KRC,999,False,2,1,0,64,0,0,0,0,0
-1454692,Nik Škafar Žužić,2026,KR1,999,False,18,16,0,960,4,5,21,9,0
+1454692,Nik Škafar Žužić,2026,KR1,999,False,17,16,0,960,4,5,21,9,0
 1454692,Nik Škafar Žužić,2026,FS,28207,True,3,3,0,158,0,0,0,0,0
 663897,Vinko Rozic,2026,KRC,999,False,2,2,0,60,1,0,0,0,0
-663897,Vinko Rozic,2026,KR1,999,False,18,11,0,355,0,0,6,3,1
+663897,Vinko Rozic,2026,KR1,999,False,17,11,0,355,0,0,6,3,1
 393825,Silvio Gorican,2026,KRC,999,False,2,2,0,111,0,0,0,0,0
-393825,Silvio Gorican,2026,KR1,999,False,18,4,0,54,0,0,2,2,0
+393825,Silvio Gorican,2026,KR1,999,False,17,4,0,54,0,0,2,2,0
 687267,Saydou Bangura,2026,SLP,21460,False,2,2,0,108,1,0,0,0,0
 687267,Saydou Bangura,2026,SL1,21460,False,13,12,0,454,1,1,0,0,5
 687267,Saydou Bangura,2026,KR1,999,False,3,0,0,0,0,0,0,0,0
@@ -965,10 +965,10 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1129893,Charles Adah Agada,2026,KR2,9554,False,15,12,3,832,3,2,0,0,4
 1129893,Charles Adah Agada,2026,KR1,999,False,1,0,0,0,0,0,0,0,0
 1137125,Stipe Ukich,2026,KRC,999,False,2,2,0,159,1,0,0,0,1
-1137125,Stipe Ukich,2026,KR1,999,False,18,9,0,200,0,0,3,1,3
+1137125,Stipe Ukich,2026,KR1,999,False,17,9,0,200,0,0,3,1,3
 1137125,Stipe Ukich,2026,FS,9171,True,4,3,0,46,0,0,0,0,0
 1174877,Dominik Celija,2026,KRC,999,False,2,2,0,165,0,0,0,0,0
-1174877,Dominik Celija,2026,KR1,999,False,18,5,0,69,0,0,3,1,0
+1174877,Dominik Celija,2026,KR1,999,False,17,5,0,69,0,0,3,1,0
 1464866,Baba Yatera,2026,KR1,999,False,1,0,0,0,0,0,0,0,0
 855614,Mody Boune,2026,SL1,433,False,5,3,0,178,0,0,0,0,0
 255322,Josip Posavec,2026,KRC,11194,False,2,0,0,0,0,0,0,0,0
@@ -987,7 +987,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 528211,Tino Jukić,2026,KR1,11194,False,4,3,0,270,0,0,3,0,1
 46560,Krunoslav Hendija,2026,KRC,11194,False,2,0,0,0,0,0,0,0,0
 46560,Krunoslav Hendija,2026,KR1,11194,False,18,0,0,0,0,0,0,0,0
-90725,Denis Kolinger,2026,IN1L,14107,False,15,13,2,1170,2,2,0,0,8
+90725,Denis Kolinger,2026,IN1L,14107,False,17,15,2,1350,3,2,0,0,8
 90725,Denis Kolinger,2026,ILC3,14107,False,2,0,0,0,0,0,0,0,0
 465565,Dimitrije Kamenovic,2026,KR1,11194,False,1,0,0,0,0,0,0,0,0
 1009494,Ante Utrobicic,2026,KRC,11194,False,2,0,0,0,0,0,0,0,0
@@ -1042,7 +1042,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 892172,Duje Reic,2026,KRC,11194,False,2,1,0,45,1,0,0,0,0
 892172,Duje Reic,2026,KR1,11194,False,18,1,1,23,0,0,0,0,0
 892172,Duje Reic,2026,FS,28207,True,4,0,0,0,0,0,0,0,0
-1142382,Ibrahim Sabra,2026,TRP,1467,False,1,0,0,0,0,0,0,0,0
+1142382,Ibrahim Sabra,2026,TRP,1467,False,2,1,0,18,0,0,0,0,0
 1142382,Ibrahim Sabra,2026,TR1,1467,False,16,0,16,0,0,0,0,0,0
 747417,Dusan Vukovic,2026,UNLC,11953,True,6,5,0,121,0,0,2,0,0
 747417,Dusan Vukovic,2026,KRC,11194,False,2,1,0,17,0,0,0,0,0
@@ -1069,11 +1069,11 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1071989,Matej Grahovac,2026,KRC,22766,False,2,0,0,0,0,0,0,0,0
 1071989,Matej Grahovac,2026,KR2,22766,False,15,15,0,1350,0,1,0,0,0
 1071989,Matej Grahovac,2026,FS,17379,True,3,2,0,151,0,0,0,0,0
-570721,Roko Jurišić,2026,POPO,1465,False,2,2,0,159,0,0,0,0,0
-570721,Roko Jurišić,2026,PO1,1465,False,9,5,0,373,0,0,2,0,0
-570721,Roko Jurišić,2026,KR1,327,False,5,5,0,406,0,1,2,0,0
 370999,Luka Jelenic,2026,KRC,327,False,1,1,0,45,0,0,0,0,1
 370999,Luka Jelenic,2026,KR1,327,False,18,14,1,1170,0,0,8,1,4
+570721,Roko Jurišić,2026,POPO,1465,False,2,2,0,159,0,0,0,0,0
+570721,Roko Jurišić,2026,PO1,1465,False,10,5,0,373,0,0,2,0,0
+570721,Roko Jurišić,2026,KR1,327,False,5,5,0,406,0,1,2,0,0
 623119,Styopa Mkrtchyan,2026,UNLC,6219,True,6,2,1,172,0,0,2,0,0
 623119,Styopa Mkrtchyan,2026,L2,4,False,16,6,6,262,1,0,2,1,0
 623119,Styopa Mkrtchyan,2026,DFB,4,False,2,0,1,0,0,0,0,0,0
@@ -1109,26 +1109,25 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 371000,David Colina,2026,PL1,168,False,18,14,1,898,0,0,7,0,4
 946959,Luka Vrbancic,2026,KRC,327,False,1,0,0,0,0,0,0,0,0
 946959,Luka Vrbancic,2026,KR1,327,False,18,15,2,1244,2,1,12,3,1
-510241,Tonio Teklic,2026,TRP,68377,False,1,0,0,0,0,0,0,0,0
-510241,Tonio Teklic,2026,TR2,68377,False,19,18,1,1169,4,3,22,6,5
-510241,Tonio Teklic,2026,PL1,88,False,2,0,0,0,0,0,0,0,0
 461657,Oleksandr Petrusenko,2026,KRC,327,False,1,1,0,90,0,0,0,0,0
 461657,Oleksandr Petrusenko,2026,KR1,327,False,18,10,0,488,0,0,1,0,3
+510241,Tonio Teklic,2026,TRP,68377,False,1,0,0,0,0,0,0,0,0
+510241,Tonio Teklic,2026,TR2,68377,False,19,18,1,1175,4,4,23,6,5
+510241,Tonio Teklic,2026,PL1,88,False,2,0,0,0,0,0,0,0,0
 1468844,Jona Jezic,2026,U19Q,17379,True,3,1,0,21,0,0,0,0,0
 1468844,Jona Jezic,2026,KRC,327,False,1,0,0,0,0,0,0,0,0
 1468844,Jona Jezic,2026,KR1,327,False,18,9,8,461,2,1,0,0,2
 1468844,Jona Jezic,2026,FS,17379,True,1,1,0,67,0,0,0,0,0
 895515,Simun Mikolcic,2026,KRC,327,False,1,1,0,16,0,0,0,0,1
 895515,Simun Mikolcic,2026,KR1,327,False,18,9,8,418,1,0,13,5,2
-895515,Simun Mikolcic,2026,FS,36543,True,1,0,1,0,0,0,0,0,0
 1207178,Fran Pecek,2026,KRC,9554,False,2,2,0,121,0,0,0,0,0
 1207178,Fran Pecek,2026,KR2,9554,False,15,11,2,639,0,0,0,0,2
 1271373,Niko Farkas,2026,KRC,327,False,1,1,0,90,1,0,0,0,0
 1271373,Niko Farkas,2026,KR1,327,False,18,11,0,574,1,2,7,3,4
-797824,Nail Omerovic,2026,UNLB,3446,True,4,0,0,0,0,0,0,0,0
-797824,Nail Omerovic,2026,POPO,1465,False,2,1,0,120,0,0,0,0,0
-797824,Nail Omerovic,2026,PO1,1465,False,9,6,0,277,0,0,9,2,1
-797824,Nail Omerovic,2026,KR1,327,False,5,5,0,390,5,0,25,12,0
+797824,Nail Omerović,2026,UNLB,3446,True,4,0,0,0,0,0,0,0,0
+797824,Nail Omerović,2026,POPO,1465,False,2,1,0,120,0,0,0,0,0
+797824,Nail Omerović,2026,PO1,1465,False,10,6,0,277,0,0,9,2,1
+797824,Nail Omerović,2026,KR1,327,False,5,5,0,390,5,0,25,12,0
 1468849,Jakov Dedic,2026,U17Q,21141,True,3,0,3,0,0,0,0,0,0
 1468849,Jakov Dedic,2026,L3,983,False,18,13,4,780,3,0,0,0,1
 1468849,Jakov Dedic,2026,FS,28207,True,4,4,0,180,2,0,0,0,0
@@ -1231,20 +1230,20 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 442192,Matija Jesenovic,2026,KR1,2362,False,18,0,0,0,0,0,0,0,0
 76254,Ivan Covic,2026,KRC,2362,False,2,1,0,90,0,0,0,0,0
 76254,Ivan Covic,2026,KR1,2362,False,17,7,0,630,0,0,0,0,0
-1123887,Teo Kolar,2026,U17Q,21141,True,3,0,0,0,0,0,0,0,0
-1123887,Teo Kolar,2026,KRC,2362,False,2,0,0,0,0,0,0,0,0
-1123887,Teo Kolar,2026,KRC,10139,False,1,1,0,90,0,0,0,0,0
-1123887,Teo Kolar,2026,KR1,2362,False,18,0,0,0,0,0,0,0,0
-1123887,Teo Kolar,2026,FS,21141,True,3,0,0,0,0,0,0,0,0
 912881,Maj Pavli,2026,KRC,2362,False,2,0,0,0,0,0,0,0,0
 912881,Maj Pavli,2026,KR1,2362,False,18,1,0,90,0,0,0,0,0
+1123887,Teo Kolar,2026,U17Q,21141,True,3,0,0,0,0,0,0,0,0
+1123887,Teo Kolar,2026,KRC,2362,False,2,0,0,0,0,0,0,0,0
+1123887,Teo Kolar,2026,KRC,10139,False,2,2,0,180,0,0,0,0,0
+1123887,Teo Kolar,2026,KR1,2362,False,17,0,0,0,0,0,0,0,0
+1123887,Teo Kolar,2026,FS,21141,True,3,0,0,0,0,0,0,0,0
 258898,Dominik Kovacic,2026,KRC,2362,False,2,2,0,135,0,0,0,0,0
 258898,Dominik Kovacic,2026,KR1,2362,False,18,14,1,1217,1,0,4,1,3
 987719,Filip Kruselj,2026,KRC,2362,False,2,1,0,90,0,0,0,0,0
 987719,Filip Kruselj,2026,KR1,2362,False,18,14,0,1231,0,1,5,0,0
 987719,Filip Kruselj,2026,FS,11943,True,1,0,0,0,0,0,0,0,0
 584936,Filip Jovic,2026,VPO1,81614,False,1,0,0,0,0,0,0,0,0
-584936,Filip Jovic,2026,VIE1,81614,False,12,10,2,886,1,0,0,0,1
+584936,Filip Jovic,2026,VIE1,81614,False,13,11,2,976,1,0,0,0,1
 584936,Filip Jovic,2026,KR1,2362,False,1,0,0,0,0,0,0,0,0
 1045322,Zvonimir Katalinic,2026,TSP,5545,False,3,0,0,0,0,0,0,0,0
 1045322,Zvonimir Katalinic,2026,TS1,5545,False,17,0,0,0,0,0,0,0,0
@@ -1258,8 +1257,8 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 697087,Mateo Barac,2026,BOS1,1242,False,18,10,0,571,1,0,0,0,1
 697087,Mateo Barac,2026,BIHP,1242,False,1,0,0,0,0,0,0,0,0
 1173472,Marko Petrovic,2026,KRC,2362,False,2,0,0,0,0,0,0,0,0
-1173472,Marko Petrovic,2026,KRC,10139,False,1,1,0,90,0,0,0,0,1
-1173472,Marko Petrovic,2026,KR1,2362,False,18,1,0,16,0,0,0,0,0
+1173472,Marko Petrovic,2026,KRC,10139,False,2,2,0,180,0,0,0,0,1
+1173472,Marko Petrovic,2026,KR1,2362,False,17,1,0,16,0,0,0,0,0
 1024189,Erik Ridjan,2026,UCOL,3900,False,6,2,0,180,0,0,2,0,1
 1024189,Erik Ridjan,2026,ECLQ,3900,False,6,0,0,0,0,0,0,0,0
 1024189,Erik Ridjan,2026,CLQ,3900,False,2,0,0,0,0,0,0,0,0
@@ -1281,7 +1280,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 946963,Filip Mazar,2026,KR1,2362,False,18,7,1,453,0,0,2,0,1
 238474,Ljuban Crepulja,2026,KRC,2362,False,2,2,0,180,0,0,0,0,0
 238474,Ljuban Crepulja,2026,KR1,2362,False,18,15,0,1018,0,1,3,1,2
-722365,Michael Agbekpornu,2026,MAR1,2068,False,9,6,0,362,0,0,0,0,3
+722365,Michael Agbekpornu,2026,MAR1,2068,False,11,7,0,452,0,0,0,0,4
 722365,Michael Agbekpornu,2026,CAFC,2068,False,5,3,0,246,0,0,6,0,0
 1124490,Leon Bosnjak,2026,KRC,2362,False,2,2,0,97,0,0,0,0,0
 1124490,Leon Bosnjak,2026,KR1,2362,False,18,12,0,531,0,0,4,1,1
@@ -1295,11 +1294,11 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1534923,Leon Geci,2026,FS,17379,True,1,1,0,29,0,0,0,0,0
 950289,Filip Bosnjak,2026,KRC,2362,False,2,0,0,0,0,0,0,0,0
 950289,Filip Bosnjak,2026,KR1,2362,False,18,0,0,0,0,0,0,0,0
-697511,Ante Suto,2026,SCP,903,False,4,2,1,119,1,0,5,3,0
-697511,Ante Suto,2026,SC1,903,False,18,10,6,309,0,0,8,1,1
-697511,Ante Suto,2026,ECLQ,903,False,6,2,0,44,0,0,0,0,0
 464332,Josip Mitrovic,2026,KRC,2362,False,2,2,0,160,1,0,0,0,0
 464332,Josip Mitrovic,2026,KR1,2362,False,18,14,0,1142,3,2,28,13,1
+697511,Ante Suto,2026,SCP,903,False,4,2,1,119,1,0,5,3,0
+697511,Ante Suto,2026,SC1,903,False,19,10,6,309,0,0,8,1,1
+697511,Ante Suto,2026,ECLQ,903,False,6,2,0,44,0,0,0,0,0
 1448027,Gabrijel Sivalec,2026,U19Q,17379,True,6,5,1,377,1,0,0,0,2
 1448027,Gabrijel Sivalec,2026,PLIC,44796,False,2,2,0,93,1,0,0,0,0
 1448027,Gabrijel Sivalec,2026,KRC,419,False,2,1,0,25,0,0,0,0,0
@@ -1311,8 +1310,8 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 285077,Alen Grgic,2026,KRC,2362,False,2,1,0,59,0,0,0,0,0
 285077,Alen Grgic,2026,KR1,2362,False,18,10,0,580,1,0,5,2,1
 1491276,Losika Ratshukudu,2026,KRC,2362,False,2,0,0,0,0,0,0,0,0
-1491276,Losika Ratshukudu,2026,KRC,10139,False,1,1,0,90,0,0,0,0,0
-1491276,Losika Ratshukudu,2026,KR1,2362,False,18,7,0,230,0,0,7,2,2
+1491276,Losika Ratshukudu,2026,KRC,10139,False,2,2,0,115,0,0,0,0,0
+1491276,Losika Ratshukudu,2026,KR1,2362,False,17,7,0,230,0,0,7,2,2
 1491276,Losika Ratshukudu,2026,AFCQ,15229,True,4,3,0,174,1,0,3,1,1
 54581,Ilija Nestorovski,2026,KRC,2362,False,2,1,1,45,2,0,0,0,0
 54581,Ilija Nestorovski,2026,KR1,2362,False,18,15,2,1136,10,2,41,17,4
@@ -1323,37 +1322,37 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1104725,Anthony Pavlesic,2026,CZ3M,6038,False,16,14,2,1260,0,0,0,0,0
 1300638,Marko Ascic,2026,SL1,4059,False,18,12,0,461,1,0,0,0,0
 314616,Lovre Rogic,2026,KRC,11083,False,2,0,0,0,0,0,0,0,0
-314616,Lovre Rogic,2026,KR1,11083,False,18,17,0,1530,0,0,0,0,2
+314616,Lovre Rogic,2026,KR1,11083,False,17,17,0,1530,0,0,0,0,2
 1045324,Ivan Cvetko,2026,KRC,2362,False,2,2,0,135,0,0,0,0,0
 1045324,Ivan Cvetko,2026,KR1,2362,False,18,5,0,450,0,0,0,0,0
 1009496,Ante Susak,2026,KRC,11083,False,2,1,0,33,0,0,0,0,0
-1009496,Ante Susak,2026,KR1,11083,False,18,7,1,453,0,0,3,0,1
+1009496,Ante Susak,2026,KR1,11083,False,17,7,1,453,0,0,3,0,1
 1009496,Ante Susak,2026,ECLQ,6808,False,1,0,0,0,0,0,0,0,0
 86640,Vedran Celjak,2026,KRC,11083,False,2,1,0,120,0,0,0,0,1
-86640,Vedran Celjak,2026,KR1,11083,False,18,13,1,876,0,1,3,2,1
+86640,Vedran Celjak,2026,KR1,11083,False,17,13,1,876,0,1,3,2,1
 921806,Ivan Zutic,2026,KRC,11083,False,2,1,0,120,0,0,0,0,0
-921806,Ivan Zutic,2026,KR1,11083,False,18,3,0,145,0,0,1,0,1
+921806,Ivan Zutic,2026,KR1,11083,False,17,3,0,145,0,0,1,0,1
 1286790,Ante Bilobrk,2026,KRC,2362,False,2,0,0,0,0,0,0,0,0
-1286790,Ante Bilobrk,2026,KRC,10139,False,1,1,0,24,0,0,0,0,0
-1286790,Ante Bilobrk,2026,KR1,2362,False,18,0,0,0,0,0,0,0,0
+1286790,Ante Bilobrk,2026,KRC,10139,False,2,2,0,69,0,0,0,0,1
+1286790,Ante Bilobrk,2026,KR1,2362,False,17,0,0,0,0,0,0,0,0
 610045,Jurica Poldrugac,2026,KRC,11083,False,2,1,0,48,0,0,0,0,0
-610045,Jurica Poldrugac,2026,KR1,11083,False,18,15,0,830,0,5,18,6,1
+610045,Jurica Poldrugac,2026,KR1,11083,False,17,15,0,830,0,5,18,6,1
 380097,Ivan Djoric,2026,KRC,11083,False,2,2,0,119,1,0,0,0,1
-380097,Ivan Djoric,2026,KR1,11083,False,18,15,1,1096,1,1,9,1,5
+380097,Ivan Djoric,2026,KR1,11083,False,17,15,1,1096,1,1,9,1,5
 938441,Roko Brajkovic,2026,KR2,25029,False,15,11,0,475,1,0,0,0,1
 1045526,Luka Popovic,2026,KRC,11083,False,2,1,0,92,0,0,0,0,1
-1045526,Luka Popovic,2026,KR1,11083,False,18,6,1,81,0,0,0,0,0
+1045526,Luka Popovic,2026,KR1,11083,False,17,6,1,81,0,0,0,0,0
 160484,Karlo Kamenar,2026,KRC,314,False,1,1,0,86,0,0,0,0,0
 160484,Karlo Kamenar,2026,KR2,314,False,15,10,0,691,1,0,0,0,2
 160484,Karlo Kamenar,2026,KR1,11083,False,1,1,0,21,0,0,0,0,0
 588097,Xavi,2026,KRC,11083,False,2,1,0,46,0,0,0,0,1
-588097,Xavi,2026,KR1,11083,False,18,15,0,940,1,0,7,3,2
+588097,Xavi,2026,KR1,11083,False,17,15,0,940,1,0,7,3,2
 1024368,Lenny Ilecic,2026,KRC,11083,False,2,2,0,102,2,0,0,0,0
-1024368,Lenny Ilecic,2026,KR1,11083,False,18,15,0,642,2,2,21,9,2
+1024368,Lenny Ilecic,2026,KR1,11083,False,17,15,0,642,2,2,21,9,2
 294401,Kristijan Lovric,2026,KRC,11083,False,2,2,0,117,0,0,0,0,2
-294401,Kristijan Lovric,2026,KR1,11083,False,18,4,0,67,0,0,0,0,2
+294401,Kristijan Lovric,2026,KR1,11083,False,17,4,0,67,0,0,0,0,2
 1025713,Allyson,2026,KRC,11083,False,2,0,0,0,0,0,0,0,0
-1025713,Allyson,2026,KR1,11083,False,18,0,0,0,0,0,0,0,0
+1025713,Allyson,2026,KR1,11083,False,17,0,0,0,0,0,0,0,0
 370997,Dominik Kotarski,2026,UNLA,3556,True,6,0,0,0,0,0,0,0,0
 370997,Dominik Kotarski,2026,KRC,419,False,2,0,0,0,0,0,0,0,0
 370997,Dominik Kotarski,2026,KR1,419,False,14,14,0,1260,0,0,0,0,0
@@ -1393,25 +1392,25 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1122786,Egor Molchan,2026,FS,28312,True,2,0,0,0,0,0,0,0,0
 1122786,Egor Molchan,2026,EL,419,False,6,0,0,0,0,0,0,0,0
 1122786,Egor Molchan,2026,ECLQ,1180,False,6,0,0,0,0,0,0,0,0
-119150,Mislav Orsic,2026,KRC,419,False,2,1,0,90,1,0,0,0,0
-119150,Mislav Orsic,2026,KR1,419,False,18,12,0,358,1,3,17,5,0
-119150,Mislav Orsic,2026,EL,419,False,6,5,0,238,0,0,8,4,0
-119150,Mislav Orsic,2026,CLQ,419,False,6,6,0,364,0,0,11,3,1
+119150,Mislav Oršić,2026,KRC,419,False,2,1,0,90,1,0,0,0,0
+119150,Mislav Oršić,2026,KR1,419,False,18,12,0,358,1,3,17,5,0
+119150,Mislav Oršić,2026,EL,419,False,6,5,0,238,0,0,8,4,0
+119150,Mislav Oršić,2026,CLQ,419,False,6,6,0,364,0,0,11,3,1
 944355,Mathieu Acapandié,2026,UCOL,447,False,6,6,0,452,0,0,1,0,1
 944355,Mathieu Acapandié,2026,KRC,447,False,2,0,0,0,0,0,0,0,0
 944355,Mathieu Acapandié,2026,KR1,447,False,18,16,0,1190,1,1,3,1,3
 944355,Mathieu Acapandié,2026,ELQ,447,False,4,4,0,333,0,2,0,0,0
 944355,Mathieu Acapandié,2026,ECLQ,447,False,4,3,0,251,0,0,0,0,1
 944355,Mathieu Acapandié,2026,AFCQ,14635,True,4,1,2,90,0,0,0,0,0
-322065,Dennis Hadzikadunic,2026,UCOL,447,False,6,5,1,405,0,0,2,1,1
-322065,Dennis Hadzikadunic,2026,KRC,447,False,2,1,0,90,1,0,0,0,0
-322065,Dennis Hadzikadunic,2026,KR1,447,False,15,9,1,448,0,0,4,2,2
-322065,Dennis Hadzikadunic,2026,ECLQ,447,False,2,0,0,0,0,0,0,0,0
 405892,Alec Van Hoorenbeeck,2026,UCOL,447,False,6,4,0,89,0,0,2,0,0
 405892,Alec Van Hoorenbeeck,2026,KRC,447,False,2,2,0,180,0,0,0,0,0
 405892,Alec Van Hoorenbeeck,2026,KR1,447,False,18,9,0,494,0,0,1,0,1
 405892,Alec Van Hoorenbeeck,2026,ELQ,447,False,4,4,0,390,1,0,0,0,1
 405892,Alec Van Hoorenbeeck,2026,ECLQ,447,False,4,3,0,86,0,0,1,0,0
+322065,Dennis Hadzikadunic,2026,UCOL,447,False,6,5,1,405,0,0,2,1,1
+322065,Dennis Hadzikadunic,2026,KRC,447,False,2,1,0,90,1,0,0,0,0
+322065,Dennis Hadzikadunic,2026,KR1,447,False,15,9,1,448,0,0,4,2,2
+322065,Dennis Hadzikadunic,2026,ECLQ,447,False,2,0,0,0,0,0,0,0,0
 1137942,Duje Milisic,2026,UCOL,447,False,6,0,0,0,0,0,0,0,0
 1137942,Duje Milisic,2026,KRC,447,False,2,0,0,0,0,0,0,0,0
 1137942,Duje Milisic,2026,KR2,22558,False,15,14,0,1251,1,5,0,0,3
@@ -1424,7 +1423,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 782630,Khalil Fayad,2026,FR2,969,False,4,0,0,0,0,0,0,0,0
 168157,Leander Dendoncker,2026,UCOL,447,False,6,5,0,183,0,0,0,0,0
 168157,Leander Dendoncker,2026,KRC,447,False,2,1,0,71,0,0,0,0,0
-168157,Leander Dendoncker,2026,KR1,447,False,13,8,0,340,0,0,1,0,0
+168157,Leander Dendoncker,2026,KR1,447,False,12,8,0,340,0,0,1,0,0
 168157,Leander Dendoncker,2026,ES2,2497,False,3,0,0,0,0,0,0,0,0
 635347,Alberto del Moral,2026,UCOL,447,False,6,6,0,490,0,0,1,0,3
 635347,Alberto del Moral,2026,KRC,447,False,2,0,0,0,0,0,0,0,0
@@ -1483,8 +1482,8 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 862744,Junior Ligue,2026,CIT,607,False,2,0,0,0,0,0,0,0,0
 1305641,Duje Pranic,2026,UCOL,447,False,6,0,0,0,0,0,0,0,0
 1305641,Duje Pranic,2026,KRC,447,False,2,0,0,0,0,0,0,0,0
-1305641,Duje Pranic,2026,KRC,1821,False,1,1,0,37,0,0,0,0,1
-1305641,Duje Pranic,2026,KR1,447,False,18,0,0,0,0,0,0,0,0
+1305641,Duje Pranic,2026,KRC,1821,False,2,2,0,70,1,0,0,0,1
+1305641,Duje Pranic,2026,KR1,447,False,17,0,0,0,0,0,0,0,0
 1305641,Duje Pranic,2026,ELQ,447,False,4,0,0,0,0,0,0,0,0
 1305641,Duje Pranic,2026,ECLQ,447,False,4,0,0,0,0,0,0,0,0
 1630355,Vito Adamovic,2026,KR1,144,False,5,0,0,0,0,0,0,0,0
@@ -1502,38 +1501,38 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1630356,Petar Klobucar,2026,KR1,144,False,6,1,0,1,0,0,0,0,0
 980081,Demirel Hodzic,2026,PLIC,41107,False,1,0,0,0,0,0,0,0,0
 980081,Demirel Hodzic,2026,KRC,999,False,2,1,0,25,0,0,0,0,0
-980081,Demirel Hodzic,2026,KR1,999,False,12,9,0,614,0,0,1,0,3
+980081,Demirel Hodzic,2026,KR1,999,False,11,9,0,614,0,0,1,0,3
 980081,Demirel Hodzic,2026,ITC4,41107,False,1,0,0,0,0,0,0,0,0
 980081,Demirel Hodzic,2026,IT4B,41107,False,1,0,0,0,0,0,0,0,0
 1630293,Ivan Vasiljevic,2026,KR1,999,False,1,0,0,0,0,0,0,0,0
+1054933,Daouda Doumbia,2026,KRC,999,False,2,1,1,21,0,0,0,0,0
+1054933,Daouda Doumbia,2026,KR1,999,False,17,9,8,590,0,0,3,0,2
 1304692,Matija Kablar,2026,U19Q,17379,True,3,2,0,90,0,1,0,0,0
 1304692,Matija Kablar,2026,U17Q,21141,True,3,0,0,0,0,0,0,0,0
 1304692,Matija Kablar,2026,KRC,999,False,2,2,0,180,0,0,0,0,0
-1304692,Matija Kablar,2026,KR1,999,False,18,12,0,317,0,0,0,0,1
+1304692,Matija Kablar,2026,KR1,999,False,17,12,0,317,0,0,0,0,1
 1304692,Matija Kablar,2026,FS,21141,True,3,0,0,0,0,0,0,0,0
 1304692,Matija Kablar,2026,FS,17379,True,3,2,0,68,0,0,0,0,0
-1054933,Daouda Doumbia,2026,KRC,999,False,2,1,1,21,0,0,0,0,0
-1054933,Daouda Doumbia,2026,KR1,999,False,18,9,9,590,0,0,3,0,2
 1614289,Roko Jenjic,2026,KRC,999,False,1,0,0,0,0,0,0,0,0
-1614289,Roko Jenjic,2026,KR1,999,False,9,0,0,0,0,0,0,0,0
+1614289,Roko Jenjic,2026,KR1,999,False,8,0,0,0,0,0,0,0,0
 1622248,Josip Sikirica,2026,KRC,999,False,1,0,0,0,0,0,0,0,0
-1622248,Josip Sikirica,2026,KR1,999,False,6,1,0,8,0,0,0,0,0
+1622248,Josip Sikirica,2026,KR1,999,False,5,1,0,8,0,0,0,0,0
 1527168,Sime Starcevic,2026,KR1,999,False,1,0,0,0,0,0,0,0,0
 1333839,Rio Joka,2026,U17Q,21141,True,3,3,0,70,0,0,0,0,0
 1333839,Rio Joka,2026,KR1,999,False,1,0,0,0,0,0,0,0,0
 1333839,Rio Joka,2026,FS,28207,True,4,2,0,90,0,0,0,0,0
 1333839,Rio Joka,2026,FS,21141,True,3,2,0,72,0,0,0,0,1
-665274,Ivan Šaranić,2026,TRP,20,False,1,1,0,62,1,1,0,0,0
+665274,Ivan Šaranić,2026,TRP,20,False,2,2,0,83,1,1,0,0,0
 665274,Ivan Šaranić,2026,TR2,20,False,14,8,0,392,1,2,11,4,2
 665274,Ivan Šaranić,2026,KR1,999,False,5,5,0,292,0,2,11,3,0
 1083069,Isaac,2026,KRC,999,False,2,2,0,135,5,0,0,0,1
-1083069,Isaac,2026,KR1,999,False,15,8,0,414,1,1,16,5,2
+1083069,Isaac,2026,KR1,999,False,14,8,0,414,1,1,16,5,2
 1083069,Isaac,2026,CIT,276,False,1,0,0,0,0,0,0,0,0
 798026,Hamza Jaganjac,2026,KRC,999,False,2,2,0,71,1,0,0,0,0
-798026,Hamza Jaganjac,2026,KR1,999,False,18,14,2,1066,5,2,25,8,6
-1268856,Teo Zikovic,2026,KR1,999,False,5,2,0,38,1,0,0,0,0
+798026,Hamza Jaganjac,2026,KR1,999,False,17,14,2,1066,5,2,25,8,6
+1268856,Teo Zikovic,2026,KR1,999,False,4,2,0,38,1,0,0,0,0
 1411330,Toni Brajkovic,2026,KRC,999,False,2,1,0,9,0,0,0,0,0
-1411330,Toni Brajkovic,2026,KR1,999,False,16,0,0,0,0,0,0,0,0
+1411330,Toni Brajkovic,2026,KR1,999,False,15,0,0,0,0,0,0,0,0
 1320996,Ivano Svraka,2026,KRC,34147,False,1,1,0,90,0,0,0,0,0
 1320996,Ivano Svraka,2026,KR1,999,False,4,0,0,0,0,0,0,0,0
 1378206,Jan Adzic,2026,KR1,327,False,6,0,0,0,0,0,0,0,0
@@ -1680,8 +1679,8 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 652274,Arnór Gauti Jónsson,2026,KRC,2362,False,2,0,0,0,0,0,0,0,0
 652274,Arnór Gauti Jónsson,2026,KR1,2362,False,18,5,0,110,0,0,1,0,0
 1450768,Lovro Loncaric,2026,KRC,2362,False,2,0,0,0,0,0,0,0,0
-1450768,Lovro Loncaric,2026,KRC,10139,False,1,1,0,90,0,0,0,0,1
-1450768,Lovro Loncaric,2026,KR1,2362,False,18,0,0,0,0,0,0,0,0
+1450768,Lovro Loncaric,2026,KRC,10139,False,2,2,0,180,0,0,0,0,1
+1450768,Lovro Loncaric,2026,KR1,2362,False,17,0,0,0,0,0,0,0,0
 1174895,Lukas Zahora,2026,KRC,2362,False,2,1,0,25,0,0,0,0,0
 1174895,Lukas Zahora,2026,KR1,2362,False,18,2,0,31,0,0,1,1,0
 1429548,Vito Papac,2026,U19Q,17379,True,3,2,0,54,1,0,0,0,0
@@ -1690,29 +1689,30 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1429548,Vito Papac,2026,FS,28207,True,4,0,0,0,0,0,0,0,0
 1429548,Vito Papac,2026,FS,17379,True,3,2,0,61,1,0,0,0,0
 1133057,Patrik Maric,2026,KRC,2362,False,2,0,0,0,0,0,0,0,0
-1133057,Patrik Maric,2026,KR1,2362,False,18,1,0,1,0,0,0,0,0
+1133057,Patrik Maric,2026,KRC,10139,False,1,1,0,25,0,0,0,0,0
+1133057,Patrik Maric,2026,KR1,2362,False,17,1,0,1,0,0,0,0,0
 1581432,Joseph Essomba Essomba,2026,KRC,2362,False,2,0,0,0,0,0,0,0,0
-1581432,Joseph Essomba Essomba,2026,KRC,10139,False,1,1,0,66,0,0,0,0,0
-1581432,Joseph Essomba Essomba,2026,KR1,2362,False,18,0,0,0,0,0,0,0,0
+1581432,Joseph Essomba Essomba,2026,KRC,10139,False,2,2,0,156,0,0,0,0,0
+1581432,Joseph Essomba Essomba,2026,KR1,2362,False,17,0,0,0,0,0,0,0,0
 1165776,Stipe Duvnjak,2026,KRC,11083,False,2,1,0,90,0,0,0,0,0
-1165776,Stipe Duvnjak,2026,KR1,11083,False,18,0,0,0,0,0,0,0,0
+1165776,Stipe Duvnjak,2026,KR1,11083,False,17,0,0,0,0,0,0,0,0
 619276,Bruno Unusic,2026,TS2,450,False,2,0,0,0,0,0,0,0,0
 619276,Bruno Unusic,2026,KRC,11083,False,2,2,0,133,0,0,0,0,0
-619276,Bruno Unusic,2026,KR1,11083,False,17,16,0,1319,0,0,4,2,1
+619276,Bruno Unusic,2026,KR1,11083,False,16,16,0,1319,0,0,4,2,1
 1242321,Filip Holjevac,2026,KRC,11083,False,2,1,0,120,0,0,0,0,0
-1242321,Filip Holjevac,2026,KR1,11083,False,18,0,0,0,0,0,0,0,0
+1242321,Filip Holjevac,2026,KR1,11083,False,17,0,0,0,0,0,0,0,0
 226095,Marko Stolnik,2026,KRC,11083,False,2,1,0,91,0,0,0,0,0
-226095,Marko Stolnik,2026,KR1,11083,False,18,14,2,1211,0,0,4,2,1
+226095,Marko Stolnik,2026,KR1,11083,False,17,14,2,1211,0,0,4,2,1
 148545,Diego Zivulic,2026,KR1,11083,False,4,3,0,140,0,0,0,0,1
-148545,Diego Zivulic,2026,IND1,14099,False,9,4,0,360,0,0,0,0,2
+148545,Diego Zivulic,2026,IND1,14099,False,8,4,0,360,0,0,0,0,2
 148545,Diego Zivulic,2026,ACL2,14099,False,6,6,0,499,0,0,1,0,0
 331467,Felipe Curcio,2026,KRC,11083,False,2,0,0,0,0,0,0,0,0
-331467,Felipe Curcio,2026,KR1,11083,False,18,9,0,752,0,0,2,0,0
+331467,Felipe Curcio,2026,KR1,11083,False,17,9,0,752,0,0,2,0,0
 206956,Slavko Bralic,2026,KRC,11083,False,1,1,0,29,0,0,0,0,0
-206956,Slavko Bralic,2026,KR1,11083,False,11,9,0,798,0,0,2,0,3
+206956,Slavko Bralic,2026,KR1,11083,False,10,9,0,798,0,0,2,0,3
 1411355,Gabriel Jerecic,2026,KRC,485,False,1,1,0,45,0,0,0,0,0
 1411355,Gabriel Jerecic,2026,KRC,11083,False,1,0,0,0,0,0,0,0,0
-1411355,Gabriel Jerecic,2026,KR1,11083,False,5,2,0,29,0,0,0,0,0
+1411355,Gabriel Jerecic,2026,KR1,11083,False,4,2,0,29,0,0,0,0,0
 1088887,Nikica Peranovic,2026,KRC,11060,False,1,1,0,90,0,0,0,0,1
 1088887,Nikica Peranovic,2026,KR1,11083,False,3,0,0,0,0,0,0,0,0
 1552766,Ante Udovicic,2026,KRC,11083,False,1,0,0,0,0,0,0,0,0
@@ -1720,7 +1720,7 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1552780,Ante Pripuz Spekuljuk,2026,KRC,11083,False,1,1,0,17,0,0,0,0,0
 1552780,Ante Pripuz Spekuljuk,2026,KR1,11083,False,6,1,0,9,0,0,0,0,0
 936684,Saad El Haddad,2026,KRC,11083,False,2,1,1,57,0,0,0,0,0
-936684,Saad El Haddad,2026,KR1,11083,False,12,10,1,636,2,0,14,4,4
+936684,Saad El Haddad,2026,KR1,11083,False,11,10,1,636,2,0,14,4,4
 936684,Saad El Haddad,2026,IT1,607,False,3,0,0,0,0,0,0,0,0
 936684,Saad El Haddad,2026,FS,34903,True,3,1,0,63,0,1,0,0,0
 936684,Saad El Haddad,2026,CIT,607,False,2,0,0,0,0,0,0,0,0
@@ -1728,16 +1728,16 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 1583673,Zeljko Djerek,2026,FS,21141,True,2,1,0,45,0,0,0,0,0
 434711,Jakov Blagaic,2026,RO1,41278,False,2,0,0,0,0,0,0,0,0
 434711,Jakov Blagaic,2026,KRC,11083,False,2,0,0,0,0,0,0,0,0
-434711,Jakov Blagaic,2026,KR1,11083,False,18,5,0,286,0,0,4,1,0
+434711,Jakov Blagaic,2026,KR1,11083,False,17,5,0,286,0,0,4,1,0
 1567412,Cheick Tidiane Diabate,2026,TR1,152,False,3,0,0,0,0,0,0,0,0
 1567412,Cheick Tidiane Diabate,2026,KRC,11083,False,2,1,0,48,0,0,0,0,0
-1567412,Cheick Tidiane Diabate,2026,KR1,11083,False,13,2,0,90,0,0,0,0,0
+1567412,Cheick Tidiane Diabate,2026,KR1,11083,False,12,2,0,90,0,0,0,0,0
 1552791,Vid Seitz,2026,KRC,11083,False,2,1,0,90,0,0,0,0,1
-1552791,Vid Seitz,2026,KR1,11083,False,18,11,5,447,0,1,0,0,1
+1552791,Vid Seitz,2026,KR1,11083,False,17,11,4,447,0,1,0,0,1
 1552791,Vid Seitz,2026,FS,28207,True,4,4,0,157,0,0,0,0,1
 1304678,Josip Radman,2026,KRC,485,False,2,1,0,40,0,0,0,0,0
 1304678,Josip Radman,2026,KRC,11083,False,2,0,0,0,0,0,0,0,0
-1304678,Josip Radman,2026,KR1,11083,False,18,0,0,0,0,0,0,0,0
+1304678,Josip Radman,2026,KR1,11083,False,17,0,0,0,0,0,0,0,0
 955598,Josip Pejić,2026,SL1,11033,False,1,0,0,0,0,0,0,0,0
 955598,Josip Pejić,2026,KRC,11083,False,2,1,0,73,0,0,0,0,0
 955598,Josip Pejić,2026,KR1,11083,False,14,3,0,35,0,1,1,0,0
@@ -1746,12 +1746,12 @@ player_id,player_name,season,competition_id,club_id,is_national_team,matches_tot
 690479,Stefan Vukic,2026,KRC,11083,False,1,0,1,0,0,0,0,0,0
 690479,Stefan Vukic,2026,KR1,11083,False,9,3,6,126,1,0,2,1,1
 583832,Martin Slogar,2026,KRC,11083,False,1,1,0,82,1,0,0,0,0
-583832,Martin Slogar,2026,KR1,11083,False,10,0,0,0,0,0,0,0,0
+583832,Martin Slogar,2026,KR1,11083,False,9,0,0,0,0,0,0,0,0
 532770,Toni Kolega,2026,KRC,11083,False,2,2,0,167,0,0,0,0,0
-532770,Toni Kolega,2026,KR1,11083,False,18,10,0,434,0,0,3,0,1
+532770,Toni Kolega,2026,KR1,11083,False,17,10,0,434,0,0,3,0,1
 1138265,Josip Bralic,2026,KRC,11083,False,2,2,0,83,0,0,0,0,0
-1138265,Josip Bralic,2026,KR1,11083,False,18,3,0,60,1,0,4,1,2
+1138265,Josip Bralic,2026,KR1,11083,False,17,3,0,60,1,0,4,1,2
 89708,Junior Fernandes,2026,KRC,11083,False,2,0,0,0,0,0,0,0,0
-89708,Junior Fernandes,2026,KR1,11083,False,14,10,0,554,2,0,15,5,3
+89708,Junior Fernandes,2026,KR1,11083,False,13,10,0,554,2,0,15,5,3
 1333864,Drago Skegro,2026,KR1,11083,False,1,0,0,0,0,0,0,0,0
 1632310,Petar Pripuz Spekuljuk,2026,KR1,11083,False,1,0,0,0,0,0,0,0,0

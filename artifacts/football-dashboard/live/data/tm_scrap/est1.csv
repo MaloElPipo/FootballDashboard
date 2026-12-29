@@ -1482,14 +1482,14 @@ player_id,player_name,team_id,team_name,season,competition,shirt_number,position
 1082633,Wendell,5771,FCI Levadia,2025,EST1,10,Centre-Forward,22,Brazil,31,30,20,2195
 658670,João Pedro,5771,FCI Levadia,2025,EST1,36,Right Winger,24,Brazil,29,27,7,1531
 972352,Bubacarr Tambedou,5771,FCI Levadia,2025,EST1,0,Centre-Forward,24,The Gambia,19,18,14,1437
-198998,Mark Oliver Roosnupp,5771,FCI Levadia,2025,EST1,5,Right Winger,29,Estonia,34,33,7,2449
+198998,Mark Oliver Roosnupp,5771,FCI Levadia,2025,EST1,5,Left Winger,29,Estonia,34,33,7,2449
 1115074,Mollo Bessala,5771,FCI Levadia,2025,EST1,22,Centre-Forward,23,Cameroon,8,7,0,159
 1039787,Enock Otoo,5771,FCI Levadia,2025,EST1,33,Left Winger,22,Ghana,35,35,6,1360
 430592,Nikoloz Kutateladze,5771,FCI Levadia,2025,EST1,9,Centre-Forward,25,Georgia,13,13,4,668
 1450428,Moussa Sambe,5771,FCI Levadia,2025,EST1,0,Centre-Forward,20,Senegal,15,8,0,205
 574228,Gregor Lehtmets,5771,FCI Levadia,2025,EST1,7,Centre-Forward,22,Estonia,34,18,3,473
 144290,Robert Kirss,5771,FCI Levadia,2025,EST1,17,Centre-Forward,32,Estonia,32,18,0,424
-1172324,Vjatseslav Pavlovits,5771,FCI Levadia,2025,EST1,0,Right Winger,16,Estonia,2,1,0,1
+1172324,Vjatseslav Pavlovits,5771,FCI Levadia,2025,EST1,0,Right Winger,17,Estonia,2,1,0,1
 1043659,Fjodor Rodionov,5771,FCI Levadia,2025,EST1,0,Centre-Forward,19,Estonia,1,0,0,0
 117401,Karl Andre Vallner,5771,FCI Levadia,2026,EST1,99,Goalkeeper,28,Estonia,0,0,0,0
 356776,Oliver Ani,5771,FCI Levadia,2026,EST1,1,Goalkeeper,28,Estonia,0,0,0,0
@@ -1507,7 +1507,7 @@ player_id,player_name,team_id,team_name,season,competition,shirt_number,position
 817676,Geovani,5771,FCI Levadia,2026,EST1,19,Right Winger,25,Brazil,0,0,0,0
 1082633,Wendell,5771,FCI Levadia,2026,EST1,10,Centre-Forward,22,Brazil,0,0,0,0
 658670,João Pedro,5771,FCI Levadia,2026,EST1,36,Right Winger,24,Brazil,0,0,0,0
-198998,Mark Oliver Roosnupp,5771,FCI Levadia,2026,EST1,5,Right Winger,29,Estonia,0,0,0,0
+198998,Mark Oliver Roosnupp,5771,FCI Levadia,2026,EST1,5,Left Winger,29,Estonia,0,0,0,0
 1115074,Mollo Bessala,5771,FCI Levadia,2026,EST1,22,Centre-Forward,23,Cameroon,0,0,0,0
 1039787,Enock Otoo,5771,FCI Levadia,2026,EST1,33,Left Winger,22,Ghana,0,0,0,0
 430592,Nikoloz Kutateladze,5771,FCI Levadia,2026,EST1,9,Centre-Forward,25,Georgia,0,0,0,0
@@ -1587,7 +1587,6 @@ player_id,player_name,team_id,team_name,season,competition,shirt_number,position
 1035048,Modou Tambedou,22783,Kalju FC,2025,EST1,20,Centre-Back,23,Senegal,35,34,0,2531
 774551,Danyl Mashchenko,22783,Kalju FC,2025,EST1,78,Right-Back,24,Ukraine,25,24,1,2017
 1076945,Roko Vukušić,22783,Kalju FC,2025,EST1,46,Centre-Back,22,Croatia,34,32,0,2835
-488299,Daniil Sotsugov,22783,Kalju FC,2025,EST1,88,Left-Back,23,Estonia,30,26,2,1423
 781873,Alex Boronilstsikov,22783,Kalju FC,2025,EST1,4,Left-Back,21,Estonia,25,23,0,1562
 356715,Uku Korre,22783,Kalju FC,2025,EST1,5,Centre-Back,26,Estonia,33,21,0,1586
 488306,Aleksandr Nikolajev,22783,Kalju FC,2025,EST1,22,Left-Back,23,Estonia,35,26,1,932
@@ -1604,6 +1603,7 @@ player_id,player_name,team_id,team_name,season,competition,shirt_number,position
 488189,Aleksander Iljin,22783,Kalju FC,2025,EST1,0,Central Midfield,24,Estonia,11,1,0,9
 363613,Mattias Männilaan,22783,Kalju FC,2025,EST1,27,Centre-Forward,25,Estonia,27,27,15,2072
 593277,Mihhail Orlov,22783,Kalju FC,2025,EST1,11,Centre-Forward,22,Estonia,32,30,6,1247
+488299,Daniil Sotsugov,22783,Kalju FC,2025,EST1,88,Right Winger,23,Estonia,30,26,2,1423
 570907,Daniil Tarassenkov,22783,Kalju FC,2025,EST1,7,Right Winger,23,Estonia,27,21,1,699
 1194113,Enrique Esono,22783,Kalju FC,2025,EST1,17,Centre-Forward,23,Equatorial Guinea,35,24,4,1233
 887399,Ibrahim Jabir,22783,Kalju FC,2025,EST1,30,Centre-Forward,21,Ghana,34,24,2,677
@@ -1614,7 +1614,6 @@ player_id,player_name,team_id,team_name,season,competition,shirt_number,position
 1035048,Modou Tambedou,22783,Kalju FC,2026,EST1,20,Centre-Back,23,Senegal,0,0,0,0
 774551,Danyl Mashchenko,22783,Kalju FC,2026,EST1,78,Right-Back,24,Ukraine,0,0,0,0
 1076945,Roko Vukušić,22783,Kalju FC,2026,EST1,46,Centre-Back,22,Croatia,0,0,0,0
-488299,Daniil Sotsugov,22783,Kalju FC,2026,EST1,88,Left-Back,23,Estonia,0,0,0,0
 781873,Alex Boronilstsikov,22783,Kalju FC,2026,EST1,4,Left-Back,21,Estonia,0,0,0,0
 356715,Uku Korre,22783,Kalju FC,2026,EST1,5,Centre-Back,26,Estonia,0,0,0,0
 488306,Aleksandr Nikolajev,22783,Kalju FC,2026,EST1,22,Left-Back,23,Estonia,0,0,0,0
@@ -1627,6 +1626,7 @@ player_id,player_name,team_id,team_name,season,competition,shirt_number,position
 1012730,Tiago Baptista,22783,Kalju FC,2026,EST1,21,Attacking Midfield,20,Portugal,0,0,0,0
 363613,Mattias Männilaan,22783,Kalju FC,2026,EST1,27,Centre-Forward,25,Estonia,0,0,0,0
 593277,Mihhail Orlov,22783,Kalju FC,2026,EST1,11,Centre-Forward,22,Estonia,0,0,0,0
+488299,Daniil Sotsugov,22783,Kalju FC,2026,EST1,88,Right Winger,23,Estonia,0,0,0,0
 570907,Daniil Tarassenkov,22783,Kalju FC,2026,EST1,7,Right Winger,23,Estonia,0,0,0,0
 1194113,Enrique Esono,22783,Kalju FC,2026,EST1,17,Centre-Forward,23,Equatorial Guinea,0,0,0,0
 887399,Ibrahim Jabir,22783,Kalju FC,2026,EST1,30,Centre-Forward,21,Ghana,0,0,0,0
@@ -1638,8 +1638,9 @@ player_id,player_name,team_id,team_name,season,competition,shirt_number,position
 1027023,Pedro Andrade,23371,Paide Linnameeskond,2025,EST1,4,Centre-Back,21,Brazil,33,30,1,2405
 276575,Michael Lilander,23371,Paide Linnameeskond,2025,EST1,2,Right-Back,29,Estonia,36,35,1,2822
 1098399,Victor Hugo,23371,Paide Linnameeskond,2025,EST1,3,Centre-Back,25,Brazil,30,30,1,2449
-225003,Edgar Tur,23371,Paide Linnameeskond,2025,EST1,7,Right-Back,29,Estonia,21,15,0,932
+225003,Edgar Tur,23371,Paide Linnameeskond,2025,EST1,7,Right-Back,30,Estonia,21,15,0,932
 133770,Nikita Baranov,23371,Paide Linnameeskond,2025,EST1,27,Centre-Back,34,Estonia,29,23,0,1750
+1068456,Romet Nigula,23371,Paide Linnameeskond,2025,EST1,24,Left-Back,19,Estonia,19,17,2,1053
 707986,Kristofer Käit,23371,Paide Linnameeskond,2025,EST1,44,Centre-Back,21,Estonia,7,7,1,488
 192285,Gerdo Juhkam,23371,Paide Linnameeskond,2025,EST1,5,Centre-Back,32,Estonia,10,7,0,422
 149534,Hindrek Ojamaa,23371,Paide Linnameeskond,2025,EST1,15,Right-Back,31,Estonia,31,8,0,419
@@ -1647,7 +1648,6 @@ player_id,player_name,team_id,team_name,season,competition,shirt_number,position
 779023,Oskar Hoim,23371,Paide Linnameeskond,2025,EST1,28,Defensive Midfield,21,Estonia,33,33,0,2740
 242152,Martin Miller,23371,Paide Linnameeskond,2025,EST1,10,Attacking Midfield,29,Estonia,28,28,4,2100
 662328,Daniel Cabral,23371,Paide Linnameeskond,2025,EST1,6,Defensive Midfield,24,Brazil,32,30,6,1997
-1068456,Romet Nigula,23371,Paide Linnameeskond,2025,EST1,24,Left Midfield,18,Estonia,19,17,2,1053
 1091752,William Gabriel,23371,Paide Linnameeskond,2025,EST1,43,Attacking Midfield,22,Brazil,4,2,0,36
 574236,Ramon Smirnov,23371,Paide Linnameeskond,2025,EST1,21,Central Midfield,22,Estonia,31,21,2,978
 999653,Aleksandr Surogin,23371,Paide Linnameeskond,2025,EST1,16,Defensive Midfield,20,Estonia,33,11,0,294
@@ -1670,15 +1670,15 @@ player_id,player_name,team_id,team_name,season,competition,shirt_number,position
 1027023,Pedro Andrade,23371,Paide Linnameeskond,2026,EST1,4,Centre-Back,21,Brazil,0,0,0,0
 276575,Michael Lilander,23371,Paide Linnameeskond,2026,EST1,2,Right-Back,29,Estonia,0,0,0,0
 1098399,Victor Hugo,23371,Paide Linnameeskond,2026,EST1,3,Centre-Back,25,Brazil,0,0,0,0
-225003,Edgar Tur,23371,Paide Linnameeskond,2026,EST1,7,Right-Back,29,Estonia,0,0,0,0
+225003,Edgar Tur,23371,Paide Linnameeskond,2026,EST1,7,Right-Back,30,Estonia,0,0,0,0
 133770,Nikita Baranov,23371,Paide Linnameeskond,2026,EST1,27,Centre-Back,34,Estonia,0,0,0,0
+1068456,Romet Nigula,23371,Paide Linnameeskond,2026,EST1,24,Left-Back,19,Estonia,0,0,0,0
 707986,Kristofer Käit,23371,Paide Linnameeskond,2026,EST1,44,Centre-Back,21,Estonia,0,0,0,0
 192285,Gerdo Juhkam,23371,Paide Linnameeskond,2026,EST1,5,Centre-Back,32,Estonia,0,0,0,0
 149534,Hindrek Ojamaa,23371,Paide Linnameeskond,2026,EST1,15,Right-Back,31,Estonia,0,0,0,0
 779023,Oskar Hoim,23371,Paide Linnameeskond,2026,EST1,28,Defensive Midfield,21,Estonia,0,0,0,0
 242152,Martin Miller,23371,Paide Linnameeskond,2026,EST1,10,Attacking Midfield,29,Estonia,0,0,0,0
 662328,Daniel Cabral,23371,Paide Linnameeskond,2026,EST1,6,Defensive Midfield,24,Brazil,0,0,0,0
-1068456,Romet Nigula,23371,Paide Linnameeskond,2026,EST1,24,Left Midfield,18,Estonia,0,0,0,0
 1091752,William Gabriel,23371,Paide Linnameeskond,2026,EST1,43,Attacking Midfield,22,Brazil,0,0,0,0
 574236,Ramon Smirnov,23371,Paide Linnameeskond,2026,EST1,21,Central Midfield,22,Estonia,0,0,0,0
 999653,Aleksandr Surogin,23371,Paide Linnameeskond,2026,EST1,16,Defensive Midfield,20,Estonia,0,0,0,0
@@ -1824,14 +1824,14 @@ player_id,player_name,team_id,team_name,season,competition,shirt_number,position
 1522964,Kaua Miranda,7130,JK Narva Trans,2026,EST1,28,Left Winger,18,Brazil,0,0,0,0
 363402,Kristen Lapa,43214,Jalgpallikool Tammeka,2025,EST1,26,Goalkeeper,26,Estonia,29,24,0,2160
 169963,Richard Aland,43214,Jalgpallikool Tammeka,2025,EST1,94,Goalkeeper,32,Estonia,6,6,0,489
-999910,Kristofer Sahtel,43214,Jalgpallikool Tammeka,2025,EST1,12,Goalkeeper,18,Estonia,16,6,0,540
+999910,Kristofer Sahtel,43214,Jalgpallikool Tammeka,2025,EST1,12,Goalkeeper,19,Estonia,16,6,0,540
 370936,Carl Kiidjärv,43214,Jalgpallikool Tammeka,2025,EST1,77,Goalkeeper,25,Estonia,23,1,0,51
 898537,Joonas Sakkis,43214,Jalgpallikool Tammeka,2025,EST1,0,Goalkeeper,20,Estonia,2,0,0,0
 1221845,Pedro Manoel,43214,Jalgpallikool Tammeka,2025,EST1,3,Centre-Back,21,Brazil,36,36,7,3052
 493034,Patrick Veelma,43214,Jalgpallikool Tammeka,2025,EST1,23,Right-Back,24,Estonia,33,33,6,2939
 819020,Herman Pedmanson,43214,Jalgpallikool Tammeka,2025,EST1,24,Left-Back,21,Estonia,30,26,1,1683
 1037903,Mait Vaino,43214,Jalgpallikool Tammeka,2025,EST1,4,Centre-Back,19,Estonia,35,22,0,665
-488290,Rasmus Kallas,43214,Jalgpallikool Tammeka,2025,EST1,28,Left-Back,23,Estonia,18,13,0,777
+488290,Rasmus Kallas,43214,Jalgpallikool Tammeka,2025,EST1,28,Centre-Back,23,Estonia,18,13,0,777
 504299,Oliver Kangaslahti,43214,Jalgpallikool Tammeka,2025,EST1,44,Centre-Back,26,Finland,34,31,2,2547
 356726,Mairo Miil,43214,Jalgpallikool Tammeka,2025,EST1,0,Right-Back,26,Estonia,8,8,0,254
 575832,Marius Vister,43214,Jalgpallikool Tammeka,2025,EST1,5,Left-Back,22,Estonia,13,3,0,136
@@ -1853,19 +1853,19 @@ player_id,player_name,team_id,team_name,season,competition,shirt_number,position
 180806,Pavel Marin,43214,Jalgpallikool Tammeka,2025,EST1,79,Left Winger,31,Estonia,28,26,8,1936
 1450428,Moussa Sambe,43214,Jalgpallikool Tammeka,2025,EST1,9,Centre-Forward,20,Senegal,14,14,7,1162
 1396132,Chilem Williams Ignatius,43214,Jalgpallikool Tammeka,2025,EST1,0,Left Winger,20,Nigeria,11,11,0,545
-898531,Robin Müür,43214,Jalgpallikool Tammeka,2025,EST1,11,Right Winger,19,Estonia,28,22,0,607
+898531,Robin Müür,43214,Jalgpallikool Tammeka,2025,EST1,11,Right Winger,20,Estonia,28,22,0,607
 1355384,Kauan Pereira,43214,Jalgpallikool Tammeka,2025,EST1,89,Centre-Forward,20,Brazil,35,30,0,1486
 1104841,Romet Silov,43214,Jalgpallikool Tammeka,2025,EST1,29,Right Winger,20,Estonia,30,15,2,653
 905007,Osman Koroma,43214,Jalgpallikool Tammeka,2025,EST1,70,Centre-Forward,24,Sierra Leone,0,0,0,0
 363402,Kristen Lapa,43214,Jalgpallikool Tammeka,2026,EST1,26,Goalkeeper,26,Estonia,0,0,0,0
 169963,Richard Aland,43214,Jalgpallikool Tammeka,2026,EST1,94,Goalkeeper,32,Estonia,0,0,0,0
-999910,Kristofer Sahtel,43214,Jalgpallikool Tammeka,2026,EST1,12,Goalkeeper,18,Estonia,0,0,0,0
+999910,Kristofer Sahtel,43214,Jalgpallikool Tammeka,2026,EST1,12,Goalkeeper,19,Estonia,0,0,0,0
 370936,Carl Kiidjärv,43214,Jalgpallikool Tammeka,2026,EST1,77,Goalkeeper,25,Estonia,0,0,0,0
 1221845,Pedro Manoel,43214,Jalgpallikool Tammeka,2026,EST1,3,Centre-Back,21,Brazil,0,0,0,0
 493034,Patrick Veelma,43214,Jalgpallikool Tammeka,2026,EST1,23,Right-Back,24,Estonia,0,0,0,0
 819020,Herman Pedmanson,43214,Jalgpallikool Tammeka,2026,EST1,24,Left-Back,21,Estonia,0,0,0,0
 1037903,Mait Vaino,43214,Jalgpallikool Tammeka,2026,EST1,4,Centre-Back,19,Estonia,0,0,0,0
-488290,Rasmus Kallas,43214,Jalgpallikool Tammeka,2026,EST1,28,Left-Back,23,Estonia,0,0,0,0
+488290,Rasmus Kallas,43214,Jalgpallikool Tammeka,2026,EST1,28,Centre-Back,23,Estonia,0,0,0,0
 504299,Oliver Kangaslahti,43214,Jalgpallikool Tammeka,2026,EST1,44,Centre-Back,26,Finland,0,0,0,0
 575832,Marius Vister,43214,Jalgpallikool Tammeka,2026,EST1,5,Left-Back,22,Estonia,0,0,0,0
 707976,Laurits Ounpuu,43214,Jalgpallikool Tammeka,2026,EST1,27,Right-Back,21,Estonia,0,0,0,0
@@ -1881,7 +1881,7 @@ player_id,player_name,team_id,team_name,season,competition,shirt_number,position
 218051,Tristan Koskor,43214,Jalgpallikool Tammeka,2026,EST1,19,Centre-Forward,31,Estonia,0,0,0,0
 180806,Pavel Marin,43214,Jalgpallikool Tammeka,2026,EST1,79,Left Winger,31,Estonia,0,0,0,0
 1450428,Moussa Sambe,43214,Jalgpallikool Tammeka,2026,EST1,9,Centre-Forward,20,Senegal,0,0,0,0
-898531,Robin Müür,43214,Jalgpallikool Tammeka,2026,EST1,11,Right Winger,19,Estonia,0,0,0,0
+898531,Robin Müür,43214,Jalgpallikool Tammeka,2026,EST1,11,Right Winger,20,Estonia,0,0,0,0
 1355384,Kauan Pereira,43214,Jalgpallikool Tammeka,2026,EST1,89,Centre-Forward,20,Brazil,0,0,0,0
 1104841,Romet Silov,43214,Jalgpallikool Tammeka,2026,EST1,29,Right Winger,20,Estonia,0,0,0,0
 905007,Osman Koroma,43214,Jalgpallikool Tammeka,2026,EST1,70,Centre-Forward,24,Sierra Leone,0,0,0,0
@@ -1909,7 +1909,7 @@ player_id,player_name,team_id,team_name,season,competition,shirt_number,position
 626847,Usalifa Indi,48277,Harju JK Laagri,2025,EST1,0,Central Midfield,26,Guinea-Bissau,0,0,0,0
 488284,Kirill Antonov,48277,Harju JK Laagri,2025,EST1,0,Central Midfield,23,Estonia,0,0,0,0
 1103448,Sander Salei,48277,Harju JK Laagri,2025,EST1,0,Defensive Midfield,19,Estonia,7,1,0,11
-574222,Karel Eerme,48277,Harju JK Laagri,2025,EST1,9,Left Winger,22,Estonia,36,34,10,2383
+574222,Karel Eerme,48277,Harju JK Laagri,2025,EST1,9,Centre-Forward,22,Estonia,36,34,10,2383
 781930,Kristjan Kriis,48277,Harju JK Laagri,2025,EST1,16,Centre-Forward,21,Estonia,33,33,5,2353
 593348,Ramol Sillamaa,48277,Harju JK Laagri,2025,EST1,0,Right Winger,22,Estonia,20,20,2,1000
 985692,Abdul Binate,48277,Harju JK Laagri,2025,EST1,19,Centre-Forward,23,Canada,30,29,6,2125
@@ -1938,7 +1938,7 @@ player_id,player_name,team_id,team_name,season,competition,shirt_number,position
 448542,Reinhard Reimaa,48277,Harju JK Laagri,2026,EST1,7,Central Midfield,28,Estonia,0,0,0,0
 657892,Marten Kelement,48277,Harju JK Laagri,2026,EST1,17,Attacking Midfield,23,Estonia,0,0,0,0
 707988,Sander Soo,48277,Harju JK Laagri,2026,EST1,21,Central Midfield,21,Estonia,0,0,0,0
-574222,Karel Eerme,48277,Harju JK Laagri,2026,EST1,9,Left Winger,22,Estonia,0,0,0,0
+574222,Karel Eerme,48277,Harju JK Laagri,2026,EST1,9,Centre-Forward,22,Estonia,0,0,0,0
 781930,Kristjan Kriis,48277,Harju JK Laagri,2026,EST1,16,Centre-Forward,21,Estonia,0,0,0,0
 593348,Ramol Sillamaa,48277,Harju JK Laagri,2026,EST1,0,Right Winger,22,Estonia,0,0,0,0
 985692,Abdul Binate,48277,Harju JK Laagri,2026,EST1,19,Centre-Forward,23,Canada,0,0,0,0
@@ -2011,11 +2011,11 @@ player_id,player_name,team_id,team_name,season,competition,shirt_number,position
 1590540,Tristin Evans,28780,FC Nomme United,2026,EST1,15,Centre-Forward,21,United States,0,0,0,0
 242044,Karl-Romet Nomm,23368,FC Kuressaare,2025,EST1,31,Goalkeeper,28,Estonia,36,36,0,3240
 1044258,Sander Ristna,23368,FC Kuressaare,2025,EST1,22,Goalkeeper,18,Estonia,36,0,0,0
-263968,Marco Lukka,23368,FC Kuressaare,2025,EST1,21,Left-Back,30,Estonia,35,35,0,3150
+263968,Marco Lukka,23368,FC Kuressaare,2025,EST1,21,Centre-Back,30,Estonia,35,35,0,3150
 1000194,Rico Piil,23368,FC Kuressaare,2025,EST1,36,Centre-Back,20,Estonia,33,32,0,2868
 356734,Rasmus Saar,23368,FC Kuressaare,2025,EST1,23,Right-Back,26,Estonia,30,29,0,2505
-805481,Sten Prunn,23368,FC Kuressaare,2025,EST1,27,Right-Back,21,Estonia,31,24,1,1825
-898488,Johann Vahermägi,23368,FC Kuressaare,2025,EST1,68,Centre-Back,20,Estonia,28,22,3,1839
+805481,Sten Prunn,23368,FC Kuressaare,2025,EST1,27,Left-Back,21,Estonia,31,24,1,1825
+898488,Johann Vahermägi,23368,FC Kuressaare,2025,EST1,68,Left-Back,20,Estonia,28,22,3,1839
 1188551,Mikhail Dzemesjuk,23368,FC Kuressaare,2025,EST1,18,Centre-Back,18,Estonia,20,3,0,270
 1114837,Joosep Kobin,23368,FC Kuressaare,2025,EST1,14,Centre-Back,22,Estonia,13,4,0,104
 488295,Joonas Vahermägi,23368,FC Kuressaare,2025,EST1,0,Right-Back,23,Estonia,18,7,0,216
@@ -2026,35 +2026,35 @@ player_id,player_name,team_id,team_name,season,competition,shirt_number,position
 529519,Deivid Andreas,23368,FC Kuressaare,2025,EST1,8,Central Midfield,24,Estonia,35,35,1,3133
 574237,Aleksander Svedovski,23368,FC Kuressaare,2025,EST1,9,Central Midfield,22,Estonia,11,11,2,746
 125596,Sander Sinilaid,23368,FC Kuressaare,2025,EST1,5,Central Midfield,36,Estonia,36,29,1,2364
+1079223,Rasmus Talu,23368,FC Kuressaare,2025,EST1,7,Attacking Midfield,19,Estonia,22,22,2,1224
 1000192,Roland Lukas,23368,FC Kuressaare,2025,EST1,28,Attacking Midfield,20,Estonia,33,25,0,1383
 898461,Markus Leivategija,23368,FC Kuressaare,2025,EST1,37,Defensive Midfield,20,Estonia,19,12,0,231
 1114829,Rando Tarkmeel,23368,FC Kuressaare,2025,EST1,80,Right Midfield,22,Estonia,25,11,0,346
 1072412,Mattias Opp,23368,FC Kuressaare,2025,EST1,0,Central Midfield,20,Estonia,6,0,0,0
 1379834,Rasmus Lohmus,23368,FC Kuressaare,2025,EST1,0,Attacking Midfield,17,Estonia,6,0,0,0
-866857,Taavi Jürisoo,23368,FC Kuressaare,2025,EST1,11,Right Winger,21,Estonia,36,36,9,3134
+866857,Taavi Jürisoo,23368,FC Kuressaare,2025,EST1,11,Left Winger,21,Estonia,36,36,9,3134
 711979,Andero Kivi,23368,FC Kuressaare,2025,EST1,10,Centre-Forward,23,Estonia,33,33,7,2123
 356699,Jevgeni Demidov,23368,FC Kuressaare,2025,EST1,77,Right Winger,26,Estonia,35,35,5,2882
 899388,Gregor Roivassepp,23368,FC Kuressaare,2025,EST1,0,Centre-Forward,20,Estonia,33,26,1,1061
-1079223,Rasmus Talu,23368,FC Kuressaare,2025,EST1,7,Left Winger,19,Estonia,22,22,2,1224
 1296851,Aston Visse,23368,FC Kuressaare,2025,EST1,13,Centre-Forward,17,Estonia,31,27,2,962
 242044,Karl-Romet Nomm,23368,FC Kuressaare,2026,EST1,31,Goalkeeper,28,Estonia,0,0,0,0
 1044258,Sander Ristna,23368,FC Kuressaare,2026,EST1,22,Goalkeeper,18,Estonia,0,0,0,0
-263968,Marco Lukka,23368,FC Kuressaare,2026,EST1,21,Left-Back,30,Estonia,0,0,0,0
+263968,Marco Lukka,23368,FC Kuressaare,2026,EST1,21,Centre-Back,30,Estonia,0,0,0,0
 1000194,Rico Piil,23368,FC Kuressaare,2026,EST1,36,Centre-Back,20,Estonia,0,0,0,0
 356734,Rasmus Saar,23368,FC Kuressaare,2026,EST1,23,Right-Back,26,Estonia,0,0,0,0
-805481,Sten Prunn,23368,FC Kuressaare,2026,EST1,27,Right-Back,21,Estonia,0,0,0,0
-898488,Johann Vahermägi,23368,FC Kuressaare,2026,EST1,68,Centre-Back,20,Estonia,0,0,0,0
+805481,Sten Prunn,23368,FC Kuressaare,2026,EST1,27,Left-Back,21,Estonia,0,0,0,0
+898488,Johann Vahermägi,23368,FC Kuressaare,2026,EST1,68,Left-Back,20,Estonia,0,0,0,0
 1188551,Mikhail Dzemesjuk,23368,FC Kuressaare,2026,EST1,18,Centre-Back,18,Estonia,0,0,0,0
 1114837,Joosep Kobin,23368,FC Kuressaare,2026,EST1,14,Centre-Back,22,Estonia,0,0,0,0
 1105131,Oscar Joost,23368,FC Kuressaare,2026,EST1,44,Centre-Back,19,Estonia,0,0,0,0
 529519,Deivid Andreas,23368,FC Kuressaare,2026,EST1,8,Central Midfield,24,Estonia,0,0,0,0
 574237,Aleksander Svedovski,23368,FC Kuressaare,2026,EST1,9,Central Midfield,22,Estonia,0,0,0,0
 125596,Sander Sinilaid,23368,FC Kuressaare,2026,EST1,5,Central Midfield,36,Estonia,0,0,0,0
+1079223,Rasmus Talu,23368,FC Kuressaare,2026,EST1,7,Attacking Midfield,19,Estonia,0,0,0,0
 1000192,Roland Lukas,23368,FC Kuressaare,2026,EST1,28,Attacking Midfield,20,Estonia,0,0,0,0
 898461,Markus Leivategija,23368,FC Kuressaare,2026,EST1,37,Defensive Midfield,20,Estonia,0,0,0,0
 1114829,Rando Tarkmeel,23368,FC Kuressaare,2026,EST1,80,Right Midfield,22,Estonia,0,0,0,0
-866857,Taavi Jürisoo,23368,FC Kuressaare,2026,EST1,11,Right Winger,21,Estonia,0,0,0,0
+866857,Taavi Jürisoo,23368,FC Kuressaare,2026,EST1,11,Left Winger,21,Estonia,0,0,0,0
 711979,Andero Kivi,23368,FC Kuressaare,2026,EST1,10,Centre-Forward,23,Estonia,0,0,0,0
 356699,Jevgeni Demidov,23368,FC Kuressaare,2026,EST1,77,Right Winger,26,Estonia,0,0,0,0
-1079223,Rasmus Talu,23368,FC Kuressaare,2026,EST1,7,Left Winger,19,Estonia,0,0,0,0
 1296851,Aston Visse,23368,FC Kuressaare,2026,EST1,13,Centre-Forward,17,Estonia,0,0,0,0

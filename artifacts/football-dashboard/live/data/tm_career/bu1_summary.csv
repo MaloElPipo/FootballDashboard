@@ -1,7 +1,7 @@
 player_id,player_name,current_team_id,current_team_name,current_position,current_age,nationality,shirt_number,career_seasons,career_clubs,career_competitions,career_matches_in_squad,career_matches_played,career_minutes,career_goals,career_assists,career_shots_total,career_shots_on_goal,career_yellow_cards,career_national_team_matches,first_season,last_season
 1001686,Arthur,6764,Beroe Stara Zagora,Goalkeeper,24,Brazil,1,8,6,9,170,89,7941,0,0,0,0,13,0,2019,2026
 296704,Jaume Valens,6764,Beroe Stara Zagora,Goalkeeper,30,Spain,13,13,12,14,441,207,18484,0,1,0,0,17,0,2013,2026
-997501,Valentino Quintero,6764,Beroe Stara Zagora,Goalkeeper,23,Argentina,99,4,3,13,150,33,2985,0,0,0,0,2,1,2021,2025
+997501,Valentino Quintero,6764,Beroe Stara Zagora,Goalkeeper,23,Argentina,99,4,3,14,174,33,2985,0,0,0,0,2,1,2021,2025
 1286255,Stelian Georgiev,6764,Beroe Stara Zagora,Goalkeeper,18,Bulgaria,0,2,2,3,56,1,15,0,0,0,0,0,0,2024,2025
 1105636,Juan Salomoni,6764,Beroe Stara Zagora,Centre-Back,28,Argentina,3,5,4,6,149,112,9223,3,1,6,3,9,0,2021,2025
 1153574,Viktorio Valkov,6764,Beroe Stara Zagora,Centre-Back,19,Bulgaria,14,4,2,4,136,50,3482,1,1,0,0,6,0,2023,2026
@@ -19,7 +19,7 @@ player_id,player_name,current_team_id,current_team_name,current_position,current
 537764,Carlos Algarra,2531,Botev Plovdiv,Central Midfield,26,Spain,14,9,7,10,249,178,13089,5,9,0,0,49,0,2018,2026
 465844,Stefan Gavrilov,19780,Dunav Ruse,Defensive Midfield,26,Bulgaria,24,11,5,9,285,173,10377,3,9,0,0,20,14,2015,2026
 695506,Francisco Varela,6764,Beroe Stara Zagora,Defensive Midfield,25,Portugal,32,8,9,11,240,126,7564,2,2,9,1,30,0,2019,2026
-458171,Marco Borgnino,6764,Beroe Stara Zagora,Attacking Midfield,28,Argentina,8,12,11,21,359,170,8606,23,14,69,19,26,0,2015,2026
+458171,Marco Borgnino,6764,Beroe Stara Zagora,Attacking Midfield,28,Argentina,8,12,11,21,359,171,8696,24,14,69,19,26,0,2015,2026
 536827,Álex Masogo,6764,Beroe Stara Zagora,Central Midfield,25,Equatorial Guinea,0,7,8,11,191,91,5073,3,3,2,0,29,6,2019,2026
 468314,Caio Lopes,6764,Beroe Stara Zagora,Central Midfield,25,Brazil,5,8,8,21,346,107,5162,8,0,13,5,18,2,2016,2025
 938153,Wesley Dual,6764,Beroe Stara Zagora,Central Midfield,20,Spain,17,4,2,7,90,37,1422,2,0,0,0,5,0,2023,2026
@@ -55,8 +55,8 @@ player_id,player_name,current_team_id,current_team_name,current_position,current
 469689,Almin Kurtovic,4362,Dobrudzha Dobrich,Central Midfield,26,Slovenia,0,12,5,11,373,265,19911,9,8,0,0,45,23,2015,2026
 416828,Aykut Ramadan,4362,Dobrudzha Dobrich,Attacking Midfield,27,Bulgaria,20,12,13,4,339,215,13090,31,36,0,0,26,0,2015,2026
 1029191,Malick Fall,4362,Dobrudzha Dobrich,Defensive Midfield,23,Senegal,23,5,3,6,165,64,3399,0,0,0,0,12,0,2022,2026
-371017,Di Mateo Lovric,4362,Dobrudzha Dobrich,Central Midfield,26,Croatia,35,12,9,13,290,197,13982,3,8,0,0,47,8,2014,2026
-841500,Montassar Triki,4362,Dobrudzha Dobrich,Central Midfield,24,Tunisia,27,6,3,9,207,83,5438,3,2,0,0,8,0,2020,2025
+371017,Di Mateo Lovric,4362,Dobrudzha Dobrich,Central Midfield,26,Croatia,35,12,9,13,290,200,14158,3,8,0,0,47,8,2014,2026
+841500,Montassar Triki,4362,Dobrudzha Dobrich,Central Midfield,24,Tunisia,27,6,3,10,211,83,5438,3,2,0,0,8,0,2020,2025
 882652,Krasian Kolev,40416,Septemvri Sofia,Central Midfield,21,Bulgaria,8,8,7,7,257,163,9669,18,21,0,0,26,16,2019,2026
 639382,Diogo Ressurreição,4362,Dobrudzha Dobrich,Attacking Midfield,25,Portugal,82,9,6,11,243,112,5218,7,6,80,31,11,0,2018,2026
 1043835,Diogo Madaleno,4362,Dobrudzha Dobrich,Defensive Midfield,23,Portugal,88,4,4,10,131,50,2511,0,0,0,0,8,0,2022,2025
@@ -71,7 +71,7 @@ player_id,player_name,current_team_id,current_team_name,current_position,current
 851831,Simeon Veshev,4362,Dobrudzha Dobrich,Right Winger,31,Bulgaria,0,7,7,3,232,188,14521,20,20,0,0,30,0,2020,2026
 522412,Boubacar Hanne,9599,Spartak Varna,Right Winger,27,Portugal,11,10,10,21,329,143,6780,13,7,62,13,20,0,2017,2026
 293598,Angel Angelov,4362,Dobrudzha Dobrich,Left Winger,26,Bulgaria,8,5,2,5,146,74,3829,8,5,0,0,12,7,2015,2025
-306143,Valdu Té,4362,Dobrudzha Dobrich,Centre-Forward,28,Guinea-Bissau,9,10,14,17,286,149,9280,39,5,50,16,17,0,2016,2026
+306143,Valdu Té,4362,Dobrudzha Dobrich,Centre-Forward,28,Guinea-Bissau,9,10,14,17,286,150,9325,40,5,50,16,17,0,2016,2026
 532125,Georgi Trifonov,9599,Spartak Varna,Centre-Forward,24,Bulgaria,0,9,7,6,201,130,5989,12,9,0,0,18,11,2017,2026
 398048,Márcio Rosa,24078,Montana,Goalkeeper,29,Cape Verde,1,12,9,18,462,111,9445,0,0,0,0,16,11,2014,2026
 986382,Gabriel Carvalho,4362,Dobrudzha Dobrich,Right Winger,22,Portugal,30,5,5,8,64,22,942,0,1,0,0,3,0,2022,2026
@@ -86,14 +86,14 @@ player_id,player_name,current_team_id,current_team_name,current_position,current
 251846,David Carmona,24078,Montana,Right-Back,29,Spain,16,12,10,18,505,318,25750,3,16,20,3,53,4,2014,2025
 909270,Denis Dinev,24078,Montana,Centre-Back,22,Bulgaria,0,6,6,4,185,120,9150,3,1,0,0,22,2,2021,2026
 575889,Christopher Acheampong,61955,CSKA 1948,Right-Back,26,Ghana,0,6,5,5,289,113,8102,4,7,0,0,12,0,2021,2026
-471477,Arian Mrsulja,24078,Montana,Centre-Back,28,Croatia,20,11,11,19,335,139,10543,6,3,0,0,31,0,2016,2026
+471477,Arian Mrsulja,24078,Montana,Centre-Back,28,Croatia,20,11,11,19,336,141,10723,6,3,0,0,33,0,2016,2026
 520102,Jorginho Soares,24078,Montana,Centre-Back,26,Cape Verde,13,9,8,14,286,141,9375,3,1,10,1,19,0,2017,2026
 1072965,Solomon James,24078,Montana,Left-Back,23,Nigeria,25,4,4,4,152,93,8102,1,4,0,0,16,0,2022,2025
 293611,Ivaylo Markov,24078,Montana,Centre-Back,28,Bulgaria,5,12,10,13,342,190,14611,0,9,0,0,40,1,2013,2025
 441894,Albin Linnér,24078,Montana,Centre-Back,27,Sweden,3,11,10,14,317,156,9693,15,8,4,1,13,3,2015,2025
 628951,Aleksandar Todorov,967,Cherno More Varna,Central Midfield,25,Bulgaria,14,9,4,7,295,207,14393,11,5,0,0,15,18,2018,2026
 481122,Anton Tungarov,24078,Montana,Defensive Midfield,27,Bulgaria,23,11,3,4,333,270,19921,16,14,0,0,46,5,2016,2026
-609647,Angelos Tsingaras,24078,Montana,Defensive Midfield,26,Greece,24,11,6,13,401,263,17516,5,1,17,3,30,6,2016,2026
+609647,Angelos Tsingaras,24078,Montana,Defensive Midfield,26,Greece,24,11,6,13,402,264,17606,5,1,17,3,30,6,2016,2026
 937559,Viktor Dobrev,24078,Montana,Attacking Midfield,21,Bulgaria,0,7,5,7,135,104,6249,9,6,0,0,10,6,2020,2026
 565832,Ilias Iliadis,24078,Montana,Defensive Midfield,25,Greece,0,10,8,16,270,156,10290,21,1,24,12,26,2,2017,2026
 817579,Stefan Kаmenov,24078,Montana,Attacking Midfield,24,Bulgaria,0,9,2,5,275,185,10711,7,7,0,0,29,5,2018,2026
@@ -125,7 +125,7 @@ player_id,player_name,current_team_id,current_team_name,current_position,current
 1548602,Mihail Zahariev,730,Lokomotiv Sofia,Right-Back,18,Bulgaria,0,2,2,2,23,3,141,0,0,0,0,0,0,2025,2026
 919832,Kristiyan Gospodinov,19780,Dunav Ruse,Defensive Midfield,22,Bulgaria,15,5,1,3,148,104,4764,0,4,0,0,12,0,2022,2026
 664743,Stipe Vulikic,40416,Septemvri Sofia,Centre-Back,25,Croatia,25,9,7,11,291,153,11769,2,3,18,3,24,4,2018,2026
-1239795,John Emmanuel,2531,Botev Plovdiv,Defensive Midfield,21,Nigeria,0,4,5,8,117,64,3558,1,2,7,1,8,0,2023,2026
+1239795,John Emmanuel,2531,Botev Plovdiv,Defensive Midfield,21,Nigeria,0,4,5,8,118,64,3558,1,2,7,1,8,0,2023,2026
 1255919,Francesco Todor Calia,2259,Lokomotiv Plovdiv,Attacking Midfield,17,Bulgaria,0,3,2,3,67,53,2599,3,0,0,0,0,0,2023,2025
 1102560,Petar Marinov,967,Cherno More Varna,Central Midfield,20,Bulgaria,27,4,1,4,46,3,135,0,0,0,0,0,3,2021,2025
 1422307,Teodor Kanev,19780,Dunav Ruse,Goalkeeper,17,Bulgaria,12,1,1,2,33,0,0,0,0,0,0,0,0,2025,2025
@@ -138,7 +138,7 @@ player_id,player_name,current_team_id,current_team_name,current_position,current
 463667,Christian Makoun,156,Levski Sofia,Centre-Back,26,Venezuela,4,12,10,32,519,264,19353,16,11,35,10,34,43,2015,2026
 351800,Kristian Dimitrov,156,Levski Sofia,Centre-Back,29,Bulgaria,50,13,5,22,560,303,23654,27,6,31,7,47,36,2014,2026
 588072,Aldair,156,Levski Sofia,Right-Back,27,Portugal,21,9,6,18,320,195,13420,7,20,19,5,31,0,2018,2026
-639754,Tsunami,156,Levski Sofia,Left-Back,29,Brazil,0,12,9,19,387,263,20719,20,17,23,9,50,0,2015,2026
+639754,Tsunami,156,Levski Sofia,Left-Back,29,Brazil,0,12,9,20,388,263,20719,20,17,23,9,50,0,2015,2026
 969154,Oliver Kamdem,156,Levski Sofia,Right-Back,24,Cameroon,71,7,5,13,278,130,9719,2,6,2,0,27,3,2020,2026
 539465,Nikola Serafimov,156,Levski Sofia,Centre-Back,27,North Macedonia,31,10,6,18,381,219,17824,10,2,35,11,57,36,2017,2026
 1144097,Stoyan Lazarov,156,Levski Sofia,Centre-Back,16,Bulgaria,0,5,1,8,57,7,497,0,0,0,0,0,7,2022,2026
@@ -146,37 +146,37 @@ player_id,player_name,current_team_id,current_team_name,current_position,current
 504298,Mazire Soula,156,Levski Sofia,Attacking Midfield,28,France,22,12,8,21,470,284,18534,27,36,1,0,29,0,2015,2026
 521370,Gasper Trdin,156,Levski Sofia,Defensive Midfield,28,Slovenia,18,10,3,10,346,288,20107,14,3,3,0,54,0,2017,2026
 859713,Asen Mitkov,156,Levski Sofia,Central Midfield,21,Bulgaria,10,8,1,13,298,165,7267,6,14,5,1,24,36,2019,2026
-344323,Patrik Myslovic,156,Levski Sofia,Central Midfield,24,Slovakia,0,12,6,19,491,275,16136,26,17,110,37,24,19,2015,2026
 800177,Rildo,156,Levski Sofia,Attacking Midfield,25,Brazil,37,8,11,21,290,187,8328,24,8,159,54,28,0,2019,2026
+344323,Patrik Myslovic,156,Levski Sofia,Central Midfield,24,Slovakia,0,12,6,19,492,275,16136,26,17,110,37,24,19,2015,2026
 239998,Carlos Ohene,156,Levski Sofia,Central Midfield,31,Ghana,8,15,9,15,581,313,19606,8,15,9,1,62,0,2011,2025
 198816,Georgi Kostadinov,156,Levski Sofia,Defensive Midfield,34,Bulgaria,70,17,7,25,740,466,34753,36,20,50,12,116,50,2009,2025
 675946,Marin Petkov,156,Levski Sofia,Right Winger,21,Bulgaria,0,9,2,15,386,280,15369,52,20,97,36,43,47,2018,2026
 697803,Everton Bala,156,Levski Sofia,Left Winger,27,Brazil,17,9,7,15,282,239,15953,46,24,30,11,9,0,2017,2026
 531461,Armstrong Oko-Flex,156,Levski Sofia,Left Winger,24,Ireland,11,11,10,26,404,196,10551,41,14,103,42,11,22,2016,2026
-832051,Mustapha Sangaré,156,Levski Sofia,Centre-Forward,27,Mali,12,8,6,17,306,160,9087,40,17,3,2,29,5,2019,2026
+832051,Mustapha Sangaré,156,Levski Sofia,Centre-Forward,28,Mali,12,8,6,17,306,160,9087,40,17,3,2,29,5,2019,2026
 968290,Juan Perea,156,Levski Sofia,Centre-Forward,27,Colombia,9,6,5,13,200,150,8507,45,6,4,0,33,0,2021,2026
 1006467,Borislav Rupanov,156,Levski Sofia,Centre-Forward,20,Bulgaria,0,6,5,13,191,92,4845,19,5,5,0,17,18,2021,2026
 740425,Karl Fabien,156,Levski Sofia,Right Winger,24,Martinique,95,10,9,21,314,184,11419,30,14,18,6,16,15,2016,2026
-225961,Marko Dugandzic,156,Levski Sofia,Centre-Forward,31,Croatia,45,16,12,28,596,318,16722,81,16,190,91,46,8,2011,2026
+225961,Marko Dugandzic,156,Levski Sofia,Centre-Forward,31,Croatia,45,16,12,28,598,319,16778,81,16,190,91,46,8,2011,2026
 691861,Fábio Lima,156,Levski Sofia,Left Winger,28,Brazil,0,9,8,18,336,232,14814,32,11,97,34,24,0,2017,2025
 140109,Radoslav Kirilov,156,Levski Sofia,Left Winger,34,Bulgaria,99,18,15,28,873,538,37060,93,46,18,5,21,46,2009,2026
 1231105,Steven Stoyanchov,156,Levski Sofia,Centre-Forward,19,Bulgaria,28,4,2,10,98,57,3147,15,1,2,2,3,14,2023,2026
 1413600,Ivo Motev,156,Levski Sofia,Right Winger,17,Bulgaria,0,2,1,6,49,3,170,0,0,0,0,1,2,2025,2026
 104220,Hendrik Bonmann,31614,Ludogorets Razgrad,Goalkeeper,32,Germany,39,18,10,27,871,327,29247,0,1,0,0,13,0,2009,2026
-79573,Sergio Padt,31614,Ludogorets Razgrad,Goalkeeper,36,Netherlands,0,21,9,28,849,528,47351,0,2,2,0,26,11,2006,2026
 817632,Damyan Hristov,967,Cherno More Varna,Goalkeeper,24,Bulgaria,31,7,4,11,512,141,12450,0,1,0,0,17,17,2020,2026
+79573,Sergio Padt,31614,Ludogorets Razgrad,Goalkeeper,36,Netherlands,0,21,9,28,849,528,47351,0,2,2,0,26,11,2006,2026
 555058,Edvin Kurtulus,31614,Ludogorets Razgrad,Centre-Back,26,Sweden,15,11,5,19,413,248,19496,8,12,56,12,46,16,2016,2026
 1110258,Vinícius Nogueira,31614,Ludogorets Razgrad,Left-Back,25,Brazil,0,8,7,16,208,147,10733,4,18,64,21,26,0,2019,2026
 349856,Son,31614,Ludogorets Razgrad,Right-Back,32,Spain,17,13,8,19,605,454,33203,26,30,63,25,51,0,2014,2026
 255469,Joel Andersson,31614,Ludogorets Razgrad,Right-Back,30,Sweden,2,15,6,33,751,456,35208,23,43,46,15,27,25,2012,2026
 218441,Anton Nedyalkov,31614,Ludogorets Razgrad,Left-Back,33,Bulgaria,3,17,8,22,847,505,40997,4,31,34,7,80,45,2010,2026
-504125,Olivier Verdon,31614,Ludogorets Razgrad,Centre-Back,31,Benin,0,13,9,26,652,425,35846,26,2,32,9,66,48,2014,2026
+504125,Olivier Verdon,31614,Ludogorets Razgrad,Centre-Back,31,Benin,0,13,9,27,653,426,35936,27,2,32,9,66,48,2014,2026
 329519,Dinis Almeida,208,CSKA Sofia,Centre-Back,31,Portugal,4,14,9,24,569,319,25081,31,9,29,7,45,4,2013,2026
-408422,Idan Nachmias,31614,Ludogorets Razgrad,Centre-Back,29,Israel,0,12,5,23,524,315,24178,17,4,29,11,47,44,2015,2026
+408422,Idan Nachmias,31614,Ludogorets Razgrad,Centre-Back,29,Israel,0,12,5,23,525,315,24178,17,4,29,11,47,44,2015,2026
 1052273,Simeon Shishkov,31614,Ludogorets Razgrad,Left-Back,20,Bulgaria,42,7,3,14,266,128,9935,6,5,0,0,9,16,2020,2026
 976611,Nikolay Nikolov,31614,Ludogorets Razgrad,Left-Back,19,Bulgaria,0,5,3,10,213,104,8171,4,5,0,0,27,1,2022,2026
-95790,Georgi Terziev,31614,Ludogorets Razgrad,Centre-Back,34,Bulgaria,5,18,4,19,1103,396,30346,10,6,1,0,42,33,2009,2026
 377243,Jakub Piotrowski,31614,Ludogorets Razgrad,Central Midfield,27,Poland,0,13,11,36,644,376,23950,38,37,157,44,72,41,2014,2026
+95790,Georgi Terziev,31614,Ludogorets Razgrad,Centre-Back,34,Bulgaria,5,18,4,19,1103,396,30346,10,6,1,0,42,33,2009,2026
 766306,Petar Stanic,31614,Ludogorets Razgrad,Attacking Midfield,25,Serbia,14,8,7,17,320,242,15256,47,33,200,78,36,5,2018,2026
 432852,Deroy Duarte,31614,Ludogorets Razgrad,Central Midfield,27,Cape Verde,23,12,6,23,573,414,28296,34,31,161,51,42,57,2015,2026
 543529,Aguibou Camara,31614,Ludogorets Razgrad,Attacking Midfield,25,Guinea,20,9,8,29,445,240,15470,29,15,127,46,37,56,2016,2026
@@ -191,19 +191,19 @@ player_id,player_name,current_team_id,current_team_name,current_position,current
 834481,Erick Marcus,31614,Ludogorets Razgrad,Right Winger,22,Brazil,77,8,3,19,305,160,8277,20,17,43,10,18,4,2019,2026
 815686,Caio Vidal,31614,Ludogorets Razgrad,Left Winger,26,Brazil,11,8,4,20,407,265,15139,36,25,143,51,37,0,2019,2026
 973569,Rwan Cruz,31614,Ludogorets Razgrad,Centre-Forward,25,Brazil,12,8,7,22,330,201,10206,58,19,108,38,26,0,2019,2026
-355641,Mounir Chouiar,31614,Ludogorets Razgrad,Left Winger,26,Morocco,0,13,11,28,542,362,23857,55,42,277,94,42,12,2014,2026
+355641,Mounir Chouiar,31614,Ludogorets Razgrad,Left Winger,26,Morocco,0,13,11,28,545,362,23857,55,42,277,94,42,12,2014,2026
 422380,Bernard Tekpetey,31614,Ludogorets Razgrad,Right Winger,29,Ghana,37,12,7,17,545,324,19459,72,61,194,44,73,2,2015,2026
 254955,Kwadwo Duah,31614,Ludogorets Razgrad,Centre-Forward,29,Switzerland,9,15,13,26,651,434,25638,135,30,306,116,39,20,2012,2026
 715140,Emerson Rodríguez,31614,Ludogorets Razgrad,Left Winger,26,Colombia,0,9,11,30,366,230,13284,27,23,163,67,21,0,2018,2026
 412537,Stanislav Ivanov,40604,Arda Kardzhali,Right Winger,27,Bulgaria,91,12,5,22,574,304,19364,51,39,21,7,19,49,2015,2026
 1099718,Matheus Machado,31614,Ludogorets Razgrad,Centre-Forward,22,Brazil,10,7,9,20,214,110,5242,23,9,100,40,14,0,2020,2026
-1096637,Yves Erick Bile,31614,Ludogorets Razgrad,Centre-Forward,21,Cote d'Ivoire,0,5,6,16,222,151,8469,43,10,93,35,12,0,2022,2026
+1096637,Yves Erick Bile,31614,Ludogorets Razgrad,Centre-Forward,22,Cote d'Ivoire,0,5,6,17,223,152,8490,43,10,93,35,12,0,2022,2026
 1068236,Filip Gigov,26462,Botev Vratsa,Centre-Forward,19,Bulgaria,90,7,3,12,224,69,3796,15,5,5,2,4,26,2020,2026
 1052275,Konstantin Dimitrov,31614,Ludogorets Razgrad,Centre-Forward,19,Bulgaria,0,7,3,9,204,135,7254,5,7,0,0,16,23,2020,2026
 898127,Fedor Lapoukhov,208,CSKA Sofia,Goalkeeper,23,Belarus,21,7,4,17,278,187,16690,0,2,0,0,11,27,2020,2026
 198418,Dimitar Evtimov,208,CSKA Sofia,Goalkeeper,33,Bulgaria,25,18,13,31,846,168,14587,0,1,0,0,12,13,2009,2026
+542469,Lumbardh Dellova,208,CSKA Sofia,Centre-Back,26,Kosovo,5,10,7,24,467,275,23236,19,6,15,6,58,32,2017,2026
 136574,Gustavo Busatto,208,CSKA Sofia,Goalkeeper,34,Brazil,0,17,14,29,905,350,31362,0,1,0,0,37,0,2009,2025
-542469,Lumbardh Dellova,208,CSKA Sofia,Centre-Back,26,Kosovo,5,10,7,24,466,274,23146,19,6,15,6,58,32,2017,2026
 927269,Teodor Ivanov,208,CSKA Sofia,Centre-Back,22,Bulgaria,14,7,5,14,250,157,12610,2,1,1,0,27,23,2019,2026
 471641,Ángelo Martino,208,CSKA Sofia,Left-Back,28,Argentina,17,11,5,17,413,275,18822,13,20,85,31,70,0,2016,2026
 740498,Pastor,208,CSKA Sofia,Right-Back,26,Brazil,2,8,8,17,307,203,15515,1,16,31,6,20,0,2019,2026
@@ -215,7 +215,7 @@ player_id,player_name,current_team_id,current_team_name,current_position,current
 863207,Martin Stoychev,26462,Botev Vratsa,Right-Back,21,Bulgaria,22,8,6,8,298,130,9499,6,14,0,0,19,14,2019,2026
 177866,Mica Pinto,208,CSKA Sofia,Left-Back,32,Luxembourg,0,15,10,21,654,398,30270,11,24,50,17,61,67,2010,2025
 188501,Thibaut Vion,208,CSKA Sofia,Right-Back,31,France,0,17,10,28,690,429,28322,36,37,76,19,82,15,2009,2026
-75067,Liam Cooper,208,CSKA Sofia,Centre-Back,33,Scotland,0,20,9,23,985,488,38962,21,12,92,31,71,24,2007,2026
+75067,Liam Cooper,208,CSKA Sofia,Centre-Back,33,Scotland,0,20,9,23,986,488,38962,21,12,92,31,71,24,2007,2026
 1431119,Aleks Tunchev,208,CSKA Sofia,Centre-Back,18,Bulgaria,0,2,2,8,122,40,3345,1,1,0,0,5,12,2025,2026
 789018,James Eto'o,208,CSKA Sofia,Central Midfield,26,Cameroon,99,9,7,14,306,236,17000,9,32,2,1,61,1,2018,2026
 533783,Maks Ebong,208,CSKA Sofia,Central Midfield,27,Belarus,7,11,4,20,455,355,26811,29,39,56,20,64,76,2016,2026
@@ -223,10 +223,10 @@ player_id,player_name,current_team_id,current_team_name,current_position,current
 1268640,Petko Panayotov,208,CSKA Sofia,Central Midfield,21,Bulgaria,30,4,3,11,170,106,4878,8,4,6,2,12,15,2023,2026
 460800,Ilian Iliev,208,CSKA Sofia,Attacking Midfield,25,Bulgaria,73,11,6,22,422,250,13079,14,21,22,8,32,30,2016,2026
 665582,David Seger,208,CSKA Sofia,Central Midfield,25,Sweden,0,10,7,7,280,237,17486,32,25,103,29,30,0,2016,2026
-429287,Olaus Skarsem,208,CSKA Sofia,Central Midfield,26,Norway,7,12,8,13,437,254,16906,25,30,131,38,28,8,2015,2026
+429287,Olaus Skarsem,208,CSKA Sofia,Central Midfield,26,Norway,7,12,8,13,439,256,17086,26,30,131,38,28,8,2015,2026
 569373,Isaac Solet,208,CSKA Sofia,Central Midfield,25,Central African Republic,94,11,9,19,293,129,6661,9,6,21,7,16,17,2016,2026
 1281876,Yulian Iliev,2259,Lokomotiv Plovdiv,Defensive Midfield,22,Bulgaria,10,3,3,5,189,79,6342,5,9,0,0,22,0,2024,2026
-978808,Georgi Chorbadzhiyski,208,CSKA Sofia,Attacking Midfield,22,Bulgaria,0,7,3,10,256,72,2914,5,4,0,0,7,10,2019,2026
+978808,Georgi Chorbadzhiyski,208,CSKA Sofia,Attacking Midfield,22,Bulgaria,0,7,3,10,259,72,2914,5,4,0,0,7,10,2019,2026
 1100752,Vasil Kaymakanov,208,CSKA Sofia,Attacking Midfield,19,Bulgaria,34,5,3,11,144,85,5292,11,11,4,2,9,31,2022,2026
 380191,Ioannis Pittas,208,CSKA Sofia,Centre-Forward,30,Cyprus,28,13,4,22,654,437,30534,133,32,259,107,38,86,2014,2026
 213555,Zymer Bytyqi,208,CSKA Sofia,Left Winger,28,Kosovo,0,16,9,25,633,401,22778,51,63,243,83,20,61,2011,2026
@@ -236,10 +236,10 @@ player_id,player_name,current_team_id,current_team_name,current_position,current
 853948,Alejandro Piedrahita,208,CSKA Sofia,Left Winger,24,Colombia,0,8,5,17,317,158,8231,12,6,85,27,17,0,2019,2026
 851725,Ivan Tasev,967,Cherno More Varna,Right Winger,24,Bulgaria,17,9,5,6,338,167,9841,21,17,0,0,25,8,2018,2026
 818381,Mark-Emilio Papazov,730,Lokomotiv Sofia,Centre-Forward,23,Bulgaria,17,9,6,8,284,157,9298,37,9,0,0,18,11,2018,2026
-717205,Martin Sorakov,208,CSKA Sofia,Centre-Forward,21,Bulgaria,0,9,6,11,346,183,8500,35,15,0,0,5,27,2018,2026
+717205,Martin Sorakov,208,CSKA Sofia,Centre-Forward,21,Bulgaria,0,9,6,11,347,183,8500,35,15,0,0,5,27,2018,2026
 818906,Yoan Bornosuzov,675,Slavia Sofia,Centre-Forward,22,Bulgaria,9,8,8,19,375,191,10158,43,15,0,0,31,11,2019,2026
 1081951,Ilian Antonov,675,Slavia Sofia,Right Winger,21,Bulgaria,23,5,3,6,210,68,3648,5,8,0,0,12,6,2022,2026
-550468,Radoslav Zhivkov,208,CSKA Sofia,Centre-Forward,26,Bulgaria,0,11,5,9,378,217,13016,37,8,0,0,37,3,2016,2026
+550468,Radoslav Zhivkov,208,CSKA Sofia,Centre-Forward,26,Bulgaria,0,11,5,9,379,217,13016,37,8,0,0,37,3,2016,2026
 371345,Dimitar Sheytanov,61955,CSKA 1948,Goalkeeper,27,Bulgaria,13,13,7,17,427,174,15392,0,1,0,0,16,23,2014,2026
 897853,Petar Marinov,61955,CSKA 1948,Goalkeeper,26,Bulgaria,1,6,3,5,232,81,7344,0,0,0,0,4,0,2021,2026
 1471768,Luca Marques,61955,CSKA 1948,Goalkeeper,14,Bulgaria,0,2,1,3,24,2,180,0,0,0,0,0,2,2025,2026
@@ -279,8 +279,8 @@ player_id,player_name,current_team_id,current_team_name,current_position,current
 1510644,David Aka,61955,CSKA 1948,Right Winger,17,Cote d'Ivoire,87,1,1,2,18,6,168,0,1,0,0,0,0,2025,2025
 335733,Daniel Naumov,2531,Botev Plovdiv,Goalkeeper,28,Bulgaria,29,14,8,25,650,335,29600,0,0,0,0,21,53,2013,2026
 868327,Hristiyan Slavkov,2531,Botev Plovdiv,Goalkeeper,23,Bulgaria,1,7,5,8,271,68,5780,0,0,0,0,9,9,2020,2026
-1202719,Nikolay Prandzhev,2531,Botev Plovdiv,Goalkeeper,20,Bulgaria,21,4,2,2,116,1,8,0,0,0,0,0,0,2023,2026
-293614,Nikolay Minkov,2531,Botev Plovdiv,Right-Back,27,Bulgaria,17,14,6,15,390,298,20751,24,18,0,0,47,16,2012,2025
+1202719,Nikolay Prandzhev,2531,Botev Plovdiv,Goalkeeper,21,Bulgaria,21,4,2,2,116,1,8,0,0,0,0,0,0,2023,2026
+293614,Nikolay Minkov,2531,Botev Plovdiv,Right-Back,27,Bulgaria,17,14,6,15,391,298,20751,24,18,0,0,47,16,2012,2025
 460625,Konstantinos Balogiannis,2531,Botev Plovdiv,Left-Back,26,Greece,38,11,7,18,448,279,19454,13,18,50,14,53,11,2016,2026
 674921,Nikola Soldo,2531,Botev Plovdiv,Centre-Back,25,Croatia,4,9,6,14,320,187,14658,8,5,38,8,29,16,2018,2026
 601058,Simeon Petrov,2531,Botev Plovdiv,Centre-Back,26,Bulgaria,87,10,8,19,395,217,17898,12,5,29,14,40,26,2017,2026
@@ -305,8 +305,8 @@ player_id,player_name,current_team_id,current_team_name,current_position,current
 878340,Aleksa Maras,2531,Botev Plovdiv,Centre-Forward,23,Montenegro,9,8,10,14,272,186,10928,64,7,77,34,23,1,2019,2026
 424051,Samuel Kalu,2531,Botev Plovdiv,Right Winger,29,Nigeria,90,12,6,23,457,279,17358,39,41,216,74,42,16,2015,2026
 650069,Mascote,2531,Botev Plovdiv,Centre-Forward,30,Brazil,30,10,8,16,275,186,10066,48,5,30,10,5,0,2015,2026
-646434,Tailson,9599,Spartak Varna,Right Winger,26,Brazil,29,9,9,19,407,147,6163,6,6,100,36,9,0,2018,2026
-462067,Dimitar Mitkov,2531,Botev Plovdiv,Centre-Forward,25,Bulgaria,0,11,11,16,349,233,14302,65,11,1,1,23,5,2015,2026
+646434,Tailson,9599,Spartak Varna,Right Winger,26,Brazil,29,9,9,19,409,149,6298,7,6,105,40,10,0,2018,2026
+462067,Dimitar Mitkov,2531,Botev Plovdiv,Centre-Forward,25,Bulgaria,0,11,11,16,351,235,14482,65,11,1,1,23,5,2015,2026
 910797,Carlos Meotti,2531,Botev Plovdiv,Right Winger,21,Portugal,66,5,6,10,149,60,2472,6,16,3,3,4,0,2022,2026
 1284389,Williams Chimezie,2531,Botev Plovdiv,Right Winger,20,Nigeria,88,3,3,4,96,46,2007,1,3,0,0,2,0,2024,2026
 1090954,Ifenna Dorgu,2531,Botev Plovdiv,Centre-Forward,18,Denmark,23,5,6,9,192,126,5830,29,6,38,21,8,0,2022,2026
@@ -317,9 +317,9 @@ player_id,player_name,current_team_id,current_team_name,current_position,current
 786795,Mesut Yusuf,40604,Arda Kardzhali,Goalkeeper,34,Bulgaria,92,9,1,6,323,4,360,0,0,0,0,0,0,2018,2026
 323403,Dimitar Velkovski,40604,Arda Kardzhali,Left-Back,31,Bulgaria,35,14,7,22,561,342,23967,15,41,30,3,63,28,2013,2026
 468272,Gustavo Cascardo,40604,Arda Kardzhali,Right-Back,28,Brazil,2,13,11,28,495,211,15498,2,10,11,2,40,2,2014,2026
-296359,Félix Eboa Eboa,40604,Arda Kardzhali,Centre-Back,28,Cameroon,93,15,8,22,515,248,20439,16,2,30,11,36,1,2012,2026
+296359,Félix Eboa Eboa,40604,Arda Kardzhali,Centre-Back,28,Cameroon,93,15,8,22,515,249,20529,17,2,30,11,36,1,2012,2026
 672802,Vyacheslav Velev,40604,Arda Kardzhali,Right-Back,26,Ukraine,21,9,8,10,298,216,17842,6,5,1,0,44,0,2018,2026
-669174,Martin Paskalev,40604,Arda Kardzhali,Centre-Back,24,Bulgaria,24,9,4,5,221,154,11176,7,2,0,0,34,0,2018,2026
+669174,Martin Paskalev,40604,Arda Kardzhali,Centre-Back,25,Bulgaria,24,9,4,5,221,154,11176,7,2,0,0,34,0,2018,2026
 275937,Emil Viyachki,40604,Arda Kardzhali,Centre-Back,35,Bulgaria,23,14,8,9,521,378,31761,17,4,0,0,77,0,2013,2026
 159977,Plamen Krachunov,40604,Arda Kardzhali,Centre-Back,36,Bulgaria,6,18,12,13,566,315,24890,17,5,0,0,91,0,2008,2025
 256023,Serkan Yusein,40604,Arda Kardzhali,Central Midfield,30,Bulgaria,20,16,9,18,618,399,26667,26,27,2,1,62,31,2011,2026
@@ -339,7 +339,7 @@ player_id,player_name,current_team_id,current_team_name,current_position,current
 518676,Patrick Luan,40604,Arda Kardzhali,Centre-Forward,26,Brazil,17,10,9,15,300,172,9693,27,13,25,5,24,0,2016,2026
 262097,Birsent Karagaren,40604,Arda Kardzhali,Right Winger,34,Bulgaria,99,14,7,13,560,473,31093,75,55,9,2,71,13,2012,2026
 532128,Ivo Kazakov,40604,Arda Kardzhali,Centre-Forward,23,Bulgaria,0,10,5,7,273,58,2445,13,3,0,0,3,7,2017,2026
-880244,Isnaba Mané,40604,Arda Kardzhali,Left Winger,21,Guinea-Bissau,0,7,6,13,115,64,2816,6,3,0,0,8,0,2020,2026
+880244,Isnaba Mané,40604,Arda Kardzhali,Left Winger,21,Guinea-Bissau,0,7,6,13,115,65,2889,6,3,0,0,8,0,2020,2026
 1372875,Boris Todev,40604,Arda Kardzhali,Left Winger,17,Bulgaria,0,2,1,3,27,1,6,1,0,0,0,0,0,2024,2025
 490950,Martin Velichkov,730,Lokomotiv Sofia,Goalkeeper,27,Bulgaria,99,11,10,10,367,172,15243,0,0,0,0,11,2,2016,2026
 221560,Aleksandar Lyubenov,730,Lokomotiv Sofia,Goalkeeper,31,Bulgaria,24,16,6,9,558,267,23614,0,2,0,0,22,16,2011,2026
@@ -352,7 +352,7 @@ player_id,player_name,current_team_id,current_team_name,current_position,current
 832821,Hristo Mitev,730,Lokomotiv Sofia,Left-Back,25,Bulgaria,0,9,8,4,265,166,12096,8,7,0,0,25,0,2015,2026
 866721,Luka Ivanov,675,Slavia Sofia,Centre-Back,21,Bulgaria,6,6,2,4,222,78,2983,2,0,0,0,11,1,2020,2025
 919901,Nikola Neychev,730,Lokomotiv Sofia,Centre-Back,22,Bulgaria,42,6,5,8,180,111,8092,3,3,0,0,24,2,2021,2026
-593442,Messie Biatoumoussoka,730,Lokomotiv Sofia,Centre-Back,27,Congo,3,10,13,22,304,105,8549,4,0,1,0,25,2,2015,2026
+593442,Messie Biatoumoussoka,730,Lokomotiv Sofia,Centre-Back,27,Congo,3,10,13,22,305,105,8549,4,0,1,0,25,2,2015,2026
 540940,Ivan Lagundzic,730,Lokomotiv Sofia,Right-Back,26,Croatia,27,7,9,12,198,94,6651,0,3,0,0,13,0,2017,2025
 1412051,Kristiyan Borisov,730,Lokomotiv Sofia,Right-Back,17,Bulgaria,0,2,1,1,4,1,34,0,0,0,0,0,0,2024,2025
 541287,Dominik Yankov,40604,Arda Kardzhali,Attacking Midfield,26,Bulgaria,8,11,8,24,601,295,15325,35,31,30,13,32,37,2016,2026
@@ -362,7 +362,7 @@ player_id,player_name,current_team_id,current_team_name,current_position,current
 586892,Bozhidar Katsarov,730,Lokomotiv Sofia,Defensive Midfield,32,Bulgaria,44,12,6,5,382,317,24922,20,20,0,0,70,0,2015,2026
 463617,Adil Taoui,730,Lokomotiv Sofia,Attacking Midfield,25,France,11,11,8,17,304,113,5042,22,8,31,14,13,9,2016,2026
 587689,Krasimir Miloshev,730,Lokomotiv Sofia,Defensive Midfield,26,Bulgaria,26,11,2,10,321,202,14297,6,10,3,0,54,3,2016,2026
-979701,Luann,730,Lokomotiv Sofia,Central Midfield,24,Brazil,8,6,6,12,131,82,4024,9,3,3,2,8,0,2021,2026
+979701,Luann,730,Lokomotiv Sofia,Central Midfield,24,Brazil,8,6,6,12,132,83,4114,9,3,3,2,8,0,2021,2026
 547052,Donaldo Acka,730,Lokomotiv Sofia,Defensive Midfield,27,Albania,28,10,9,21,332,186,11747,7,4,0,0,54,0,2016,2026
 1102503,Kristian Chachev,730,Lokomotiv Sofia,Central Midfield,20,Bulgaria,21,7,2,4,113,34,968,0,0,0,0,4,4,2020,2026
 269469,Octávio,730,Lokomotiv Sofia,Attacking Midfield,31,Brazil,0,14,13,24,591,286,14524,29,16,16,5,46,0,2012,2025
@@ -370,13 +370,13 @@ player_id,player_name,current_team_id,current_team_name,current_position,current
 1551558,Mihail Yankov,730,Lokomotiv Sofia,Central Midfield,16,Bulgaria,0,1,1,1,1,0,0,0,0,0,0,0,0,2025,2025
 340199,Ante Aralica,730,Lokomotiv Sofia,Centre-Forward,30,Croatia,29,13,9,16,488,305,18936,67,22,1,0,72,0,2014,2026
 221567,Georgi Minchev,730,Lokomotiv Sofia,Centre-Forward,31,Bulgaria,9,16,12,22,590,396,24427,121,22,53,26,54,42,2011,2026
-616276,Diego Raposo,730,Lokomotiv Sofia,Left Winger,28,Brazil,13,12,8,13,332,120,7673,10,4,32,14,7,0,2015,2026
+616276,Diego Raposo,730,Lokomotiv Sofia,Left Winger,28,Brazil,13,12,8,13,333,121,7743,10,4,32,14,7,0,2015,2026
 429706,Mitko Mitkov,730,Lokomotiv Sofia,Left Winger,26,Bulgaria,0,12,8,11,377,162,9014,16,18,0,0,32,27,2015,2026
 1270011,Cauê Caruso,730,Lokomotiv Sofia,Centre-Forward,24,Brazil,77,7,4,9,146,83,3863,21,6,0,0,3,0,2019,2026
-195652,Jordon Ibe,730,Lokomotiv Sofia,Right Winger,29,England,33,13,11,18,542,246,13183,25,27,33,12,10,15,2011,2025
+195652,Jordon Ibe,730,Lokomotiv Sofia,Right Winger,29,England,33,13,11,19,547,246,13183,25,27,33,12,10,15,2011,2025
 1534194,Emil Gerov,730,Lokomotiv Sofia,Left Winger,19,Bulgaria,0,2,2,2,30,7,105,0,0,0,0,0,0,2025,2026
 1194694,Boycho Velichkov,730,Lokomotiv Sofia,Centre-Forward,18,Bulgaria,0,3,2,3,78,14,209,0,0,0,0,1,0,2023,2026
-124869,Spas Delev,730,Lokomotiv Sofia,Left Winger,37,Bulgaria,7,19,13,24,875,617,40984,127,115,17,5,65,49,2008,2026
+124869,Spas Delev,730,Lokomotiv Sofia,Left Winger,37,Bulgaria,7,20,13,24,930,617,40984,127,115,17,5,65,49,2007,2026
 1412045,Valentin Arhipov,730,Lokomotiv Sofia,Right Winger,17,Bulgaria,0,2,1,2,40,2,64,0,0,0,0,0,0,2024,2025
 1548603,Viktor Velichkov,730,Lokomotiv Sofia,Centre-Forward,16,Bulgaria,0,1,1,1,3,3,17,0,0,0,0,0,0,2025,2025
 1551557,Bilgin Sali,730,Lokomotiv Sofia,Right Winger,18,Bulgaria,0,1,1,1,1,1,8,0,0,0,0,0,0,2025,2025
@@ -394,7 +394,7 @@ player_id,player_name,current_team_id,current_team_name,current_position,current
 988833,Plamen Petrov,2259,Lokomotiv Plovdiv,Left-Back,20,Bulgaria,0,4,1,3,91,2,2,0,0,0,0,0,0,2021,2026
 1179055,Mert Salim,2259,Lokomotiv Plovdiv,Centre-Back,17,Bulgaria,0,3,1,5,78,6,213,0,0,0,0,1,5,2023,2025
 1512438,Denis Kirashki,2259,Lokomotiv Plovdiv,Left-Back,18,Bulgaria,26,2,1,4,43,8,302,0,0,0,0,2,2,2025,2026
-1496772,Stanislav Vitanov,2259,Lokomotiv Plovdiv,Centre-Back,18,Bulgaria,0,2,2,4,5,1,10,0,0,0,0,0,0,2023,2025
+1496772,Stanislav Vitanov,2259,Lokomotiv Plovdiv,Centre-Back,18,Bulgaria,0,3,2,4,24,1,10,0,0,0,0,0,0,2023,2026
 1519180,Radoslav Palazov,2259,Lokomotiv Plovdiv,Centre-Back,18,Bulgaria,0,2,1,5,19,3,220,0,0,0,0,1,2,2025,2026
 832822,Ivaylo Ivanov,2259,Lokomotiv Plovdiv,Central Midfield,24,Bulgaria,22,7,3,5,240,208,14976,4,9,0,0,50,0,2020,2026
 107518,Parvizdzhon Umarbaev,2259,Lokomotiv Plovdiv,Defensive Midfield,32,Tajikistan,39,19,8,21,763,569,35100,55,58,12,4,106,81,2008,2026
@@ -417,8 +417,8 @@ player_id,player_name,current_team_id,current_team_name,current_position,current
 34661,Dimitar Iliev,2259,Lokomotiv Plovdiv,Centre-Forward,36,Bulgaria,14,22,8,22,852,613,44169,137,80,16,9,55,21,2004,2025
 1548752,Enes Mishev,2259,Lokomotiv Plovdiv,Centre-Forward,17,Bulgaria,0,2,1,4,7,2,71,0,0,0,0,0,2,2025,2026
 509510,Levi Ntumba,675,Slavia Sofia,Goalkeeper,25,France,63,11,9,19,433,117,10352,0,0,0,0,8,13,2016,2026
-717240,Ivan Andonov,675,Slavia Sofia,Goalkeeper,22,Bulgaria,99,9,3,11,286,75,6629,0,0,0,0,5,11,2018,2026
-877118,Martin Georgiev,675,Slavia Sofia,Centre-Back,19,Bulgaria,0,7,3,16,263,147,11290,9,1,1,1,19,47,2020,2026
+717240,Ivan Andonov,675,Slavia Sofia,Goalkeeper,23,Bulgaria,99,9,3,11,286,75,6629,0,0,0,0,5,11,2018,2026
+877118,Martin Georgiev,675,Slavia Sofia,Centre-Back,19,Bulgaria,0,7,3,16,264,147,11290,9,1,1,1,19,47,2020,2026
 15262,Georgi Petkov,675,Slavia Sofia,Goalkeeper,50,Bulgaria,1,31,3,19,1372,431,37719,0,0,0,0,77,19,1996,2026
 774769,Jordan Semedo,675,Slavia Sofia,Left-Back,23,Cape Verde,20,9,5,14,207,131,9237,8,4,9,3,10,22,2018,2026
 618017,Nikola Savic,675,Slavia Sofia,Centre-Back,25,Serbia,4,11,7,15,342,178,14861,9,2,12,3,25,0,2016,2026
@@ -427,9 +427,9 @@ player_id,player_name,current_team_id,current_team_name,current_position,current
 817548,Artem Varganov,675,Slavia Sofia,Centre-Back,20,Russia,0,7,10,13,253,141,9653,6,1,0,0,19,0,2020,2026
 1084789,Maksimilian Lazarov,675,Slavia Sofia,Left-Back,17,Bulgaria,16,6,1,4,54,17,1033,1,0,0,0,0,11,2021,2026
 875326,Kristiyan Stoyanov,675,Slavia Sofia,Central Midfield,23,Bulgaria,71,8,2,9,217,136,8727,4,4,0,0,23,24,2018,2026
-310144,Iliyan Stefanov,675,Slavia Sofia,Attacking Midfield,28,Bulgaria,0,14,8,20,426,243,12685,31,19,10,7,36,23,2013,2026
+310144,Iliyan Stefanov,675,Slavia Sofia,Attacking Midfield,28,Bulgaria,0,14,8,21,427,243,12685,31,19,10,7,36,23,2013,2026
 796884,Mouhamed Dosso,675,Slavia Sofia,Defensive Midfield,24,France,11,8,7,10,189,140,8432,12,7,0,0,14,0,2019,2026
-877127,Chung Nguyen Do,675,Slavia Sofia,Central Midfield,20,Vietnam,0,7,3,11,204,130,7703,5,7,1,0,18,37,2020,2026
+877127,Chung Nguyen Do,675,Slavia Sofia,Central Midfield,20,Vietnam,0,7,3,11,205,131,7793,5,7,1,0,18,37,2020,2026
 447167,Ivaylo Naydenov,675,Slavia Sofia,Defensive Midfield,27,Bulgaria,0,12,6,11,406,207,13010,5,9,0,0,32,22,2014,2025
 940719,Georgi Shopov,675,Slavia Sofia,Attacking Midfield,22,Bulgaria,8,4,2,4,52,17,686,0,0,0,0,1,1,2019,2026
 1196336,Boris Todorov,675,Slavia Sofia,Defensive Midfield,19,Bulgaria,6,4,1,4,78,43,1633,2,2,4,1,4,13,2023,2026
@@ -452,7 +452,7 @@ player_id,player_name,current_team_id,current_team_name,current_position,current
 1430090,Antoan Manasiev,967,Cherno More Varna,Goalkeeper,19,Bulgaria,0,2,1,3,58,0,0,0,0,0,0,0,0,2025,2026
 725085,Asen Donchev,967,Cherno More Varna,Right-Back,25,Bulgaria,8,9,3,10,302,142,8642,8,8,0,0,21,11,2018,2026
 511545,Ertan Tombak,967,Cherno More Varna,Right-Back,27,Bulgaria,50,11,2,8,355,204,16700,3,22,0,0,36,15,2016,2026
-165468,Vlatko Drobarov,967,Cherno More Varna,Centre-Back,32,North Macedonia,28,16,11,20,533,429,36323,14,4,7,1,81,12,2010,2026
+165468,Vlatko Drobarov,967,Cherno More Varna,Centre-Back,32,North Macedonia,28,16,11,20,533,430,36348,14,4,7,1,81,12,2010,2026
 537232,Dani Martín,967,Cherno More Varna,Left-Back,28,Spain,15,9,5,11,292,219,16885,6,4,0,0,55,0,2017,2025
 911810,Rosen Stefanov,967,Cherno More Varna,Centre-Back,22,Bulgaria,4,6,2,5,219,76,4884,1,2,2,0,15,5,2021,2026
 1339576,Emanuil Nyagolov,967,Cherno More Varna,Left-Back,18,Bulgaria,13,3,1,5,75,26,1772,0,4,0,0,2,16,2024,2026
@@ -471,7 +471,7 @@ player_id,player_name,current_team_id,current_team_name,current_position,current
 1284016,Nikolay Kostadinov,967,Cherno More Varna,Attacking Midfield,21,Bulgaria,22,3,1,3,100,5,10,0,0,0,0,0,0,2024,2026
 1084791,Kristian Mihaylov,967,Cherno More Varna,Attacking Midfield,18,Bulgaria,0,5,1,5,49,11,376,2,0,0,0,0,10,2021,2026
 908863,Georgi Lazarov,967,Cherno More Varna,Centre-Forward,22,Bulgaria,19,3,2,7,111,96,6498,25,7,1,0,15,11,2024,2026
-850179,Nikolay Zlatev,967,Cherno More Varna,Left Winger,22,Bulgaria,0,7,3,11,232,160,6934,14,4,3,2,24,29,2019,2026
+850179,Nikolay Zlatev,967,Cherno More Varna,Left Winger,22,Bulgaria,0,7,3,11,233,160,6934,14,4,3,2,24,29,2019,2026
 1084622,Phellipe,967,Cherno More Varna,Left Winger,21,Brazil,0,6,5,7,80,46,1938,6,8,25,14,10,0,2021,2026
 943636,Celso Sidney,967,Cherno More Varna,Centre-Forward,25,Portugal,10,9,8,10,208,102,6711,20,6,3,1,15,0,2018,2026
 690824,Weslen Junior,967,Cherno More Varna,Centre-Forward,25,Brazil,0,7,7,16,273,152,8274,22,12,33,9,36,0,2019,2025
@@ -495,14 +495,14 @@ player_id,player_name,current_team_id,current_team_name,current_position,current
 1255873,Kristiyan Kurbanov,9599,Spartak Varna,Centre-Back,19,Bulgaria,39,4,2,3,71,6,333,0,0,0,0,1,0,2023,2026
 904703,Thierno Millimono,9599,Spartak Varna,Left-Back,22,Madagascar,0,8,10,15,182,96,7367,1,2,0,0,18,3,2019,2026
 1268213,Tsvetoslav Marinov,9599,Spartak Varna,Defensive Midfield,21,Bulgaria,17,4,2,5,101,75,5078,0,1,0,0,14,8,2023,2026
-990068,Damyan Yordanov,9599,Spartak Varna,Central Midfield,21,Bulgaria,0,6,7,13,230,116,6551,4,4,2,1,19,10,2021,2026
+990068,Damyan Yordanov,9599,Spartak Varna,Central Midfield,21,Bulgaria,0,6,7,13,231,116,6551,4,4,2,1,19,10,2021,2026
 512938,Emil Yanchev,9599,Spartak Varna,Defensive Midfield,26,Bulgaria,19,11,9,7,378,174,10318,4,4,0,0,15,7,2016,2026
 715562,Zhak Pehlivanov,9599,Spartak Varna,Defensive Midfield,27,Bulgaria,0,11,7,3,321,215,13465,12,6,0,0,32,0,2016,2026
 1234069,Saad Moukachar,9599,Spartak Varna,Defensive Midfield,22,Australia,18,4,4,6,103,80,5007,3,2,0,0,10,0,2022,2025
 976588,Xande,9599,Spartak Varna,Left Winger,24,Brazil,21,8,7,11,192,141,8329,14,7,0,0,6,0,2019,2026
-670317,Georg Stojanovski,9599,Spartak Varna,Centre-Forward,22,North Macedonia,0,8,6,9,202,100,4238,17,7,2,1,13,7,2018,2026
+670317,Georg Stojanovski,9599,Spartak Varna,Centre-Forward,22,North Macedonia,0,8,6,9,203,101,4264,19,7,2,1,13,7,2018,2026
 817664,Jota Lopes,9599,Spartak Varna,Left Winger,25,Portugal,10,7,6,11,177,123,8017,15,14,0,0,16,0,2020,2026
-274666,Tsvetelin Chunchukov,9599,Spartak Varna,Centre-Forward,31,Bulgaria,9,15,12,23,594,373,22661,58,25,11,4,58,9,2012,2026
+274666,Tsvetelin Chunchukov,9599,Spartak Varna,Centre-Forward,32,Bulgaria,9,15,12,23,594,373,22661,58,25,11,4,58,9,2012,2026
 851856,Daniel Ivanov,9599,Spartak Varna,Right Winger,23,Bulgaria,8,7,7,3,196,108,4548,6,7,0,0,13,0,2019,2025
 1196382,Daniel Halachev,9599,Spartak Varna,Centre-Forward,20,Bulgaria,0,5,4,3,125,63,2815,14,3,0,0,6,0,2022,2026
 664998,Louis Pahama,9599,Spartak Varna,Centre-Forward,31,France,0,9,10,14,230,120,7417,34,16,0,0,19,0,2013,2026
@@ -527,7 +527,7 @@ player_id,player_name,current_team_id,current_team_name,current_position,current
 926835,Borislav Marinov,40416,Septemvri Sofia,Right Winger,20,Bulgaria,0,6,7,10,213,124,7087,21,8,3,0,14,24,2021,2026
 1026802,Denislav Minchev,19780,Dunav Ruse,Left Winger,26,Bulgaria,11,5,1,3,162,129,8066,10,10,0,0,12,0,2022,2026
 220902,Ibrahim Keita,19780,Dunav Ruse,Centre-Forward,30,France,18,16,15,28,577,280,14011,61,14,14,8,38,0,2011,2026
-462065,Hyusein Kelyovluev,19780,Dunav Ruse,Right Winger,25,Bulgaria,7,10,4,10,333,219,13730,43,20,0,0,13,2,2015,2025
+462065,Hyusein Kelyovluev,19780,Dunav Ruse,Right Winger,25,Bulgaria,7,10,4,11,430,219,13730,43,20,0,0,13,2,2015,2025
 1354604,Aleksandar Simeonov,19780,Dunav Ruse,Left Winger,18,Bulgaria,77,3,1,3,70,6,55,0,0,0,0,0,0,2024,2026
 249580,Marin Orlinov,26462,Botev Vratsa,Goalkeeper,32,Bulgaria,94,16,10,8,530,163,14398,0,1,0,0,32,0,2011,2026
 919874,Lyubomir Vasilev,26462,Botev Vratsa,Goalkeeper,21,Bulgaria,98,6,2,4,149,32,2715,0,0,0,0,0,0,2021,2026
@@ -535,8 +535,8 @@ player_id,player_name,current_team_id,current_team_name,current_position,current
 1522699,Vladislav Stoyanov,26462,Botev Vratsa,Goalkeeper,14,Bulgaria,0,1,1,1,1,0,0,0,0,0,0,0,0,2025,2025
 1008869,Lyuboslav Stoyanov,26462,Botev Vratsa,Goalkeeper,28,Bulgaria,23,7,4,9,159,16,1431,0,0,0,0,1,0,2016,2026
 1046660,Tamimou Ouorou,208,CSKA Sofia,Right-Back,23,Benin,3,6,4,16,166,70,4716,2,1,16,6,9,26,2021,2026
-271399,Bozhidar Chorbadzhiyski,19780,Dunav Ruse,Centre-Back,31,Bulgaria,3,14,9,18,493,254,20124,12,7,40,16,63,11,2012,2026
 591785,Milen Stoev,26462,Botev Vratsa,Centre-Back,27,Bulgaria,36,10,5,6,319,192,14492,5,0,0,0,36,1,2017,2026
+271399,Bozhidar Chorbadzhiyski,19780,Dunav Ruse,Centre-Back,31,Bulgaria,3,14,9,18,493,254,20124,12,7,40,16,63,11,2012,2026
 1080514,Martin Bachev,26462,Botev Vratsa,Centre-Back,21,Bulgaria,0,5,3,5,139,101,6936,8,0,0,0,23,2,2022,2026
 335548,Arian Kabashi,26462,Botev Vratsa,Centre-Back,28,Kosovo,0,14,9,21,446,282,23020,7,4,7,1,89,8,2012,2025
 693342,Martin Achkov,26462,Botev Vratsa,Left-Back,27,Bulgaria,11,9,5,4,287,158,11854,5,6,0,0,27,0,2018,2026
@@ -559,7 +559,7 @@ player_id,player_name,current_team_id,current_team_name,current_position,current
 282897,Kristiyan Malinov,26462,Botev Vratsa,Defensive Midfield,31,Bulgaria,33,15,9,17,605,393,29141,20,23,46,9,112,46,2010,2025
 832140,Bozhidar Penchev,40416,Septemvri Sofia,Central Midfield,24,Bulgaria,8,7,5,7,231,147,7851,1,9,0,0,22,7,2020,2026
 216263,Aymen Souda,26462,Botev Vratsa,Attacking Midfield,32,France,0,15,15,23,521,236,15560,46,22,54,20,46,0,2011,2026
-534095,Mehdi Boukassi,26462,Botev Vratsa,Attacking Midfield,29,Algeria,0,11,11,24,352,119,6096,7,6,12,4,25,0,2016,2026
+534095,Mehdi Boukassi,26462,Botev Vratsa,Attacking Midfield,29,Algeria,0,11,11,24,353,119,6096,7,6,12,4,25,0,2016,2026
 842899,Danylo Polonskyi,26462,Botev Vratsa,Attacking Midfield,23,Ukraine,91,6,6,7,103,48,1993,1,3,0,0,3,0,2020,2026
 1035180,Nikolay Stefanov,26462,Botev Vratsa,Central Midfield,17,Bulgaria,0,3,1,3,35,0,0,0,0,0,0,0,0,2023,2025
 1373165,Paolo Tsenov,26462,Botev Vratsa,Attacking Midfield,16,Bulgaria,0,3,2,4,31,2,11,0,0,0,0,0,0,2024,2026
@@ -567,7 +567,7 @@ player_id,player_name,current_team_id,current_team_name,current_position,current
 1335440,Emil Petrov,26462,Botev Vratsa,Central Midfield,15,Bulgaria,0,2,1,2,45,1,1,0,0,0,0,0,0,2024,2025
 1551546,Aleksandar Zarkov,26462,Botev Vratsa,Defensive Midfield,13,Bulgaria,0,1,1,1,1,0,0,0,0,0,0,0,0,2025,2025
 628052,Martin Petkov,26462,Botev Vratsa,Centre-Forward,24,Bulgaria,79,10,6,11,329,244,13109,35,18,0,0,25,29,2017,2026
-706860,Mitchy Ntelo,26462,Botev Vratsa,Centre-Forward,24,Belgium,20,7,8,13,249,160,8335,33,9,53,26,7,1,2020,2026
+706860,Mitchy Ntelo,26462,Botev Vratsa,Centre-Forward,24,Belgium,20,7,8,13,250,160,8335,33,9,53,26,7,1,2020,2026
 653672,Romeesh Ivey,26462,Botev Vratsa,Left Winger,30,Panama,0,15,8,20,574,362,25414,49,39,75,24,59,2,2011,2025
 585868,Vladislav Naydenov,26462,Botev Vratsa,Left Winger,25,Bulgaria,97,9,5,10,363,192,11470,25,21,0,0,35,0,2017,2026
 157611,Spas Georgiev,26462,Botev Vratsa,Right Winger,33,Bulgaria,0,17,13,11,576,400,27071,28,39,0,0,65,3,2010,2026
@@ -586,15 +586,15 @@ player_id,player_name,current_team_id,current_team_name,current_position,current
 945702,Sebastian Wade,40416,Septemvri Sofia,Centre-Back,23,England,3,6,8,18,256,79,5331,3,0,0,0,16,0,2021,2026
 351785,Dominik Ivkic,40416,Septemvri Sofia,Centre-Back,27,Slovenia,19,14,13,16,382,239,18794,17,5,1,0,44,17,2012,2026
 1391951,Borislav Stoichkov,40416,Septemvri Sofia,Left-Back,18,Bulgaria,23,3,2,7,75,19,1388,1,0,0,0,4,11,2024,2026
-410616,Valon Hamdiu,40416,Septemvri Sofia,Defensive Midfield,27,Switzerland,25,13,13,15,493,287,20550,14,9,39,11,72,3,2014,2026
 499449,Yoan Baurenski,40416,Septemvri Sofia,Defensive Midfield,25,Bulgaria,5,11,6,9,307,219,15417,4,8,0,0,66,37,2016,2026
+410616,Valon Hamdiu,40416,Septemvri Sofia,Defensive Midfield,27,Switzerland,25,13,13,15,493,287,20550,14,9,39,11,72,3,2014,2026
 1042202,Victor Ochayi,40416,Septemvri Sofia,Defensive Midfield,23,Nigeria,0,5,4,9,99,83,6545,5,2,4,2,22,0,2022,2026
 877121,Zahari Atanasov,40416,Septemvri Sofia,Defensive Midfield,21,Bulgaria,24,7,3,9,195,87,5708,0,2,0,0,18,25,2020,2026
 280147,Ayoub Abou,40416,Septemvri Sofia,Central Midfield,27,Morocco,18,13,12,19,350,187,12052,6,2,0,0,51,0,2014,2026
 938464,Stoyan Stoichkov,40416,Septemvri Sofia,Central Midfield,23,Bulgaria,28,7,5,10,340,111,5896,11,3,0,0,6,6,2020,2026
 1168834,Preslav Georgiev,40416,Septemvri Sofia,Attacking Midfield,21,Bulgaria,0,4,3,4,123,51,3054,5,1,0,0,13,0,2023,2026
 395697,Kléri Serber,40416,Septemvri Sofia,Central Midfield,26,France,0,13,10,25,383,205,12484,14,21,0,0,38,1,2013,2026
-717206,Valentin Nikolov,40416,Septemvri Sofia,Attacking Midfield,21,Bulgaria,0,8,4,9,272,160,6685,7,2,0,0,21,19,2018,2025
+717206,Valentin Nikolov,40416,Septemvri Sofia,Attacking Midfield,21,Bulgaria,0,8,4,9,276,160,6685,7,2,0,0,21,19,2018,2025
 1084761,Dimitar Chelebiev,40416,Septemvri Sofia,Attacking Midfield,17,Bulgaria,0,6,2,5,52,13,560,0,0,0,0,0,8,2021,2026
 1144101,Venislav Mihaylov,40416,Septemvri Sofia,Central Midfield,18,Bulgaria,16,5,2,6,65,11,451,1,0,0,0,2,5,2022,2026
 837378,Stefan Stojanovic,40416,Septemvri Sofia,Right Winger,23,Serbia,10,6,5,9,202,127,5331,6,9,35,10,12,0,2021,2026
@@ -699,7 +699,7 @@ player_id,player_name,current_team_id,current_team_name,current_position,current
 1245610,David Tchétchao Karo,26462,Botev Vratsa,Left Winger,23,Benin,0,4,2,8,86,20,721,1,2,1,0,2,1,2021,2026
 1302210,Aleksandar Radkov,40416,Septemvri Sofia,Goalkeeper,20,Bulgaria,0,2,1,2,30,1,120,0,0,0,0,0,0,2024,2026
 889837,Petar Gospodinov,40416,Septemvri Sofia,Centre-Back,21,Moldova,3,7,5,12,188,78,5061,1,0,0,0,15,13,2020,2026
-1095495,Pedro Gomes,40416,Septemvri Sofia,Left-Back,24,Brazil,22,6,5,8,89,59,4126,3,4,6,1,12,0,2019,2026
+1095495,Pedro Gomes,40416,Septemvri Sofia,Left-Back,25,Brazil,22,6,5,8,89,59,4126,3,4,6,1,12,0,2019,2026
 689350,Pedro Ferreira,40416,Septemvri Sofia,Defensive Midfield,26,Portugal,6,8,5,10,229,96,6341,3,3,1,0,28,0,2019,2026
 1182203,Viktor Dobrev,40416,Septemvri Sofia,Central Midfield,17,Bulgaria,30,4,2,6,40,22,1158,3,1,0,0,3,16,2023,2026
 1191843,Aleksandar Vutov,40416,Septemvri Sofia,Central Midfield,17,Bulgaria,14,3,2,5,32,13,1016,0,0,0,0,1,12,2024,2026

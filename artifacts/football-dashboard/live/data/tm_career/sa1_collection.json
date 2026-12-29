@@ -1,24 +1,24 @@
 {
   "last_attempt": {
-    "started_at": "2026-12-22T23:42:32.181784+00:00",
+    "started_at": "2026-12-29T11:37:58.847092+00:00",
     "status": "success"
   },
   "last_success": {
-    "completed_at": "2026-12-21T09:41:36.848508+00:00",
+    "completed_at": "2026-12-28T11:20:13.633831+00:00",
     "sha256": {
-      "summary": "43d50e38233126b1314070840cc1aec1c4f6aefe6a73ce98065cc080f98c8d19",
-      "career": "aa200c06baa4974d520dd078f4fd4d7ad6fe429078c730bdacc6cfb89456ca7e",
-      "matches": "1ffbe740678d4dc3c4afbcc2529a3528b8446511373128c9f639608814136500",
-      "competitions_seen": "3e4f8e76da0168c3f10418ddb49ba2000613691e2a1368000e9a78b95ed76715"
+      "summary": "f3837acdb12567837457c9e44c08da63712b26a7cbcc0f8450e3e1609339065b",
+      "career": "3eb96ee63461945f5fbc93a1af22f6769409b56692e17298d7120cc717222f17",
+      "matches": "26020810b4d4935b017d04956a4aeff7015a4e8e9865c1cca06ad09277df55a7",
+      "competitions_seen": "4fe7266c80f22b249de60b486219b893d7b924b0b267ac277a0e6ef36cdcba07"
     },
-    "campaign": "run-50771597962-sa1",
+    "campaign": "run-52283289710-sa1",
     "response_version": 1,
-    "collected_from": "2026-12-21T09:41:36.848508+00:00",
-    "collected_through": "2026-12-22T23:59:56.496215+00:00",
+    "collected_from": "2026-12-28T11:20:13.633831+00:00",
+    "collected_through": "2026-12-29T11:55:18.878421+00:00",
     "shots_recovery": {
-      "suspects": 2,
+      "suspects": 1,
       "retried": true,
-      "recovered": 1,
+      "recovered": 0,
       "carried": 1,
       "unresolved": 0,
       "carried_ids": [

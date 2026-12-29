@@ -4044,7 +4044,6 @@ player_id,player_name,team_id,team_name,season,competition,shirt_number,position
 129693,Gaku Shibasaki,2241,Kashima Antlers,2026,JAP1,10,Central Midfield,34,Japan,20,19,0,898
 1416379,Haruki Hayashi,2241,Kashima Antlers,2026,JAP1,24,Left Midfield,23,Japan,19,14,0,458
 1251524,Rui Onuki,2241,Kashima Antlers,2026,JAP1,0,Defensive Midfield,18,Japan,1,0,0,0
-1233871,Daigo Hirashima,2241,Kashima Antlers,2026,JAP1,0,Attacking Midfield,18,Japan,1,0,0,0
 422027,Léo Ceará,2241,Kashima Antlers,2026,JAP1,9,Centre-Forward,31,Brazil,18,18,15,1467
 345323,Yuma Suzuki,2241,Kashima Antlers,2026,JAP1,40,Centre-Forward,30,Japan,17,17,1,1368
 323945,Yan Matheus,2241,Kashima Antlers,2026,JAP1,18,Right Winger,28,Brazil,8,7,1,297
@@ -4053,6 +4052,7 @@ player_id,player_name,team_id,team_name,season,competition,shirt_number,position
 201792,Élber,2241,Kashima Antlers,2026,JAP1,17,Left Winger,34,Brazil,15,12,3,611
 1135984,Minato Yoshida,2241,Kashima Antlers,2026,JAP1,30,Centre-Forward,18,Japan,18,12,0,388
 909998,Homare Tokuda,2241,Kashima Antlers,2026,JAP1,34,Centre-Forward,19,Japan,15,11,1,192
+1233871,Daigo Hirashima,2241,Kashima Antlers,2026,JAP1,0,Left Winger,18,Japan,1,0,0,0
 415521,Keisuke Osako,2697,Sanfrecce Hiroshima,2026,JAP1,1,Goalkeeper,27,Japan,20,14,0,1260
 405381,Issei Ouchi,2697,Sanfrecce Hiroshima,2026,JAP1,99,Goalkeeper,26,Japan,20,6,0,540
 561078,Yudai Tanaka,2697,Sanfrecce Hiroshima,2026,JAP1,21,Goalkeeper,31,Japan,7,0,0,0
@@ -4061,7 +4061,7 @@ player_id,player_name,team_id,team_name,season,competition,shirt_number,position
 754608,Shuto Nakano,2697,Sanfrecce Hiroshima,2026,JAP1,15,Right-Back,26,Japan,20,20,3,1800
 568633,Ju-sung Kim,2697,Sanfrecce Hiroshima,2026,JAP1,37,Centre-Back,26,"Korea, South",14,12,0,804
 651218,Naoto Arai,2697,Sanfrecce Hiroshima,2026,JAP1,5,Right-Back,30,Japan,20,20,0,1529
-374561,Takaaki Shichi,2697,Sanfrecce Hiroshima,2026,JAP1,0,Left-Back,32,Japan,5,1,0,5
+374561,Takaaki Shichi,2697,Sanfrecce Hiroshima,2026,JAP1,0,Left-Back,33,Japan,5,1,0,5
 432397,Taichi Yamasaki,2697,Sanfrecce Hiroshima,2026,JAP1,3,Centre-Back,25,Japan,3,3,0,12
 213249,Sho Sasaki,2697,Sanfrecce Hiroshima,2026,JAP1,19,Centre-Back,37,Japan,8,8,0,675
 177521,Tsukasa Shiotani,2697,Sanfrecce Hiroshima,2026,JAP1,33,Centre-Back,38,Japan,6,3,1,215
@@ -4126,7 +4126,7 @@ player_id,player_name,team_id,team_name,season,competition,shirt_number,position
 86167,Akihiro Ienaga,9598,Kawasaki Frontale,2026,JAP1,41,Right Winger,40,Japan,3,3,0,19
 286504,Ryosuke Kojima,6632,Kashiwa Reysol,2026,JAP1,25,Goalkeeper,29,Japan,13,7,0,630
 732990,Kenta Matsumoto,6632,Kashiwa Reysol,2026,JAP1,46,Goalkeeper,29,Japan,0,0,0,0
-415524,Tomoya Wakahara,6632,Kashiwa Reysol,2026,JAP1,77,Goalkeeper,26,Japan,6,3,0,174
+415524,Tomoya Wakahara,6632,Kashiwa Reysol,2026,JAP1,77,Goalkeeper,27,Japan,6,3,0,174
 257176,Kengo Nagai,6632,Kashiwa Reysol,2026,JAP1,29,Goalkeeper,32,Japan,17,12,0,996
 486639,Haruki Saruta,6632,Kashiwa Reysol,2026,JAP1,1,Goalkeeper,27,Japan,4,0,0,0
 489072,Taiyo Koga,6632,Kashiwa Reysol,2026,JAP1,4,Centre-Back,28,Japan,20,20,0,1748
@@ -4238,7 +4238,7 @@ player_id,player_name,team_id,team_name,season,competition,shirt_number,position
 679904,Tsuyoshi Ogashiwa,596,Gamba Osaka,2026,JAP1,24,Centre-Forward,28,Japan,7,6,0,99
 895363,Yusei Toshida,596,Gamba Osaka,2026,JAP1,41,Centre-Forward,27,Japan,12,9,0,289
 690993,Daichi Hayashi,596,Gamba Osaka,2026,JAP1,9,Centre-Forward,29,Japan,0,0,0,0
-122635,Issam Jebali,596,Gamba Osaka,2026,JAP1,11,Centre-Forward,34,Tunisia,16,16,6,1048
+122635,Issam Jebali,596,Gamba Osaka,2026,JAP1,11,Centre-Forward,35,Tunisia,16,16,6,1048
 1131907,Naru Nakatsumi,596,Gamba Osaka,2026,JAP1,37,Centre-Forward,19,Japan,8,4,0,58
 1024063,Taiki Tono,596,Gamba Osaka,2026,JAP1,35,Left Winger,19,Japan,8,4,0,193
 405382,Kosei Tani,23568,Machida Zelvia,2026,JAP1,1,Goalkeeper,26,Japan,20,20,1,1800
@@ -4260,7 +4260,7 @@ player_id,player_name,team_id,team_name,season,competition,shirt_number,position
 308781,Hiroyuki Mae,23568,Machida Zelvia,2026,JAP1,16,Defensive Midfield,31,Japan,20,20,1,1753
 675754,Yusuke Matsuo,23568,Machida Zelvia,2026,JAP1,14,Left Midfield,29,Japan,10,10,1,202
 353792,Asahi Masuyama,23568,Machida Zelvia,2026,JAP1,0,Right Midfield,29,Japan,1,0,0,0
-489415,Keiya Sento,23568,Machida Zelvia,2026,JAP1,8,Central Midfield,31,Japan,20,8,0,210
+489415,Keiya Sento,23568,Machida Zelvia,2026,JAP1,8,Central Midfield,32,Japan,20,8,0,210
 1193233,Futa Tokumura,23568,Machida Zelvia,2026,JAP1,34,Attacking Midfield,19,Japan,15,6,0,54
 213488,Ryohei Shirasaki,23568,Machida Zelvia,2026,JAP1,23,Attacking Midfield,33,Japan,20,15,1,348
 308262,Hokuto Shimoda,23568,Machida Zelvia,2026,JAP1,18,Defensive Midfield,35,Japan,18,14,0,294
@@ -4388,15 +4388,15 @@ player_id,player_name,team_id,team_name,season,competition,shirt_number,position
 1402141,Kotaro Nakamura,828,Urawa Red Diamonds,2026,JAP1,46,Centre-Forward,18,Japan,0,0,0,0
 734169,Halls,593,Kyoto Sanga,2026,JAP1,90,Goalkeeper,27,Brazil,15,15,0,1314
 362779,Masaaki Murakami,593,Kyoto Sanga,2026,JAP1,94,Goalkeeper,34,Japan,1,0,0,0
-255908,Gakuji Ota,593,Kyoto Sanga,2026,JAP1,1,Goalkeeper,35,Japan,19,5,0,396
+255908,Gakuji Ota,593,Kyoto Sanga,2026,JAP1,1,Goalkeeper,36,Japan,19,5,0,396
 308118,Kentaro Kakoi,593,Kyoto Sanga,2026,JAP1,21,Goalkeeper,35,Japan,3,0,0,0
 395867,Akira Fantini,593,Kyoto Sanga,2026,JAP1,36,Goalkeeper,28,Japan,0,0,0,0
 683331,Kyo Sato,593,Kyoto Sanga,2026,JAP1,44,Left-Back,26,Japan,18,17,0,1402
-936234,Ren Kato,593,Kyoto Sanga,2026,JAP1,26,Left-Back,26,Japan,7,7,0,399
+936234,Ren Kato,593,Kyoto Sanga,2026,JAP1,26,Left-Back,27,Japan,7,7,0,399
 854038,Yusuke Ishida,593,Kyoto Sanga,2026,JAP1,40,Right-Back,24,Japan,15,9,0,668
 374090,Henrique Trevisan,593,Kyoto Sanga,2026,JAP1,34,Centre-Back,29,Brazil,1,1,0,45
 668262,Weverton,593,Kyoto Sanga,2026,JAP1,43,Centre-Back,23,Brazil,10,8,0,565
-374561,Takaaki Shichi,593,Kyoto Sanga,2026,JAP1,62,Left-Back,32,Japan,11,9,0,662
+374561,Takaaki Shichi,593,Kyoto Sanga,2026,JAP1,62,Left-Back,33,Japan,11,9,0,662
 344090,Yoshinori Suzuki,593,Kyoto Sanga,2026,JAP1,50,Centre-Back,34,Japan,18,18,0,1476
 533680,Hisashi Appiah Tawiah,593,Kyoto Sanga,2026,JAP1,5,Centre-Back,28,Japan,18,11,0,728
 800697,Kodai Nagata,593,Kyoto Sanga,2026,JAP1,15,Centre-Back,24,Japan,15,13,0,875
@@ -4528,7 +4528,7 @@ player_id,player_name,team_id,team_name,season,competition,shirt_number,position
 680697,Tomoya Fujii,1062,Shimizu S-Pulse,2026,JAP1,50,Right Midfield,28,Japan,20,20,2,1001
 744698,Kenta Inoue,1062,Shimizu S-Pulse,2026,JAP1,8,Right Midfield,28,Japan,12,10,0,404
 250984,Kazuki Kozuka,1062,Shimizu S-Pulse,2026,JAP1,81,Attacking Midfield,32,Japan,19,10,0,334
-1563779,Yuto Tsuji,1062,Shimizu S-Pulse,2026,JAP1,38,Attacking Midfield,20,Japan,2,2,0,110
+1563779,Yuto Tsuji,1062,Shimizu S-Pulse,2026,JAP1,38,Attacking Midfield,21,Japan,2,2,0,110
 1377296,Rinsei Ohata,1062,Shimizu S-Pulse,2026,JAP1,97,Midfield,23,Japan,4,1,0,3
 1233873,Ryota Hariu,1062,Shimizu S-Pulse,2026,JAP1,27,Left Midfield,18,Japan,0,0,0,0
 1387495,Yuji Doi,1062,Shimizu S-Pulse,2026,JAP1,33,Midfield,19,Japan,0,0,0,0
@@ -4579,7 +4579,7 @@ player_id,player_name,team_id,team_name,season,competition,shirt_number,position
 680075,Goki Yamada,3734,Tokyo Verdy,2026,JAP1,13,Centre-Forward,26,Japan,10,6,1,52
 1131908,Shion Nakayama,3734,Tokyo Verdy,2026,JAP1,24,Left Winger,19,Japan,6,5,0,122
 936271,Ryosuke Shirai,3734,Tokyo Verdy,2026,JAP1,27,Centre-Forward,21,Japan,9,8,1,292
-1025096,Soma Kanda,3734,Tokyo Verdy,2026,JAP1,38,Centre-Forward,20,Japan,8,5,0,118
+1025096,Soma Kanda,3734,Tokyo Verdy,2026,JAP1,38,Centre-Forward,21,Japan,8,5,0,118
 1433420,Hayato Hirao,3734,Tokyo Verdy,2026,JAP1,71,Centre-Forward,21,Japan,6,6,0,302
 1145176,Gakuto Kawamura,3734,Tokyo Verdy,2026,JAP1,30,Left Winger,20,Japan,2,2,0,9
 1251507,Sota Ofuji,3734,Tokyo Verdy,2026,JAP1,51,Centre-Forward,19,Japan,0,0,0,0
@@ -4587,7 +4587,7 @@ player_id,player_name,team_id,team_name,season,competition,shirt_number,position
 916599,Alexandre Pisano,1066,Nagoya Grampus,2026,JAP1,35,Goalkeeper,20,Japan,19,7,0,585
 79647,Yohei Takeda,1066,Nagoya Grampus,2026,JAP1,16,Goalkeeper,39,Japan,2,0,0,0
 1126217,Hiroaki Hagi,1066,Nagoya Grampus,2026,JAP1,36,Goalkeeper,19,Japan,4,0,0,0
-570385,Haruya Fujii,1066,Nagoya Grampus,2026,JAP1,13,Centre-Back,25,Japan,13,13,1,1170
+570385,Haruya Fujii,1066,Nagoya Grampus,2026,JAP1,13,Centre-Back,26,Japan,13,13,1,1170
 470130,Teruki Hara,1066,Nagoya Grampus,2026,JAP1,70,Right-Back,28,Japan,17,16,1,1392
 683268,Yota Sato,1066,Nagoya Grampus,2026,JAP1,3,Centre-Back,28,Japan,18,16,0,662
 555392,Shuhei Tokumoto,1066,Nagoya Grampus,2026,JAP1,55,Left-Back,31,Japan,18,11,0,659
@@ -4596,10 +4596,10 @@ player_id,player_name,team_id,team_name,season,competition,shirt_number,position
 1251994,Chisom Taichi Odeike,1066,Nagoya Grampus,2026,JAP1,45,Centre-Back,18,Japan,0,0,0,0
 1291255,Ryuki Oiso,1066,Nagoya Grampus,2026,JAP1,46,Centre-Back,22,Japan,0,0,0,0
 1372126,Yuzo Takeuchi,1066,Nagoya Grampus,2026,JAP1,47,Centre-Back,16,Japan,1,0,0,0
-504852,Tomoki Takamine,1066,Nagoya Grampus,2026,JAP1,31,Defensive Midfield,28,Japan,19,19,1,1660
+504852,Tomoki Takamine,1066,Nagoya Grampus,2026,JAP1,31,Defensive Midfield,29,Japan,19,19,1,1660
 351564,Tsukasa Morishima,1066,Nagoya Grampus,2026,JAP1,14,Attacking Midfield,29,Japan,18,15,0,782
 635021,Katsuhiro Nakayama,1066,Nagoya Grampus,2026,JAP1,27,Right Midfield,30,Japan,19,18,2,1546
-290660,Sho Inagaki,1066,Nagoya Grampus,2026,JAP1,15,Defensive Midfield,34,Japan,19,19,1,1710
+290660,Sho Inagaki,1066,Nagoya Grampus,2026,JAP1,15,Defensive Midfield,35,Japan,19,19,1,1710
 308243,Tomoya Koyamatsu,1066,Nagoya Grampus,2026,JAP1,58,Left Midfield,31,Japan,18,12,0,427
 633480,Yuya Asano,1066,Nagoya Grampus,2026,JAP1,9,Attacking Midfield,29,Japan,6,6,1,235
 746410,Hidemasa Koda,1066,Nagoya Grampus,2026,JAP1,19,Attacking Midfield,23,Japan,17,14,0,478
@@ -4662,7 +4662,7 @@ player_id,player_name,team_id,team_name,season,competition,shirt_number,position
 829681,Hiroshi Omori,22171,Fagiano Okayama,2026,JAP1,6,Centre-Back,24,Japan,9,9,1,810
 260918,Kosuke Shirai,22171,Fagiano Okayama,2026,JAP1,51,Right-Back,32,Japan,19,19,1,1437
 422593,Daichi Tagami,22171,Fagiano Okayama,2026,JAP1,18,Centre-Back,33,Japan,6,3,0,4
-1570033,Shu Ikedo,22171,Fagiano Okayama,2026,JAP1,5,Centre-Back,20,Japan,7,5,0,247
+1570033,Shu Ikedo,22171,Fagiano Okayama,2026,JAP1,5,Centre-Back,21,Japan,7,5,0,247
 1121269,Yota Fujii,22171,Fagiano Okayama,2026,JAP1,55,Left-Back,20,Japan,7,2,0,24
 915596,Ryoya Ogawa,22171,Fagiano Okayama,2026,JAP1,4,Centre-Back,22,Japan,0,0,0,0
 867382,Oberdan,22171,Fagiano Okayama,2026,JAP1,80,Defensive Midfield,31,Brazil,19,19,1,1535

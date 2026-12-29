@@ -9,10 +9,10 @@ player_id,player_name,current_team_id,current_team_name,current_position,current
 733323,Santiago Silva,5622,Universidad de Concepción,Goalkeeper,27,Uruguay,1,8,4,14,328,126,11340,0,1,0,0,9,0,2018,2025
 1469990,Vicente Cárcamo,26697,Deportes Limache,Attacking Midfield,21,Chile,32,2,2,5,58,16,279,0,0,11,3,2,0,2024,2025
 1299454,Luca Kmet,5622,Universidad de Concepción,Right Winger,21,Paraguay,28,4,3,10,142,43,2062,8,5,8,4,11,6,2022,2025
-982626,Esteban Matus,6363,Audax Italiano,Left-Back,24,Chile,23,5,3,9,206,152,10997,10,12,88,25,11,1,2021,2025
 844446,Martín Ballesteros,6363,Audax Italiano,Goalkeeper,24,Chile,31,6,6,6,203,11,990,0,0,0,0,0,0,2020,2025
-990880,Cristóbal Chadwick,7020,CD Everton,Centre-Forward,21,Chile,18,3,2,5,28,10,259,0,0,1,0,2,0,2021,2025
-703564,Francisco González,11470,CD O'Higgins,Right Winger,25,Argentina,24,10,5,19,346,210,12942,29,35,197,82,23,9,2017,2026
+982626,Esteban Matus,6363,Audax Italiano,Left-Back,24,Chile,23,5,3,9,206,152,10997,10,12,88,25,11,1,2021,2025
+990880,Cristóbal Chadwick,7020,CD Everton,Centre-Forward,21,Chile,18,3,2,5,38,10,259,0,0,1,0,2,0,2021,2025
+703564,Francisco González,11470,CD O'Higgins,Right Winger,25,Argentina,24,10,5,19,347,211,13032,29,35,197,82,23,9,2017,2026
 667616,Franco Calderón,1037,Club Universidad de Chile,Centre-Back,28,Argentina,2,8,3,13,308,234,19798,9,0,88,27,53,0,2018,2025
 505002,Martín Sarrafiore,11470,CD O'Higgins,Left Winger,29,Argentina,7,11,8,18,485,228,12552,31,13,281,84,28,0,2016,2026
 710779,Dylan Glaby,6536,CD Palestino,Defensive Midfield,30,Argentina,5,9,7,16,290,206,14824,10,6,67,13,51,0,2016,2025
@@ -32,6 +32,7 @@ player_id,player_name,current_team_id,current_team_name,current_position,current
 1371007,Cristóbal Zambrano,14604,Deportes Concepción,Right Winger,18,Chile,17,2,2,4,79,9,304,0,0,3,1,0,0,2024,2025
 549273,Rodrigo Holgado,11004,Coquimbo Unido,Centre-Forward,31,Malaysia,29,11,9,19,417,226,15585,74,21,422,181,29,2,2014,2026
 843335,Javier Saldías,20514,Unión La Calera,Right-Back,25,Chile,2,7,3,5,226,163,11489,3,4,10,4,27,0,2019,2025
+1124285,David Fernández,11470,CD O'Higgins,Centre-Forward,20,Paraguay,0,4,4,11,163,87,4321,9,2,25,11,12,20,2022,2025
 1026505,Ignacio Cruzat,6368,Huachipato FC,Goalkeeper,19,Chile,49,2,1,5,48,1,35,0,0,0,0,0,1,2021,2025
 242277,Vozinha,2433,CSD Colo-Colo,Goalkeeper,40,Cape Verde,29,16,6,21,567,390,34861,0,1,0,0,19,96,2011,2026
 1240268,Gabriel Maureira,2433,CSD Colo-Colo,Goalkeeper,19,Chile,25,3,2,8,72,25,2180,0,0,0,0,1,2,2023,2025
@@ -77,13 +78,13 @@ player_id,player_name,current_team_id,current_team_name,current_position,current
 1119914,Francisco Valdés,3277,CD Universidad Católica,Goalkeeper,20,Chile,12,3,1,8,98,8,707,0,0,0,0,0,8,2022,2025
 662737,Daniel González,3277,CD Universidad Católica,Centre-Back,24,Chile,2,8,2,13,371,195,14980,6,5,47,15,32,17,2018,2025
 1380572,Sebastián Arancibia,3277,CD Universidad Católica,Right-Back,20,Chile,6,2,1,7,92,42,2983,1,2,13,4,4,0,2024,2025
-535028,Juan Ignacio Díaz,3277,CD Universidad Católica,Centre-Back,28,Argentina,26,10,6,15,331,180,14606,9,5,46,11,24,0,2016,2025
+535028,Juan Ignacio Díaz,3277,CD Universidad Católica,Centre-Back,28,Argentina,26,10,6,15,331,181,14696,9,5,46,11,24,0,2016,2025
 185665,Branco Ampuero,3277,CD Universidad Católica,Centre-Back,33,Chile,19,16,3,18,649,348,28010,10,4,47,12,70,2,2009,2025
 269793,Agustín García Basso,3277,CD Universidad Católica,Centre-Back,34,Argentina,21,14,11,21,518,290,24898,7,8,61,19,45,0,2012,2025
 404118,Tomás Asta-Buruaga,3277,CD Universidad Católica,Centre-Back,30,Chile,23,13,5,10,444,249,18715,10,6,64,17,38,0,2012,2025
 251047,Bernardo Cerezo,3277,CD Universidad Católica,Right-Back,31,Chile,28,15,5,15,495,268,22044,17,14,188,64,76,4,2011,2025
 1201279,Nicolás L'Huillier,3277,CD Universidad Católica,Left-Back,21,Chile,39,2,2,8,99,33,2012,0,1,0,0,4,0,2024,2025
-113999,Eugenio Mena,3277,CD Universidad Católica,Left-Back,38,Chile,3,19,9,39,1107,669,53460,17,59,68,15,116,75,2007,2025
+113999,Eugenio Mena,3277,CD Universidad Católica,Left-Back,38,Chile,3,19,9,39,1108,670,53540,17,59,68,15,116,76,2007,2025
 1119921,Ignacio Pérez,3277,CD Universidad Católica,Centre-Back,20,Chile,4,4,1,8,96,16,712,0,0,2,0,4,8,2022,2025
 1430951,José Salas,3277,CD Universidad Católica,Left-Back,18,Chile,0,2,1,4,50,3,167,0,0,0,0,1,0,2024,2025
 1335425,Nickolas Pino,3277,CD Universidad Católica,Centre-Back,20,Chile,0,1,1,4,38,1,60,0,0,0,0,1,0,2025,2025
@@ -95,8 +96,8 @@ player_id,player_name,current_team_id,current_team_name,current_position,current
 248763,Fernando Zuqui,3277,CD Universidad Católica,Central Midfield,35,Argentina,8,15,6,18,641,427,29584,16,50,222,47,91,0,2011,2025
 1003965,Bryan González,3277,CD Universidad Católica,Central Midfield,23,Chile,0,5,2,10,195,76,4533,3,4,5,0,4,3,2021,2025
 1375205,Martín Gómez,3277,CD Universidad Católica,Attacking Midfield,20,Argentina,22,2,2,10,100,64,3019,8,4,18,8,2,0,2024,2025
-267894,Agustín Farías,3277,CD Universidad Católica,Defensive Midfield,38,Argentina,5,16,6,19,610,376,29085,18,10,163,36,128,0,2008,2025
-60889,Gary Medel,3277,CD Universidad Católica,Defensive Midfield,39,Chile,17,21,8,40,1155,766,60702,33,28,26,2,219,174,2005,2025
+267894,Agustín Farías,3277,CD Universidad Católica,Defensive Midfield,39,Argentina,5,16,6,19,610,376,29085,18,10,163,36,128,0,2008,2025
+60889,Gary Medel,3277,CD Universidad Católica,Defensive Midfield,39,Chile,17,21,8,40,1156,767,60792,33,28,26,2,219,175,2005,2025
 1026517,Mathías Contreras,3277,CD Universidad Católica,Central Midfield,18,Chile,0,3,1,5,31,9,374,0,0,1,1,1,8,2021,2025
 539164,Justo Giani,3277,CD Universidad Católica,Left Winger,27,Argentina,7,10,7,16,356,224,12217,32,27,225,79,31,0,2016,2025
 737923,Clemente Montes,3277,CD Universidad Católica,Left Winger,25,Chile,11,9,2,13,343,185,9162,27,16,217,73,26,8,2018,2026
@@ -108,24 +109,24 @@ player_id,player_name,current_team_id,current_team_name,current_position,current
 1386488,Amaro Pérez,3277,CD Universidad Católica,Centre-Forward,17,Chile,0,3,1,6,49,24,1276,5,3,25,6,1,22,2024,2026
 189785,Gabriel Castellón,1037,Club Universidad de Chile,Goalkeeper,33,Chile,25,13,3,18,611,326,29178,0,2,2,1,29,0,2013,2025
 1003912,Ignacio Sáez,5747,Deportes La Serena,Goalkeeper,21,Chile,38,5,4,11,174,32,2880,0,0,0,0,0,9,2021,2025
-72903,Cristopher Toselli,1037,Club Universidad de Chile,Goalkeeper,38,Chile,1,20,6,27,1116,393,35163,0,1,0,0,35,25,2006,2025
+72903,Cristopher Toselli,1037,Club Universidad de Chile,Goalkeeper,38,Chile,1,20,6,27,1118,395,35333,0,1,0,0,35,27,2006,2025
 841340,Marcelo Morales,1037,Club Universidad de Chile,Left-Back,23,Chile,14,8,3,13,301,172,13084,5,25,109,34,49,11,2019,2026
 371988,Fabián Hormazábal,1037,Club Universidad de Chile,Right-Back,30,Chile,17,12,4,14,463,298,21331,19,25,199,65,41,10,2014,2025
-209513,Igor Lichnovsky,1037,Club Universidad de Chile,Centre-Back,32,Chile,3,17,11,48,947,443,35497,22,8,106,25,122,29,2010,2026
 418464,Nicolás Ramírez,1037,Club Universidad de Chile,Centre-Back,29,Chile,5,12,4,16,453,290,23612,4,2,66,18,37,15,2013,2025
-929851,Felipe Salomoni,6363,Audax Italiano,Left-Back,23,Argentina,3,6,6,17,211,123,6726,3,11,47,12,16,0,2020,2025
+209513,Igor Lichnovsky,1037,Club Universidad de Chile,Centre-Back,32,Chile,3,17,11,48,947,443,35497,22,8,106,25,122,29,2010,2026
 549597,Nicolás Fernández,1037,Club Universidad de Chile,Right-Back,27,Chile,6,10,2,13,416,243,16338,3,15,48,15,32,19,2016,2025
+929851,Felipe Salomoni,6363,Audax Italiano,Left-Back,23,Argentina,3,6,6,17,211,123,6726,3,11,47,12,16,0,2020,2025
 980152,Bianneider Tamayo,1037,Club Universidad de Chile,Centre-Back,21,Venezuela,31,6,4,14,200,70,5340,3,1,21,6,17,6,2021,2026
 168259,Matías Zaldivia,1037,Club Universidad de Chile,Centre-Back,35,Chile,22,16,4,20,708,409,33130,22,12,137,44,110,1,2010,2025
 1119920,Diego Vargas,1037,Club Universidad de Chile,Left-Back,20,Chile,4,3,1,7,102,11,542,0,0,1,0,0,3,2022,2025
 1450798,Agustín Korn,1037,Club Universidad de Chile,Left-Back,19,Chile,0,2,1,4,33,1,23,0,0,0,0,0,0,2024,2025
 1023668,Agustín Arce,1037,Club Universidad de Chile,Attacking Midfield,21,Chile,28,6,3,10,183,76,4509,17,12,99,31,12,19,2021,2026
-613085,Tobías Reinhart,1037,Club Universidad de Chile,Central Midfield,26,Argentina,15,10,6,11,349,241,15581,15,12,68,16,33,0,2016,2025
+613085,Tobías Reinhart,1037,Club Universidad de Chile,Central Midfield,26,Argentina,15,10,6,11,350,242,15606,15,12,68,16,33,0,2016,2025
 567630,Javier Altamirano,1037,Club Universidad de Chile,Attacking Midfield,27,Chile,19,10,3,18,446,278,16671,28,18,277,90,39,8,2016,2025
 1531997,Lucas Barrera,1037,Club Universidad de Chile,Defensive Midfield,20,Argentina,29,1,1,4,50,33,2250,0,3,3,0,14,0,2025,2025
 1127335,Lucas Romero,1037,Club Universidad de Chile,Defensive Midfield,24,Paraguay,0,5,4,10,167,72,4098,2,2,20,6,19,2,2022,2026
 336346,Israel Poblete,1037,Club Universidad de Chile,Central Midfield,31,Chile,8,13,4,11,500,366,24626,23,31,235,57,39,0,2013,2025
-89701,Charles Aránguiz,1037,Club Universidad de Chile,Central Midfield,37,Chile,20,21,8,34,1303,776,59369,96,105,196,61,134,103,2005,2025
+89701,Charles Aránguiz,1037,Club Universidad de Chile,Central Midfield,37,Chile,20,21,8,34,1303,777,59459,96,105,196,61,134,103,2005,2025
 83895,Marcelo Díaz,1037,Club Universidad de Chile,Defensive Midfield,39,Chile,21,22,9,43,1217,684,48224,35,47,113,20,115,62,2004,2025
 1509832,Matías Riquelme,1037,Club Universidad de Chile,Attacking Midfield,19,Chile,0,1,1,4,45,3,43,0,0,1,1,1,0,2025,2025
 1472985,Jhon Cortés,1037,Club Universidad de Chile,Attacking Midfield,18,Chile,0,2,1,4,46,6,204,0,0,5,1,0,3,2024,2025
@@ -135,7 +136,7 @@ player_id,player_name,current_team_id,current_team_name,current_position,current
 162807,Juan Martín Lucero,1037,Club Universidad de Chile,Centre-Forward,35,Argentina,18,16,10,32,786,514,31073,147,44,471,200,68,0,2010,2025
 1292317,Gonzalo Reyna,1037,Club Universidad de Chile,Right Winger,20,Argentina,32,4,4,14,119,62,2760,4,6,16,7,4,0,2022,2025
 249211,Octavio Rivero,1037,Club Universidad de Chile,Centre-Forward,34,Uruguay,9,14,15,28,582,372,25777,140,36,295,106,51,0,2012,2025
-89718,Eduardo Vargas,1037,Club Universidad de Chile,Centre-Forward,37,Chile,11,20,11,49,1244,780,47374,208,82,527,216,95,121,2006,2025
+89718,Eduardo Vargas,1037,Club Universidad de Chile,Centre-Forward,37,Chile,11,20,11,49,1246,781,47454,209,82,527,216,95,122,2006,2025
 1393773,Martín Espinoza Pino,17482,CD Cobresal,Centre-Forward,20,Chile,37,2,2,6,85,14,400,1,1,6,1,0,0,2024,2025
 1177390,Vicente Ramírez,1037,Club Universidad de Chile,Centre-Forward,19,Chile,0,3,2,5,32,9,226,1,0,0,0,2,2,2022,2025
 1413025,Andrés Bolaño,1037,Club Universidad de Chile,Left Winger,18,Venezuela,0,2,1,6,40,8,178,1,0,2,0,0,5,2024,2025
@@ -146,8 +147,8 @@ player_id,player_name,current_team_id,current_team_name,current_position,current
 662755,Diego Carreño,11470,CD O'Higgins,Goalkeeper,24,Chile,23,8,2,10,234,23,1816,0,0,0,0,1,2,2018,2025
 1119917,Felipe Faúndez,11470,CD O'Higgins,Right-Back,20,Chile,3,5,2,10,152,109,7968,3,6,57,17,22,28,2022,2026
 537087,Alan Robledo,11470,CD O'Higgins,Centre-Back,28,Argentina,22,10,4,10,350,219,18572,6,1,34,5,63,0,2016,2025
-689465,Miguel Brizuela,11470,CD O'Higgins,Centre-Back,29,Argentina,33,9,5,15,381,201,13609,9,1,57,12,34,0,2016,2025
-268150,Luis Pavez Muñoz,11470,CD O'Higgins,Left-Back,31,Chile,6,14,6,16,556,340,27304,13,35,118,36,72,4,2012,2025
+689465,Miguel Brizuela,11470,CD O'Higgins,Centre-Back,29,Argentina,33,9,5,15,382,201,13609,9,1,57,12,34,0,2016,2025
+268150,Luis Pavez,11470,CD O'Higgins,Left-Back,31,Chile,6,14,6,16,556,340,27304,13,35,118,36,72,4,2012,2025
 658849,Leandro Díaz,11470,CD O'Higgins,Left-Back,27,Chile,20,9,6,7,321,182,13374,4,9,83,14,41,0,2017,2025
 744278,Benjamín Rojas,11470,CD O'Higgins,Right-Back,25,Chile,15,7,6,12,297,132,8333,1,7,19,2,32,2,2019,2025
 662748,Nicolás Garrido,11470,CD O'Higgins,Centre-Back,24,Chile,21,8,6,11,219,159,12072,4,1,28,8,25,3,2018,2025
@@ -167,15 +168,14 @@ player_id,player_name,current_team_id,current_team_name,current_position,current
 840760,Ignacio Schor,11470,CD O'Higgins,Right Winger,26,Argentina,25,8,4,13,254,169,6975,7,10,89,33,24,0,2019,2026
 334233,Walter Bou,11470,CD O'Higgins,Centre-Forward,33,Argentina,28,13,9,21,558,377,23237,90,37,507,167,25,0,2013,2025
 589527,Thiago Vecino,11470,CD O'Higgins,Centre-Forward,27,Uruguay,32,9,8,22,378,229,9938,56,19,90,41,35,5,2017,2025
-1379945,Joaquín Muñoz,11470,CD O'Higgins,Central Midfield,17,Chile,0,3,2,9,52,29,1608,4,0,21,5,3,16,2024,2026
+1379945,Joaquín Muñoz,11470,CD O'Higgins,Central Midfield,17,Chile,0,3,2,9,66,29,1608,4,0,21,5,3,16,2024,2026
 461837,Arnaldo Castillo,11470,CD O'Higgins,Centre-Forward,29,Paraguay,9,11,5,10,280,198,11679,60,14,245,85,38,0,2015,2025
 600028,Bastián Yáñez,11470,CD O'Higgins,Left Winger,25,Chile,29,9,3,9,343,228,11779,14,28,154,49,6,3,2017,2025
 1150014,Rodrigo Godoy,11470,CD O'Higgins,Left Winger,21,Chile,26,3,2,7,106,53,2663,1,5,34,6,1,4,2022,2025
-1124285,David Fernández,11470,CD O'Higgins,Centre-Forward,20,Paraguay,0,4,5,15,176,87,4321,9,2,25,11,12,20,2022,2025
 1150012,Joaquín Tapia,11470,CD O'Higgins,Right Winger,22,Chile,30,4,2,6,135,63,2516,1,4,36,11,3,0,2022,2025
 749448,Esteban Moreira,11470,CD O'Higgins,Centre-Forward,24,Chile,18,7,2,6,225,104,4730,16,3,130,37,19,3,2019,2025
 843243,Gonzalo Flores,11004,Coquimbo Unido,Goalkeeper,26,Chile,1,7,2,7,250,62,5464,0,0,0,0,6,0,2019,2025
-179532,Diego Sánchez,11004,Coquimbo Unido,Goalkeeper,39,Chile,13,19,7,14,702,468,42006,1,1,1,1,75,0,2006,2025
+179532,Diego Sánchez,11004,Coquimbo Unido,Goalkeeper,39,Chile,13,19,7,14,702,469,42096,1,1,1,1,75,0,2006,2025
 1229253,Cristóbal Dorador,11004,Coquimbo Unido,Goalkeeper,20,Chile,21,3,1,6,147,1,90,0,0,0,0,0,0,2023,2025
 1323656,Vicente Villegas,11004,Coquimbo Unido,Goalkeeper,17,Chile,0,3,1,8,56,31,2651,0,1,0,0,1,30,2023,2025
 728495,Francisco Salinas,11004,Coquimbo Unido,Right-Back,27,Chile,17,9,3,9,315,239,19080,17,17,95,37,39,4,2018,2026
@@ -189,7 +189,7 @@ player_id,player_name,current_team_id,current_team_name,current_position,current
 1622804,Salvador Muñoz,11004,Coquimbo Unido,Centre-Back,17,Chile,0,1,1,3,8,2,101,0,0,0,0,0,0,2025,2025
 1496015,Joshua Arancibia,11004,Coquimbo Unido,Centre-Back,22,Chile,19,1,1,5,61,11,831,0,0,6,0,4,0,2025,2025
 534294,Sebastián Galani,11004,Coquimbo Unido,Defensive Midfield,29,Chile,7,11,3,8,406,244,18111,4,4,66,17,55,0,2015,2025
-343504,Guido Vadalá,11004,Coquimbo Unido,Attacking Midfield,29,Argentina,10,13,14,26,501,286,15512,46,35,228,88,40,5,2013,2025
+343504,Guido Vadalá,11004,Coquimbo Unido,Attacking Midfield,29,Argentina,10,13,14,26,502,287,15602,46,35,228,88,40,5,2013,2025
 418169,Salvador Cordero,11004,Coquimbo Unido,Defensive Midfield,30,Chile,14,11,2,12,418,262,17748,6,13,78,21,44,0,2015,2025
 1375173,Pablo Rodríguez,11004,Coquimbo Unido,Attacking Midfield,20,Chile,18,2,2,6,97,69,3429,9,4,16,6,18,0,2024,2025
 1275715,Matías Zepeda,11004,Coquimbo Unido,Central Midfield,22,Chile,23,3,1,5,124,37,2165,1,0,20,6,5,0,2023,2025
@@ -234,7 +234,7 @@ player_id,player_name,current_team_id,current_team_name,current_position,current
 1512499,Ricardo Rebolledo,7020,CD Everton,Central Midfield,19,Chile,0,1,1,3,35,3,68,0,0,1,1,0,0,2025,2025
 1562033,José Hernández,7020,CD Everton,Attacking Midfield,19,Chile,0,1,1,2,14,5,200,0,1,1,0,0,0,2025,2025
 844725,Josué Ovalle,7020,CD Everton,Right Winger,26,Chile,20,7,7,9,130,82,4747,14,7,34,15,9,0,2019,2025
-599482,Alan Medina,7020,CD Everton,Second Striker,28,Uruguay,10,9,4,15,370,260,18310,52,29,163,62,47,0,2017,2025
+599482,Alan Medina,7020,CD Everton,Second Striker,28,Uruguay,10,9,4,15,370,260,18310,52,29,163,62,48,0,2017,2025
 1268525,Nicolás Montiel,7020,CD Everton,Centre-Forward,21,Argentina,40,3,3,7,97,55,2891,18,3,34,19,15,0,2023,2025
 1005970,Emiliano Ramos,7020,CD Everton,Left Winger,21,Chile,11,6,1,9,173,105,5694,9,11,101,31,14,14,2021,2026
 660546,Julián Alfaro,7020,CD Everton,Right Winger,25,Chile,9,9,3,11,305,211,12366,27,16,115,48,49,3,2017,2025
@@ -307,16 +307,16 @@ player_id,player_name,current_team_id,current_team_name,current_position,current
 1515109,Albert Gómez,6536,CD Palestino,Centre-Forward,18,Chile,0,1,1,4,47,14,384,3,0,3,0,2,0,2025,2025
 1566738,Leonardo Díaz,6536,CD Palestino,Left Winger,19,Chile,0,1,1,2,18,1,12,0,0,0,0,0,0,2025,2025
 990936,José Tapia,5747,Deportes La Serena,Goalkeeper,24,Chile,31,5,1,5,180,22,1852,0,0,0,0,0,0,2021,2025
-267906,Federico Lanzillotta,5747,Deportes La Serena,Goalkeeper,34,Argentina,1,14,7,19,563,217,19266,0,0,0,0,18,0,2012,2025
+267906,Federico Lanzillotta,5747,Deportes La Serena,Goalkeeper,34,Argentina,1,14,7,19,564,218,19356,0,0,0,0,18,0,2012,2025
 401560,Eryin Sanhueza,5747,Deportes La Serena,Goalkeeper,30,Chile,22,11,5,9,347,109,9704,0,0,0,0,11,0,2014,2025
 662749,Joaquín Gutiérrez,5747,Deportes La Serena,Right-Back,24,Chile,16,8,2,10,287,187,13098,7,12,74,24,13,6,2018,2025
 718212,Bruno Gutiérrez,5747,Deportes La Serena,Right-Back,24,Chile,21,8,3,9,307,109,6712,1,5,22,4,19,5,2018,2025
 491636,Lucas Alarcón,5747,Deportes La Serena,Centre-Back,26,Chile,5,10,3,10,315,202,15969,6,3,35,6,25,23,2016,2025
 1149104,Fernando Dinamarca,5747,Deportes La Serena,Left-Back,22,Chile,26,4,1,4,92,56,3458,0,0,9,0,17,0,2022,2025
-908630,Ian Rasso,5747,Deportes La Serena,Centre-Back,26,Argentina,34,6,6,7,162,77,6019,4,1,4,0,16,0,2020,2025
+908630,Ian Rasso,5747,Deportes La Serena,Centre-Back,26,Argentina,34,6,6,7,164,78,6109,4,1,4,0,16,0,2020,2025
 1175410,Matías Pérez,5747,Deportes La Serena,Centre-Back,21,Chile,3,3,3,8,125,33,2056,0,2,1,1,8,11,2023,2025
 965324,Yahir Salazar,5747,Deportes La Serena,Left-Back,21,Chile,17,5,6,8,187,72,4452,0,0,13,5,9,19,2021,2025
-504397,Andrés Zanini,5747,Deportes La Serena,Centre-Back,29,Argentina,2,8,7,16,253,153,12077,9,1,10,4,41,0,2016,2025
+504397,Andrés Zanini,5747,Deportes La Serena,Centre-Back,29,Argentina,2,8,7,16,254,154,12167,9,1,10,4,41,0,2016,2025
 950629,Matías Pinto,5747,Deportes La Serena,Right-Back,22,Chile,29,4,3,4,89,49,2144,5,5,26,10,6,0,2020,2025
 167314,Rafael Delgado,5747,Deportes La Serena,Left-Back,36,Argentina,33,16,7,19,657,433,35120,14,23,129,30,89,0,2010,2025
 1512213,Ángel Carvajal,5747,Deportes La Serena,Centre-Back,20,Chile,0,1,1,3,21,2,90,0,0,0,0,1,0,2025,2025
@@ -333,7 +333,7 @@ player_id,player_name,current_team_id,current_team_name,current_position,current
 189740,Ángelo Henríquez,5747,Deportes La Serena,Centre-Forward,32,Chile,9,16,14,50,913,447,25639,120,32,246,94,53,20,2010,2025
 662751,Alexander Oroz,5747,Deportes La Serena,Left Winger,24,Chile,7,8,4,11,277,106,5012,18,9,61,23,13,8,2018,2025
 333923,Nicolás Stefanelli,5747,Deportes La Serena,Centre-Forward,32,Argentina,34,13,9,23,477,318,19546,82,29,460,153,20,0,2013,2025
-1398551,Gonzalo Figueroa,5747,Deportes La Serena,Centre-Forward,26,Argentina,2,3,4,7,92,74,5402,21,7,20,4,5,0,2023,2025
+1398551,Gonzalo Figueroa,5747,Deportes La Serena,Centre-Forward,26,Argentina,2,3,4,7,93,75,5396,21,7,20,4,5,0,2023,2025
 1415355,Bastián Contreras,5747,Deportes La Serena,Right Winger,21,Chile,15,2,1,3,46,9,231,0,0,6,3,0,0,2024,2025
 1374273,Fabricio Díaz,5747,Deportes La Serena,Centre-Forward,20,Argentina,24,2,1,3,84,16,493,0,2,7,1,1,0,2024,2025
 1512214,Bastián Sandoval,5747,Deportes La Serena,Right Winger,18,Chile,19,1,1,3,42,12,309,1,0,0,0,0,0,2025,2025
@@ -344,15 +344,15 @@ player_id,player_name,current_team_id,current_team_name,current_position,current
 622346,Matías Bórquez,26697,Deportes Limache,Goalkeeper,28,Chile,1,10,4,9,221,61,5520,0,0,0,0,3,0,2016,2025
 534297,Claudio González,26697,Deportes Limache,Goalkeeper,36,Chile,17,17,10,11,447,133,11784,0,0,0,0,7,0,2008,2025
 1528612,Martin Smith,26697,Deportes Limache,Goalkeeper,17,Chile,12,1,1,3,15,0,0,0,0,0,0,0,0,2025,2025
-548467,Augusto Aguirre,26697,Deportes Limache,Centre-Back,27,Argentina,2,9,7,13,305,180,14292,6,6,43,12,24,0,2016,2025
+548467,Augusto Aguirre,26697,Deportes Limache,Centre-Back,27,Argentina,2,9,7,13,306,180,14292,6,6,43,12,24,0,2016,2025
 1018421,Axel Alfonzo,26697,Deportes Limache,Centre-Back,22,Paraguay,5,5,3,10,159,56,3451,1,0,10,3,7,5,2021,2025
 668088,Yerko González,26697,Deportes Limache,Right-Back,25,Chile,23,8,5,7,210,139,10226,8,4,14,8,39,0,2018,2025
 844690,Marcelo Flores,26697,Deportes Limache,Left-Back,25,Chile,4,6,3,6,118,44,2635,0,1,7,1,3,0,2020,2025
 1240308,Javier Rojas,26697,Deportes Limache,Left-Back,21,Chile,11,3,4,4,43,33,2350,0,3,4,1,4,0,2023,2025
 84238,Alfonso Parot,26697,Deportes Limache,Centre-Back,37,Chile,24,20,5,20,826,458,35810,14,18,91,31,110,5,2006,2025
-660870,Hugo Martínez,26697,Deportes Limache,Central Midfield,26,Paraguay,14,10,2,9,421,164,9347,5,19,59,15,21,3,2016,2025
-747810,Tiago Hernández,26697,Deportes Limache,Defensive Midfield,24,Uruguay,27,7,4,10,272,172,8972,8,6,8,1,44,0,2019,2025
 1119913,Benjamín Molina,26697,Deportes Limache,Centre-Back,20,Chile,3,3,3,6,94,11,623,0,0,0,0,3,3,2022,2025
+747810,Tiago Hernández,26697,Deportes Limache,Defensive Midfield,24,Uruguay,27,7,4,10,272,172,8972,8,6,8,1,44,0,2019,2025
+660870,Hugo Martínez,26697,Deportes Limache,Central Midfield,26,Paraguay,14,10,2,9,421,164,9347,5,19,59,15,21,3,2016,2025
 1175376,Flavio Moya,26697,Deportes Limache,Central Midfield,20,Chile,21,3,3,9,153,57,2495,6,2,20,10,4,2,2023,2025
 661828,Misael Llantén,26697,Deportes Limache,Defensive Midfield,27,Chile,25,10,8,7,187,152,10301,6,8,22,6,24,0,2016,2025
 312520,Ramón Martínez,26697,Deportes Limache,Defensive Midfield,30,Paraguay,27,11,9,16,490,221,13269,15,2,20,4,22,4,2013,2025
@@ -405,7 +405,7 @@ player_id,player_name,current_team_id,current_team_name,current_position,current
 491646,Antonio Díaz,5622,Universidad de Concepción,Left-Back,26,Chile,11,10,3,11,361,190,12265,8,9,60,14,37,19,2016,2025
 491640,Yerco Oyanedel,5622,Universidad de Concepción,Left-Back,26,Chile,15,10,6,12,365,225,15339,2,15,31,5,18,15,2016,2025
 1204631,David Retamal,5622,Universidad de Concepción,Centre-Back,23,Chile,5,4,2,6,129,40,2663,1,0,9,1,11,0,2022,2025
-431703,Miguel Barbieri,5622,Universidad de Concepción,Centre-Back,33,Argentina,3,13,10,21,448,210,16950,9,5,119,29,79,0,2013,2025
+431703,Miguel Barbieri,5622,Universidad de Concepción,Centre-Back,33,Argentina,3,13,10,21,449,211,17021,9,5,119,29,79,0,2013,2025
 695979,Moisés González,5622,Universidad de Concepción,Centre-Back,26,Chile,17,9,2,4,254,147,10837,4,0,32,9,24,0,2016,2025
 662750,Bastián Ubal,5622,Universidad de Concepción,Centre-Back,24,Chile,6,8,4,7,155,89,6836,1,2,6,3,27,2,2018,2025
 302416,Leonel González,5622,Universidad de Concepción,Centre-Back,32,Argentina,0,12,6,13,300,201,15850,5,7,48,9,52,0,2013,2025
@@ -421,7 +421,7 @@ player_id,player_name,current_team_id,current_team_name,current_position,current
 662752,Luis Rojas,5622,Universidad de Concepción,Attacking Midfield,24,Chile,20,8,8,21,294,123,5845,21,8,36,10,21,11,2018,2025
 149173,Pablo Parra,5622,Universidad de Concepción,Attacking Midfield,32,Chile,14,17,11,21,637,249,13890,33,20,253,76,36,4,2009,2025
 1116585,Tomás Roco,5622,Universidad de Concepción,Attacking Midfield,20,Chile,26,4,4,9,153,47,2381,7,4,19,4,8,0,2022,2025
-636441,Agustín Urzi,5622,Universidad de Concepción,Left Winger,26,Argentina,0,11,7,23,387,277,14798,17,18,171,49,35,24,2016,2026
+636441,Agustín Urzi,5622,Universidad de Concepción,Left Winger,26,Argentina,0,11,7,23,387,278,14874,18,18,171,49,35,24,2016,2026
 1512218,Francisco Herrera,5622,Universidad de Concepción,Defensive Midfield,21,Chile,34,2,1,4,49,11,434,0,0,0,0,1,0,2024,2025
 1006250,Daniel Barrea,5622,Universidad de Concepción,Centre-Forward,25,Argentina,9,5,4,14,200,89,3894,7,5,95,32,14,0,2021,2025
 135082,Rogelio Funes Mori,5622,Universidad de Concepción,Centre-Forward,35,Mexico,22,18,8,31,858,592,40430,224,70,498,196,107,20,2009,2026
@@ -435,22 +435,22 @@ player_id,player_name,current_team_id,current_team_name,current_position,current
 1245015,Vicente Oñate,5622,Universidad de Concepción,Right Winger,19,Chile,0,2,2,5,40,5,209,0,0,0,0,0,0,2023,2025
 270968,Nicolás Avellaneda,20514,Unión La Calera,Goalkeeper,33,Argentina,1,14,11,22,541,225,20165,0,1,1,0,16,0,2012,2025
 287696,Nelson Espinoza,20514,Unión La Calera,Goalkeeper,31,Chile,12,14,6,13,505,80,7105,0,0,0,0,5,0,2012,2025
-1001588,Benjamín Astudillo,20514,Unión La Calera,Goalkeeper,19,Chile,22,3,1,4,85,2,180,0,0,0,0,0,0,2023,2025
+1001588,Benjamín Astudillo,20514,Unión La Calera,Goalkeeper,20,Chile,22,3,1,4,85,2,180,0,0,0,0,0,0,2023,2025
 662745,Daniel Gutiérrez,20514,Unión La Calera,Centre-Back,23,Chile,27,8,2,11,298,127,7863,1,1,26,5,24,17,2018,2025
 1105636,Juan Salomoni,20514,Unión La Calera,Centre-Back,29,Argentina,15,5,4,6,149,112,9223,3,1,6,3,9,0,2021,2025
-849617,Rodrigo Cáseres,20514,Unión La Calera,Centre-Back,29,Argentina,6,9,6,10,268,140,11388,4,0,36,7,23,0,2016,2025
+849617,Rodrigo Cáseres,20514,Unión La Calera,Centre-Back,29,Argentina,6,9,6,10,269,141,11478,4,0,36,7,23,0,2016,2025
 319467,Christopher Díaz,20514,Unión La Calera,Right-Back,31,Chile,25,14,5,11,409,296,23804,24,21,32,9,47,0,2012,2025
 879222,Nicolás Palma,20514,Unión La Calera,Centre-Back,25,Chile,3,7,2,5,241,139,10290,2,2,1,0,23,0,2019,2025
 385104,Cristián Gutiérrez,20514,Unión La Calera,Left-Back,29,Canada,4,12,10,19,484,203,13595,1,11,25,9,23,7,2014,2025
 919184,Vicente Lavín,20514,Unión La Calera,Centre-Back,23,Chile,6,5,2,5,157,93,6421,2,2,1,0,11,0,2020,2025
 844438,Alexander Pastene,20514,Unión La Calera,Centre-Back,26,Chile,13,6,3,5,149,18,1085,2,0,2,1,0,0,2020,2025
-1238948,Michael Maturana,20514,Unión La Calera,Left-Back,22,Chile,26,3,1,3,101,18,1135,0,1,2,1,1,0,2023,2025
 1290770,Valentino Torrente,20514,Unión La Calera,Left-Back,21,Argentina,21,4,3,10,157,64,3764,0,0,1,0,8,0,2022,2025
-637902,Juan Manuel Requena,20514,Unión La Calera,Defensive Midfield,27,Argentina,0,9,11,18,288,173,12664,8,0,36,7,49,0,2017,2025
+1238948,Michael Maturana,20514,Unión La Calera,Left-Back,22,Chile,26,3,1,3,101,18,1135,0,1,2,1,1,0,2023,2025
+637902,Juan Manuel Requena,20514,Unión La Calera,Defensive Midfield,27,Argentina,0,9,11,18,293,173,12664,8,0,36,7,49,0,2017,2025
 401699,Camilo Moya,20514,Unión La Calera,Defensive Midfield,28,Chile,5,11,4,8,340,257,17185,9,8,122,31,68,8,2014,2025
 538282,Carlo Villanueva,20514,Unión La Calera,Attacking Midfield,27,Chile,14,11,3,12,410,135,6155,16,5,84,31,21,6,2015,2025
-575970,Rodrigo Pérez,20514,Unión La Calera,Central Midfield,30,Uruguay,23,10,10,18,349,237,16021,7,7,36,8,52,0,2016,2025
 401704,Yerko Leiva,20514,Unión La Calera,Central Midfield,28,Chile,8,13,6,18,450,258,16213,22,15,176,48,41,16,2013,2025
+575970,Rodrigo Pérez,20514,Unión La Calera,Central Midfield,30,Uruguay,23,10,10,18,349,237,16021,7,7,36,8,52,0,2016,2025
 1001589,Joaquín Soto,20514,Unión La Calera,Central Midfield,19,Chile,29,3,1,5,99,46,2384,2,3,13,3,5,5,2023,2025
 718211,Joan Cruz,20514,Unión La Calera,Attacking Midfield,23,Chile,20,8,5,12,265,106,3739,6,8,69,22,16,15,2018,2025
 849581,Axel Encinas,20514,Unión La Calera,Attacking Midfield,22,Argentina,18,6,2,10,157,82,3460,2,3,36,11,2,10,2019,2025
@@ -475,7 +475,7 @@ player_id,player_name,current_team_id,current_team_name,current_position,current
 895510,Guillermo Guaiquil,6368,Huachipato FC,Right-Back,23,Chile,2,4,3,7,125,49,3521,1,5,3,1,7,0,2022,2025
 873900,José Ignacio Castro,6368,Huachipato FC,Left-Back,25,Chile,4,6,2,6,214,56,2908,1,3,19,6,5,0,2020,2025
 1297917,Benjamín Mellado,6368,Huachipato FC,Centre-Back,23,Chile,3,3,1,6,112,20,1247,0,0,5,1,1,0,2023,2025
-76388,Rafael Caroca,6368,Huachipato FC,Centre-Back,37,Chile,5,19,7,17,950,497,39861,23,9,77,22,89,5,2007,2025
+76388,Rafael Caroca,6368,Huachipato FC,Centre-Back,37,Chile,5,19,7,17,952,498,39941,23,9,77,22,90,6,2007,2025
 898318,Santiago Silva,6368,Huachipato FC,Central Midfield,22,Uruguay,0,7,3,13,282,176,9919,5,4,52,12,19,4,2019,2025
 1544707,Maximiliano Osorio,6368,Huachipato FC,Right-Back,21,Chile,0,1,1,3,28,6,233,0,0,0,0,0,0,2025,2025
 1018697,Kevin Altez,6368,Huachipato FC,Attacking Midfield,22,Uruguay,30,5,4,15,225,89,4035,8,4,20,9,10,3,2021,2025
@@ -485,8 +485,8 @@ player_id,player_name,current_team_id,current_team_name,current_position,current
 602553,Carlos Herrera,6368,Huachipato FC,Defensive Midfield,26,Chile,21,9,3,6,254,68,4616,0,1,9,2,5,0,2017,2025
 1119926,Benjamín Ampuero,6368,Huachipato FC,Central Midfield,20,Chile,0,4,2,8,128,22,1252,1,1,4,1,2,9,2022,2025
 1369253,Sebastián Melgarejo,6368,Huachipato FC,Central Midfield,17,Chile,0,3,1,7,90,23,1193,0,3,2,0,1,11,2024,2026
-1562312,Freddy Alegría,6368,Huachipato FC,Attacking Midfield,17,Colombia,0,1,1,2,11,1,5,0,0,0,0,0,0,2025,2025
 965323,Maximiliano Gutiérrez,6368,Huachipato FC,Right Winger,22,Chile,0,6,4,14,172,128,7101,24,7,148,59,2,13,2021,2026
+1562312,Freddy Alegría,6368,Huachipato FC,Attacking Midfield,17,Colombia,0,1,1,2,19,1,5,0,0,0,0,0,0,2025,2025
 429960,Mario Briceño,6368,Huachipato FC,Left Winger,30,Chile,7,13,10,13,402,233,13414,48,24,86,33,43,0,2013,2025
 623947,Maximiliano Rodríguez,6368,Huachipato FC,Centre-Forward,26,Chile,15,9,2,13,330,181,10120,26,12,254,94,21,0,2017,2025
 266779,Lionel Altamirano,6368,Huachipato FC,Centre-Forward,34,Argentina,9,14,10,13,473,262,19066,110,19,194,87,51,0,2010,2025
@@ -508,14 +508,14 @@ player_id,player_name,current_team_id,current_team_name,current_position,current
 534284,Diego Carrasco,14604,Deportes Concepción,Centre-Back,31,Chile,3,13,5,8,412,172,12383,4,2,36,7,48,0,2013,2025
 323422,Fausto Grillo,14604,Deportes Concepción,Centre-Back,33,Argentina,37,13,11,21,446,265,21999,11,3,160,25,81,0,2013,2025
 1150506,Dilan Varas,14604,Deportes Concepción,Left-Back,21,Chile,29,3,3,4,57,28,1998,0,0,2,0,0,0,2022,2025
-910009,Jonathan Espínola,14604,Deportes Concepción,Left-Back,24,Paraguay,0,6,3,10,193,44,2608,2,2,1,0,5,0,2020,2025
 178288,Sebastián Silva,14604,Deportes Concepción,Centre-Back,35,Chile,0,18,7,11,599,243,19140,13,4,53,11,58,0,2008,2025
+910009,Jonathan Espínola,14604,Deportes Concepción,Left-Back,24,Paraguay,0,6,3,10,193,44,2608,2,2,1,0,5,0,2020,2025
 64080,Cristian Suárez,14604,Deportes Concepción,Centre-Back,39,Chile,0,20,10,25,914,545,47614,28,11,119,40,59,16,2006,2025
-697408,Mauricio Vera,14604,Deportes Concepción,Defensive Midfield,28,Argentina,0,11,10,16,313,205,13144,4,9,4,0,44,0,2015,2026
+697408,Mauricio Vera,14604,Deportes Concepción,Defensive Midfield,28,Argentina,0,11,10,16,315,205,13144,4,9,4,0,44,0,2015,2026
 1496154,Mateo González,14604,Deportes Concepción,Right-Back,21,Chile,0,1,1,3,35,8,568,0,0,3,0,0,0,2025,2025
-755771,Ulises Ojeda,14604,Deportes Concepción,Attacking Midfield,31,Argentina,0,7,6,8,145,92,5383,13,6,1,0,20,0,2016,2025
-415845,Fernando Martínez,14604,Deportes Concepción,Defensive Midfield,32,Paraguay,8,11,12,11,405,219,15303,2,8,48,4,51,0,2014,2025
+755771,Ulises Ojeda,14604,Deportes Concepción,Attacking Midfield,31,Argentina,0,7,6,8,146,94,5542,13,7,1,0,21,0,2016,2025
 367230,Jorge Henríquez,14604,Deportes Concepción,Attacking Midfield,32,Chile,20,13,8,10,474,229,14374,33,26,341,114,48,0,2013,2025
+415845,Fernando Martínez,14604,Deportes Concepción,Defensive Midfield,32,Paraguay,8,11,12,11,405,219,15303,2,8,48,4,51,0,2014,2025
 119442,Misael Dávila,14604,Deportes Concepción,Central Midfield,35,Chile,22,18,5,19,802,523,41294,74,37,327,133,74,0,2008,2025
 248331,Yonatan Rodríguez,14604,Deportes Concepción,Defensive Midfield,33,Uruguay,18,13,6,17,451,287,20199,17,9,44,9,104,0,2012,2025
 214655,Nelson Sepúlveda,14604,Deportes Concepción,Central Midfield,34,Chile,0,15,4,13,588,293,15743,13,19,73,16,56,0,2011,2025
@@ -526,19 +526,19 @@ player_id,player_name,current_team_id,current_team_name,current_position,current
 921606,Ángel Gillard,14604,Deportes Concepción,Left Winger,24,Argentina,0,7,3,7,164,96,4202,19,7,49,15,13,0,2020,2026
 1377907,Nicolás Fuentes,14604,Deportes Concepción,Central Midfield,21,Chile,31,2,1,4,67,17,492,0,0,3,0,3,0,2024,2025
 817073,Ethan Espinoza,14604,Deportes Concepción,Left Winger,25,Chile,30,9,7,9,258,199,12180,23,12,58,18,21,1,2017,2025
-491604,Fernando Romero,14604,Deportes Concepción,Centre-Forward,26,Paraguay,7,10,8,18,465,237,13119,43,14,132,50,13,22,2016,2025
 533446,Ignacio Mesías,14604,Deportes Concepción,Centre-Forward,26,Chile,0,10,6,8,255,120,6336,22,3,54,20,9,5,2016,2025
+491604,Fernando Romero,14604,Deportes Concepción,Centre-Forward,26,Paraguay,7,10,8,18,465,237,13119,43,14,132,50,13,22,2016,2025
 841844,Aldrix Jara,14604,Deportes Concepción,Right Winger,26,Chile,19,8,5,5,198,140,6318,23,10,64,24,7,0,2018,2025
 661241,Diego Acosta,14604,Deportes Concepción,Centre-Forward,24,Paraguay,27,8,8,17,282,130,5076,23,4,68,26,15,10,2018,2025
-1108482,Bastián Escobar,14604,Deportes Concepción,Right Winger,20,Chile,39,4,2,5,126,40,1553,1,0,0,0,6,8,2022,2025
 549235,Matías Cavalleri,14604,Deportes Concepción,Right Winger,28,Chile,24,10,7,14,354,210,11443,23,18,206,74,17,3,2016,2025
-172369,Carlos Escobar,14604,Deportes Concepción,Centre-Forward,36,Chile,9,20,9,20,656,364,20911,72,23,66,20,35,0,2006,2025
+1108482,Bastián Escobar,14604,Deportes Concepción,Right Winger,20,Chile,39,4,2,5,126,40,1553,1,0,0,0,6,8,2022,2025
+172369,Carlos Escobar,14604,Deportes Concepción,Centre-Forward,37,Chile,9,20,9,20,656,364,20911,72,23,66,20,35,0,2006,2025
 52428,Joaquín Larrivey,14604,Deportes Concepción,Centre-Forward,42,Argentina,32,22,15,27,827,645,44149,241,41,283,143,82,0,2004,2025
 1507332,Franco Cáceres,14604,Deportes Concepción,Left Winger,19,Chile,0,1,1,3,27,8,225,0,0,3,0,0,0,2025,2025
 749048,Alejandro Santander,17482,CD Cobresal,Goalkeeper,24,Chile,12,6,1,5,191,49,4356,0,0,0,0,4,0,2018,2025
 605818,Matías Olguín,17482,CD Cobresal,Goalkeeper,30,Chile,36,11,7,5,206,54,4754,0,1,0,0,8,0,2013,2025
 79767,Jorge Pinos,17482,CD Cobresal,Goalkeeper,37,Ecuador,0,13,9,19,504,203,17937,0,0,2,1,31,1,2009,2025
-1388296,Renato González G.,17482,CD Cobresal,Goalkeeper,16,Chile,0,2,1,3,13,0,0,0,0,0,0,0,0,2024,2025
+1388296,Renato González G.,17482,CD Cobresal,Goalkeeper,17,Chile,0,2,1,3,13,0,0,0,0,0,0,0,0,2024,2025
 1576310,Camilo Sepúlveda,17482,CD Cobresal,Goalkeeper,16,Chile,0,1,1,1,13,0,0,0,0,0,0,0,0,2025,2025
 536016,José Tiznado,17482,CD Cobresal,Centre-Back,32,Chile,20,11,4,8,355,209,17271,8,7,37,13,33,0,2011,2025
 737924,Aaron Astudillo,17482,CD Cobresal,Right-Back,26,Venezuela,22,7,4,7,246,97,5282,2,3,25,8,18,0,2019,2025
